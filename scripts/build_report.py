@@ -25,7 +25,7 @@ def main():
     ablation = pd.read_csv(metrics/'agent_ablation_summary.csv')
     comparisons = json.loads((metrics/'comparison_results.json').read_text())
     predictions = pd.DataFrame(json.loads((metrics/'qa_predictions.json').read_text()))
-    tests = read_log(OUTPUTS/'logs/pytest.txt')
+    tests = read_log(OUTPUTS/'logs/pytest.txt').replace('\r\n','\n').replace('\r','\n')
     best_recall = retrieval.loc[retrieval['recall_at_10'].idxmax()]
     best_rank = retrieval.loc[retrieval['mrr_at_10'].idxmax()]
     findings = (f"On {manifest['retrieval_evaluable_questions']} text-evaluable questions, the highest Recall@10 was "
@@ -72,7 +72,8 @@ def main():
         '## Deliverables and remaining student actions',
         'Source modules, Streamlit app, tests, local data/models, documented notebook, trace examples, experiment outputs, viva guide, live coding guide, demo script and packaging/audit scripts are included. Team names/IDs are supplied. Check SUBMISSION_AUDIT.json for observed notebook and video status. Actual student contributions, form registration, personal discussion rehearsal, video review/narration, and final university upload remain the students’ responsibility.',
     ])
-    (ROOT/'reports/RESULTS.md').write_text('\n\n'.join(sections)+'\n',encoding='utf-8')
+    text = '\n\n'.join(sections)+'\n'
+    (ROOT/'reports/RESULTS.md').write_text('\n'.join(line.rstrip() for line in text.splitlines())+'\n',encoding='utf-8',newline='\n')
     print('Wrote reports/RESULTS.md')
 
 

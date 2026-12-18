@@ -112,7 +112,7 @@ Three developer-curated cases use source-checked training-paper abstracts and st
 
 ## Error analysis
 
-### How quickly is this hybrid model trained?  
+### How quickly is this hybrid model trained?
 
 Reference(s): ['unanswerable', 'unanswerable']
 
@@ -139,8 +139,8 @@ Token F1: 0.0000; fallback: False; abstained: False.
 ## Tests
 
 ```text
-............................                                             [100%]
-28 passed in 79.57s (0:01:19)
+............................                                             [100%]
+28 passed in 178.53s (0:02:58)
 
 ```
 

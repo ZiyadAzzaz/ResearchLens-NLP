@@ -1,3 +1,7 @@
-# Preserve exact artifact/source bytes across clones. Notebook provenance hashes
-# refer to file bytes, so checkout newline conversion would invalidate them.
-* -text
+# Consistent documentation/configuration line endings across platforms.
+* text=auto eol=lf
+# Notebook provenance hashes refer to exact Python source bytes.
+*.py -text
+*.pdf binary
+*.png binary
+*.webm binary

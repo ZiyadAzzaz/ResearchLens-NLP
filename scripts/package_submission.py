@@ -11,13 +11,12 @@ def main():
     parser.add_argument('--include-models', action='store_true', help='Include ~1.1 GB pretrained weights for offline running.')
     args = parser.parse_args()
     output = ROOT/'reports'/('ResearchLens_Submission.zip' if args.include_models else 'ResearchLens_Code_And_Notebook.zip')
-    folders = ['src','app','scripts','tests','docs','demo','reports','outputs/metrics','outputs/figures','data/raw/qasper','data/samples','.streamlit']
+    folders = ['src','app','scripts','tests','docs','demo','reports','requirements','.github','outputs/metrics','outputs/figures','data/raw/qasper','data/samples','.streamlit']
     if args.include_models:
         folders.append('models')
     else:
         files_without_weights = [ROOT/'models/manifest.json',ROOT/'models/README_models.md',ROOT/'models/LICENSE-APACHE-2.0.txt']
-    files = [ROOT/n for n in ['START_HERE.md','ResearchLens_Final.ipynb','ResearchLens_Final.html','README.md','requirements.txt','requirements-lock.txt','requirements-dev.txt','launch.ps1','pytest.ini','data/README_data.md']]
-    files.extend(ROOT.glob('*.pdf'))
+    files = [ROOT/n for n in ['START_HERE.md','ResearchLens_Final.ipynb','reports/ResearchLens_Final.html','README.md','CONTRIBUTING.md','.editorconfig','.gitattributes','.gitignore','outputs/README.md','requirements.txt','requirements/lock.txt','requirements/dev.txt','launch.ps1','pytest.ini','data/README_data.md']]
     files.extend((ROOT/'data').glob('LICENSE*'))
     if not args.include_models:
         files.extend(files_without_weights)
@@ -44,9 +43,11 @@ def main():
         if bad:
             raise RuntimeError(f'ZIP CRC check failed: {bad}')
         names = set(archive.namelist())
-        expected = {'START_HERE.md','ResearchLens_Final.ipynb','ResearchLens_Final.html','docs/PROJECT_WALKTHROUGH.md',
-                    'docs/FINAL_CHECKLIST_AND_PRESENTATION.md','docs/DISCUSSION_GUIDE.md',
-                    'docs/HANDOFF_CHECKLIST.md','docs/TEAMMATE_CONTINUATION_PROMPT.md','src/rag_pipeline.py',
+        expected = {'START_HERE.md','ResearchLens_Final.ipynb','reports/ResearchLens_Final.html','docs/project/PROJECT_WALKTHROUGH.md',
+                    'CONTRIBUTING.md','docs/README.md','scripts/README.md','outputs/README.md',
+                    'requirements/ci.txt','.github/workflows/checks.yml',
+                    'docs/submission/FINAL_CHECKLIST_AND_PRESENTATION.md','docs/discussion/DISCUSSION_GUIDE.md',
+                    'docs/handoff/HANDOFF_CHECKLIST.md','docs/handoff/TEAMMATE_CONTINUATION_PROMPT.md','src/rag_pipeline.py',
                     'app/streamlit_app.py','scripts/environment.ps1','scripts/setup.ps1','launch.ps1',
                     'reports/RESULTS.md','reports/SUBMISSION_AUDIT.json','reports/DELIVERY_STATUS.md',
                     'outputs/metrics/qa_predictions.json','outputs/metrics/retrieval_summary.csv',

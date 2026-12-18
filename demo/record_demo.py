@@ -147,7 +147,7 @@ def main():
         if evidence_table.count():
             focus(evidence_table)
         chapter('Source excerpts remain inspectable for each comparison dimension. Citation IDs alone do not prove correctness.', 18)
-        page.locator('input[type=file]').set_input_files(str(ROOT/'NLP - Final Project.pdf'))
+        page.locator('input[type=file]').set_input_files(str(ROOT/'docs/references/NLP - Final Project.pdf'))
         page.get_by_text('NLP - Final Project.pdf', exact=True).first.wait_for()
         page.get_by_text('Summarize a section', exact=True).click()
         page.get_by_role('combobox', name='Section to summarize').wait_for()

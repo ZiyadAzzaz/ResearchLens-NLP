@@ -38,7 +38,7 @@ Execution-sensitive deliverables must be checked in the generated audit: noteboo
 ## C. Human tasks still required
 
 - [ ] All three students review their recorded names and IDs.
-- [ ] Add an honest contribution record to `docs/TEAM_AND_SUBMISSION.md`; suggested review ownership is not proof of work.
+- [ ] Add an honest contribution record to `docs/submission/TEAM_AND_SUBMISSION.md`; suggested review ownership is not proof of work.
 - [ ] Confirm the project-idea form was submitted and the team is registered.
 - [ ] Each student runs the notebook/application and explains every module.
 - [ ] Each student practices one live code change and explains its tradeoff.
@@ -54,7 +54,7 @@ Recommended: the generated **full `reports/ResearchLens_Submission.zip`**, after
 
 1. `ResearchLens_Final.ipynb`, executed with Markdown and real outputs.
 2. `src/`, `app/`, `scripts/`, `tests/`, `launch.ps1`, `.streamlit/`.
-3. `requirements.txt`, `requirements-lock.txt`, optional `requirements-dev.txt` and `pytest.ini`.
+3. `requirements.txt`, `requirements/lock.txt`, optional `requirements/dev.txt` and `pytest.ini`.
 4. `START_HERE.md`, `README.md`, detailed walkthrough, criteria map, viva/live coding and team documents.
 5. Original QASPER files, samples, audit/license/provenance and experiment outputs.
 6. Local model files/cards/license/manifest for offline use, if using the full bundle.
@@ -125,4 +125,4 @@ The supplied setup scripts have not been independently verified on a second team
 
 ## H. If development must continue
 
-Read `docs/TEAMMATE_CONTINUATION_PROMPT.md`. First inspect the actual audit/logs/notebook; do not restart from scratch. Prioritize real blocking failures, then generation/comparison quality. Document model/hardware constraints and evaluate changes honestly. Never invent successful runs, references, metrics, student contributions or a demo recording.
+Read `docs/handoff/TEAMMATE_CONTINUATION_PROMPT.md`. First inspect the actual audit/logs/notebook; do not restart from scratch. Prioritize real blocking failures, then generation/comparison quality. Document model/hardware constraints and evaluate changes honestly. Never invent successful runs, references, metrics, student contributions or a demo recording.

@@ -1,6 +1,6 @@
 # ResearchLens: final checklist and professor presentation
 
-This is the main readiness checklist for Ziyad Azzaz (231002972), Ali Bassem (231000323), and Abdelrahman Rowehil (231002537). It maps the supplied course handout to actual files and measured evidence. The authoritative course document is [NLP - Final Project.pdf](../NLP%20-%20Final%20Project.pdf). The proposal contains our design intentions; it does not add mandatory course requirements.
+This is the main readiness checklist for Ziyad Azzaz (231002972), Ali Bassem (231000323), and Abdelrahman Rowehil (231002537). It maps the supplied course handout to actual files and measured evidence. The authoritative course document is [NLP - Final Project.pdf](../references/NLP%20-%20Final%20Project.pdf). The proposal contains our design intentions; it does not add mandatory course requirements.
 
 **Current conclusion:** the software and academic artifacts are prepared and checked. Answer generation/comparison quality remains weak. Student contribution records, registration, individual understanding, video review, portal upload and attendance still require the team. Passing software checks cannot certify those obligations or guarantee a mark.
 
@@ -20,14 +20,14 @@ This is the main readiness checklist for Ziyad Azzaz (231002972), Ali Bassem (23
 - [x] Streamlit interface with evidence passages, source metadata, agent trace and results views.
 - [x] Actual retrieval/QA/evidence evaluation, paired agent ablation and separate comparison checks.
 - [x] Preserved the earlier engineering run and documented the final disjoint question sample.
-- [x] [Final notebook](../ResearchLens_Final.ipynb): 9/9 code cells executed, zero error outputs; source appendix mirrors 19 core files.
-- [x] [HTML reading copy](../ResearchLens_Final.html): actual saved notebook outputs and source listings; checked offline in Chrome.
+- [x] [Final notebook](../../ResearchLens_Final.ipynb): 9/9 code cells executed, zero error outputs; source appendix mirrors 19 core files.
+- [x] [HTML reading copy](../../reports/ResearchLens_Final.html): actual saved notebook outputs and source listings; checked offline in Chrome.
 - [x] Latest saved test run: 28 passing tests. Browser checks: 7 passed. Model hashes/source snapshots verified.
-- [x] [Five-minute video](../demo/ResearchLens_Demo.webm): fully decoded without errors; real captured app views, condensed with waits omitted and silent captions.
+- [x] [Five-minute video](../../demo/ResearchLens_Demo.webm): fully decoded without errors; real captured app views, condensed with waits omitted and silent captions.
 - [x] Public [GitHub repository](https://github.com/ZiyadAzzaz/ResearchLens-NLP), notebook, code, results and handoff documents.
 - [x] Packaging scripts create full and smaller ZIPs and verify their CRC/content. Use freshly rebuilt bundles after subsequent edits.
 
-These are observed checks, not an accuracy guarantee. See [the generated audit](../reports/SUBMISSION_AUDIT.json) and [delivery status](../reports/DELIVERY_STATUS.md).
+These are observed checks, not an accuracy guarantee. See [the generated audit](../../reports/SUBMISSION_AUDIT.json) and [delivery status](../../reports/DELIVERY_STATUS.md).
 
 ## 2. Course requirements: satisfied evidence versus human confirmation
 
@@ -62,7 +62,7 @@ The bonus mentions meaningful capabilities such as decision-making, planning, to
 | Multi-step execution | Plan → retrieve → verify → optional retry → synthesize → validate IDs | Ordered trace states and JSON execution files |
 | Meaningful purpose | Requests evidence for comparison dimensions and discloses missing sources | Comparison evidence table and coverage/missing-field messages |
 
-**Open this real example:** [comparison trace with one retry](../outputs/agent_traces/6c67649f79f9.json). Search for `"state": "retry"`, inspect its input query, retrieved IDs and sufficiency result, then follow synthesis and citation validation. [discussion_examples.json](../outputs/metrics/discussion_examples.json) lists real QA, summary and comparison executions. These examples demonstrate execution, not benchmark accuracy.
+**Open this real example:** [comparison trace with one retry](../../outputs/agent_traces/6c67649f79f9.json). Search for `"state": "retry"`, inspect its input query, retrieved IDs and sufficiency result, then follow synthesis and citation validation. [discussion_examples.json](../../outputs/metrics/discussion_examples.json) lists real QA, summary and comparison executions. These examples demonstrate execution, not benchmark accuracy.
 
 What to say: “We implemented a deterministic planner with evidence-dependent tool decisions and bounded retries. It makes the workflow inspectable and handles missing comparison fields. Our paired experiment did not show an answer-F1 improvement, so we do not claim one.”
 
@@ -129,12 +129,12 @@ These limitations do not mean ingestion/retrieval/UI/agent code is absent. They 
 
 ## 6. Exact files to submit
 
-Use the latest **[full submission ZIP](../reports/ResearchLens_Submission.zip)** after checking the audit. It includes:
+Use the latest **[full submission ZIP](../../reports/ResearchLens_Submission.zip)** after checking the audit. It includes:
 
 - [x] `ResearchLens_Final.ipynb` — the required notebook with saved outputs and Markdown.
-- [x] `ResearchLens_Final.html` — convenient additional reading copy; the `.ipynb` remains the required academic file.
+- [x] `reports/ResearchLens_Final.html` — convenient additional reading copy; the `.ipynb` remains the required academic file.
 - [x] `src/`, `app/`, `scripts/`, `tests/`, `.streamlit/`, `launch.ps1` — implementation and reproducible tools.
-- [x] `requirements.txt`, `requirements-lock.txt`, `requirements-dev.txt`, `pytest.ini` — dependencies and test configuration.
+- [x] `requirements.txt`, `requirements/lock.txt`, `requirements/dev.txt`, `pytest.ini` — dependencies and test configuration.
 - [x] `data/raw/qasper/`, samples, data attribution/license and metadata.
 - [x] `models/` with the local pretrained weights, tokenizer/config files, manifest and license. There are no project-trained/fine-tuned weights to supply.
 - [x] `outputs/metrics/`, `outputs/agent_traces/`, relevant test logs and figures — measured evidence.
@@ -150,13 +150,13 @@ ZIPs exclude `.envs/`, `cache/` and failed/raw recording attempts. Friends shoul
 
 Open these and keep them ready:
 
-1. **[ResearchLens_Final.ipynb](../ResearchLens_Final.ipynb)** in VS Code, with saved outputs visible. Select `.envs/NLP/python.exe` if you will execute cells.
-2. **[ResearchLens_Final.html](../ResearchLens_Final.html)** in a browser as a read-only backup requiring no Python execution.
+1. **[ResearchLens_Final.ipynb](../../ResearchLens_Final.ipynb)** in VS Code, with saved outputs visible. Select `.envs/NLP/python.exe` if you will execute cells.
+2. **[reports/ResearchLens_Final.html](../../reports/ResearchLens_Final.html)** in a browser as a read-only backup requiring no Python execution.
 3. **The running interface at `http://localhost:8501`**, after model warm-up.
-4. **[RESULTS.md](../reports/RESULTS.md)** and the notebook evaluation/error-analysis cells.
+4. **[RESULTS.md](../../reports/RESULTS.md)** and the notebook evaluation/error-analysis cells.
 5. VS Code files: `src/chunking.py`, `src/retrieval.py`, `src/rag_pipeline.py`, `src/agent_workflow.py`, and `app/streamlit_app.py`.
-6. **[The real retry trace](../outputs/agent_traces/6c67649f79f9.json)** and the final experiment manifest.
-7. **[The demo video](../demo/ResearchLens_Demo.webm)** as a clearly labeled backup, not as a claim that the live app is currently executing.
+6. **[The real retry trace](../../outputs/agent_traces/6c67649f79f9.json)** and the final experiment manifest.
+7. **[The demo video](../../demo/ResearchLens_Demo.webm)** as a clearly labeled backup, not as a claim that the live app is currently executing.
 
 Start the interface from the project-root PowerShell terminal:
 
@@ -210,7 +210,7 @@ If the live app is slow, say that CPU inference is still running, then show the 
 | `app/streamlit_app.py` | User controls, upload handling, session results and evidence/trace rendering |
 | `tests/` | What behavior is verified; tests are not a benchmark accuracy claim |
 
-Suggested review areas in the team file are not completed contribution claims. Each student should explain one component, a connection to another component, a failed example and a tradeoff. Practice with [VIVA_PREPARATION.md](VIVA_PREPARATION.md) and [LIVE_CODING_PRACTICE.md](LIVE_CODING_PRACTICE.md).
+Suggested review areas in the team file are not completed contribution claims. Each student should explain one component, a connection to another component, a failed example and a tradeoff. Practice with [VIVA_PREPARATION.md](../discussion/VIVA_PREPARATION.md) and [LIVE_CODING_PRACTICE.md](../discussion/LIVE_CODING_PRACTICE.md).
 
 ## 10. Results to report accurately
 

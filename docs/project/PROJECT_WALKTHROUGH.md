@@ -8,7 +8,7 @@ A research-paper answer should be traceable to a source. A general language mode
 
 The supplied two-page course handout is the source of truth. It requires exactly three students, an advanced NLP application, appropriate preprocessing/representation and evaluation, a documented notebook with execution outputs, supporting files, and a demonstration video. The agent bonus recognizes meaningful planning, decisions, tools and multi-step execution. Transformers, LLMs and RAG meet the advanced-technique requirement; implementing CNNs, RNNs and LSTMs as well is not mandatory. Fine-tuning is also not mandatory.
 
-We inspected both the handout and the ResearchLens proposal. The proposal is a plan, not evidence that work was completed. `docs/REQUIREMENTS_AND_DESIGN.md` maps the criteria to implementation evidence. The deadline is **19 December 2026 at 11:59 PM Cairo time**.
+We inspected both the handout and the ResearchLens proposal. The proposal is a plan, not evidence that work was completed. `docs/project/REQUIREMENTS_AND_DESIGN.md` maps the criteria to implementation evidence. The deadline is **19 December 2026 at 11:59 PM Cairo time**.
 
 ## 2. Environment and storage
 

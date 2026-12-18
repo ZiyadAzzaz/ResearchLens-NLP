@@ -1,0 +1,10 @@
+{
+  "passed": true,
+  "documentation_files": 18,
+  "local_links_checked": 75,
+  "optional_local_artifact_links": 1,
+  "executed_notebook_cells": 9,
+  "matching_source_files": 19,
+  "pinned_models": 2,
+  "scope": "Repository integrity only; no model download/inference or university submission certification."
+}

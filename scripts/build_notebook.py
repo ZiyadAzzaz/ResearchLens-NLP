@@ -37,11 +37,11 @@ def build():
 
 **Team:** Ziyad Azzaz (231002972), Ali Bassem (231000323), Abdelrahman Rowehil (231002537).
 
-This notebook is the technical submission: it demonstrates preprocessing, classical and transformer representations, retrieval, local RAG, tools, decisions and measured evaluation. The students must record their actual contributions in `docs/TEAM_AND_SUBMISSION.md`.
+This notebook is the technical submission: it demonstrates preprocessing, classical and transformer representations, retrieval, local RAG, tools, decisions and measured evaluation. The students must record their actual contributions in `docs/submission/TEAM_AND_SUBMISSION.md`.
 
 **Problem:** scientific answers need traceable sources. **Objectives:** find supporting paragraphs, answer from local evidence, compare selected papers, and abstain when evidence is missing. We use pretrained models; we do not claim to have trained or fine-tuned them.
 
-The course requires one or more advanced techniques. We implement Transformers, a local LLM and RAG, with our own pipeline and evaluation. See `docs/REQUIREMENTS_AND_DESIGN.md` for the criteria crosswalk.''')
+The course requires one or more advanced techniques. We implement Transformers, a local LLM and RAG, with our own pipeline and evaluation. See `docs/project/REQUIREMENTS_AND_DESIGN.md` for the criteria crosswalk.''')
     code('''from pathlib import Path
 import os, sys, json
 ROOT = Path.cwd()
@@ -89,7 +89,7 @@ encoder = get_encoder()
 chunks = chunk_paper(paper, encoder.tokenizer)
 print('Chunks:', len(chunks), '| Maximum wordpieces:', max(c['token_count'] for c in chunks))
 display({k:v for k,v in chunks[0].items() if k != 'paragraph_texts'})
-pdf = extract_pdf((ROOT/'NLP - Final Project.pdf').read_bytes(), 'NLP - Final Project.pdf')
+pdf = extract_pdf((ROOT/'docs/references/NLP - Final Project.pdf').read_bytes(), 'NLP - Final Project.pdf')
 print('PDF extraction:', len(pdf['full_text']), 'text pages; first actual page:', pdf['full_text'][0]['page_number'])''')
     md('''## 3. Classical and transformer representations
 **TF-IDF** weights a term by its frequency and rarity across chunks. It is sparse and explainable but weak on paraphrases. **BM25** adds document-length normalization and saturating term frequency. **MiniLM** uses a six-layer transformer to encode context into a 384-dimensional dense vector. These pretrained sentence embeddings are normalized.
@@ -175,7 +175,7 @@ The project implements the complete path from structured or extracted scientific
 
 Limitations: English NLP papers; preliminary test sampling; heuristic evidence sufficiency; a small CPU model; incomplete table/equation understanding; PDF extraction order; lexical metrics reward overlap rather than full semantic correctness; citations cannot establish scientific truth. Multi-paper tests are small developer-curated cases, not a new benchmark.
 
-No fine-tuning or performance improvement is claimed without experiment evidence. The team must record its actual contributions and review the demonstration video. Every member should use `docs/VIVA_PREPARATION.md` and `docs/LIVE_CODING_PRACTICE.md` before discussion.
+No fine-tuning or performance improvement is claimed without experiment evidence. The team must record its actual contributions and review the demonstration video. Every member should use `docs/discussion/VIVA_PREPARATION.md` and `docs/discussion/LIVE_CODING_PRACTICE.md` before discussion.
 
 **Re-run:** from the project root, load `scripts/environment.ps1`, then run `python -m scripts.build_notebook --execute`. Data/models must be prepared first. All paths and caches remain in this E: project.''')
     kernel_dir = ROOT/'cache/jupyter/data/kernels/researchlens'

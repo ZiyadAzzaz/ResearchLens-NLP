@@ -24,7 +24,7 @@ The recorder uses installed Chrome at `C:/Program Files/Google/Chrome/Applicatio
 
 ```powershell
 . .\scripts\environment.ps1
-& $NlpPython -m pip install -r requirements-dev.txt
+& $NlpPython -m pip install -r requirements/dev.txt
 $env:PLAYWRIGHT_BROWSERS_PATH = Join-Path $ProjectRoot 'cache\playwright'
 & $NlpPython -m playwright install ffmpeg
 # In a separate terminal: .\launch.ps1 -WarmModels

@@ -8,6 +8,7 @@ def main():
     qa = json.loads((OUTPUTS/'metrics/qa_summary.json').read_text(encoding='utf-8'))
     comparisons = json.loads((OUTPUTS/'metrics/comparison_results.json').read_text(encoding='utf-8'))['summary']
     nb = audit['notebook']
+    test_summary = audit['tests_summary'].replace('\r\n','\n').replace('\r','\n')
     status = f'''# ResearchLens — actual delivery status
 
 **Team:** Ziyad Azzaz (231002972), Ali Bassem (231000323), Abdelrahman Rowehil (231002537).
@@ -28,7 +29,7 @@ def main():
 Test output:
 
 ```text
-{audit['tests_summary'].strip()}
+{test_summary.strip()}
 ```
 
 ## Implemented
@@ -52,17 +53,17 @@ Review names/IDs and actual contribution record; confirm registration/idea form;
 ## Handoff and submission files
 
 - `START_HERE.md` — orientation and exact locations.
-- `docs/PROJECT_WALKTHROUGH.md` — detailed implementation and rationale.
-- `docs/HANDOFF_CHECKLIST.md` — done/not-done, submission and discussion checklist.
-- `docs/TEAMMATE_CONTINUATION_PROMPT.md` — human message plus AI continuation prompt.
-- `docs/VIVA_PREPARATION.md` and `docs/LIVE_CODING_PRACTICE.md` — discussion preparation.
+- `docs/project/PROJECT_WALKTHROUGH.md` — detailed implementation and rationale.
+- `docs/handoff/HANDOFF_CHECKLIST.md` — done/not-done, submission and discussion checklist.
+- `docs/handoff/TEAMMATE_CONTINUATION_PROMPT.md` — human message plus AI continuation prompt.
+- `docs/discussion/VIVA_PREPARATION.md` and `docs/discussion/LIVE_CODING_PRACTICE.md` — discussion preparation.
 - `reports/RESULTS.md` — measured results and errors.
 - `reports/ResearchLens_Submission.zip` — full bundle after packaging, including models.
 - `reports/ResearchLens_Code_And_Notebook.zip` — smaller bundle after packaging, requiring model preparation.
 
 Neither ZIP is automatically uploaded. Deadline: **19 December 2026, 11:59 PM Cairo time**.
 '''
-    (ROOT/'reports/DELIVERY_STATUS.md').write_text(status,encoding='utf-8')
+    (ROOT/'reports/DELIVERY_STATUS.md').write_text(status,encoding='utf-8',newline='\n')
     print('Wrote reports/DELIVERY_STATUS.md')
 
 

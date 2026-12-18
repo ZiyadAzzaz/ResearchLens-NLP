@@ -6,7 +6,7 @@ Source of truth: the supplied **NLP – Final Project** course handout (two page
 
 | Course requirement | Implementation evidence |
 |---|---|
-| Exactly three students; active contributions and full understanding | `docs/TEAM_AND_SUBMISSION.md`, viva and live coding guides; actual student contributions must be recorded by the team |
+| Exactly three students; active contributions and full understanding | `docs/submission/TEAM_AND_SUBMISSION.md`, viva and live coding guides; actual student contributions must be recorded by the team |
 | An advanced, useful NLP application | Local transformer embeddings, instruction-tuned Qwen, custom research-paper RAG |
 | Appropriate preprocessing and representation | `src/preprocessing.py`, `src/chunking.py`, TF-IDF, BM25, MiniLM |
 | Appropriate measured evaluation | Seeded official test questions, per-question predictions, retrieval/QA/evidence metrics and agent ablation |

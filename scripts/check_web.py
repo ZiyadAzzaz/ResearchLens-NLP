@@ -39,7 +39,7 @@ def main():
         page.keyboard.press('Escape')
         page.get_by_text('Compare papers', exact=True).click()
         checks.append('A second real paper can be selected and comparison mode is available.')
-        page.locator('input[type=file]').set_input_files(str(ROOT/'NLP - Final Project.pdf'))
+        page.locator('input[type=file]').set_input_files(str(ROOT/'docs/references/NLP - Final Project.pdf'))
         page.get_by_text('NLP - Final Project.pdf', exact=True).first.wait_for(timeout=30000)
         assert not page.get_by_test_id('stException').count()
         checks.append('Real PDF upload is accepted without application exception.')

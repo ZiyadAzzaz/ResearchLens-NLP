@@ -1,11 +1,11 @@
 # Open the notebook and prepare the discussion
 
-The main academic file is **[ResearchLens_Final.ipynb](../ResearchLens_Final.ipynb)** at the project root. It has saved execution outputs. Its source appendix mirrors the actual implementation, so you can read all core code in the same notebook. The executable modules remain in `src/`, `app/`, `scripts/` and `tests/` and must accompany it.
+The main academic file is **[ResearchLens_Final.ipynb](../../ResearchLens_Final.ipynb)** at the project root. It has saved execution outputs. Its source appendix mirrors the actual implementation, so you can read all core code in the same notebook. The executable modules remain in `src/`, `app/`, `scripts/` and `tests/` and must accompany it.
 
 ## Read without installing or executing anything
 
 - On GitHub, click `ResearchLens_Final.ipynb` to preview its Markdown, code and saved outputs. If GitHub's notebook preview is temporarily unavailable, download the repository and open the notebook in VS Code.
-- On your computer, open **[ResearchLens_Final.html](../ResearchLens_Final.html)** in a browser for a static copy of the same saved outputs and source listings. Download an HTML file from GitHub before opening it; GitHub's file page shows its source rather than hosting it as a website.
+- On your computer, open **[reports/ResearchLens_Final.html](../../reports/ResearchLens_Final.html)** in a browser for a static copy of the same saved outputs and source listings. Download an HTML file from GitHub before opening it; GitHub's file page shows its source rather than hosting it as a website.
 - In VS Code, open the project folder and then `ResearchLens_Final.ipynb`. Use the Jupyter extension if VS Code requests it. Reading saved outputs does not require rerunning the notebook.
 
 The HTML is a reading copy. It cannot run Python or replace the web application. Keep the `.ipynb` as the academic notebook.
@@ -56,7 +56,7 @@ Use the actual headings in the notebook; the table above groups related cells fo
 - No no-retrieval LLM QA control was measured. Do not claim RAG beat that unmeasured baseline.
 - The preserved seed-42 engineering run and final seed-43 sample are different samples, so score differences are not a paired improvement estimate.
 
-Read [RESULTS.md](../reports/RESULTS.md) for precise values and definitions, [VIVA_PREPARATION.md](VIVA_PREPARATION.md) for detailed questions/answers and [LIVE_CODING_PRACTICE.md](LIVE_CODING_PRACTICE.md) for modifications to rehearse.
+Read [RESULTS.md](../../reports/RESULTS.md) for precise values and definitions, [VIVA_PREPARATION.md](VIVA_PREPARATION.md) for detailed questions/answers and [LIVE_CODING_PRACTICE.md](LIVE_CODING_PRACTICE.md) for modifications to rehearse.
 
 ## Move from notebook to live application
 
@@ -78,6 +78,6 @@ Set-ExecutionPolicy -Scope Process Bypass
 .\launch.ps1 -WarmModels
 ```
 
-The repository includes source, executed notebook/HTML, saved results, traces, guides and the demo. It excludes model weights, raw downloads, generated indexes and machine-specific environments/caches. Initial setup downloads the official dataset and pinned model revisions and needs internet/free disk space. Afterwards inference runs locally. Read [HANDOFF_CHECKLIST.md](HANDOFF_CHECKLIST.md) before submission. The local full submission ZIP also contains the downloaded data and weights; GitHub is not a university submission.
+The repository includes source, executed notebook/HTML, saved results, traces, guides and the demo. It excludes model weights, raw downloads, generated indexes and machine-specific environments/caches. Initial setup downloads the official dataset and pinned model revisions and needs internet/free disk space. Afterwards inference runs locally. Read [HANDOFF_CHECKLIST.md](../handoff/HANDOFF_CHECKLIST.md) before submission. The local full submission ZIP also contains the downloaded data and weights; GitHub is not a university submission.
 
 For subsequent updates, first commit or otherwise preserve your own changes, then use `git pull --ff-only`. Public visibility lets friends clone/pull; pushing changes requires the repository owner's collaborator permission.

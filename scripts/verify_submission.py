@@ -8,11 +8,11 @@ from src.artifacts import read_log
 
 
 def main():
-    required = ['README.md','requirements.txt','requirements-lock.txt','launch.ps1',
-                'ResearchLens_Final.ipynb','ResearchLens_Final.html',
-                'docs/FINAL_CHECKLIST_AND_PRESENTATION.md','docs/DISCUSSION_GUIDE.md',
-                'docs/VIVA_PREPARATION.md','docs/LIVE_CODING_PRACTICE.md',
-                'docs/REQUIREMENTS_AND_DESIGN.md','docs/TEAM_AND_SUBMISSION.md','demo/DEMO_SCRIPT.md',
+    required = ['README.md','requirements.txt','requirements/lock.txt','launch.ps1',
+                'ResearchLens_Final.ipynb','reports/ResearchLens_Final.html',
+                'docs/submission/FINAL_CHECKLIST_AND_PRESENTATION.md','docs/discussion/DISCUSSION_GUIDE.md',
+                'docs/discussion/VIVA_PREPARATION.md','docs/discussion/LIVE_CODING_PRACTICE.md',
+                'docs/project/REQUIREMENTS_AND_DESIGN.md','docs/submission/TEAM_AND_SUBMISSION.md','demo/DEMO_SCRIPT.md',
                 'reports/RESULTS.md','outputs/metrics/retrieval_summary.csv','outputs/metrics/qa_summary.json',
                 'outputs/metrics/agent_ablation_summary.csv','outputs/metrics/comparison_results.json',
                 'outputs/metrics/experiment_manifest.json','outputs/metrics/environment.json',
@@ -80,7 +80,7 @@ def main():
               'student_actions':['Review the three supplied names/IDs and record actual student contributions.',
                                  'Confirm idea-form registration, rehearse discussion and submit before the deadline.'] + (['Review the actual demonstration video and add student narration if needed.'] if video_files else ['Record and review the required real demonstration video.']),
               'note':'Human contribution, registration and university upload cannot be certified by this automated audit.'}
-    (ROOT/'reports/SUBMISSION_AUDIT.json').write_text(json.dumps(report,indent=2),encoding='utf-8')
+    (ROOT/'reports/SUBMISSION_AUDIT.json').write_text(json.dumps(report,indent=2),encoding='utf-8',newline='\n')
     print(json.dumps(report,indent=2))
 
 

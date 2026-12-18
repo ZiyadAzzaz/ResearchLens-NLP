@@ -2,7 +2,7 @@
 
 ## Message Ziyad can send with the ZIP
 
-> Hi Ali and Abdelrahman — this is our ResearchLens NLP project folder. Extract the ZIP and open `START_HERE.md` first. The final notebook is `ResearchLens_Final.ipynb`; Python implementation is in `src/`, and the web app is `app/streamlit_app.py`. Read `docs/PROJECT_WALKTHROUGH.md` for every step and why we chose it, `reports/RESULTS.md` for actual scores, and `docs/HANDOFF_CHECKLIST.md` for submission/discussion tasks. Check `reports/SUBMISSION_AUDIT.json` for the observed final execution status. The full ZIP includes data and pretrained models; it excludes the machine-specific environment/cache. We must still review the demo, record our real contributions, understand the full code and submit through the university portal. The main technical weakness is answer/comparison quality, so do not claim that passing tests or valid context IDs means all answers are correct. If I cannot continue, follow the checklist and give your coding assistant the prompt below. Preserve the existing work and results.
+> Hi Ali and Abdelrahman — this is our ResearchLens NLP project folder. Extract the ZIP and open `START_HERE.md` first. The final notebook is `ResearchLens_Final.ipynb`; Python implementation is in `src/`, and the web app is `app/streamlit_app.py`. Read `docs/project/PROJECT_WALKTHROUGH.md` for every step and why we chose it, `reports/RESULTS.md` for actual scores, and `docs/handoff/HANDOFF_CHECKLIST.md` for submission/discussion tasks. Check `reports/SUBMISSION_AUDIT.json` for the observed final execution status. The full ZIP includes data and pretrained models; it excludes the machine-specific environment/cache. We must still review the demo, record our real contributions, understand the full code and submit through the university portal. The main technical weakness is answer/comparison quality, so do not claim that passing tests or valid context IDs means all answers are correct. If I cannot continue, follow the checklist and give your coding assistant the prompt below. Preserve the existing work and results.
 
 ## Ready-to-paste prompt for a coding assistant
 
@@ -27,9 +27,9 @@ COURSE
 
 FIRST READ
 1. START_HERE.md and README.md.
-2. docs/PROJECT_WALKTHROUGH.md.
-3. docs/REQUIREMENTS_AND_DESIGN.md.
-4. docs/HANDOFF_CHECKLIST.md and docs/TEAM_AND_SUBMISSION.md.
+2. docs/project/PROJECT_WALKTHROUGH.md.
+3. docs/project/REQUIREMENTS_AND_DESIGN.md.
+4. docs/handoff/HANDOFF_CHECKLIST.md and docs/submission/TEAM_AND_SUBMISSION.md.
 5. reports/SUBMISSION_AUDIT.json and reports/RESULTS.md.
 6. ResearchLens_Final.ipynb: inspect code-cell execution counts and error outputs.
 7. Latest outputs/logs/pytest.txt, outputs/logs/notebook-final.txt and outputs/metrics/web_checks.json.

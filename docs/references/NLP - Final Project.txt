@@ -1,0 +1,84 @@
+PAGE 1
+Arab Academy for Science, Technology and Maritime Transport
+College of Artificial Intelligence
+Course
+Natural Language Processing
+Sep 2026
+Lecturer
+Dr. Hany Hanafy
+Teaching Assistant
+Eng. Belal Sameh
+
+Natural Language Processing – Final Project
+Dear Students,
+For your final project, you are required to develop an advanced Natural Language
+Processing application that addresses a real-world problem and demonstrates your
+understanding of the concepts covered throughout the semester.
+Project Requirements
+•
+Each team must consist of exactly 3 students.
+•
+Each team must propose a unique and advanced project idea.
+•
+The project must incorporate one or more advanced NLP techniques, such as:
+o Convolutional Neural Networks (CNNs) for NLP.
+o Recurrent Neural Networks (RNNs).
+o Long Short-Term Memory Networks (LSTMs).
+o Transformer-Based Models.
+o Large Language Models (LLMs).
+o LLM Fine-Tuning.
+o Retrieval-Augmented Generation (RAG).
+•
+All teams must apply appropriate text preprocessing and representation
+techniques according to their project's requirements.
+•
+Appropriate evaluation metrics must be used to assess the system's
+performance.
+•
+Basic chatbots, simple NLP applications and projects relying solely on existing
+LLM APIs without meaningful technical implementation will not be accepted.
+•
+All team members must actively contribute to the project.
+
+
+
+
+
+
+PAGE 2
+Bonus Task – Agentic AI Integration
+Teams may earn bonus marks by integrating Agentic AI into their projects, demonstrating
+meaningful capabilities such as autonomous decision-making, task planning, tool
+utilisation, multi-step task execution or multi-agent collaboration.
+The agentic component must serve a meaningful purpose and enhance the functionality
+of the developed system.
+Submission Requirements
+•
+A complete Jupyter Notebook (.ipynb), properly documented using Markdown
+cells, explaining the project objectives, dataset, preprocessing, methodology,
+model architecture, implementation, evaluation results and Agentic AI
+integration, if applicable.
+•
+All relevant execution outputs must be included in the notebook.
+•
+Any additional files required to run the project, including trained or fine-tuned
+model weights, where applicable.
+•
+A demonstration video showing the system's functionality.
+The evaluation will be based on the project's originality, technical complexity,
+implementation, system performance, functionality and each team member's individual
+understanding.
+Important Dates
+•
+Project Idea Submission Deadline: Saturday, 05/12/2026, at 11:59 PM.
+•
+Final Project Submission Deadline: Saturday, 19/12/2026, at 11:59 PM (Week
+14).
+•
+Project Discussion: Online during Week 14. The detailed discussion schedule
+will be announced later.
+Each team must fill in the designated project idea submission form, including the details
+of all three team members, no later than Saturday, 05/12/2026, at 11:59 PM. Failure to
+complete the form before the deadline will result in a deduction of marks.
+All team members must attend the discussion and be prepared to demonstrate, explain
+and justify every part of their implementation.

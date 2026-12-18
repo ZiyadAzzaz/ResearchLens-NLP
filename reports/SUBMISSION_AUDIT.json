@@ -2,16 +2,16 @@
   "files": {
     "README.md": true,
     "requirements.txt": true,
-    "requirements-lock.txt": true,
+    "requirements/lock.txt": true,
     "launch.ps1": true,
     "ResearchLens_Final.ipynb": true,
-    "ResearchLens_Final.html": true,
-    "docs/FINAL_CHECKLIST_AND_PRESENTATION.md": true,
-    "docs/DISCUSSION_GUIDE.md": true,
-    "docs/VIVA_PREPARATION.md": true,
-    "docs/LIVE_CODING_PRACTICE.md": true,
-    "docs/REQUIREMENTS_AND_DESIGN.md": true,
-    "docs/TEAM_AND_SUBMISSION.md": true,
+    "reports/ResearchLens_Final.html": true,
+    "docs/submission/FINAL_CHECKLIST_AND_PRESENTATION.md": true,
+    "docs/discussion/DISCUSSION_GUIDE.md": true,
+    "docs/discussion/VIVA_PREPARATION.md": true,
+    "docs/discussion/LIVE_CODING_PRACTICE.md": true,
+    "docs/project/REQUIREMENTS_AND_DESIGN.md": true,
+    "docs/submission/TEAM_AND_SUBMISSION.md": true,
     "demo/DEMO_SCRIPT.md": true,
     "reports/RESULTS.md": true,
     "outputs/metrics/retrieval_summary.csv": true,
@@ -44,7 +44,7 @@
     "all_prediction_traces_exist": true
   },
   "browser_checks_passed": 7,
-  "tests_summary": "............................                                             [100%]\r\n28 passed in 79.57s (0:01:19)\r\n",
+  "tests_summary": "............................                                             [100%]\r\n28 passed in 178.53s (0:02:58)\r\n",
   "software_ready": true,
   "demo_videos": [
     "demo\\ResearchLens_Demo.webm"
