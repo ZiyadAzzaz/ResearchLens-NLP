@@ -1,0 +1,267 @@
+{
+  "answer": "Their baseline is Xlm and Pipeline (Xlm).\n\nRetrieved context: [E1] [E2] [E3] [E4] [E5]",
+  "answer_body": "Their baseline is Xlm and Pipeline (Xlm).",
+  "raw_answer": "Their baseline is Xlm and Pipeline (Xlm).",
+  "sources": {
+    "E1": {
+      "chunk_id": "1909.10481:c0044",
+      "paper_id": "1909.10481",
+      "paper_title": "Cross-Lingual Natural Language Generation via Pre-Training",
+      "section": "Figure/table caption",
+      "paragraph_ids": [
+        "1909.10481:caption5"
+      ],
+      "paragraph_texts": {
+        "1909.10481:caption5": "Table 4: Human evaluation results of zero-shot English-Chinese question generation. “*” indicates the improvements are significant at p < 0.05. Same shorthands apply as in Table 3."
+      },
+      "page_number": null,
+      "token_count": 41,
+      "text": "Table 4: Human evaluation results of zero-shot English-Chinese question generation. “*” indicates the improvements are significant at p < 0.05. Same shorthands apply as in Table 3.",
+      "score": 0.31531333923339844,
+      "dense_score": 0.31531333923339844,
+      "bm25_score": 0.0,
+      "method": "dense"
+    },
+    "E2": {
+      "chunk_id": "1909.10481:c0045",
+      "paper_id": "1909.10481",
+      "paper_title": "Cross-Lingual Natural Language Generation via Pre-Training",
+      "section": "Figure/table caption",
+      "paragraph_ids": [
+        "1909.10481:caption6"
+      ],
+      "paragraph_texts": {
+        "1909.10481:caption6": "Table 5: Human evaluation results of zero-shot Chinese-English question generation. “*” indicates the improvements are significant at p < 0.05. Same shorthands apply as in Table 3."
+      },
+      "page_number": null,
+      "token_count": 41,
+      "text": "Table 5: Human evaluation results of zero-shot Chinese-English question generation. “*” indicates the improvements are significant at p < 0.05. Same shorthands apply as in Table 3.",
+      "score": 0.3142199218273163,
+      "dense_score": 0.3142199218273163,
+      "bm25_score": 0.0,
+      "method": "dense"
+    },
+    "E3": {
+      "chunk_id": "1909.10481:c0051",
+      "paper_id": "1909.10481",
+      "paper_title": "Cross-Lingual Natural Language Generation via Pre-Training",
+      "section": "Figure/table caption",
+      "paragraph_ids": [
+        "1909.10481:caption12"
+      ],
+      "paragraph_texts": {
+        "1909.10481:caption12": "Figure 3: Examples of generated questions by XNLG and the baselines in four directions (En-En,En-Zh,Zh-En and Zh-Zh). “*”: Because XLM is not designed for cross-lingual NLG, it is hard to produce meaningful sentences for En-Zh-QG and Zh-Zh-QG."
+      },
+      "page_number": null,
+      "token_count": 83,
+      "text": "Figure 3: Examples of generated questions by XNLG and the baselines in four directions (En-En,En-Zh,Zh-En and Zh-Zh). “*”: Because XLM is not designed for cross-lingual NLG, it is hard to produce meaningful sentences for En-Zh-QG and Zh-Zh-QG.",
+      "score": 0.3066624402999878,
+      "dense_score": 0.3066624402999878,
+      "bm25_score": 1.2460218602532478,
+      "method": "dense"
+    },
+    "E4": {
+      "chunk_id": "1909.10481:c0049",
+      "paper_id": "1909.10481",
+      "paper_title": "Cross-Lingual Natural Language Generation via Pre-Training",
+      "section": "Figure/table caption",
+      "paragraph_ids": [
+        "1909.10481:caption10"
+      ],
+      "paragraph_texts": {
+        "1909.10481:caption10": "Table 9: Ablations for pre-training objectives, where models are evaluated on zero-shot Chinese-Chinese question generation. Same shorthands apply as in Table 1."
+      },
+      "page_number": null,
+      "token_count": 36,
+      "text": "Table 9: Ablations for pre-training objectives, where models are evaluated on zero-shot Chinese-Chinese question generation. Same shorthands apply as in Table 1.",
+      "score": 0.29006725549697876,
+      "dense_score": 0.29006725549697876,
+      "bm25_score": 0.0,
+      "method": "dense"
+    },
+    "E5": {
+      "chunk_id": "1909.10481:c0030",
+      "paper_id": "1909.10481",
+      "paper_title": "Cross-Lingual Natural Language Generation via Pre-Training",
+      "section": "Experiments ::: Question Generation ::: English-Chinese Question Generation",
+      "paragraph_ids": [
+        "1909.10481:s20:p0"
+      ],
+      "paragraph_texts": {
+        "1909.10481:s20:p0": "In the zero-shot English-Chinese question generation experiments, we use Xlm and Pipeline (Xlm) as our baselines. Pipeline (Xlm) is a pipeline method that uses En-En-QG with Xlm to generate questions, and then translates the results to Chinese. Because there is no annotations for En-Zh-QG, we perform human evaluation studies for this setting. Table TABREF19 shows the human evaluation results, where our model surpasses all the baselines especially in terms of relatedness and correctness."
+      },
+      "page_number": null,
+      "token_count": 115,
+      "text": "In the zero-shot English-Chinese question generation experiments, we use Xlm and Pipeline (Xlm) as our baselines. Pipeline (Xlm) is a pipeline method that uses En-En-QG with Xlm to generate questions, and then translates the results to Chinese. Because there is no annotations for En-Zh-QG, we perform human evaluation studies for this setting. Table TABREF19 shows the human evaluation results, where our model surpasses all the baselines especially in terms of relatedness and correctness.",
+      "score": 0.2827697992324829,
+      "dense_score": 0.2827697992324829,
+      "bm25_score": 1.0635356332857937,
+      "method": "dense"
+    }
+  },
+  "abstained": false,
+  "citation_mode": "context_provenance",
+  "claim_support_verified": false,
+  "citation_validation": {
+    "valid": true,
+    "cited_ids": [
+      "E1",
+      "E2",
+      "E3",
+      "E4",
+      "E5"
+    ],
+    "invalid_ids": [],
+    "check": "identifier membership, not semantic entailment"
+  },
+  "raw_citation_validation": {
+    "valid": false,
+    "cited_ids": [],
+    "invalid_ids": [],
+    "check": "identifier membership, not semantic entailment"
+  },
+  "fallback": false,
+  "plan": {
+    "task": "qa",
+    "question": "What is their baseline?",
+    "jobs": [
+      {
+        "paper_id": "1909.10481",
+        "dimension": "question",
+        "query": "What is their baseline?",
+        "section": null
+      }
+    ],
+    "steps": [
+      "plan",
+      "retrieve",
+      "verify",
+      "retry_if_missing",
+      "synthesize",
+      "validate_citations"
+    ],
+    "planner_type": "deterministic task router with evidence-dependent tool decisions"
+  },
+  "trace": [
+    {
+      "state": "plan",
+      "tool": "planner",
+      "input": "What is their baseline?",
+      "output": {
+        "task": "qa",
+        "question": "What is their baseline?",
+        "jobs": [
+          {
+            "paper_id": "1909.10481",
+            "dimension": "question",
+            "query": "What is their baseline?",
+            "section": null
+          }
+        ],
+        "steps": [
+          "plan",
+          "retrieve",
+          "verify",
+          "retry_if_missing",
+          "synthesize",
+          "validate_citations"
+        ],
+        "planner_type": "deterministic task router with evidence-dependent tool decisions"
+      }
+    },
+    {
+      "state": "retrieve",
+      "tool": "research_retrieval",
+      "input": {
+        "paper_id": "1909.10481",
+        "dimension": "question",
+        "query": "What is their baseline?",
+        "section": null,
+        "method": "dense"
+      },
+      "output": [
+        {
+          "chunk_id": "1909.10481:c0044",
+          "score": 0.31531333923339844
+        },
+        {
+          "chunk_id": "1909.10481:c0045",
+          "score": 0.3142199218273163
+        },
+        {
+          "chunk_id": "1909.10481:c0051",
+          "score": 0.3066624402999878
+        },
+        {
+          "chunk_id": "1909.10481:c0049",
+          "score": 0.29006725549697876
+        },
+        {
+          "chunk_id": "1909.10481:c0030",
+          "score": 0.2827697992324829
+        }
+      ]
+    },
+    {
+      "state": "verify",
+      "tool": "evidence_verification",
+      "input": {
+        "paper_id": "1909.10481",
+        "dimension": "question"
+      },
+      "output": {
+        "sufficient": true,
+        "rejected_ids": [],
+        "reason": "Relevant text and valid source metadata found.",
+        "threshold": 0.25,
+        "check_type": "lexical overlap OR embedding cosine; not entailment"
+      }
+    },
+    {
+      "state": "synthesize",
+      "tool": "answer_generation",
+      "input": {
+        "chunk_ids": [
+          "1909.10481:c0044",
+          "1909.10481:c0045",
+          "1909.10481:c0051",
+          "1909.10481:c0049",
+          "1909.10481:c0030"
+        ]
+      },
+      "output": {
+        "raw_answer": "Their baseline is Xlm and Pipeline (Xlm).",
+        "fallback": false,
+        "citation_mode": "context_provenance"
+      }
+    },
+    {
+      "state": "validate_citations",
+      "tool": "citation_validator",
+      "output": {
+        "valid": true,
+        "cited_ids": [
+          "E1",
+          "E2",
+          "E3",
+          "E4",
+          "E5"
+        ],
+        "invalid_ids": [],
+        "check": "identifier membership, not semantic entailment"
+      }
+    }
+  ],
+  "coverage": [
+    {
+      "paper_id": "1909.10481",
+      "dimension": "question",
+      "found": true
+    }
+  ],
+  "retry_count": 0,
+  "elapsed_seconds": 4.232,
+  "verification_enabled": true,
+  "trace_id": "c557a14ea833",
+  "timestamp_utc": "2026-12-18T13:56:07.759038+00:00"
+}

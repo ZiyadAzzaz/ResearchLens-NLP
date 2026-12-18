@@ -1,0 +1,249 @@
+{
+  "answer": "The performance of the fine-tuned model on the dataset is 0.89.\n\nRetrieved context: [E1] [E2] [E3] [E4]",
+  "answer_body": "The performance of the fine-tuned model on the dataset is 0.89.",
+  "raw_answer": "The performance of the fine-tuned model on the dataset is 0.89.",
+  "sources": {
+    "E1": {
+      "chunk_id": "2003.11687:c0021",
+      "paper_id": "2003.11687",
+      "paper_title": "Common-Knowledge Concept Recognition for SEVA",
+      "section": "Figure/table caption",
+      "paragraph_ids": [
+        "2003.11687:caption1"
+      ],
+      "paragraph_texts": {
+        "2003.11687:caption1": "Table 2: Performance of different labels"
+      },
+      "page_number": null,
+      "token_count": 7,
+      "text": "Table 2: Performance of different labels",
+      "score": 0.32980993390083313,
+      "dense_score": 0.32980993390083313,
+      "bm25_score": 3.1065090903847286,
+      "method": "dense"
+    },
+    "E2": {
+      "chunk_id": "2003.11687:c0023",
+      "paper_id": "2003.11687",
+      "paper_title": "Common-Knowledge Concept Recognition for SEVA",
+      "section": "Figure/table caption",
+      "paragraph_ids": [
+        "2003.11687:caption3"
+      ],
+      "paragraph_texts": {
+        "2003.11687:caption3": "Figure 2: A Snippet of the concept-labelled dataset"
+      },
+      "page_number": null,
+      "token_count": 14,
+      "text": "Figure 2: A Snippet of the concept-labelled dataset",
+      "score": 0.3057500123977661,
+      "dense_score": 0.3057500123977661,
+      "bm25_score": 3.1955453296253022,
+      "method": "dense"
+    },
+    "E3": {
+      "chunk_id": "2003.11687:c0024",
+      "paper_id": "2003.11687",
+      "paper_title": "Common-Knowledge Concept Recognition for SEVA",
+      "section": "Figure/table caption",
+      "paragraph_ids": [
+        "2003.11687:caption4"
+      ],
+      "paragraph_texts": {
+        "2003.11687:caption4": "Table 3: Overall Performance of CR; For fairness, we also provide the accuracy when the most common ‘O’-tag is excluded from the analysis."
+      },
+      "page_number": null,
+      "token_count": 31,
+      "text": "Table 3: Overall Performance of CR; For fairness, we also provide the accuracy when the most common ‘O’-tag is excluded from the analysis.",
+      "score": 0.2993614077568054,
+      "dense_score": 0.2993614077568054,
+      "bm25_score": 4.792801428895382,
+      "method": "dense"
+    },
+    "E4": {
+      "chunk_id": "2003.11687:c0013",
+      "paper_id": "2003.11687",
+      "paper_title": "Common-Knowledge Concept Recognition for SEVA",
+      "section": "CONCEPT RECOGNITION ::: Fine tuning with BERT",
+      "paragraph_ids": [
+        "2003.11687:s8:p0",
+        "2003.11687:s8:p1"
+      ],
+      "paragraph_texts": {
+        "2003.11687:s8:p0": "Any language model can be used for the purpose of customizing an NER problem to CR. We choose to go with BERT BIBREF16 because of its general-purpose nature and usage of contextualized word embeddings.",
+        "2003.11687:s8:p1": "In the hand-labelled dataset, each word gets a label. The idea is to perform multi-class classification using BERT's pre-trained cased language model. We use pytorch transformers and hugging face as per the tutorial by BIBREF17 which uses $BertForTokenClassification$. The text is embedded as tokens and masks with a maximum token length. This embedded tokens are provided as the input to the pre-trained BERT model for a full fine-tuning. The model gives an F1-score of $0.89$ for the concept recognition task. An 80-20 data split is used for training and evaluation. Detailed performance of the CR is shown in Table 2 and 3. Additionally, we also implemented CR using spaCy BIBREF18 which also produced similar results."
+      },
+      "page_number": null,
+      "token_count": 216,
+      "text": "Any language model can be used for the purpose of customizing an NER problem to CR. We choose to go with BERT BIBREF16 because of its general-purpose nature and usage of contextualized word embeddings.\n\nIn the hand-labelled dataset, each word gets a label. The idea is to perform multi-class classification using BERT's pre-trained cased language model. We use pytorch transformers and hugging face as per the tutorial by BIBREF17 which uses $BertForTokenClassification$. The text is embedded as tokens and masks with a maximum token length. This embedded tokens are provided as the input to the pre-trained BERT model for a full fine-tuning. The model gives an F1-score of $0.89$ for the concept recognition task. An 80-20 data split is used for training and evaluation. Detailed performance of the CR is shown in Table 2 and 3. Additionally, we also implemented CR using spaCy BIBREF18 which also produced similar results.",
+      "score": 0.2635994553565979,
+      "dense_score": 0.2635994553565979,
+      "bm25_score": 7.0781994211344,
+      "method": "dense"
+    }
+  },
+  "abstained": false,
+  "citation_mode": "context_provenance",
+  "claim_support_verified": false,
+  "citation_validation": {
+    "valid": true,
+    "cited_ids": [
+      "E1",
+      "E2",
+      "E3",
+      "E4"
+    ],
+    "invalid_ids": [],
+    "check": "identifier membership, not semantic entailment"
+  },
+  "raw_citation_validation": {
+    "valid": false,
+    "cited_ids": [],
+    "invalid_ids": [],
+    "check": "identifier membership, not semantic entailment"
+  },
+  "fallback": false,
+  "plan": {
+    "task": "qa",
+    "question": "What is the performance of fine tuned model on this dataset?",
+    "jobs": [
+      {
+        "paper_id": "2003.11687",
+        "dimension": "question",
+        "query": "What is the performance of fine tuned model on this dataset?",
+        "section": null
+      }
+    ],
+    "steps": [
+      "plan",
+      "retrieve",
+      "verify",
+      "retry_if_missing",
+      "synthesize",
+      "validate_citations"
+    ],
+    "planner_type": "deterministic task router with evidence-dependent tool decisions"
+  },
+  "trace": [
+    {
+      "state": "plan",
+      "tool": "planner",
+      "input": "What is the performance of fine tuned model on this dataset?",
+      "output": {
+        "task": "qa",
+        "question": "What is the performance of fine tuned model on this dataset?",
+        "jobs": [
+          {
+            "paper_id": "2003.11687",
+            "dimension": "question",
+            "query": "What is the performance of fine tuned model on this dataset?",
+            "section": null
+          }
+        ],
+        "steps": [
+          "plan",
+          "retrieve",
+          "verify",
+          "retry_if_missing",
+          "synthesize",
+          "validate_citations"
+        ],
+        "planner_type": "deterministic task router with evidence-dependent tool decisions"
+      }
+    },
+    {
+      "state": "retrieve",
+      "tool": "research_retrieval",
+      "input": {
+        "paper_id": "2003.11687",
+        "dimension": "question",
+        "query": "What is the performance of fine tuned model on this dataset?",
+        "section": null,
+        "method": "dense"
+      },
+      "output": [
+        {
+          "chunk_id": "2003.11687:c0021",
+          "score": 0.32980993390083313
+        },
+        {
+          "chunk_id": "2003.11687:c0023",
+          "score": 0.3057500123977661
+        },
+        {
+          "chunk_id": "2003.11687:c0024",
+          "score": 0.2993614077568054
+        },
+        {
+          "chunk_id": "2003.11687:c0013",
+          "score": 0.2635994553565979
+        },
+        {
+          "chunk_id": "2003.11687:c0022",
+          "score": 0.18599887192249298
+        }
+      ]
+    },
+    {
+      "state": "verify",
+      "tool": "evidence_verification",
+      "input": {
+        "paper_id": "2003.11687",
+        "dimension": "question"
+      },
+      "output": {
+        "sufficient": true,
+        "rejected_ids": [
+          "2003.11687:c0022"
+        ],
+        "reason": "Relevant text and valid source metadata found.",
+        "threshold": 0.25,
+        "check_type": "lexical overlap OR embedding cosine; not entailment"
+      }
+    },
+    {
+      "state": "synthesize",
+      "tool": "answer_generation",
+      "input": {
+        "chunk_ids": [
+          "2003.11687:c0021",
+          "2003.11687:c0023",
+          "2003.11687:c0024",
+          "2003.11687:c0013"
+        ]
+      },
+      "output": {
+        "raw_answer": "The performance of the fine-tuned model on the dataset is 0.89.",
+        "fallback": false,
+        "citation_mode": "context_provenance"
+      }
+    },
+    {
+      "state": "validate_citations",
+      "tool": "citation_validator",
+      "output": {
+        "valid": true,
+        "cited_ids": [
+          "E1",
+          "E2",
+          "E3",
+          "E4"
+        ],
+        "invalid_ids": [],
+        "check": "identifier membership, not semantic entailment"
+      }
+    }
+  ],
+  "coverage": [
+    {
+      "paper_id": "2003.11687",
+      "dimension": "question",
+      "found": true
+    }
+  ],
+  "retry_count": 0,
+  "elapsed_seconds": 8.456,
+  "verification_enabled": true,
+  "trace_id": "b650f362de40",
+  "timestamp_utc": "2026-12-18T13:58:57.301430+00:00"
+}

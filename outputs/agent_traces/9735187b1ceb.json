@@ -1,0 +1,188 @@
+{
+  "answer": "Insufficient evidence in the selected paper(s) to answer this question.",
+  "raw_answer": "Insufficient evidence",
+  "sources": {
+    "E1": {
+      "chunk_id": "2002.04745:c0044",
+      "paper_id": "2002.04745",
+      "paper_title": "On Layer Normalization in the Transformer Architecture",
+      "section": "Optimization for the Transformer ::: Empirical verification of the theory and discussion",
+      "paragraph_ids": [
+        "2002.04745:s16:p0"
+      ],
+      "paragraph_texts": {
+        "2002.04745:s16:p0": "As our theory is derived based on several simplifications of the problem, we conduct experiments to study whether our theoretical insights are consistent with what we observe in real scenarios. The general model and training configuration exactly follow Section 3.2. The experiments are repeated ten times using different random seeds."
+      },
+      "page_number": null,
+      "token_count": 59,
+      "text": "As our theory is derived based on several simplifications of the problem, we conduct experiments to study whether our theoretical insights are consistent with what we observe in real scenarios. The general model and training configuration exactly follow Section 3.2. The experiments are repeated ten times using different random seeds.",
+      "score": 0.2746714949607849,
+      "dense_score": 0.2746714949607849,
+      "bm25_score": 7.255023691913831,
+      "method": "dense"
+    },
+    "E2": {
+      "chunk_id": "2002.04745:c0108",
+      "paper_id": "2002.04745",
+      "paper_title": "On Layer Normalization in the Transformer Architecture",
+      "section": "Figure/table caption",
+      "paragraph_ids": [
+        "2002.04745:caption6"
+      ],
+      "paragraph_texts": {
+        "2002.04745:caption6": "Figure 6. Performances of the models on the IWSLT14 De-En task."
+      },
+      "page_number": null,
+      "token_count": 18,
+      "text": "Figure 6. Performances of the models on the IWSLT14 De-En task.",
+      "score": 0.2583840787410736,
+      "dense_score": 0.2583840787410736,
+      "bm25_score": 0.0,
+      "method": "dense"
+    }
+  },
+  "abstained": true,
+  "citation_validation": {
+    "valid": true,
+    "cited_ids": [],
+    "invalid_ids": []
+  },
+  "fallback": false,
+  "plan": {
+    "task": "qa",
+    "question": "What experiments do they perform?",
+    "jobs": [
+      {
+        "paper_id": "2002.04745",
+        "dimension": "question",
+        "query": "What experiments do they perform?",
+        "section": null
+      }
+    ],
+    "steps": [
+      "plan",
+      "retrieve",
+      "verify",
+      "retry_if_missing",
+      "synthesize",
+      "validate_citations"
+    ],
+    "planner_type": "deterministic task router with evidence-dependent tool decisions"
+  },
+  "trace": [
+    {
+      "state": "plan",
+      "tool": "planner",
+      "input": "What experiments do they perform?",
+      "output": {
+        "task": "qa",
+        "question": "What experiments do they perform?",
+        "jobs": [
+          {
+            "paper_id": "2002.04745",
+            "dimension": "question",
+            "query": "What experiments do they perform?",
+            "section": null
+          }
+        ],
+        "steps": [
+          "plan",
+          "retrieve",
+          "verify",
+          "retry_if_missing",
+          "synthesize",
+          "validate_citations"
+        ],
+        "planner_type": "deterministic task router with evidence-dependent tool decisions"
+      }
+    },
+    {
+      "state": "retrieve",
+      "tool": "research_retrieval",
+      "input": {
+        "paper_id": "2002.04745",
+        "dimension": "question",
+        "query": "What experiments do they perform?",
+        "section": null,
+        "method": "dense"
+      },
+      "output": [
+        {
+          "chunk_id": "2002.04745:c0044",
+          "score": 0.2746714949607849
+        },
+        {
+          "chunk_id": "2002.04745:c0108",
+          "score": 0.2583840787410736
+        },
+        {
+          "chunk_id": "2002.04745:c0106",
+          "score": 0.21782410144805908
+        },
+        {
+          "chunk_id": "2002.04745:c0066",
+          "score": 0.21522656083106995
+        },
+        {
+          "chunk_id": "2002.04745:c0104",
+          "score": 0.16159623861312866
+        }
+      ]
+    },
+    {
+      "state": "verify",
+      "tool": "evidence_verification",
+      "input": {
+        "paper_id": "2002.04745",
+        "dimension": "question"
+      },
+      "output": {
+        "sufficient": true,
+        "rejected_ids": [
+          "2002.04745:c0106",
+          "2002.04745:c0066",
+          "2002.04745:c0104"
+        ],
+        "reason": "Relevant text and valid source metadata found.",
+        "threshold": 0.25,
+        "check_type": "lexical overlap OR embedding cosine; not entailment"
+      }
+    },
+    {
+      "state": "synthesize",
+      "tool": "answer_generation",
+      "input": {
+        "chunk_ids": [
+          "2002.04745:c0044",
+          "2002.04745:c0108"
+        ]
+      },
+      "output": {
+        "raw_answer": "Insufficient evidence",
+        "fallback": false,
+        "citation_mode": "abstention"
+      }
+    },
+    {
+      "state": "validate_citations",
+      "tool": "citation_validator",
+      "output": {
+        "valid": true,
+        "cited_ids": [],
+        "invalid_ids": []
+      }
+    }
+  ],
+  "coverage": [
+    {
+      "paper_id": "2002.04745",
+      "dimension": "question",
+      "found": true
+    }
+  ],
+  "retry_count": 0,
+  "elapsed_seconds": 1.382,
+  "verification_enabled": true,
+  "trace_id": "9735187b1ceb",
+  "timestamp_utc": "2026-12-18T14:00:01.867584+00:00"
+}

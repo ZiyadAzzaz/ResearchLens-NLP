@@ -1,0 +1,268 @@
+{
+  "answer": "Retrieved evidence excerpts (the model answer did not pass citation checks):\n\n> 60.7), demonstrating the success of positive transfer. For question answering, MbPA++ still lags behind single dataset models (62.0 vs. 66.0). Note that the collection of single-dataset models have many more parameters since there is a different set of model parameters per dataset. See Appendix SECREF8 for detailed results of multitask and single-dataset models.\n\nFigure FIGREF34 shows INLINEFORM0 score and accuracy of various models on the test set corresponding to the first dataset seen during training as the models are trained on more datasets. The figure illustrates how well each model retains its previously acquired knowledge as it learns [E1]\n\n> time, MbPA++ requires a local adaptation phase and is thus slower than methods without local adaptation. This can be seen as a limitation of MbPA++ (and MbPA). One way to speed it up is to parallelize predictions across test examples, since each prediction is independent of others. We set the number of local adaptation steps INLINEFORM0 in our experiments. Figure FIGREF44 shows INLINEFORM1 is needed to converge to an optimal performance.\n\nComparing MBpA++ to other episodic memory models, MBpA has roughly the same time and space complexity as MBpA++. A-GEM, on the other hand, is faster at prediction time (no local adaptation), although at trai [E2]\n\n> INLINEFORM3 and the number of local adaptation steps INLINEFORM4 . We show results with other INLINEFORM5 and sensitivity to INLINEFORM6 in § SECREF38 .\n\nFor each experiment, we use 4 Intel Skylake x86-64 CPUs at 2 GHz, 1 Nvidia Tesla V100 GPU, and 20 GB of RAM. [E3]",
+  "raw_answer": "Yes, they compare against other models.",
+  "sources": {
+    "E1": {
+      "chunk_id": "1906.01076:c0025",
+      "paper_id": "1906.01076",
+      "paper_title": "Episodic Memory in Lifelong Language Learning",
+      "section": "Results",
+      "paragraph_ids": [
+        "1906.01076:s11:p4",
+        "1906.01076:s11:p5"
+      ],
+      "paragraph_texts": {
+        "1906.01076:s11:p4": "Comparing to the performance of the multitask model MTL—which is as an upper bound on achievable performance—we observe that there is still a gap between continual models and the multitask model. MbPA++ has the smallest performance gap. For text classification, MbPA++ outperforms single-dataset models in terms of averaged performance (70.6 vs. 60.7), demonstrating the success of positive transfer. For question answering, MbPA++ still lags behind single dataset models (62.0 vs. 66.0). Note that the collection of single-dataset models have many more parameters since there is a different set of model parameters per dataset. See Appendix SECREF8 for detailed results of multitask and single-dataset models.",
+        "1906.01076:s11:p5": "Figure FIGREF34 shows INLINEFORM0 score and accuracy of various models on the test set corresponding to the first dataset seen during training as the models are trained on more datasets. The figure illustrates how well each model retains its previously acquired knowledge as it learns new knowledge. We can see that MbPA++ is consistently better compared to other methods."
+      },
+      "page_number": null,
+      "token_count": 159,
+      "text": "60.7), demonstrating the success of positive transfer. For question answering, MbPA++ still lags behind single dataset models (62.0 vs. 66.0). Note that the collection of single-dataset models have many more parameters since there is a different set of model parameters per dataset. See Appendix SECREF8 for detailed results of multitask and single-dataset models.\n\nFigure FIGREF34 shows INLINEFORM0 score and accuracy of various models on the test set corresponding to the first dataset seen during training as the models are trained on more datasets. The figure illustrates how well each model retains its previously acquired knowledge as it learns new knowledge. We can see that MbPA++ is consistently better compared to other methods.",
+      "score": 0.306044340133667,
+      "dense_score": 0.306044340133667,
+      "bm25_score": 3.5183905542889278,
+      "method": "dense"
+    },
+    "E2": {
+      "chunk_id": "1906.01076:c0028",
+      "paper_id": "1906.01076",
+      "paper_title": "Episodic Memory in Lifelong Language Learning",
+      "section": "Analysis",
+      "paragraph_ids": [
+        "1906.01076:s12:p3",
+        "1906.01076:s12:p4",
+        "1906.01076:s12:p5"
+      ],
+      "paragraph_texts": {
+        "1906.01076:s12:p3": "At inference time, MbPA++ requires a local adaptation phase and is thus slower than methods without local adaptation. This can be seen as a limitation of MbPA++ (and MbPA). One way to speed it up is to parallelize predictions across test examples, since each prediction is independent of others. We set the number of local adaptation steps INLINEFORM0 in our experiments. Figure FIGREF44 shows INLINEFORM1 is needed to converge to an optimal performance.",
+        "1906.01076:s12:p4": "Comparing MBpA++ to other episodic memory models, MBpA has roughly the same time and space complexity as MBpA++. A-GEM, on the other hand, is faster at prediction time (no local adaptation), although at training time it is slower due to extra projection steps and uses more memory since it needs to store two sets of gradients (one from the current batch, and one from samples from the memory). We find that this cost is not negligible when using a large encoder such as BERT.",
+        "1906.01076:s12:p5": "We show examples of retrieved neighbors from our episodic memory model in Appendix SECREF9 . We observe that the model manages to retrieve examples that are both syntactically and semantically related to a given query derived from a test example."
+      },
+      "page_number": null,
+      "token_count": 220,
+      "text": "time, MbPA++ requires a local adaptation phase and is thus slower than methods without local adaptation. This can be seen as a limitation of MbPA++ (and MbPA). One way to speed it up is to parallelize predictions across test examples, since each prediction is independent of others. We set the number of local adaptation steps INLINEFORM0 in our experiments. Figure FIGREF44 shows INLINEFORM1 is needed to converge to an optimal performance.\n\nComparing MBpA++ to other episodic memory models, MBpA has roughly the same time and space complexity as MBpA++. A-GEM, on the other hand, is faster at prediction time (no local adaptation), although at training time it is slower due to extra projection steps and uses more memory since it needs to store two sets of gradients (one from the current batch, and one from samples from the memory). We find that this cost is not negligible when using a large encoder such as BERT.\n\nWe show examples of retrieved neighbors from our episodic memory model",
+      "score": 0.2522459924221039,
+      "dense_score": 0.2522459924221039,
+      "bm25_score": 2.3962400413960303,
+      "method": "dense"
+    },
+    "E3": {
+      "chunk_id": "1906.01076:c0021",
+      "paper_id": "1906.01076",
+      "paper_title": "Episodic Memory in Lifelong Language Learning",
+      "section": "Implementation Details",
+      "paragraph_ids": [
+        "1906.01076:s10:p1",
+        "1906.01076:s10:p2"
+      ],
+      "paragraph_texts": {
+        "1906.01076:s10:p1": "We use Adam BIBREF26 as our optimizer. We set dropout BIBREF27 to 0.1 and INLINEFORM0 in Eq. EQREF16 to 0.001. We set the base learning rate to INLINEFORM1 (based on preliminary experiments, in line with the suggested learning rate for using BERT). For text classification, we use a training batch of size 32. For question answering, the batch size is 8. The only hyperparameter that we tune is the local adaptation learning rate INLINEFORM2 . We set the number of neighbors INLINEFORM3 and the number of local adaptation steps INLINEFORM4 . We show results with other INLINEFORM5 and sensitivity to INLINEFORM6 in § SECREF38 .",
+        "1906.01076:s10:p2": "For each experiment, we use 4 Intel Skylake x86-64 CPUs at 2 GHz, 1 Nvidia Tesla V100 GPU, and 20 GB of RAM."
+      },
+      "page_number": null,
+      "token_count": 71,
+      "text": "INLINEFORM3 and the number of local adaptation steps INLINEFORM4 . We show results with other INLINEFORM5 and sensitivity to INLINEFORM6 in § SECREF38 .\n\nFor each experiment, we use 4 Intel Skylake x86-64 CPUs at 2 GHz, 1 Nvidia Tesla V100 GPU, and 20 GB of RAM.",
+      "score": 0.2174200713634491,
+      "dense_score": 0.2174200713634491,
+      "bm25_score": 1.6622524366333689,
+      "method": "dense"
+    },
+    "E4": {
+      "chunk_id": "1906.01076:c0027",
+      "paper_id": "1906.01076",
+      "paper_title": "Episodic Memory in Lifelong Language Learning",
+      "section": "Analysis",
+      "paragraph_ids": [
+        "1906.01076:s12:p1",
+        "1906.01076:s12:p2",
+        "1906.01076:s12:p3"
+      ],
+      "paragraph_texts": {
+        "1906.01076:s12:p1": "We investigate the effect of the number of retrieved examples for local adaptation to the performance of the model in Table TABREF42 . In both tasks, the model performs better as the number of neighbors increases. Recall that the goal of the local adaptation phase is to shape the output distribution of a test example to peak around relevant classes (or spans) based on retrieved examples from the memory. As a result, it is reasonable for the performance of the model to increase with more neighbors (up to a limit) given a key network that can reliably compute similarities between the test example and stored examples in memory and a good adaptation method.",
+        "1906.01076:s12:p2": "Training MbPA++ takes as much time as training an encoder-decoder model without an episodic memory module since experience replay is performed sparsely (i.e., every 10,000 steps) with only 100 examples. This cost is negligible in practice and we observe no significant difference in terms of wall clock time to the vanilla encoder-decoder baseline. MbPA++ has a higher space complexity for storing seen examples, which could be controlled by limiting the memory capacity.",
+        "1906.01076:s12:p3": "At inference time, MbPA++ requires a local adaptation phase and is thus slower than methods without local adaptation. This can be seen as a limitation of MbPA++ (and MbPA). One way to speed it up is to parallelize predictions across test examples, since each prediction is independent of others. We set the number of local adaptation steps INLINEFORM0 in our experiments. Figure FIGREF44 shows INLINEFORM1 is needed to converge to an optimal performance."
+      },
+      "page_number": null,
+      "token_count": 220,
+      "text": "the output distribution of a test example to peak around relevant classes (or spans) based on retrieved examples from the memory. As a result, it is reasonable for the performance of the model to increase with more neighbors (up to a limit) given a key network that can reliably compute similarities between the test example and stored examples in memory and a good adaptation method.\n\nTraining MbPA++ takes as much time as training an encoder-decoder model without an episodic memory module since experience replay is performed sparsely (i.e., every 10,000 steps) with only 100 examples. This cost is negligible in practice and we observe no significant difference in terms of wall clock time to the vanilla encoder-decoder baseline. MbPA++ has a higher space complexity for storing seen examples, which could be controlled by limiting the memory capacity.\n\nAt inference time, MbPA++ requires a local adaptation phase and is thus slower than methods without local adaptation. This can be seen as a limitation of MbPA++ (and MbPA). One",
+      "score": 0.21614186465740204,
+      "dense_score": 0.21614186465740204,
+      "bm25_score": 0.0,
+      "method": "dense"
+    },
+    "E5": {
+      "chunk_id": "1906.01076:c0015",
+      "paper_id": "1906.01076",
+      "paper_title": "Episodic Memory in Lifelong Language Learning",
+      "section": "Datasets",
+      "paragraph_ids": [
+        "1906.01076:s8:p0"
+      ],
+      "paragraph_texts": {
+        "1906.01076:s8:p0": "We use publicly available text classification datasets from BIBREF22 to evaluate our models (http://goo.gl/JyCnZq). This collection of datasets includes text classification datasets from diverse domains such as news classification (AGNews), sentiment analysis (Yelp, Amazon), Wikipedia article classification (DBPedia), and questions and answers categorization (Yahoo). Specifically, we use AGNews (4 classes), Yelp (5 classes), DBPedia (14 classes), Amazon (5 classes), and Yahoo (10 classes) datasets. Since classes for Yelp and Amazon datasets have similar semantics (product ratings), we merge the classes for these two datasets. In total, we have 33 classes in our experiments. These datasets have varying sizes. For example, AGNews is ten times smaller than Yahoo. We create a balanced version all datasets used in our experiments by randomly sampling 115,000 training examples and 7,600 test examples from all datasets (i.e., the size of the smallest training and test sets). We leave investigations of lifelong learning in unbalanced datasets to future work. In total, we have 575,000 training examples and 38,000 test examples."
+      },
+      "page_number": null,
+      "token_count": 220,
+      "text": "We use publicly available text classification datasets from BIBREF22 to evaluate our models (http://goo.gl/JyCnZq). This collection of datasets includes text classification datasets from diverse domains such as news classification (AGNews), sentiment analysis (Yelp, Amazon), Wikipedia article classification (DBPedia), and questions and answers categorization (Yahoo). Specifically, we use AGNews (4 classes), Yelp (5 classes), DBPedia (14 classes), Amazon (5 classes), and Yahoo (10 classes) datasets. Since classes for Yelp and Amazon datasets have similar semantics (product ratings), we merge the classes for these two datasets. In total, we have 33 classes in our experiments. These datasets have varying sizes. For example, AGNews is ten times smaller than Yahoo. We create a balanced version all datasets used in our experiments by randomly sampling 115,000 training examples and 7,600 test examples",
+      "score": 0.19961529970169067,
+      "dense_score": 0.19961529970169067,
+      "bm25_score": 1.0730306140593087,
+      "method": "dense"
+    }
+  },
+  "abstained": false,
+  "citation_validation": {
+    "valid": true,
+    "cited_ids": [
+      "E1",
+      "E2",
+      "E3"
+    ],
+    "invalid_ids": [],
+    "check": "identifier membership, not semantic entailment"
+  },
+  "raw_citation_validation": {
+    "valid": false,
+    "cited_ids": [],
+    "invalid_ids": [],
+    "check": "identifier membership, not semantic entailment"
+  },
+  "fallback": true,
+  "plan": {
+    "task": "qa",
+    "question": "Do they compare against other models?",
+    "jobs": [
+      {
+        "paper_id": "1906.01076",
+        "dimension": "question",
+        "query": "Do they compare against other models?",
+        "section": null
+      }
+    ],
+    "steps": [
+      "plan",
+      "retrieve",
+      "verify",
+      "retry_if_missing",
+      "synthesize",
+      "validate_citations"
+    ],
+    "planner_type": "deterministic task router with evidence-dependent tool decisions"
+  },
+  "trace": [
+    {
+      "state": "plan",
+      "tool": "planner",
+      "input": "Do they compare against other models?",
+      "output": {
+        "task": "qa",
+        "question": "Do they compare against other models?",
+        "jobs": [
+          {
+            "paper_id": "1906.01076",
+            "dimension": "question",
+            "query": "Do they compare against other models?",
+            "section": null
+          }
+        ],
+        "steps": [
+          "plan",
+          "retrieve",
+          "verify",
+          "retry_if_missing",
+          "synthesize",
+          "validate_citations"
+        ],
+        "planner_type": "deterministic task router with evidence-dependent tool decisions"
+      }
+    },
+    {
+      "state": "retrieve",
+      "tool": "research_retrieval",
+      "input": {
+        "paper_id": "1906.01076",
+        "dimension": "question",
+        "query": "Do they compare against other models?",
+        "section": null,
+        "method": "dense"
+      },
+      "output": [
+        {
+          "chunk_id": "1906.01076:c0025",
+          "score": 0.306044340133667
+        },
+        {
+          "chunk_id": "1906.01076:c0028",
+          "score": 0.2522459924221039
+        },
+        {
+          "chunk_id": "1906.01076:c0021",
+          "score": 0.2174200713634491
+        },
+        {
+          "chunk_id": "1906.01076:c0027",
+          "score": 0.21614186465740204
+        },
+        {
+          "chunk_id": "1906.01076:c0015",
+          "score": 0.19961529970169067
+        }
+      ]
+    },
+    {
+      "state": "verify",
+      "tool": "evidence_verification",
+      "input": {
+        "paper_id": "1906.01076",
+        "dimension": "question"
+      },
+      "output": {
+        "sufficient": true,
+        "reason": "Verification disabled for ablation."
+      }
+    },
+    {
+      "state": "synthesize",
+      "tool": "answer_generation",
+      "input": {
+        "chunk_ids": [
+          "1906.01076:c0025",
+          "1906.01076:c0028",
+          "1906.01076:c0021",
+          "1906.01076:c0027",
+          "1906.01076:c0015"
+        ]
+      },
+      "output": {
+        "raw_answer": "Yes, they compare against other models.",
+        "fallback": true
+      }
+    },
+    {
+      "state": "validate_citations",
+      "tool": "citation_validator",
+      "output": {
+        "valid": true,
+        "cited_ids": [
+          "E1",
+          "E2",
+          "E3"
+        ],
+        "invalid_ids": [],
+        "check": "identifier membership, not semantic entailment"
+      }
+    }
+  ],
+  "coverage": [
+    {
+      "paper_id": "1906.01076",
+      "dimension": "question",
+      "found": true
+    }
+  ],
+  "retry_count": 0,
+  "elapsed_seconds": 11.609,
+  "verification_enabled": false,
+  "trace_id": "5b99b0a66839",
+  "timestamp_utc": "2026-12-18T13:33:46.207083+00:00"
+}

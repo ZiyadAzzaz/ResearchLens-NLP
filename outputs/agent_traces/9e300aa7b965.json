@@ -1,0 +1,160 @@
+{
+  "answer": "Insufficient evidence in the selected paper(s) to answer this question.",
+  "raw_answer": "Insufficient evidence in the selected paper(s) to answer this question.",
+  "sources": {},
+  "abstained": true,
+  "citation_validation": {
+    "valid": true,
+    "cited_ids": [],
+    "invalid_ids": []
+  },
+  "fallback": false,
+  "plan": {
+    "task": "qa",
+    "question": "What is the telescope mirror diameter used in this project?",
+    "jobs": [
+      {
+        "paper_id": "upload-e721036544943899",
+        "dimension": "question",
+        "query": "What is the telescope mirror diameter used in this project?",
+        "section": null
+      }
+    ],
+    "steps": [
+      "plan",
+      "retrieve",
+      "verify",
+      "retry_if_missing",
+      "synthesize",
+      "validate_citations"
+    ],
+    "planner_type": "deterministic task router with evidence-dependent tool decisions"
+  },
+  "trace": [
+    {
+      "state": "plan",
+      "tool": "planner",
+      "input": "What is the telescope mirror diameter used in this project?",
+      "output": {
+        "task": "qa",
+        "question": "What is the telescope mirror diameter used in this project?",
+        "jobs": [
+          {
+            "paper_id": "upload-e721036544943899",
+            "dimension": "question",
+            "query": "What is the telescope mirror diameter used in this project?",
+            "section": null
+          }
+        ],
+        "steps": [
+          "plan",
+          "retrieve",
+          "verify",
+          "retry_if_missing",
+          "synthesize",
+          "validate_citations"
+        ],
+        "planner_type": "deterministic task router with evidence-dependent tool decisions"
+      }
+    },
+    {
+      "state": "retrieve",
+      "tool": "research_retrieval",
+      "input": {
+        "paper_id": "upload-e721036544943899",
+        "dimension": "question",
+        "query": "What is the telescope mirror diameter used in this project?",
+        "section": null,
+        "method": "dense"
+      },
+      "output": [
+        {
+          "chunk_id": "upload-e721036544943899:c0003",
+          "score": 0.16295042634010315
+        },
+        {
+          "chunk_id": "upload-e721036544943899:c0001",
+          "score": 0.11908017843961716
+        },
+        {
+          "chunk_id": "upload-e721036544943899:c0002",
+          "score": 0.05868465080857277
+        },
+        {
+          "chunk_id": "upload-e721036544943899:c0000",
+          "score": -0.0495591014623642
+        }
+      ]
+    },
+    {
+      "state": "verify",
+      "tool": "evidence_verification",
+      "input": {
+        "paper_id": "upload-e721036544943899",
+        "dimension": "question"
+      },
+      "output": {
+        "sufficient": false,
+        "rejected_ids": [
+          "upload-e721036544943899:c0003",
+          "upload-e721036544943899:c0001",
+          "upload-e721036544943899:c0002",
+          "upload-e721036544943899:c0000"
+        ],
+        "reason": "No sufficiently relevant textual evidence.",
+        "threshold": 0.25,
+        "check_type": "lexical overlap OR embedding cosine; not entailment"
+      }
+    },
+    {
+      "state": "retry",
+      "tool": "research_retrieval",
+      "input": {
+        "query": "What is the telescope mirror diameter used in this project? question",
+        "paper_id": "upload-e721036544943899"
+      },
+      "output": {
+        "retrieved_ids": [
+          "upload-e721036544943899:c0003",
+          "upload-e721036544943899:c0001",
+          "upload-e721036544943899:c0002",
+          "upload-e721036544943899:c0000"
+        ],
+        "sufficient": false
+      }
+    },
+    {
+      "state": "synthesize",
+      "tool": "answer_generation",
+      "input": {
+        "chunk_ids": []
+      },
+      "output": {
+        "raw_answer": "Insufficient evidence in the selected paper(s) to answer this question.",
+        "fallback": false,
+        "citation_mode": "abstention"
+      }
+    },
+    {
+      "state": "validate_citations",
+      "tool": "citation_validator",
+      "output": {
+        "valid": true,
+        "cited_ids": [],
+        "invalid_ids": []
+      }
+    }
+  ],
+  "coverage": [
+    {
+      "paper_id": "upload-e721036544943899",
+      "dimension": "question",
+      "found": false
+    }
+  ],
+  "retry_count": 1,
+  "elapsed_seconds": 1.372,
+  "verification_enabled": true,
+  "trace_id": "9e300aa7b965",
+  "timestamp_utc": "2026-12-18T17:31:24.003233+00:00"
+}

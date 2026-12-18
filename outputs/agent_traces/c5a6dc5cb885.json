@@ -1,0 +1,274 @@
+{
+  "answer": "Yes\n\nRetrieved context: [E1] [E2] [E3] [E4] [E5]",
+  "answer_body": "Yes",
+  "raw_answer": "Yes",
+  "sources": {
+    "E1": {
+      "chunk_id": "1708.05521:c0010",
+      "paper_id": "1708.05521",
+      "paper_title": "EmoAtt at EmoInt-2017: Inner attention sentence embedding for Emotion Intensity",
+      "section": "Results and Discussion",
+      "paragraph_ids": [
+        "1708.05521:s4:p0",
+        "1708.05521:s4:p1"
+      ],
+      "paragraph_texts": {
+        "1708.05521:s4:p0": "In this section we report the results of the experiments we performed to test our proposed model. In general, as Table TABREF13 shows, our intra-sentence attention RNN was able to outperform the Weka baseline BIBREF5 on the development dataset by a solid margin. Moreover, the model manages to do so without any additional resources, except pre-trained word embeddings. These results are, however, reversed for the test dataset, where our model performs worse than the baseline. This shows that the model is not able to generalize well, which we think is related to the missing semantic information due to the vocabulary gap we observed between the datasets and the GloVe embeddings.",
+        "1708.05521:s4:p1": "To validate the usefulness of our binary features, we performed an ablation experiment and trained our best models for each corpus without them. Table TABREF15 summarizes our results in terms of Pearson correlation on the development portion of the datasets. As seen, performance decreases in all cases, which shows that indeed these features are critical for performance, allowing the model to better capture the semantics of words missing in GloVe. In this sense, we think the usage of additional features, such as the ones derived from emotion or sentiment lexicons could indeed boost our model capabilities. This is proposed for future work."
+      },
+      "page_number": null,
+      "token_count": 220,
+      "text": "In this section we report the results of the experiments we performed to test our proposed model. In general, as Table TABREF13 shows, our intra-sentence attention RNN was able to outperform the Weka baseline BIBREF5 on the development dataset by a solid margin. Moreover, the model manages to do so without any additional resources, except pre-trained word embeddings. These results are, however, reversed for the test dataset, where our model performs worse than the baseline. This shows that the model is not able to generalize well, which we think is related to the missing semantic information due to the vocabulary gap we observed between the datasets and the GloVe embeddings.\n\nTo validate the usefulness of our binary features, we performed an ablation experiment and trained our best models for each corpus without them. Table TABREF15 summarizes our results in terms of Pearson correlation on the development portion of the datasets. As seen, performance decreases in all cases, which shows that indeed these features are critical for performance",
+      "score": 0.36302417516708374,
+      "dense_score": 0.36302417516708374,
+      "bm25_score": 1.3600456924337612,
+      "method": "dense"
+    },
+    "E2": {
+      "chunk_id": "1708.05521:c0007",
+      "paper_id": "1708.05521",
+      "paper_title": "EmoAtt at EmoInt-2017: Inner attention sentence embedding for Emotion Intensity",
+      "section": "Experimental Setup",
+      "paragraph_ids": [
+        "1708.05521:s3:p2",
+        "1708.05521:s3:p3"
+      ],
+      "paragraph_texts": {
+        "1708.05521:s3:p2": "Table TABREF3 summarizes the average, maximum and minimum sentence lengths for each dataset after we processed them with Twokenizer. We can see the four corpora offer similar characteristics in terms of length, with a cross dataset maximum length of 41 tokens. We also see there is an important vocabulary gap between the dataset and GloVe, with an average coverage of only 64.3 %. To tackle this issue, we used a set of binary features derived from POS tags to capture some of the semantics of the words that are not covered by the GloVe embeddings. We also include features for member mentions and hashtags as well as a feature to capture word elongation, based on regular expressions. Word elongation is very common in tweets, and is usually associated to strong sentiment. The following are the POS tag-derived rules we used to generate our binary features.",
+        "1708.05521:s3:p3": "While the structure of our introduced model allows us to easily include more linguistic features that could potentially improve our predictive power, such as lexicons, since our focus is to study sentence representation for emotion intensity, we do not experiment adding any additional sources of information as input."
+      },
+      "page_number": null,
+      "token_count": 220,
+      "text": "Table TABREF3 summarizes the average, maximum and minimum sentence lengths for each dataset after we processed them with Twokenizer. We can see the four corpora offer similar characteristics in terms of length, with a cross dataset maximum length of 41 tokens. We also see there is an important vocabulary gap between the dataset and GloVe, with an average coverage of only 64.3 %. To tackle this issue, we used a set of binary features derived from POS tags to capture some of the semantics of the words that are not covered by the GloVe embeddings. We also include features for member mentions and hashtags as well as a feature to capture word elongation, based on regular expressions. Word elongation is very common in tweets, and is usually associated to strong sentiment. The following are the POS tag-derived rules we used to generate our binary features.\n\nWhile the structure of our introduced model allows us to easily include more linguistic features that could potentially improve our predictive power, such as lexicons, since our focus",
+      "score": 0.3496626615524292,
+      "dense_score": 0.3496626615524292,
+      "bm25_score": 1.6679954810463675,
+      "method": "dense"
+    },
+    "E3": {
+      "chunk_id": "1708.05521:c0011",
+      "paper_id": "1708.05521",
+      "paper_title": "EmoAtt at EmoInt-2017: Inner attention sentence embedding for Emotion Intensity",
+      "section": "Results and Discussion",
+      "paragraph_ids": [
+        "1708.05521:s4:p1",
+        "1708.05521:s4:p2"
+      ],
+      "paragraph_texts": {
+        "1708.05521:s4:p1": "To validate the usefulness of our binary features, we performed an ablation experiment and trained our best models for each corpus without them. Table TABREF15 summarizes our results in terms of Pearson correlation on the development portion of the datasets. As seen, performance decreases in all cases, which shows that indeed these features are critical for performance, allowing the model to better capture the semantics of words missing in GloVe. In this sense, we think the usage of additional features, such as the ones derived from emotion or sentiment lexicons could indeed boost our model capabilities. This is proposed for future work.",
+        "1708.05521:s4:p2": "On the other hand, our model also offers us very interesting insights on how the learning is performed, since we can inspect the attention weights that the neural network is assigning to each specific token when predicting the emotion intensity. By visualizing these weights we can have a clear notion about the parts of the sentence that the model considers are more important. As Figure FIGREF16 shows, we see the model seems to be have learned to attend the words that naturally bear emotion or sentiment. This is specially patent for the examples extracted from the Joy dataset, where positive words are generally identified. However, we also see some examples where the lack of semantic information about the input words, specially for hashtags or user mentions, makes the model unable to identify some of these the most salient words to predict emotion intensity. Several pre-processing techniques can be implemented to alleviate this problem, which we intend to explore in the future."
+      },
+      "page_number": null,
+      "token_count": 220,
+      "text": "15 summarizes our results in terms of Pearson correlation on the development portion of the datasets. As seen, performance decreases in all cases, which shows that indeed these features are critical for performance, allowing the model to better capture the semantics of words missing in GloVe. In this sense, we think the usage of additional features, such as the ones derived from emotion or sentiment lexicons could indeed boost our model capabilities. This is proposed for future work.\n\nOn the other hand, our model also offers us very interesting insights on how the learning is performed, since we can inspect the attention weights that the neural network is assigning to each specific token when predicting the emotion intensity. By visualizing these weights we can have a clear notion about the parts of the sentence that the model considers are more important. As Figure FIGREF16 shows, we see the model seems to be have learned to attend the words that naturally bear emotion or sentiment. This is specially patent for the examples extracted from the Joy dataset, where positive words are generally identified. However, we also see some examples where the",
+      "score": 0.3036045730113983,
+      "dense_score": 0.3036045730113983,
+      "bm25_score": 0.8503644971327059,
+      "method": "dense"
+    },
+    "E4": {
+      "chunk_id": "1708.05521:c0006",
+      "paper_id": "1708.05521",
+      "paper_title": "EmoAtt at EmoInt-2017: Inner attention sentence embedding for Emotion Intensity",
+      "section": "Experimental Setup",
+      "paragraph_ids": [
+        "1708.05521:s3:p0",
+        "1708.05521:s3:p1",
+        "1708.05521:s3:p2"
+      ],
+      "paragraph_texts": {
+        "1708.05521:s3:p0": "To test our model, we experiment using the training, validation and test datasets provided for the shared task BIBREF5 , which include tweets for four emotions: joy, sadness, fear, and anger. These were annotated using Best-Worst Scaling (BWS) to obtain very reliable scores BIBREF6 .",
+        "1708.05521:s3:p1": "We experimented with GloVe BIBREF7 as pre-trained word embedding vectors, for sizes 25, 50 and 100. These are vectors trained on a dataset of 2B tweets, with a total vocabulary of 1.2 M. To pre-process the data, we used Twokenizer BIBREF8 , which basically provides a set of curated rules to split the tweets into tokens. We also use Tweeboparser BIBREF9 to get the POS-tags for each tweet.",
+        "1708.05521:s3:p2": "Table TABREF3 summarizes the average, maximum and minimum sentence lengths for each dataset after we processed them with Twokenizer. We can see the four corpora offer similar characteristics in terms of length, with a cross dataset maximum length of 41 tokens. We also see there is an important vocabulary gap between the dataset and GloVe, with an average coverage of only 64.3 %. To tackle this issue, we used a set of binary features derived from POS tags to capture some of the semantics of the words that are not covered by the GloVe embeddings. We also include features for member mentions and hashtags as well as a feature to capture word elongation, based on regular expressions. Word elongation is very common in tweets, and is usually associated to strong sentiment. The following are the POS tag-derived rules we used to generate our binary features."
+      },
+      "page_number": null,
+      "token_count": 220,
+      "text": "To test our model, we experiment using the training, validation and test datasets provided for the shared task BIBREF5 , which include tweets for four emotions: joy, sadness, fear, and anger. These were annotated using Best-Worst Scaling (BWS) to obtain very reliable scores BIBREF6 .\n\nWe experimented with GloVe BIBREF7 as pre-trained word embedding vectors, for sizes 25, 50 and 100. These are vectors trained on a dataset of 2B tweets, with a total vocabulary of 1.2 M. To pre-process the data, we used Twokenizer BIBREF8 , which basically provides a set of curated rules to split the tweets into tokens. We also use Tweeboparser BIBREF9 to get the POS-tags for each tweet.\n\nTable TABREF3 summarizes the average, maximum and minimum sentence lengths for each dataset after we processed them with Twokenizer. We can see the four corpora offer similar characteristics in",
+      "score": 0.29333367943763733,
+      "dense_score": 0.29333367943763733,
+      "bm25_score": 2.3245615980489,
+      "method": "dense"
+    },
+    "E5": {
+      "chunk_id": "1708.05521:c0012",
+      "paper_id": "1708.05521",
+      "paper_title": "EmoAtt at EmoInt-2017: Inner attention sentence embedding for Emotion Intensity",
+      "section": "Results and Discussion",
+      "paragraph_ids": [
+        "1708.05521:s4:p2"
+      ],
+      "paragraph_texts": {
+        "1708.05521:s4:p2": "On the other hand, our model also offers us very interesting insights on how the learning is performed, since we can inspect the attention weights that the neural network is assigning to each specific token when predicting the emotion intensity. By visualizing these weights we can have a clear notion about the parts of the sentence that the model considers are more important. As Figure FIGREF16 shows, we see the model seems to be have learned to attend the words that naturally bear emotion or sentiment. This is specially patent for the examples extracted from the Joy dataset, where positive words are generally identified. However, we also see some examples where the lack of semantic information about the input words, specially for hashtags or user mentions, makes the model unable to identify some of these the most salient words to predict emotion intensity. Several pre-processing techniques can be implemented to alleviate this problem, which we intend to explore in the future."
+      },
+      "page_number": null,
+      "token_count": 99,
+      "text": "attend the words that naturally bear emotion or sentiment. This is specially patent for the examples extracted from the Joy dataset, where positive words are generally identified. However, we also see some examples where the lack of semantic information about the input words, specially for hashtags or user mentions, makes the model unable to identify some of these the most salient words to predict emotion intensity. Several pre-processing techniques can be implemented to alleviate this problem, which we intend to explore in the future.",
+      "score": 0.2620154023170471,
+      "dense_score": 0.2620154023170471,
+      "bm25_score": 0.0,
+      "method": "dense"
+    }
+  },
+  "abstained": false,
+  "citation_mode": "context_provenance",
+  "claim_support_verified": false,
+  "citation_validation": {
+    "valid": true,
+    "cited_ids": [
+      "E1",
+      "E2",
+      "E3",
+      "E4",
+      "E5"
+    ],
+    "invalid_ids": [],
+    "check": "identifier membership, not semantic entailment"
+  },
+  "raw_citation_validation": {
+    "valid": false,
+    "cited_ids": [],
+    "invalid_ids": [],
+    "check": "identifier membership, not semantic entailment"
+  },
+  "fallback": false,
+  "plan": {
+    "task": "qa",
+    "question": "did they experiment with lexicons?",
+    "jobs": [
+      {
+        "paper_id": "1708.05521",
+        "dimension": "question",
+        "query": "did they experiment with lexicons?",
+        "section": null
+      }
+    ],
+    "steps": [
+      "plan",
+      "retrieve",
+      "verify",
+      "retry_if_missing",
+      "synthesize",
+      "validate_citations"
+    ],
+    "planner_type": "deterministic task router with evidence-dependent tool decisions"
+  },
+  "trace": [
+    {
+      "state": "plan",
+      "tool": "planner",
+      "input": "did they experiment with lexicons?",
+      "output": {
+        "task": "qa",
+        "question": "did they experiment with lexicons?",
+        "jobs": [
+          {
+            "paper_id": "1708.05521",
+            "dimension": "question",
+            "query": "did they experiment with lexicons?",
+            "section": null
+          }
+        ],
+        "steps": [
+          "plan",
+          "retrieve",
+          "verify",
+          "retry_if_missing",
+          "synthesize",
+          "validate_citations"
+        ],
+        "planner_type": "deterministic task router with evidence-dependent tool decisions"
+      }
+    },
+    {
+      "state": "retrieve",
+      "tool": "research_retrieval",
+      "input": {
+        "paper_id": "1708.05521",
+        "dimension": "question",
+        "query": "did they experiment with lexicons?",
+        "section": null,
+        "method": "dense"
+      },
+      "output": [
+        {
+          "chunk_id": "1708.05521:c0010",
+          "score": 0.36302417516708374
+        },
+        {
+          "chunk_id": "1708.05521:c0007",
+          "score": 0.3496626615524292
+        },
+        {
+          "chunk_id": "1708.05521:c0011",
+          "score": 0.3036045730113983
+        },
+        {
+          "chunk_id": "1708.05521:c0006",
+          "score": 0.29333367943763733
+        },
+        {
+          "chunk_id": "1708.05521:c0012",
+          "score": 0.2620154023170471
+        }
+      ]
+    },
+    {
+      "state": "verify",
+      "tool": "evidence_verification",
+      "input": {
+        "paper_id": "1708.05521",
+        "dimension": "question"
+      },
+      "output": {
+        "sufficient": true,
+        "reason": "Verification disabled for ablation."
+      }
+    },
+    {
+      "state": "synthesize",
+      "tool": "answer_generation",
+      "input": {
+        "chunk_ids": [
+          "1708.05521:c0010",
+          "1708.05521:c0007",
+          "1708.05521:c0011",
+          "1708.05521:c0006",
+          "1708.05521:c0012"
+        ]
+      },
+      "output": {
+        "raw_answer": "Yes",
+        "fallback": false,
+        "citation_mode": "context_provenance"
+      }
+    },
+    {
+      "state": "validate_citations",
+      "tool": "citation_validator",
+      "output": {
+        "valid": true,
+        "cited_ids": [
+          "E1",
+          "E2",
+          "E3",
+          "E4",
+          "E5"
+        ],
+        "invalid_ids": [],
+        "check": "identifier membership, not semantic entailment"
+      }
+    }
+  ],
+  "coverage": [
+    {
+      "paper_id": "1708.05521",
+      "dimension": "question",
+      "found": true
+    }
+  ],
+  "retry_count": 0,
+  "elapsed_seconds": 7.006,
+  "verification_enabled": false,
+  "trace_id": "c5a6dc5cb885",
+  "timestamp_utc": "2026-12-18T13:54:15.933364+00:00"
+}

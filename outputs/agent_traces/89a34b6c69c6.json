@@ -1,0 +1,249 @@
+{
+  "answer": "Insufficient evidence in the selected paper(s) to answer this question.",
+  "raw_answer": "Insufficient evidence.",
+  "sources": {
+    "E1": {
+      "chunk_id": "1911.02747:c0005",
+      "paper_id": "1911.02747",
+      "paper_title": "Query-bag Matching with Mutual Coverage for Information-seeking Conversations in E-commerce",
+      "section": "Methodology",
+      "paragraph_ids": [
+        "1911.02747:s2:p0",
+        "1911.02747:s2:p1"
+      ],
+      "paragraph_texts": {
+        "1911.02747:s2:p0": "This task aims at predicting whether a query $q$ matches a bag $b$, where the bag is composed of some questions $b=\\lbrace b_1, \\dots , b_n \\rbrace $ and $n$ is the number of questions in a bag. For the $q$ and $b_i$, an embedding layer is first applied to transform words to word embeddings via looking up word embedding table which is initialized by pre-trained word embeddings as in Section SECREF12.",
+        "1911.02747:s2:p1": "In the following subsections, we will introduce our proposed Query-bag Matching (QBM) model which output is the matching probability indicating whether the query and bag are asking the same questions. The basic Q-Q (query-question) matching model hybrid CNN (hCNN) BIBREF5 is presented as the background. Then we will show the base model and its two components designed to promote the performance: Mutual Coverage and Bag Representation. For better understanding, the whole model is shown in Figure FIGREF2."
+      },
+      "page_number": null,
+      "token_count": 220,
+      "text": "This task aims at predicting whether a query $q$ matches a bag $b$, where the bag is composed of some questions $b=\\lbrace b_1, \\dots , b_n \\rbrace $ and $n$ is the number of questions in a bag. For the $q$ and $b_i$, an embedding layer is first applied to transform words to word embeddings via looking up word embedding table which is initialized by pre-trained word embeddings as in Section SECREF12.\n\nIn the following subsections, we will introduce our proposed Query-bag Matching (QBM) model which output is the matching probability indicating whether the query and bag are asking the same questions. The basic Q-Q (query-question) matching model hybrid CNN (hCNN) BIBREF5 is presented as the background. Then we will show the base model and its two components designed to promote the performance: Mutual Coverage and Bag Representation. For better understanding, the whole model is shown in Figure FIGRE",
+      "score": 0.6979366540908813,
+      "dense_score": 0.6979366540908813,
+      "bm25_score": 4.633803664162791,
+      "method": "dense"
+    },
+    "E2": {
+      "chunk_id": "1911.02747:c0008",
+      "paper_id": "1911.02747",
+      "paper_title": "Query-bag Matching with Mutual Coverage for Information-seeking Conversations in E-commerce",
+      "section": "Methodology ::: Background: hCNN for Q-Q Matching",
+      "paragraph_ids": [
+        "1911.02747:s3:p0",
+        "1911.02747:s3:p1"
+      ],
+      "paragraph_texts": {
+        "1911.02747:s3:p0": "We adopt the hCNN model, which measures the relationship between query-question pairs, to obtain the Q-Q matching representation. The model can be easily adapted to other query-question matching models. hCNN is a CNN based matching model which is fast enough to work on the industry application. The input of hCNN is a query $q$ and the $i$-th question $b_i$ in the bag. $q$ and $b_i$ are fed into a CNN respectively. A cross-attention matrix $M^i$ is fed into another CNN to get the interaction representation between them. Each element of $M^i$ is defined as $M^i_{a,b}=q_a^\\top \\cdot b_{i,b}$ where $q_a$ is the word embedding of the $a$-th word in query $q$ and $b_{i,b}$ is the embedding of the $b$-th word in $b_i$. Finally, the outputs of CNNs are combined via Equation SECREF3 to get the representation $r_i$, which indicates the matching representation of the query $q$ and the $i$-th question $b_i$ in the bag. For the Q-Q matching task, the $r_i$ is fed into an MLP (Multi-Layer Perceptron) to predict the matching score. In our query-bag matching setting, we will aggregate the $\\lbrace r_1, \\dots , r_n\\rbrace $ to predict the query-bag matching score. Due to the page limitation, please refer to BIBREF5 BIBREF5 for more details on hCNN. h1 = CNN1(q) h2i = CNN1(bi) hmi = CNN2(qbi)",
+        "1911.02747:s3:p1": "ri = [h1; h2i; h1-h2i; h1 h2i;hmi]"
+      },
+      "page_number": null,
+      "token_count": 220,
+      "text": "a$-th word in query $q$ and $b_{i,b}$ is the embedding of the $b$-th word in $b_i$. Finally, the outputs of CNNs are combined via Equation SECREF3 to get the representation $r_i$, which indicates the matching representation of the query $q$ and the $i$-th question $b_i$ in the bag. For the Q-Q matching task, the $r_i$ is fed into an MLP (Multi-Layer Perceptron) to predict the matching score. In our query-bag matching setting, we will aggregate the $\\lbrace r_1, \\dots , r_n\\rbrace $ to predict the query-bag matching score. Due to the page limitation, please refer to BIBREF5 BIBREF5 for more details on hCNN. h1 = CNN1(q) h2i = CNN1(bi) hmi = CNN2(qbi)\n\nri = [",
+      "score": 0.6811396479606628,
+      "dense_score": 0.6811396479606628,
+      "bm25_score": 3.8729942693507455,
+      "method": "dense"
+    },
+    "E3": {
+      "chunk_id": "1911.02747:c0021",
+      "paper_id": "1911.02747",
+      "paper_title": "Query-bag Matching with Mutual Coverage for Information-seeking Conversations in E-commerce",
+      "section": "Experiments ::: Baselines",
+      "paragraph_ids": [
+        "1911.02747:s9:p1",
+        "1911.02747:s9:p2"
+      ],
+      "paragraph_texts": {
+        "1911.02747:s9:p1": "Q-Q Matching One starting point behind our work is that the query-bag matching may work better than the Q-Q matching for the information-seeking conversation. To verify such opinion, we propose the Q-Q matching based baseline and compare our model with two instances of the baseline. We extract the query-question pairs form the query-bag pair. The label of the query-bag pair is assigned to the new query-question pairs. An hCNN model is applied to train the new dataset. In the testing stage, each query-question pair is assigned with a probability indicating the matching degree. To compare with our model, we rank the bags based on the query-bag matching scores and the scores are defined as the max or mean matching probability of the query-question pairs in the query-bag pair. We name the two instances Q-Q Max and Q-Q Mean respectively.",
+        "1911.02747:s9:p2": "Query-bag Matching To verify the effectiveness of our proposed models, We design a new query-bag matching based baseline. We concatenate the questions in the bag to form a new long “question”, then the hCNN model is applied to measure the matching degree of the original query and the new “question”, namely Bag-Con (Bag Concatenation)."
+      },
+      "page_number": null,
+      "token_count": 111,
+      "text": "the max or mean matching probability of the query-question pairs in the query-bag pair. We name the two instances Q-Q Max and Q-Q Mean respectively.\n\nQuery-bag Matching To verify the effectiveness of our proposed models, We design a new query-bag matching based baseline. We concatenate the questions in the bag to form a new long “question”, then the hCNN model is applied to measure the matching degree of the original query and the new “question”, namely Bag-Con (Bag Concatenation).",
+      "score": 0.6711522936820984,
+      "dense_score": 0.6711522936820984,
+      "bm25_score": 5.158292560296341,
+      "method": "dense"
+    },
+    "E4": {
+      "chunk_id": "1911.02747:c0010",
+      "paper_id": "1911.02747",
+      "paper_title": "Query-bag Matching with Mutual Coverage for Information-seeking Conversations in E-commerce",
+      "section": "Methodology ::: Base Model",
+      "paragraph_ids": [
+        "1911.02747:s4:p0"
+      ],
+      "paragraph_texts": {
+        "1911.02747:s4:p0": "After getting the Q-Q matching representation $r_i$, we combine the $\\lbrace r_1, \\dots , r_n\\rbrace $ by element-wise max and mean pooling in order to get $r_p$ to represent the query-bag matching representation: rp = [ max_pooling { r1, ..., rn }; mean_pooling { r1, ..., rn } ] where [;] denotes concatenation. After that, an MLP with softmax is applied to predict whether the query and the bag is asking the same question. Finally, the loss function minimizes the cross entropy of the training data. Due to the out-of-order of the bag, we do not model the bag representation by CNN or LSTM, and experiments show the pooling-based method works well."
+      },
+      "page_number": null,
+      "token_count": 183,
+      "text": "After getting the Q-Q matching representation $r_i$, we combine the $\\lbrace r_1, \\dots , r_n\\rbrace $ by element-wise max and mean pooling in order to get $r_p$ to represent the query-bag matching representation: rp = [ max_pooling { r1, ..., rn }; mean_pooling { r1, ..., rn } ] where [;] denotes concatenation. After that, an MLP with softmax is applied to predict whether the query and the bag is asking the same question. Finally, the loss function minimizes the cross entropy of the training data. Due to the out-of-order of the bag, we do not model the bag representation by CNN or LSTM, and experiments show the pooling-based method works well.",
+      "score": 0.6589181423187256,
+      "dense_score": 0.6589181423187256,
+      "bm25_score": 3.447911126302521,
+      "method": "dense"
+    },
+    "E5": {
+      "chunk_id": "1911.02747:c0026",
+      "paper_id": "1911.02747",
+      "paper_title": "Query-bag Matching with Mutual Coverage for Information-seeking Conversations in E-commerce",
+      "section": "Figure/table caption",
+      "paragraph_ids": [
+        "1911.02747:caption0"
+      ],
+      "paragraph_texts": {
+        "1911.02747:caption0": "Figure 1: The proposed query-bag matching (QBM) model. The upper right is the query-bag coverage component (we only show the bag-to-query coverage in the Figure for demonstration, and the query-to-bag coverage is similar with bag-to-query coverage). q is the query, and bi is the ith question in the bag. Mi is the cross-attention matrix between q and bi . The bottom lines indicate the TF-IDF based bag representation construction. br is a new “question” for bag representation."
+      },
+      "page_number": null,
+      "token_count": 114,
+      "text": "Figure 1: The proposed query-bag matching (QBM) model. The upper right is the query-bag coverage component (we only show the bag-to-query coverage in the Figure for demonstration, and the query-to-bag coverage is similar with bag-to-query coverage). q is the query, and bi is the ith question in the bag. Mi is the cross-attention matrix between q and bi . The bottom lines indicate the TF-IDF based bag representation construction. br is a new “question” for bag representation.",
+      "score": 0.6398071050643921,
+      "dense_score": 0.6398071050643921,
+      "bm25_score": 4.368801354290467,
+      "method": "dense"
+    }
+  },
+  "abstained": true,
+  "citation_validation": {
+    "valid": true,
+    "cited_ids": [],
+    "invalid_ids": []
+  },
+  "fallback": false,
+  "plan": {
+    "task": "qa",
+    "question": "Does the query-bag matching model use a neural network?",
+    "jobs": [
+      {
+        "paper_id": "1911.02747",
+        "dimension": "question",
+        "query": "Does the query-bag matching model use a neural network?",
+        "section": null
+      }
+    ],
+    "steps": [
+      "plan",
+      "retrieve",
+      "verify",
+      "retry_if_missing",
+      "synthesize",
+      "validate_citations"
+    ],
+    "planner_type": "deterministic task router with evidence-dependent tool decisions"
+  },
+  "trace": [
+    {
+      "state": "plan",
+      "tool": "planner",
+      "input": "Does the query-bag matching model use a neural network?",
+      "output": {
+        "task": "qa",
+        "question": "Does the query-bag matching model use a neural network?",
+        "jobs": [
+          {
+            "paper_id": "1911.02747",
+            "dimension": "question",
+            "query": "Does the query-bag matching model use a neural network?",
+            "section": null
+          }
+        ],
+        "steps": [
+          "plan",
+          "retrieve",
+          "verify",
+          "retry_if_missing",
+          "synthesize",
+          "validate_citations"
+        ],
+        "planner_type": "deterministic task router with evidence-dependent tool decisions"
+      }
+    },
+    {
+      "state": "retrieve",
+      "tool": "research_retrieval",
+      "input": {
+        "paper_id": "1911.02747",
+        "dimension": "question",
+        "query": "Does the query-bag matching model use a neural network?",
+        "section": null,
+        "method": "dense"
+      },
+      "output": [
+        {
+          "chunk_id": "1911.02747:c0005",
+          "score": 0.6979366540908813
+        },
+        {
+          "chunk_id": "1911.02747:c0008",
+          "score": 0.6811396479606628
+        },
+        {
+          "chunk_id": "1911.02747:c0021",
+          "score": 0.6711522936820984
+        },
+        {
+          "chunk_id": "1911.02747:c0010",
+          "score": 0.6589181423187256
+        },
+        {
+          "chunk_id": "1911.02747:c0026",
+          "score": 0.6398071050643921
+        }
+      ]
+    },
+    {
+      "state": "verify",
+      "tool": "evidence_verification",
+      "input": {
+        "paper_id": "1911.02747",
+        "dimension": "question"
+      },
+      "output": {
+        "sufficient": true,
+        "rejected_ids": [],
+        "reason": "Relevant text and valid source metadata found.",
+        "threshold": 0.25,
+        "check_type": "lexical overlap OR embedding cosine; not entailment"
+      }
+    },
+    {
+      "state": "synthesize",
+      "tool": "answer_generation",
+      "input": {
+        "chunk_ids": [
+          "1911.02747:c0005",
+          "1911.02747:c0008",
+          "1911.02747:c0021",
+          "1911.02747:c0010",
+          "1911.02747:c0026"
+        ]
+      },
+      "output": {
+        "raw_answer": "Insufficient evidence.",
+        "fallback": false
+      }
+    },
+    {
+      "state": "validate_citations",
+      "tool": "citation_validator",
+      "output": {
+        "valid": true,
+        "cited_ids": [],
+        "invalid_ids": []
+      }
+    }
+  ],
+  "coverage": [
+    {
+      "paper_id": "1911.02747",
+      "dimension": "question",
+      "found": true
+    }
+  ],
+  "retry_count": 0,
+  "elapsed_seconds": 8.97,
+  "verification_enabled": true,
+  "trace_id": "89a34b6c69c6",
+  "timestamp_utc": "2026-12-18T13:43:05.985293+00:00"
+}

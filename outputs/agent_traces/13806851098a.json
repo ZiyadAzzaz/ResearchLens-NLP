@@ -1,0 +1,247 @@
+{
+  "answer": "Three features: misspellings, grammatical errors, and misspellings.\n\nRetrieved context: [E1] [E2] [E3] [E4]",
+  "answer_body": "Three features: misspellings, grammatical errors, and misspellings.",
+  "raw_answer": "Three features: misspellings, grammatical errors, and misspellings.",
+  "sources": {
+    "E1": {
+      "chunk_id": "1911.12893:c0040",
+      "paper_id": "1911.12893",
+      "paper_title": "GitHub Typo Corpus: A Large-Scale Multilingual Dataset of Misspellings and Grammatical Errors",
+      "section": "Figure/table caption",
+      "paragraph_ids": [
+        "1911.12893:caption3"
+      ],
+      "paragraph_texts": {
+        "1911.12893:caption3": "Figure 3: Examples of different types of edits in top three languages"
+      },
+      "page_number": null,
+      "token_count": 14,
+      "text": "Figure 3: Examples of different types of edits in top three languages",
+      "score": 0.38612911105155945,
+      "dense_score": 0.38612911105155945,
+      "bm25_score": 1.3278140441690214,
+      "method": "dense"
+    },
+    "E2": {
+      "chunk_id": "1911.12893:c0036",
+      "paper_id": "1911.12893",
+      "paper_title": "GitHub Typo Corpus: A Large-Scale Multilingual Dataset of Misspellings and Grammatical Errors",
+      "section": "Acknowledgements",
+      "paragraph_ids": [
+        "1911.12893:s17:p0"
+      ],
+      "paragraph_texts": {
+        "1911.12893:s17:p0": "The authors would like to thank Tomoya Mizumoto at RIKEN AIP/Future Corporation and Kentaro Inui at RIKEN AIP/Tohoku University for their useful comments and discussion on this project."
+      },
+      "page_number": null,
+      "token_count": 44,
+      "text": "The authors would like to thank Tomoya Mizumoto at RIKEN AIP/Future Corporation and Kentaro Inui at RIKEN AIP/Tohoku University for their useful comments and discussion on this project.",
+      "score": 0.2986535429954529,
+      "dense_score": 0.2986535429954529,
+      "bm25_score": 0.0,
+      "method": "dense"
+    },
+    "E3": {
+      "chunk_id": "1911.12893:c0001",
+      "paper_id": "1911.12893",
+      "paper_title": "GitHub Typo Corpus: A Large-Scale Multilingual Dataset of Misspellings and Grammatical Errors",
+      "section": "Abstract",
+      "paragraph_ids": [
+        "1911.12893:s0:p0"
+      ],
+      "paragraph_texts": {
+        "1911.12893:s0:p0": "The lack of large-scale datasets has been a major hindrance to the development of NLP tasks such as spelling correction and grammatical error correction (GEC). As a complementary new resource for these tasks, we present the GitHub Typo Corpus, a large-scale, multilingual dataset of misspellings and grammatical errors along with their corrections harvested from GitHub, a large and popular platform for hosting and sharing git repositories. The dataset, which we have made publicly available, contains more than 350k edits and 65M characters in more than 15 languages, making it the largest dataset of misspellings to date. We also describe our process for filtering true typo edits based on learned classifiers on a small annotated subset, and demonstrate that typo edits can be identified with F1 ~ 0.9 using a very simple classifier with only three features. The detailed analyses of the dataset show that existing spelling correctors merely achieve an F-measure of approx. 0.5, suggesting that the dataset serves as a new, rich source of spelling errors that complement existing datasets."
+      },
+      "page_number": null,
+      "token_count": 58,
+      "text": "a very simple classifier with only three features. The detailed analyses of the dataset show that existing spelling correctors merely achieve an F-measure of approx. 0.5, suggesting that the dataset serves as a new, rich source of spelling errors that complement existing datasets.",
+      "score": 0.29032307863235474,
+      "dense_score": 0.29032307863235474,
+      "bm25_score": 3.734658923002519,
+      "method": "dense"
+    },
+    "E4": {
+      "chunk_id": "1911.12893:c0028",
+      "paper_id": "1911.12893",
+      "paper_title": "GitHub Typo Corpus: A Large-Scale Multilingual Dataset of Misspellings and Grammatical Errors",
+      "section": "Analyses",
+      "paragraph_ids": [
+        "1911.12893:s12:p0"
+      ],
+      "paragraph_texts": {
+        "1911.12893:s12:p0": "In this section, we provide detailed quantitative and qualitative analyses of the GitHub Typo Corpus."
+      },
+      "page_number": null,
+      "token_count": 22,
+      "text": "In this section, we provide detailed quantitative and qualitative analyses of the GitHub Typo Corpus.",
+      "score": 0.25683164596557617,
+      "dense_score": 0.25683164596557617,
+      "bm25_score": 0.0,
+      "method": "dense"
+    }
+  },
+  "abstained": false,
+  "citation_mode": "context_provenance",
+  "claim_support_verified": false,
+  "citation_validation": {
+    "valid": true,
+    "cited_ids": [
+      "E1",
+      "E2",
+      "E3",
+      "E4"
+    ],
+    "invalid_ids": [],
+    "check": "identifier membership, not semantic entailment"
+  },
+  "raw_citation_validation": {
+    "valid": false,
+    "cited_ids": [],
+    "invalid_ids": [],
+    "check": "identifier membership, not semantic entailment"
+  },
+  "fallback": false,
+  "plan": {
+    "task": "qa",
+    "question": "Which three features do they use?",
+    "jobs": [
+      {
+        "paper_id": "1911.12893",
+        "dimension": "question",
+        "query": "Which three features do they use?",
+        "section": null
+      }
+    ],
+    "steps": [
+      "plan",
+      "retrieve",
+      "verify",
+      "retry_if_missing",
+      "synthesize",
+      "validate_citations"
+    ],
+    "planner_type": "deterministic task router with evidence-dependent tool decisions"
+  },
+  "trace": [
+    {
+      "state": "plan",
+      "tool": "planner",
+      "input": "Which three features do they use?",
+      "output": {
+        "task": "qa",
+        "question": "Which three features do they use?",
+        "jobs": [
+          {
+            "paper_id": "1911.12893",
+            "dimension": "question",
+            "query": "Which three features do they use?",
+            "section": null
+          }
+        ],
+        "steps": [
+          "plan",
+          "retrieve",
+          "verify",
+          "retry_if_missing",
+          "synthesize",
+          "validate_citations"
+        ],
+        "planner_type": "deterministic task router with evidence-dependent tool decisions"
+      }
+    },
+    {
+      "state": "retrieve",
+      "tool": "research_retrieval",
+      "input": {
+        "paper_id": "1911.12893",
+        "dimension": "question",
+        "query": "Which three features do they use?",
+        "section": null,
+        "method": "dense"
+      },
+      "output": [
+        {
+          "chunk_id": "1911.12893:c0040",
+          "score": 0.38612911105155945
+        },
+        {
+          "chunk_id": "1911.12893:c0036",
+          "score": 0.2986535429954529
+        },
+        {
+          "chunk_id": "1911.12893:c0001",
+          "score": 0.29032307863235474
+        },
+        {
+          "chunk_id": "1911.12893:c0028",
+          "score": 0.25683164596557617
+        },
+        {
+          "chunk_id": "1911.12893:c0042",
+          "score": 0.24802079796791077
+        }
+      ]
+    },
+    {
+      "state": "verify",
+      "tool": "evidence_verification",
+      "input": {
+        "paper_id": "1911.12893",
+        "dimension": "question"
+      },
+      "output": {
+        "sufficient": true,
+        "rejected_ids": [
+          "1911.12893:c0042"
+        ],
+        "reason": "Relevant text and valid source metadata found.",
+        "threshold": 0.25,
+        "check_type": "lexical overlap OR embedding cosine; not entailment"
+      }
+    },
+    {
+      "state": "synthesize",
+      "tool": "answer_generation",
+      "input": {
+        "chunk_ids": [
+          "1911.12893:c0040",
+          "1911.12893:c0036",
+          "1911.12893:c0001",
+          "1911.12893:c0028"
+        ]
+      },
+      "output": {
+        "raw_answer": "Three features: misspellings, grammatical errors, and misspellings.",
+        "fallback": false,
+        "citation_mode": "context_provenance"
+      }
+    },
+    {
+      "state": "validate_citations",
+      "tool": "citation_validator",
+      "output": {
+        "valid": true,
+        "cited_ids": [
+          "E1",
+          "E2",
+          "E3",
+          "E4"
+        ],
+        "invalid_ids": [],
+        "check": "identifier membership, not semantic entailment"
+      }
+    }
+  ],
+  "coverage": [
+    {
+      "paper_id": "1911.12893",
+      "dimension": "question",
+      "found": true
+    }
+  ],
+  "retry_count": 0,
+  "elapsed_seconds": 8.062,
+  "verification_enabled": true,
+  "trace_id": "13806851098a",
+  "timestamp_utc": "2026-12-18T13:58:23.831541+00:00"
+}

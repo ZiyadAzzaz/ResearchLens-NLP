@@ -1,0 +1,253 @@
+{
+  "answer": "Insufficient evidence in the selected paper(s) to answer this question.",
+  "raw_answer": "Insufficient evidence.",
+  "sources": {
+    "E1": {
+      "chunk_id": "1803.08614:c0024",
+      "paper_id": "1803.08614",
+      "paper_title": "MultiBooked: A Corpus of Basque and Catalan Hotel Reviews Annotated for Aspect-level Sentiment Classification",
+      "section": "Figure/table caption",
+      "paragraph_ids": [
+        "1803.08614:caption1"
+      ],
+      "paragraph_texts": {
+        "1803.08614:caption1": "Figure 1: An opinion annotation following the annotation scheme detailed in Section 4.1.."
+      },
+      "page_number": null,
+      "token_count": 22,
+      "text": "Figure 1: An opinion annotation following the annotation scheme detailed in Section 4.1..",
+      "score": 0.5135173797607422,
+      "dense_score": 0.5135173797607422,
+      "bm25_score": 0.0,
+      "method": "dense"
+    },
+    "E2": {
+      "chunk_id": "1803.08614:c0023",
+      "paper_id": "1803.08614",
+      "paper_title": "MultiBooked: A Corpus of Basque and Catalan Hotel Reviews Annotated for Aspect-level Sentiment Classification",
+      "section": "Figure/table caption",
+      "paragraph_ids": [
+        "1803.08614:caption0"
+      ],
+      "paragraph_texts": {
+        "1803.08614:caption0": "Table 1: Simplified annotation guidelines."
+      },
+      "page_number": null,
+      "token_count": 9,
+      "text": "Table 1: Simplified annotation guidelines.",
+      "score": 0.48428261280059814,
+      "dense_score": 0.48428261280059814,
+      "bm25_score": 0.0,
+      "method": "dense"
+    },
+    "E3": {
+      "chunk_id": "1803.08614:c0008",
+      "paper_id": "1803.08614",
+      "paper_title": "MultiBooked: A Corpus of Basque and Catalan Hotel Reviews Annotated for Aspect-level Sentiment Classification",
+      "section": "Annotation",
+      "paragraph_ids": [
+        "1803.08614:s4:p0"
+      ],
+      "paragraph_texts": {
+        "1803.08614:s4:p0": "For annotation, we adopt the approach taken in the OpeNER project BIBREF7 , where annotators are free to choose both the span and label for any part of the text."
+      },
+      "page_number": null,
+      "token_count": 39,
+      "text": "For annotation, we adopt the approach taken in the OpeNER project BIBREF7 , where annotators are free to choose both the span and label for any part of the text.",
+      "score": 0.469962477684021,
+      "dense_score": 0.469962477684021,
+      "bm25_score": 1.4961531460169815,
+      "method": "dense"
+    },
+    "E4": {
+      "chunk_id": "1803.08614:c0015",
+      "paper_id": "1803.08614",
+      "paper_title": "MultiBooked: A Corpus of Basque and Catalan Hotel Reviews Annotated for Aspect-level Sentiment Classification",
+      "section": "Agreement Scores",
+      "paragraph_ids": [
+        "1803.08614:s8:p4",
+        "1803.08614:s8:p5",
+        "1803.08614:s8:p6",
+        "1803.08614:s8:p7"
+      ],
+      "paragraph_texts": {
+        "1803.08614:s8:p4": "where INLINEFORM0 and INLINEFORM1 are the sets of annotations for the sentence in question. This approach punishes larger discrepancies in polarity more than small discrepancies, i.e. if annotator 1 decides an opinion expression is strong negative and annotator two that the same expression is positive, this will be reflected in a larger MSE score than if annotator 2 had chosen negative. Perfect agreement between annotators would lead to a MSE of 0.0, with the maximum depending on the length of the phrase. For a phrase of ten words, the worst MSE possible (assuming annotator 1 labeled all words strong positive and annotator 2 labeled them strong negative) would be a 9.0. We take the mean of all the MSE scores in the corpus.",
+        "1803.08614:s8:p5": "Inter-annotator agreement is reported in Table TABREF17 .",
+        "1803.08614:s8:p6": "The inter-annotator agreement for target and expressions is high and in line with previous annotation efforts BIBREF13 , given the fact that annotators could choose any span for these labels and were not limited to the number of annotations they could make. This reflects the clarity of the guidelines used to guide the annotation process.",
+        "1803.08614:s8:p7": "The agreement score for opinion holders is somewhat lower and stems from the fact that there were relatively few instances of explicit opinion holders. Additionally, Catalan and Basque both have agreement features for verbs, which could be considered an implicit mention of the opinion holder. This is not always clear, however. Finally, the mean squared error of the polarity scores shows that annotators generally agree on where and which polarity score should be given. Again, the mean squared error in this annotation scheme requires both annotators to choose the same span and the same polarity to achieve perfect agreement."
+      },
+      "page_number": null,
+      "token_count": 220,
+      "text": "if annotator 2 had chosen negative. Perfect agreement between annotators would lead to a MSE of 0.0, with the maximum depending on the length of the phrase. For a phrase of ten words, the worst MSE possible (assuming annotator 1 labeled all words strong positive and annotator 2 labeled them strong negative) would be a 9.0. We take the mean of all the MSE scores in the corpus.\n\nInter-annotator agreement is reported in Table TABREF17 .\n\nThe inter-annotator agreement for target and expressions is high and in line with previous annotation efforts BIBREF13 , given the fact that annotators could choose any span for these labels and were not limited to the number of annotations they could make. This reflects the clarity of the guidelines used to guide the annotation process.\n\nThe agreement score for opinion holders is somewhat lower and stems from the fact that there were relatively few instances of explicit opinion holders. Additionally, Catalan and Basque both have agreement features for verbs, which could be considered an",
+      "score": 0.4672408699989319,
+      "dense_score": 0.4672408699989319,
+      "bm25_score": 2.9705521210008037,
+      "method": "dense"
+    },
+    "E5": {
+      "chunk_id": "1803.08614:c0011",
+      "paper_id": "1803.08614",
+      "paper_title": "MultiBooked: A Corpus of Basque and Catalan Hotel Reviews Annotated for Aspect-level Sentiment Classification",
+      "section": "Process",
+      "paragraph_ids": [
+        "1803.08614:s6:p0",
+        "1803.08614:s6:p1",
+        "1803.08614:s6:p2"
+      ],
+      "paragraph_texts": {
+        "1803.08614:s6:p0": "We used the KafAnnotator Tool BIBREF7 to annotate each review. This tool allows the user to select a span of tokens and to annotate them as any of the four labels mentioned in Section SECREF3 .",
+        "1803.08614:s6:p1": "The annotation of each corpus was performed in three phases: first, each annotator annotated a small number of reviews (20-50), after which they compared annotations and discussed any differences. Second, the annotators annotated half of the remaining reviews and met again to discuss any new differences. Finally, they annotated the remaining reviews. For cases of conflict after the final iteration, a third annotator decided between the two.",
+        "1803.08614:s6:p2": "The final Catalan corpus contains 567 annotated reviews and the final Basque corpus 343."
+      },
+      "page_number": null,
+      "token_count": 166,
+      "text": "We used the KafAnnotator Tool BIBREF7 to annotate each review. This tool allows the user to select a span of tokens and to annotate them as any of the four labels mentioned in Section SECREF3 .\n\nThe annotation of each corpus was performed in three phases: first, each annotator annotated a small number of reviews (20-50), after which they compared annotations and discussed any differences. Second, the annotators annotated half of the remaining reviews and met again to discuss any new differences. Finally, they annotated the remaining reviews. For cases of conflict after the final iteration, a third annotator decided between the two.\n\nThe final Catalan corpus contains 567 annotated reviews and the final Basque corpus 343.",
+      "score": 0.4619767367839813,
+      "dense_score": 0.4619767367839813,
+      "bm25_score": 2.4041371764571355,
+      "method": "dense"
+    }
+  },
+  "abstained": true,
+  "citation_validation": {
+    "valid": true,
+    "cited_ids": [],
+    "invalid_ids": []
+  },
+  "fallback": false,
+  "plan": {
+    "task": "qa",
+    "question": "How many annotators do they have for their dataset?",
+    "jobs": [
+      {
+        "paper_id": "1803.08614",
+        "dimension": "question",
+        "query": "How many annotators do they have for their dataset?",
+        "section": null
+      }
+    ],
+    "steps": [
+      "plan",
+      "retrieve",
+      "verify",
+      "retry_if_missing",
+      "synthesize",
+      "validate_citations"
+    ],
+    "planner_type": "deterministic task router with evidence-dependent tool decisions"
+  },
+  "trace": [
+    {
+      "state": "plan",
+      "tool": "planner",
+      "input": "How many annotators do they have for their dataset?",
+      "output": {
+        "task": "qa",
+        "question": "How many annotators do they have for their dataset?",
+        "jobs": [
+          {
+            "paper_id": "1803.08614",
+            "dimension": "question",
+            "query": "How many annotators do they have for their dataset?",
+            "section": null
+          }
+        ],
+        "steps": [
+          "plan",
+          "retrieve",
+          "verify",
+          "retry_if_missing",
+          "synthesize",
+          "validate_citations"
+        ],
+        "planner_type": "deterministic task router with evidence-dependent tool decisions"
+      }
+    },
+    {
+      "state": "retrieve",
+      "tool": "research_retrieval",
+      "input": {
+        "paper_id": "1803.08614",
+        "dimension": "question",
+        "query": "How many annotators do they have for their dataset?",
+        "section": null,
+        "method": "dense"
+      },
+      "output": [
+        {
+          "chunk_id": "1803.08614:c0024",
+          "score": 0.5135173797607422
+        },
+        {
+          "chunk_id": "1803.08614:c0023",
+          "score": 0.48428261280059814
+        },
+        {
+          "chunk_id": "1803.08614:c0008",
+          "score": 0.469962477684021
+        },
+        {
+          "chunk_id": "1803.08614:c0015",
+          "score": 0.4672408699989319
+        },
+        {
+          "chunk_id": "1803.08614:c0011",
+          "score": 0.4619767367839813
+        }
+      ]
+    },
+    {
+      "state": "verify",
+      "tool": "evidence_verification",
+      "input": {
+        "paper_id": "1803.08614",
+        "dimension": "question"
+      },
+      "output": {
+        "sufficient": true,
+        "rejected_ids": [],
+        "reason": "Relevant text and valid source metadata found.",
+        "threshold": 0.25,
+        "check_type": "lexical overlap OR embedding cosine; not entailment"
+      }
+    },
+    {
+      "state": "synthesize",
+      "tool": "answer_generation",
+      "input": {
+        "chunk_ids": [
+          "1803.08614:c0024",
+          "1803.08614:c0023",
+          "1803.08614:c0008",
+          "1803.08614:c0015",
+          "1803.08614:c0011"
+        ]
+      },
+      "output": {
+        "raw_answer": "Insufficient evidence.",
+        "fallback": false
+      }
+    },
+    {
+      "state": "validate_citations",
+      "tool": "citation_validator",
+      "output": {
+        "valid": true,
+        "cited_ids": [],
+        "invalid_ids": []
+      }
+    }
+  ],
+  "coverage": [
+    {
+      "paper_id": "1803.08614",
+      "dimension": "question",
+      "found": true
+    }
+  ],
+  "retry_count": 0,
+  "elapsed_seconds": 7.359,
+  "verification_enabled": true,
+  "trace_id": "ceaefb5e4e37",
+  "timestamp_utc": "2026-12-18T13:31:54.766534+00:00"
+}

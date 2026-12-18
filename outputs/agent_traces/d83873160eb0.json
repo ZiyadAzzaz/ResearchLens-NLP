@@ -1,0 +1,207 @@
+{
+  "answer": "Retrieved evidence excerpts (the model answer did not pass citation checks):\n\n> In NMT, eq:SMT is modeled by a neural network with parameters $\\mathbf {\\Theta }$:\n\nThis neural network usually follows an encoder-decoder architecture, featuring recurrent networks BIBREF23, BIBREF24, convolutional networks BIBREF25 or attention mechanisms BIBREF26. Model parameters are jointly estimated on large parallel corpora, using stochastic gradient descent BIBREF27, BIBREF28. At decoding time, the system obtains the most likely translation using a beam search method. [E1]\n\n> SMT systems were trained with Moses BIBREF29, following the standard procedure: we estimated a 5-gram language model—smoothed with the improved KneserNey method—using SRILM BIBREF30, and optimized the weights of the log-linear model with MERT BIBREF31.\n\nWe built our NMT systems using NMT-Keras BIBREF32. We used long short-term memory units BIBREF33, with all model dimensions set to 512. We trained the system using Adam BIBREF34 with a fixed learning rate of $0.0002$ and a batch size of 60. We applied label smoothing of $0.1$ BIBREF35. At inference time, we used beam search with a beam size of 6. We applied joint byte pair encoding to all corp [E2]",
+  "raw_answer": "Statistical IMT systems were implemented following the procedure of word graph exploration and generation of a best suffix for a given prefix described by BIBREF5.",
+  "sources": {
+    "E1": {
+      "chunk_id": "1910.03355:c0008",
+      "paper_id": "1910.03355",
+      "paper_title": "An Interactive Machine Translation Framework for Modernizing Historical Documents",
+      "section": "Interactive Machine Translation ::: Neural Machine Translation",
+      "paragraph_ids": [
+        "1910.03355:s5:p0",
+        "1910.03355:s5:p1"
+      ],
+      "paragraph_texts": {
+        "1910.03355:s5:p0": "In NMT, eq:SMT is modeled by a neural network with parameters $\\mathbf {\\Theta }$:",
+        "1910.03355:s5:p1": "This neural network usually follows an encoder-decoder architecture, featuring recurrent networks BIBREF23, BIBREF24, convolutional networks BIBREF25 or attention mechanisms BIBREF26. Model parameters are jointly estimated on large parallel corpora, using stochastic gradient descent BIBREF27, BIBREF28. At decoding time, the system obtains the most likely translation using a beam search method."
+      },
+      "page_number": null,
+      "token_count": 119,
+      "text": "In NMT, eq:SMT is modeled by a neural network with parameters $\\mathbf {\\Theta }$:\n\nThis neural network usually follows an encoder-decoder architecture, featuring recurrent networks BIBREF23, BIBREF24, convolutional networks BIBREF25 or attention mechanisms BIBREF26. Model parameters are jointly estimated on large parallel corpora, using stochastic gradient descent BIBREF27, BIBREF28. At decoding time, the system obtains the most likely translation using a beam search method.",
+      "score": 0.28159263730049133,
+      "dense_score": 0.28159263730049133,
+      "bm25_score": 3.6913963092951985,
+      "method": "dense"
+    },
+    "E2": {
+      "chunk_id": "1910.03355:c0011",
+      "paper_id": "1910.03355",
+      "paper_title": "An Interactive Machine Translation Framework for Modernizing Historical Documents",
+      "section": "Experiments ::: MT Systems",
+      "paragraph_ids": [
+        "1910.03355:s8:p0",
+        "1910.03355:s8:p1",
+        "1910.03355:s8:p2"
+      ],
+      "paragraph_texts": {
+        "1910.03355:s8:p0": "SMT systems were trained with Moses BIBREF29, following the standard procedure: we estimated a 5-gram language model—smoothed with the improved KneserNey method—using SRILM BIBREF30, and optimized the weights of the log-linear model with MERT BIBREF31.",
+        "1910.03355:s8:p1": "We built our NMT systems using NMT-Keras BIBREF32. We used long short-term memory units BIBREF33, with all model dimensions set to 512. We trained the system using Adam BIBREF34 with a fixed learning rate of $0.0002$ and a batch size of 60. We applied label smoothing of $0.1$ BIBREF35. At inference time, we used beam search with a beam size of 6. We applied joint byte pair encoding to all corpora BIBREF36, using $32,000$ merge operations.",
+        "1910.03355:s8:p2": "Statistical IMT systems were implemented following the procedure of word graph exploration and generation of a best suffix for a given prefix described by BIBREF5. Neural IMT systems were built using the interactive branch of NMT-Keras."
+      },
+      "page_number": null,
+      "token_count": 220,
+      "text": "SMT systems were trained with Moses BIBREF29, following the standard procedure: we estimated a 5-gram language model—smoothed with the improved KneserNey method—using SRILM BIBREF30, and optimized the weights of the log-linear model with MERT BIBREF31.\n\nWe built our NMT systems using NMT-Keras BIBREF32. We used long short-term memory units BIBREF33, with all model dimensions set to 512. We trained the system using Adam BIBREF34 with a fixed learning rate of $0.0002$ and a batch size of 60. We applied label smoothing of $0.1$ BIBREF35. At inference time, we used beam search with a beam size of 6. We applied joint byte pair encoding to all corpora BIBREF36, using $32,000$ merge operations.\n\nStatistical IMT systems were implemented following the procedure of word graph exploration and generation of a best suffix for a given prefix described by BIBREF5. Neural IMT systems were built",
+      "score": 0.262761652469635,
+      "dense_score": 0.262761652469635,
+      "bm25_score": 7.504704800753679,
+      "method": "dense"
+    }
+  },
+  "abstained": false,
+  "citation_validation": {
+    "valid": true,
+    "cited_ids": [
+      "E1",
+      "E2"
+    ],
+    "invalid_ids": [],
+    "check": "identifier membership, not semantic entailment"
+  },
+  "raw_citation_validation": {
+    "valid": false,
+    "cited_ids": [],
+    "invalid_ids": [],
+    "check": "identifier membership, not semantic entailment"
+  },
+  "fallback": true,
+  "plan": {
+    "task": "qa",
+    "question": "What kind of data is used to train the model?",
+    "jobs": [
+      {
+        "paper_id": "1910.03355",
+        "dimension": "question",
+        "query": "What kind of data is used to train the model?",
+        "section": null
+      }
+    ],
+    "steps": [
+      "plan",
+      "retrieve",
+      "verify",
+      "retry_if_missing",
+      "synthesize",
+      "validate_citations"
+    ],
+    "planner_type": "deterministic task router with evidence-dependent tool decisions"
+  },
+  "trace": [
+    {
+      "state": "plan",
+      "tool": "planner",
+      "input": "What kind of data is used to train the model?",
+      "output": {
+        "task": "qa",
+        "question": "What kind of data is used to train the model?",
+        "jobs": [
+          {
+            "paper_id": "1910.03355",
+            "dimension": "question",
+            "query": "What kind of data is used to train the model?",
+            "section": null
+          }
+        ],
+        "steps": [
+          "plan",
+          "retrieve",
+          "verify",
+          "retry_if_missing",
+          "synthesize",
+          "validate_citations"
+        ],
+        "planner_type": "deterministic task router with evidence-dependent tool decisions"
+      }
+    },
+    {
+      "state": "retrieve",
+      "tool": "research_retrieval",
+      "input": {
+        "paper_id": "1910.03355",
+        "dimension": "question",
+        "query": "What kind of data is used to train the model?",
+        "section": null,
+        "method": "dense"
+      },
+      "output": [
+        {
+          "chunk_id": "1910.03355:c0008",
+          "score": 0.28159263730049133
+        },
+        {
+          "chunk_id": "1910.03355:c0011",
+          "score": 0.262761652469635
+        },
+        {
+          "chunk_id": "1910.03355:c0027",
+          "score": 0.22721709311008453
+        },
+        {
+          "chunk_id": "1910.03355:c0012",
+          "score": 0.19259634613990784
+        },
+        {
+          "chunk_id": "1910.03355:c0005",
+          "score": 0.1910216361284256
+        }
+      ]
+    },
+    {
+      "state": "verify",
+      "tool": "evidence_verification",
+      "input": {
+        "paper_id": "1910.03355",
+        "dimension": "question"
+      },
+      "output": {
+        "sufficient": true,
+        "rejected_ids": [
+          "1910.03355:c0027",
+          "1910.03355:c0012",
+          "1910.03355:c0005"
+        ],
+        "reason": "Relevant text and valid source metadata found.",
+        "threshold": 0.25,
+        "check_type": "lexical overlap OR embedding cosine; not entailment"
+      }
+    },
+    {
+      "state": "synthesize",
+      "tool": "answer_generation",
+      "input": {
+        "chunk_ids": [
+          "1910.03355:c0008",
+          "1910.03355:c0011"
+        ]
+      },
+      "output": {
+        "raw_answer": "Statistical IMT systems were implemented following the procedure of word graph exploration and generation of a best suffix for a given prefix described by BIBREF5.",
+        "fallback": true
+      }
+    },
+    {
+      "state": "validate_citations",
+      "tool": "citation_validator",
+      "output": {
+        "valid": true,
+        "cited_ids": [
+          "E1",
+          "E2"
+        ],
+        "invalid_ids": [],
+        "check": "identifier membership, not semantic entailment"
+      }
+    }
+  ],
+  "coverage": [
+    {
+      "paper_id": "1910.03355",
+      "dimension": "question",
+      "found": true
+    }
+  ],
+  "retry_count": 0,
+  "elapsed_seconds": 10.623,
+  "verification_enabled": true,
+  "trace_id": "d83873160eb0",
+  "timestamp_utc": "2026-12-18T13:43:29.772741+00:00"
+}

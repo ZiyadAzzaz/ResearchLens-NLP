@@ -1,0 +1,273 @@
+{
+  "answer": "turn-based detection\n\nRetrieved context: [E1] [E2] [E3] [E4] [E5]",
+  "answer_body": "turn-based detection",
+  "raw_answer": "turn-based detection",
+  "sources": {
+    "E1": {
+      "chunk_id": "2003.11531:c0045",
+      "paper_id": "2003.11531",
+      "paper_title": "The Medical Scribe: Corpus Development and Model Performance Analyses",
+      "section": "Turn Detection Model",
+      "paragraph_ids": [
+        "2003.11531:s18:p4"
+      ],
+      "paragraph_texts": {
+        "2003.11531:s18:p4": "One potential application of the turn-based model is to assist the human annotation process. For example, the model predictions can be used to pre-select a set of turns that have high probability of containing targeted tags in order to help the annotators narrow down the scope to search. Or the model predictions can be used to compare against the annotators result to help capture potential tags the annotator missed. Based on our initial experiments, a combination of the above methods can improve the efficiency and quality of the human annotations. As aforementioned, such mechanism to improve labeling efficiency should not be applied to evaluation data to avoid introducing bias in performance measurement."
+      },
+      "page_number": null,
+      "token_count": 127,
+      "text": "based model is to assist the human annotation process. For example, the model predictions can be used to pre-select a set of turns that have high probability of containing targeted tags in order to help the annotators narrow down the scope to search. Or the model predictions can be used to compare against the annotators result to help capture potential tags the annotator missed. Based on our initial experiments, a combination of the above methods can improve the efficiency and quality of the human annotations. As aforementioned, such mechanism to improve labeling efficiency should not be applied to evaluation data to avoid introducing bias in performance measurement.",
+      "score": 0.5691706538200378,
+      "dense_score": 0.5691706538200378,
+      "bm25_score": 0.7649970653456895,
+      "method": "dense"
+    },
+    "E2": {
+      "chunk_id": "2003.11531:c0027",
+      "paper_id": "2003.11531",
+      "paper_title": "The Medical Scribe: Corpus Development and Model Performance Analyses",
+      "section": "Task Iteration ::: Common Challenges",
+      "paragraph_ids": [
+        "2003.11531:s11:p6",
+        "2003.11531:s11:p7"
+      ],
+      "paragraph_texts": {
+        "2003.11531:s11:p6": "Even after carefully preparing before launching any labeling task, the labelers encountered novel situations that were not considered while developing the ontologies and the guidelines. This led to further refinements of the tasks including changing or adding a new tag. As a result, the portions of the data had to re-labeled, which was expensive. Analysis of the existing labels were used to guide these decisions, such as ignoring tags that appeared too infrequently, focusing on tags where there was a high level of disagreement, and looking at the distribution of labeled text for each tag.",
+        "2003.11531:s11:p7": "While written domain corpora such as i2b2 and n2c2 also face similar challenges, the difficulty of this task is compounded by targeting a comprehensive ontology and information being spread across multiple speaker turns with large variations in how medical concepts are described by patients in the conversation BIBREF8, BIBREF13."
+      },
+      "page_number": null,
+      "token_count": 123,
+      "text": "-labeled, which was expensive. Analysis of the existing labels were used to guide these decisions, such as ignoring tags that appeared too infrequently, focusing on tags where there was a high level of disagreement, and looking at the distribution of labeled text for each tag.\n\nWhile written domain corpora such as i2b2 and n2c2 also face similar challenges, the difficulty of this task is compounded by targeting a comprehensive ontology and information being spread across multiple speaker turns with large variations in how medical concepts are described by patients in the conversation BIBREF8, BIBREF13.",
+      "score": 0.5068666934967041,
+      "dense_score": 0.5068666934967041,
+      "bm25_score": 0.0,
+      "method": "dense"
+    },
+    "E3": {
+      "chunk_id": "2003.11531:c0044",
+      "paper_id": "2003.11531",
+      "paper_title": "The Medical Scribe: Corpus Development and Model Performance Analyses",
+      "section": "Turn Detection Model",
+      "paragraph_ids": [
+        "2003.11531:s18:p2",
+        "2003.11531:s18:p3",
+        "2003.11531:s18:p4"
+      ],
+      "paragraph_texts": {
+        "2003.11531:s18:p2": "In the experiment, six attributes were selected as the target classes: Frequency, Duration, Location, Severity, Alleviating Factor, and Provoking Factor. These attributes were selected based on higher frequency and inter-rater agreements. Also, the model was trained and evaluated on the labels merged across all three ontologies as well as for each ontology. The model performance is reported as the F1 score, precision, recall along with our SAT model in Figure FIGREF40.",
+        "2003.11531:s18:p3": "The result shows that the turn-based detection approach achieves better recall (but lower precision) compared to our tagging-based SAT model. The trade-off shows that when the nature of the tags does not have distinct span boundaries, modeling them at the turn-level results in better performance, especially in the situation when recall is more crucial. Note, the turn detection model was trained by treating each speaker turn as an independent input. Clearly, this can be improved further by encoding the whole conversation and predicting the class labels for each turn, which should also improve the per task attribute score.",
+        "2003.11531:s18:p4": "One potential application of the turn-based model is to assist the human annotation process. For example, the model predictions can be used to pre-select a set of turns that have high probability of containing targeted tags in order to help the annotators narrow down the scope to search. Or the model predictions can be used to compare against the annotators result to help capture potential tags the annotator missed. Based on our initial experiments, a combination of the above methods can improve the efficiency and quality of the human annotations. As aforementioned, such mechanism to improve labeling efficiency should not be applied to evaluation data to avoid introducing bias in performance measurement."
+      },
+      "page_number": null,
+      "token_count": 220,
+      "text": "rater agreements. Also, the model was trained and evaluated on the labels merged across all three ontologies as well as for each ontology. The model performance is reported as the F1 score, precision, recall along with our SAT model in Figure FIGREF40.\n\nThe result shows that the turn-based detection approach achieves better recall (but lower precision) compared to our tagging-based SAT model. The trade-off shows that when the nature of the tags does not have distinct span boundaries, modeling them at the turn-level results in better performance, especially in the situation when recall is more crucial. Note, the turn detection model was trained by treating each speaker turn as an independent input. Clearly, this can be improved further by encoding the whole conversation and predicting the class labels for each turn, which should also improve the per task attribute score.\n\nOne potential application of the turn-based model is to assist the human annotation process. For example, the model predictions can be used to pre-select a set of turns that have high probability of containing targeted tags in order to",
+      "score": 0.5004609823226929,
+      "dense_score": 0.5004609823226929,
+      "bm25_score": 0.8689893986510954,
+      "method": "dense"
+    },
+    "E4": {
+      "chunk_id": "2003.11531:c0000",
+      "paper_id": "2003.11531",
+      "paper_title": "The Medical Scribe: Corpus Development and Model Performance Analyses",
+      "section": "Abstract",
+      "paragraph_ids": [
+        "2003.11531:s0:p0"
+      ],
+      "paragraph_texts": {
+        "2003.11531:s0:p0": "There is a growing interest in creating tools to assist in clinical note generation using the audio of provider-patient encounters. Motivated by this goal and with the help of providers and medical scribes, we developed an annotation scheme to extract relevant clinical concepts. We used this annotation scheme to label a corpus of about 6k clinical encounters. This was used to train a state-of-the-art tagging model. We report ontologies, labeling results, model performances, and detailed analyses of the results. Our results show that the entities related to medications can be extracted with a relatively high accuracy of 0.90 F-score, followed by symptoms at 0.72 F-score, and conditions at 0.57 F-score. In our task, we not only identify where the symptoms are mentioned but also map them to canonical forms as they appear in the clinical notes. Of the different types of errors, in about 19-38% of the cases, we find that the model output was correct, and about 17-32% of the errors do not impact the clinical note. Taken together, the models developed in this work are more useful than the F-scores reflect, making it a promising approach for practical applications."
+      },
+      "page_number": null,
+      "token_count": 220,
+      "text": "There is a growing interest in creating tools to assist in clinical note generation using the audio of provider-patient encounters. Motivated by this goal and with the help of providers and medical scribes, we developed an annotation scheme to extract relevant clinical concepts. We used this annotation scheme to label a corpus of about 6k clinical encounters. This was used to train a state-of-the-art tagging model. We report ontologies, labeling results, model performances, and detailed analyses of the results. Our results show that the entities related to medications can be extracted with a relatively high accuracy of 0.90 F-score, followed by symptoms at 0.72 F-score, and conditions at 0.57 F-score. In our task, we not only identify where the symptoms are mentioned but also map them to canonical forms as they appear in the clinical notes. Of the different types of errors, in about 19-38% of the cases, we find that the model output was correct, and about 17-32% of the errors do not impact the clinical note.",
+      "score": 0.4970581531524658,
+      "dense_score": 0.4970581531524658,
+      "bm25_score": 5.854905937626036,
+      "method": "dense"
+    },
+    "E5": {
+      "chunk_id": "2003.11531:c0049",
+      "paper_id": "2003.11531",
+      "paper_title": "The Medical Scribe: Corpus Development and Model Performance Analyses",
+      "section": "Conclusions",
+      "paragraph_ids": [
+        "2003.11531:s20:p0"
+      ],
+      "paragraph_texts": {
+        "2003.11531:s20:p0": "This paper describes a novel task for extracting clinical concepts from provider-patient conversations. We describe in detail the ontologies and the annotation guidelines for developing a corpus. Using this corpus, we trained a state-of-the-art Span-Attribute Tagging (SAT) model and report results that highlight the relative difficulties of the different tasks. Further through human error analyses of the errors, we provide insights into the weakness of the current models and opportunities to improve it. Our experiments and analyses demonstrate that several entities such as medications, symptoms, conditions and certain attributes can be extracted with sufficiently high accuracy to support practical applications and we hope our results will spur further research on this important topic."
+      },
+      "page_number": null,
+      "token_count": 139,
+      "text": "This paper describes a novel task for extracting clinical concepts from provider-patient conversations. We describe in detail the ontologies and the annotation guidelines for developing a corpus. Using this corpus, we trained a state-of-the-art Span-Attribute Tagging (SAT) model and report results that highlight the relative difficulties of the different tasks. Further through human error analyses of the errors, we provide insights into the weakness of the current models and opportunities to improve it. Our experiments and analyses demonstrate that several entities such as medications, symptoms, conditions and certain attributes can be extracted with sufficiently high accuracy to support practical applications and we hope our results will spur further research on this important topic.",
+      "score": 0.49401283264160156,
+      "dense_score": 0.49401283264160156,
+      "bm25_score": 5.9864883071423165,
+      "method": "dense"
+    }
+  },
+  "abstained": false,
+  "citation_mode": "context_provenance",
+  "claim_support_verified": false,
+  "citation_validation": {
+    "valid": true,
+    "cited_ids": [
+      "E1",
+      "E2",
+      "E3",
+      "E4",
+      "E5"
+    ],
+    "invalid_ids": [],
+    "check": "identifier membership, not semantic entailment"
+  },
+  "raw_citation_validation": {
+    "valid": false,
+    "cited_ids": [],
+    "invalid_ids": [],
+    "check": "identifier membership, not semantic entailment"
+  },
+  "fallback": false,
+  "plan": {
+    "task": "qa",
+    "question": "What state-of-the-art tagging model did they use?",
+    "jobs": [
+      {
+        "paper_id": "2003.11531",
+        "dimension": "question",
+        "query": "What state-of-the-art tagging model did they use?",
+        "section": null
+      }
+    ],
+    "steps": [
+      "plan",
+      "retrieve",
+      "verify",
+      "retry_if_missing",
+      "synthesize",
+      "validate_citations"
+    ],
+    "planner_type": "deterministic task router with evidence-dependent tool decisions"
+  },
+  "trace": [
+    {
+      "state": "plan",
+      "tool": "planner",
+      "input": "What state-of-the-art tagging model did they use?",
+      "output": {
+        "task": "qa",
+        "question": "What state-of-the-art tagging model did they use?",
+        "jobs": [
+          {
+            "paper_id": "2003.11531",
+            "dimension": "question",
+            "query": "What state-of-the-art tagging model did they use?",
+            "section": null
+          }
+        ],
+        "steps": [
+          "plan",
+          "retrieve",
+          "verify",
+          "retry_if_missing",
+          "synthesize",
+          "validate_citations"
+        ],
+        "planner_type": "deterministic task router with evidence-dependent tool decisions"
+      }
+    },
+    {
+      "state": "retrieve",
+      "tool": "research_retrieval",
+      "input": {
+        "paper_id": "2003.11531",
+        "dimension": "question",
+        "query": "What state-of-the-art tagging model did they use?",
+        "section": null,
+        "method": "dense"
+      },
+      "output": [
+        {
+          "chunk_id": "2003.11531:c0045",
+          "score": 0.5691706538200378
+        },
+        {
+          "chunk_id": "2003.11531:c0027",
+          "score": 0.5068666934967041
+        },
+        {
+          "chunk_id": "2003.11531:c0044",
+          "score": 0.5004609823226929
+        },
+        {
+          "chunk_id": "2003.11531:c0000",
+          "score": 0.4970581531524658
+        },
+        {
+          "chunk_id": "2003.11531:c0049",
+          "score": 0.49401283264160156
+        }
+      ]
+    },
+    {
+      "state": "verify",
+      "tool": "evidence_verification",
+      "input": {
+        "paper_id": "2003.11531",
+        "dimension": "question"
+      },
+      "output": {
+        "sufficient": true,
+        "rejected_ids": [],
+        "reason": "Relevant text and valid source metadata found.",
+        "threshold": 0.25,
+        "check_type": "lexical overlap OR embedding cosine; not entailment"
+      }
+    },
+    {
+      "state": "synthesize",
+      "tool": "answer_generation",
+      "input": {
+        "chunk_ids": [
+          "2003.11531:c0045",
+          "2003.11531:c0027",
+          "2003.11531:c0044",
+          "2003.11531:c0000",
+          "2003.11531:c0049"
+        ]
+      },
+      "output": {
+        "raw_answer": "turn-based detection",
+        "fallback": false,
+        "citation_mode": "context_provenance"
+      }
+    },
+    {
+      "state": "validate_citations",
+      "tool": "citation_validator",
+      "output": {
+        "valid": true,
+        "cited_ids": [
+          "E1",
+          "E2",
+          "E3",
+          "E4",
+          "E5"
+        ],
+        "invalid_ids": [],
+        "check": "identifier membership, not semantic entailment"
+      }
+    }
+  ],
+  "coverage": [
+    {
+      "paper_id": "2003.11531",
+      "dimension": "question",
+      "found": true
+    }
+  ],
+  "retry_count": 0,
+  "elapsed_seconds": 14.539,
+  "verification_enabled": true,
+  "trace_id": "fb5866ab0629",
+  "timestamp_utc": "2026-12-18T13:52:11.136740+00:00"
+}

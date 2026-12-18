@@ -1,0 +1,264 @@
+{
+  "answer": "Retrieved evidence excerpts (the model answer did not pass citation checks):\n\n> We conduct a human evaluation to confirm the observations with BLEU and to overcome some of the limitations of this metric.\n\nWe select 4 MT models for evaluation (see Table TABREF63) and show their 4 outputs at once, sentence-by-sentence, to human judges, who are asked to rank them given the French source sentence in context (with the full review). For each pair of models, we count the number of wins, ties and losses, and apply the Wilcoxon signed-rank test.\n\nWe took the first 300 test sentences to create 6 tasks of 50 sentences each. Then we asked bilingual colleagues to rank the output of 4 models by their translation quality. They were ask [E1]\n\n> Table 11: Indirect evaluation with Aspect-Based Sentiment Analysis (accuracy in %). ABSA French: ABSA model trained on French data and applied to the SemEval 2016 French test set; ABSA English: trained on English data and applied to human translations of the test set; ABSA English on MT outputs: applied to MT outputs instead of human translations. [E2]\n\n> coefficient ranged from 0.29 to 0.63, with an average of 0.47, which is a good value given the difficulty of the task. Table TABREF63 gives the results of the evaluation, which confirm our observations with BLEU.\n\nWe also did a larger-scale monolingual evaluation using Amazon Mechanical Turk (see Appendix), which lead to similar conclusions. [E3]",
+  "raw_answer": "Machine Translation of Restaurant Reviews: New Corpus for Domain Adaptation and Robustness | Experiments ::: Human Evaluation",
+  "sources": {
+    "E1": {
+      "chunk_id": "1910.14589:c0039",
+      "paper_id": "1910.14589",
+      "paper_title": "Machine Translation of Restaurant Reviews: New Corpus for Domain Adaptation and Robustness",
+      "section": "Experiments ::: Human Evaluation",
+      "paragraph_ids": [
+        "1910.14589:s30:p0",
+        "1910.14589:s30:p1",
+        "1910.14589:s30:p2"
+      ],
+      "paragraph_texts": {
+        "1910.14589:s30:p0": "We conduct a human evaluation to confirm the observations with BLEU and to overcome some of the limitations of this metric.",
+        "1910.14589:s30:p1": "We select 4 MT models for evaluation (see Table TABREF63) and show their 4 outputs at once, sentence-by-sentence, to human judges, who are asked to rank them given the French source sentence in context (with the full review). For each pair of models, we count the number of wins, ties and losses, and apply the Wilcoxon signed-rank test.",
+        "1910.14589:s30:p2": "We took the first 300 test sentences to create 6 tasks of 50 sentences each. Then we asked bilingual colleagues to rank the output of 4 models by their translation quality. They were asked to do one or more of these tasks. The judge did not know about the list of models, nor the model that produced any given translation. We got 12 answers. The inter-judge Kappa coefficient ranged from 0.29 to 0.63, with an average of 0.47, which is a good value given the difficulty of the task. Table TABREF63 gives the results of the evaluation, which confirm our observations with BLEU."
+      },
+      "page_number": null,
+      "token_count": 220,
+      "text": "We conduct a human evaluation to confirm the observations with BLEU and to overcome some of the limitations of this metric.\n\nWe select 4 MT models for evaluation (see Table TABREF63) and show their 4 outputs at once, sentence-by-sentence, to human judges, who are asked to rank them given the French source sentence in context (with the full review). For each pair of models, we count the number of wins, ties and losses, and apply the Wilcoxon signed-rank test.\n\nWe took the first 300 test sentences to create 6 tasks of 50 sentences each. Then we asked bilingual colleagues to rank the output of 4 models by their translation quality. They were asked to do one or more of these tasks. The judge did not know about the list of models, nor the model that produced any given translation. We got 12 answers. The inter-judge Kappa coefficient ranged from 0.29 to 0.63, with an average of 0.47, which is a good value given the difficulty of the task. Table TABREF63 gives the results",
+      "score": 0.44379734992980957,
+      "dense_score": 0.44379734992980957,
+      "bm25_score": 1.5293719006589892,
+      "method": "dense"
+    },
+    "E2": {
+      "chunk_id": "1910.14589:c0055",
+      "paper_id": "1910.14589",
+      "paper_title": "Machine Translation of Restaurant Reviews: New Corpus for Domain Adaptation and Robustness",
+      "section": "Figure/table caption",
+      "paragraph_ids": [
+        "1910.14589:caption12"
+      ],
+      "paragraph_texts": {
+        "1910.14589:caption12": "Table 11: Indirect evaluation with Aspect-Based Sentiment Analysis (accuracy in %). ABSA French: ABSA model trained on French data and applied to the SemEval 2016 French test set; ABSA English: trained on English data and applied to human translations of the test set; ABSA English on MT outputs: applied to MT outputs instead of human translations."
+      },
+      "page_number": null,
+      "token_count": 74,
+      "text": "Table 11: Indirect evaluation with Aspect-Based Sentiment Analysis (accuracy in %). ABSA French: ABSA model trained on French data and applied to the SemEval 2016 French test set; ABSA English: trained on English data and applied to human translations of the test set; ABSA English on MT outputs: applied to MT outputs instead of human translations.",
+      "score": 0.44349193572998047,
+      "dense_score": 0.44349193572998047,
+      "bm25_score": 1.6078287567691962,
+      "method": "dense"
+    },
+    "E3": {
+      "chunk_id": "1910.14589:c0040",
+      "paper_id": "1910.14589",
+      "paper_title": "Machine Translation of Restaurant Reviews: New Corpus for Domain Adaptation and Robustness",
+      "section": "Experiments ::: Human Evaluation",
+      "paragraph_ids": [
+        "1910.14589:s30:p2",
+        "1910.14589:s30:p3"
+      ],
+      "paragraph_texts": {
+        "1910.14589:s30:p2": "We took the first 300 test sentences to create 6 tasks of 50 sentences each. Then we asked bilingual colleagues to rank the output of 4 models by their translation quality. They were asked to do one or more of these tasks. The judge did not know about the list of models, nor the model that produced any given translation. We got 12 answers. The inter-judge Kappa coefficient ranged from 0.29 to 0.63, with an average of 0.47, which is a good value given the difficulty of the task. Table TABREF63 gives the results of the evaluation, which confirm our observations with BLEU.",
+        "1910.14589:s30:p3": "We also did a larger-scale monolingual evaluation using Amazon Mechanical Turk (see Appendix), which lead to similar conclusions."
+      },
+      "page_number": null,
+      "token_count": 79,
+      "text": "coefficient ranged from 0.29 to 0.63, with an average of 0.47, which is a good value given the difficulty of the task. Table TABREF63 gives the results of the evaluation, which confirm our observations with BLEU.\n\nWe also did a larger-scale monolingual evaluation using Amazon Mechanical Turk (see Appendix), which lead to similar conclusions.",
+      "score": 0.3987210988998413,
+      "dense_score": 0.3987210988998413,
+      "bm25_score": 2.4401674427336415,
+      "method": "dense"
+    },
+    "E4": {
+      "chunk_id": "1910.14589:c0054",
+      "paper_id": "1910.14589",
+      "paper_title": "Machine Translation of Restaurant Reviews: New Corpus for Domain Adaptation and Robustness",
+      "section": "Figure/table caption",
+      "paragraph_ids": [
+        "1910.14589:caption11"
+      ],
+      "paragraph_texts": {
+        "1910.14589:caption11": "Table 12: In-house human evaluation (“ ” means better with p ≤ 0.05). The 4 models Baseline, GT, Tags and Tags + noise correspond respectively to rows 2 (UGC with inline case), 3 (Google Translate), 6 (Combination of BT, PE and tags) and 8 (Same as 6 with natural noise) in Table 8."
+      },
+      "page_number": null,
+      "token_count": 76,
+      "text": "Table 12: In-house human evaluation (“ ” means better with p ≤ 0.05). The 4 models Baseline, GT, Tags and Tags + noise correspond respectively to rows 2 (UGC with inline case), 3 (Google Translate), 6 (Combination of BT, PE and tags) and 8 (Same as 6 with natural noise) in Table 8.",
+      "score": 0.3921184539794922,
+      "dense_score": 0.3921184539794922,
+      "bm25_score": 1.678087913447761,
+      "method": "dense"
+    },
+    "E5": {
+      "chunk_id": "1910.14589:c0005",
+      "paper_id": "1910.14589",
+      "paper_title": "Machine Translation of Restaurant Reviews: New Corpus for Domain Adaptation and Robustness",
+      "section": "Related work",
+      "paragraph_ids": [
+        "1910.14589:s2:p3",
+        "1910.14589:s2:p4"
+      ],
+      "paragraph_texts": {
+        "1910.14589:s2:p3": "We employ several well-known domain adaptation techniques: back-translation of large monolingual corpora close to the domain BIBREF7, BIBREF8, fine-tuning with in-domain parallel data BIBREF9, BIBREF10, BIBREF11, domain tags for knowledge transfer between domains BIBREF12, BIBREF2.",
+        "1910.14589:s2:p4": "Addressing the technical issues of robustness and adaptation of an NMT system is decisive for real-world deployment, but evaluation is also critical. This aspect is stressed by BIBREF13 (NMT of curated hotel descriptions), who point out that automatic metrics like BLEU tend to neglect semantic differences that have a small textual footprint, but may be seriously misleading in practice, for instance by interpreting available parking as if it meant free parking. To mitigate this, we conduct additional evaluations of our models: human evaluation, translation accuracy of polysemous words, and indirect evaluation with sentiment analysis."
+      },
+      "page_number": null,
+      "token_count": 127,
+      "text": "BIBREF2.\n\nAddressing the technical issues of robustness and adaptation of an NMT system is decisive for real-world deployment, but evaluation is also critical. This aspect is stressed by BIBREF13 (NMT of curated hotel descriptions), who point out that automatic metrics like BLEU tend to neglect semantic differences that have a small textual footprint, but may be seriously misleading in practice, for instance by interpreting available parking as if it meant free parking. To mitigate this, we conduct additional evaluations of our models: human evaluation, translation accuracy of polysemous words, and indirect evaluation with sentiment analysis.",
+      "score": 0.38453102111816406,
+      "dense_score": 0.38453102111816406,
+      "bm25_score": 5.3226998494131115,
+      "method": "dense"
+    }
+  },
+  "abstained": false,
+  "citation_validation": {
+    "valid": true,
+    "cited_ids": [
+      "E1",
+      "E2",
+      "E3"
+    ],
+    "invalid_ids": [],
+    "check": "identifier membership, not semantic entailment"
+  },
+  "raw_citation_validation": {
+    "valid": false,
+    "cited_ids": [],
+    "invalid_ids": [],
+    "check": "identifier membership, not semantic entailment"
+  },
+  "fallback": true,
+  "plan": {
+    "task": "qa",
+    "question": "what automatic evaluation is performed?",
+    "jobs": [
+      {
+        "paper_id": "1910.14589",
+        "dimension": "question",
+        "query": "what automatic evaluation is performed?",
+        "section": null
+      }
+    ],
+    "steps": [
+      "plan",
+      "retrieve",
+      "verify",
+      "retry_if_missing",
+      "synthesize",
+      "validate_citations"
+    ],
+    "planner_type": "deterministic task router with evidence-dependent tool decisions"
+  },
+  "trace": [
+    {
+      "state": "plan",
+      "tool": "planner",
+      "input": "what automatic evaluation is performed?",
+      "output": {
+        "task": "qa",
+        "question": "what automatic evaluation is performed?",
+        "jobs": [
+          {
+            "paper_id": "1910.14589",
+            "dimension": "question",
+            "query": "what automatic evaluation is performed?",
+            "section": null
+          }
+        ],
+        "steps": [
+          "plan",
+          "retrieve",
+          "verify",
+          "retry_if_missing",
+          "synthesize",
+          "validate_citations"
+        ],
+        "planner_type": "deterministic task router with evidence-dependent tool decisions"
+      }
+    },
+    {
+      "state": "retrieve",
+      "tool": "research_retrieval",
+      "input": {
+        "paper_id": "1910.14589",
+        "dimension": "question",
+        "query": "what automatic evaluation is performed?",
+        "section": null,
+        "method": "dense"
+      },
+      "output": [
+        {
+          "chunk_id": "1910.14589:c0039",
+          "score": 0.44379734992980957
+        },
+        {
+          "chunk_id": "1910.14589:c0055",
+          "score": 0.44349193572998047
+        },
+        {
+          "chunk_id": "1910.14589:c0040",
+          "score": 0.3987210988998413
+        },
+        {
+          "chunk_id": "1910.14589:c0054",
+          "score": 0.3921184539794922
+        },
+        {
+          "chunk_id": "1910.14589:c0005",
+          "score": 0.38453102111816406
+        }
+      ]
+    },
+    {
+      "state": "verify",
+      "tool": "evidence_verification",
+      "input": {
+        "paper_id": "1910.14589",
+        "dimension": "question"
+      },
+      "output": {
+        "sufficient": true,
+        "reason": "Verification disabled for ablation."
+      }
+    },
+    {
+      "state": "synthesize",
+      "tool": "answer_generation",
+      "input": {
+        "chunk_ids": [
+          "1910.14589:c0039",
+          "1910.14589:c0055",
+          "1910.14589:c0040",
+          "1910.14589:c0054",
+          "1910.14589:c0005"
+        ]
+      },
+      "output": {
+        "raw_answer": "Machine Translation of Restaurant Reviews: New Corpus for Domain Adaptation and Robustness | Experiments ::: Human Evaluation",
+        "fallback": true
+      }
+    },
+    {
+      "state": "validate_citations",
+      "tool": "citation_validator",
+      "output": {
+        "valid": true,
+        "cited_ids": [
+          "E1",
+          "E2",
+          "E3"
+        ],
+        "invalid_ids": [],
+        "check": "identifier membership, not semantic entailment"
+      }
+    }
+  ],
+  "coverage": [
+    {
+      "paper_id": "1910.14589",
+      "dimension": "question",
+      "found": true
+    }
+  ],
+  "retry_count": 0,
+  "elapsed_seconds": 8.759,
+  "verification_enabled": false,
+  "trace_id": "31f18e2344b0",
+  "timestamp_utc": "2026-12-18T13:32:52.736381+00:00"
+}

@@ -1,0 +1,207 @@
+{
+  "answer": "Retrieved evidence excerpts (the model answer did not pass citation checks):\n\n> 60.7), demonstrating the success of positive transfer. For question answering, MbPA++ still lags behind single dataset models (62.0 vs. 66.0). Note that the collection of single-dataset models have many more parameters since there is a different set of model parameters per dataset. See Appendix SECREF8 for detailed results of multitask and single-dataset models.\n\nFigure FIGREF34 shows INLINEFORM0 score and accuracy of various models on the test set corresponding to the first dataset seen during training as the models are trained on more datasets. The figure illustrates how well each model retains its previously acquired knowledge as it learns [E1]\n\n> time, MbPA++ requires a local adaptation phase and is thus slower than methods without local adaptation. This can be seen as a limitation of MbPA++ (and MbPA). One way to speed it up is to parallelize predictions across test examples, since each prediction is independent of others. We set the number of local adaptation steps INLINEFORM0 in our experiments. Figure FIGREF44 shows INLINEFORM1 is needed to converge to an optimal performance.\n\nComparing MBpA++ to other episodic memory models, MBpA has roughly the same time and space complexity as MBpA++. A-GEM, on the other hand, is faster at prediction time (no local adaptation), although at trai [E2]",
+  "raw_answer": "Yes, they compare against other models.",
+  "sources": {
+    "E1": {
+      "chunk_id": "1906.01076:c0025",
+      "paper_id": "1906.01076",
+      "paper_title": "Episodic Memory in Lifelong Language Learning",
+      "section": "Results",
+      "paragraph_ids": [
+        "1906.01076:s11:p4",
+        "1906.01076:s11:p5"
+      ],
+      "paragraph_texts": {
+        "1906.01076:s11:p4": "Comparing to the performance of the multitask model MTL—which is as an upper bound on achievable performance—we observe that there is still a gap between continual models and the multitask model. MbPA++ has the smallest performance gap. For text classification, MbPA++ outperforms single-dataset models in terms of averaged performance (70.6 vs. 60.7), demonstrating the success of positive transfer. For question answering, MbPA++ still lags behind single dataset models (62.0 vs. 66.0). Note that the collection of single-dataset models have many more parameters since there is a different set of model parameters per dataset. See Appendix SECREF8 for detailed results of multitask and single-dataset models.",
+        "1906.01076:s11:p5": "Figure FIGREF34 shows INLINEFORM0 score and accuracy of various models on the test set corresponding to the first dataset seen during training as the models are trained on more datasets. The figure illustrates how well each model retains its previously acquired knowledge as it learns new knowledge. We can see that MbPA++ is consistently better compared to other methods."
+      },
+      "page_number": null,
+      "token_count": 159,
+      "text": "60.7), demonstrating the success of positive transfer. For question answering, MbPA++ still lags behind single dataset models (62.0 vs. 66.0). Note that the collection of single-dataset models have many more parameters since there is a different set of model parameters per dataset. See Appendix SECREF8 for detailed results of multitask and single-dataset models.\n\nFigure FIGREF34 shows INLINEFORM0 score and accuracy of various models on the test set corresponding to the first dataset seen during training as the models are trained on more datasets. The figure illustrates how well each model retains its previously acquired knowledge as it learns new knowledge. We can see that MbPA++ is consistently better compared to other methods.",
+      "score": 0.306044340133667,
+      "dense_score": 0.306044340133667,
+      "bm25_score": 3.5183905542889278,
+      "method": "dense"
+    },
+    "E2": {
+      "chunk_id": "1906.01076:c0028",
+      "paper_id": "1906.01076",
+      "paper_title": "Episodic Memory in Lifelong Language Learning",
+      "section": "Analysis",
+      "paragraph_ids": [
+        "1906.01076:s12:p3",
+        "1906.01076:s12:p4",
+        "1906.01076:s12:p5"
+      ],
+      "paragraph_texts": {
+        "1906.01076:s12:p3": "At inference time, MbPA++ requires a local adaptation phase and is thus slower than methods without local adaptation. This can be seen as a limitation of MbPA++ (and MbPA). One way to speed it up is to parallelize predictions across test examples, since each prediction is independent of others. We set the number of local adaptation steps INLINEFORM0 in our experiments. Figure FIGREF44 shows INLINEFORM1 is needed to converge to an optimal performance.",
+        "1906.01076:s12:p4": "Comparing MBpA++ to other episodic memory models, MBpA has roughly the same time and space complexity as MBpA++. A-GEM, on the other hand, is faster at prediction time (no local adaptation), although at training time it is slower due to extra projection steps and uses more memory since it needs to store two sets of gradients (one from the current batch, and one from samples from the memory). We find that this cost is not negligible when using a large encoder such as BERT.",
+        "1906.01076:s12:p5": "We show examples of retrieved neighbors from our episodic memory model in Appendix SECREF9 . We observe that the model manages to retrieve examples that are both syntactically and semantically related to a given query derived from a test example."
+      },
+      "page_number": null,
+      "token_count": 220,
+      "text": "time, MbPA++ requires a local adaptation phase and is thus slower than methods without local adaptation. This can be seen as a limitation of MbPA++ (and MbPA). One way to speed it up is to parallelize predictions across test examples, since each prediction is independent of others. We set the number of local adaptation steps INLINEFORM0 in our experiments. Figure FIGREF44 shows INLINEFORM1 is needed to converge to an optimal performance.\n\nComparing MBpA++ to other episodic memory models, MBpA has roughly the same time and space complexity as MBpA++. A-GEM, on the other hand, is faster at prediction time (no local adaptation), although at training time it is slower due to extra projection steps and uses more memory since it needs to store two sets of gradients (one from the current batch, and one from samples from the memory). We find that this cost is not negligible when using a large encoder such as BERT.\n\nWe show examples of retrieved neighbors from our episodic memory model",
+      "score": 0.2522459924221039,
+      "dense_score": 0.2522459924221039,
+      "bm25_score": 2.3962400413960303,
+      "method": "dense"
+    }
+  },
+  "abstained": false,
+  "citation_validation": {
+    "valid": true,
+    "cited_ids": [
+      "E1",
+      "E2"
+    ],
+    "invalid_ids": [],
+    "check": "identifier membership, not semantic entailment"
+  },
+  "raw_citation_validation": {
+    "valid": false,
+    "cited_ids": [],
+    "invalid_ids": [],
+    "check": "identifier membership, not semantic entailment"
+  },
+  "fallback": true,
+  "plan": {
+    "task": "qa",
+    "question": "Do they compare against other models?",
+    "jobs": [
+      {
+        "paper_id": "1906.01076",
+        "dimension": "question",
+        "query": "Do they compare against other models?",
+        "section": null
+      }
+    ],
+    "steps": [
+      "plan",
+      "retrieve",
+      "verify",
+      "retry_if_missing",
+      "synthesize",
+      "validate_citations"
+    ],
+    "planner_type": "deterministic task router with evidence-dependent tool decisions"
+  },
+  "trace": [
+    {
+      "state": "plan",
+      "tool": "planner",
+      "input": "Do they compare against other models?",
+      "output": {
+        "task": "qa",
+        "question": "Do they compare against other models?",
+        "jobs": [
+          {
+            "paper_id": "1906.01076",
+            "dimension": "question",
+            "query": "Do they compare against other models?",
+            "section": null
+          }
+        ],
+        "steps": [
+          "plan",
+          "retrieve",
+          "verify",
+          "retry_if_missing",
+          "synthesize",
+          "validate_citations"
+        ],
+        "planner_type": "deterministic task router with evidence-dependent tool decisions"
+      }
+    },
+    {
+      "state": "retrieve",
+      "tool": "research_retrieval",
+      "input": {
+        "paper_id": "1906.01076",
+        "dimension": "question",
+        "query": "Do they compare against other models?",
+        "section": null,
+        "method": "dense"
+      },
+      "output": [
+        {
+          "chunk_id": "1906.01076:c0025",
+          "score": 0.306044340133667
+        },
+        {
+          "chunk_id": "1906.01076:c0028",
+          "score": 0.2522459924221039
+        },
+        {
+          "chunk_id": "1906.01076:c0021",
+          "score": 0.2174200713634491
+        },
+        {
+          "chunk_id": "1906.01076:c0027",
+          "score": 0.21614186465740204
+        },
+        {
+          "chunk_id": "1906.01076:c0015",
+          "score": 0.19961529970169067
+        }
+      ]
+    },
+    {
+      "state": "verify",
+      "tool": "evidence_verification",
+      "input": {
+        "paper_id": "1906.01076",
+        "dimension": "question"
+      },
+      "output": {
+        "sufficient": true,
+        "rejected_ids": [
+          "1906.01076:c0021",
+          "1906.01076:c0027",
+          "1906.01076:c0015"
+        ],
+        "reason": "Relevant text and valid source metadata found.",
+        "threshold": 0.25,
+        "check_type": "lexical overlap OR embedding cosine; not entailment"
+      }
+    },
+    {
+      "state": "synthesize",
+      "tool": "answer_generation",
+      "input": {
+        "chunk_ids": [
+          "1906.01076:c0025",
+          "1906.01076:c0028"
+        ]
+      },
+      "output": {
+        "raw_answer": "Yes, they compare against other models.",
+        "fallback": true
+      }
+    },
+    {
+      "state": "validate_citations",
+      "tool": "citation_validator",
+      "output": {
+        "valid": true,
+        "cited_ids": [
+          "E1",
+          "E2"
+        ],
+        "invalid_ids": [],
+        "check": "identifier membership, not semantic entailment"
+      }
+    }
+  ],
+  "coverage": [
+    {
+      "paper_id": "1906.01076",
+      "dimension": "question",
+      "found": true
+    }
+  ],
+  "retry_count": 0,
+  "elapsed_seconds": 6.681,
+  "verification_enabled": true,
+  "trace_id": "b08efa3e1581",
+  "timestamp_utc": "2026-12-18T13:33:34.594188+00:00"
+}

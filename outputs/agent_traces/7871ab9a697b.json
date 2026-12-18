@@ -1,0 +1,222 @@
+{
+  "answer": "Retrieved evidence excerpts (the model answer did not pass citation checks):\n\n> Table 1: Data Statistics. [E1]\n\n> Table 2: Results on Europarl test sets. Three pivot settings are conducted in our experiments. In each setting, the left column presents the zero-shot performances (source→target), and the right column denotes the performances in the supervised parent model direction (pivot→target). [E2]\n\n> Table 3: Results on MultiUN test sets. The six zero-shot translation directions are evaluated. The column “A-ZST\" reports averaged BLEU of zero-shot translation, while the column “A-ST\" reports averaged BLEU of supervised pivot→target direction. [E3]",
+  "raw_answer": "The datasets they experimented with were Europarl test sets and MultiUN test sets.",
+  "sources": {
+    "E1": {
+      "chunk_id": "1912.01214:c0040",
+      "paper_id": "1912.01214",
+      "paper_title": "Cross-lingual Pre-training Based Transfer for Zero-shot Neural Machine Translation",
+      "section": "Figure/table caption",
+      "paragraph_ids": [
+        "1912.01214:caption2"
+      ],
+      "paragraph_texts": {
+        "1912.01214:caption2": "Table 1: Data Statistics."
+      },
+      "page_number": null,
+      "token_count": 6,
+      "text": "Table 1: Data Statistics.",
+      "score": 0.383777916431427,
+      "dense_score": 0.383777916431427,
+      "bm25_score": 0.0,
+      "method": "dense"
+    },
+    "E2": {
+      "chunk_id": "1912.01214:c0041",
+      "paper_id": "1912.01214",
+      "paper_title": "Cross-lingual Pre-training Based Transfer for Zero-shot Neural Machine Translation",
+      "section": "Figure/table caption",
+      "paragraph_ids": [
+        "1912.01214:caption3"
+      ],
+      "paragraph_texts": {
+        "1912.01214:caption3": "Table 2: Results on Europarl test sets. Three pivot settings are conducted in our experiments. In each setting, the left column presents the zero-shot performances (source→target), and the right column denotes the performances in the supervised parent model direction (pivot→target)."
+      },
+      "page_number": null,
+      "token_count": 61,
+      "text": "Table 2: Results on Europarl test sets. Three pivot settings are conducted in our experiments. In each setting, the left column presents the zero-shot performances (source→target), and the right column denotes the performances in the supervised parent model direction (pivot→target).",
+      "score": 0.32864463329315186,
+      "dense_score": 0.32864463329315186,
+      "bm25_score": 0.0,
+      "method": "dense"
+    },
+    "E3": {
+      "chunk_id": "1912.01214:c0042",
+      "paper_id": "1912.01214",
+      "paper_title": "Cross-lingual Pre-training Based Transfer for Zero-shot Neural Machine Translation",
+      "section": "Figure/table caption",
+      "paragraph_ids": [
+        "1912.01214:caption4"
+      ],
+      "paragraph_texts": {
+        "1912.01214:caption4": "Table 3: Results on MultiUN test sets. The six zero-shot translation directions are evaluated. The column “A-ZST\" reports averaged BLEU of zero-shot translation, while the column “A-ST\" reports averaged BLEU of supervised pivot→target direction."
+      },
+      "page_number": null,
+      "token_count": 61,
+      "text": "Table 3: Results on MultiUN test sets. The six zero-shot translation directions are evaluated. The column “A-ZST\" reports averaged BLEU of zero-shot translation, while the column “A-ST\" reports averaged BLEU of supervised pivot→target direction.",
+      "score": 0.2584626078605652,
+      "dense_score": 0.2584626078605652,
+      "bm25_score": 0.0,
+      "method": "dense"
+    }
+  },
+  "abstained": false,
+  "citation_validation": {
+    "valid": true,
+    "cited_ids": [
+      "E1",
+      "E2",
+      "E3"
+    ],
+    "invalid_ids": [],
+    "check": "identifier membership, not semantic entailment"
+  },
+  "raw_citation_validation": {
+    "valid": false,
+    "cited_ids": [],
+    "invalid_ids": [],
+    "check": "identifier membership, not semantic entailment"
+  },
+  "fallback": true,
+  "plan": {
+    "task": "qa",
+    "question": "which datasets did they experiment with?",
+    "jobs": [
+      {
+        "paper_id": "1912.01214",
+        "dimension": "question",
+        "query": "which datasets did they experiment with?",
+        "section": null
+      }
+    ],
+    "steps": [
+      "plan",
+      "retrieve",
+      "verify",
+      "retry_if_missing",
+      "synthesize",
+      "validate_citations"
+    ],
+    "planner_type": "deterministic task router with evidence-dependent tool decisions"
+  },
+  "trace": [
+    {
+      "state": "plan",
+      "tool": "planner",
+      "input": "which datasets did they experiment with?",
+      "output": {
+        "task": "qa",
+        "question": "which datasets did they experiment with?",
+        "jobs": [
+          {
+            "paper_id": "1912.01214",
+            "dimension": "question",
+            "query": "which datasets did they experiment with?",
+            "section": null
+          }
+        ],
+        "steps": [
+          "plan",
+          "retrieve",
+          "verify",
+          "retry_if_missing",
+          "synthesize",
+          "validate_citations"
+        ],
+        "planner_type": "deterministic task router with evidence-dependent tool decisions"
+      }
+    },
+    {
+      "state": "retrieve",
+      "tool": "research_retrieval",
+      "input": {
+        "paper_id": "1912.01214",
+        "dimension": "question",
+        "query": "which datasets did they experiment with?",
+        "section": null,
+        "method": "dense"
+      },
+      "output": [
+        {
+          "chunk_id": "1912.01214:c0040",
+          "score": 0.383777916431427
+        },
+        {
+          "chunk_id": "1912.01214:c0041",
+          "score": 0.32864463329315186
+        },
+        {
+          "chunk_id": "1912.01214:c0042",
+          "score": 0.2584626078605652
+        },
+        {
+          "chunk_id": "1912.01214:c0022",
+          "score": 0.24446626007556915
+        },
+        {
+          "chunk_id": "1912.01214:c0028",
+          "score": 0.19008827209472656
+        }
+      ]
+    },
+    {
+      "state": "verify",
+      "tool": "evidence_verification",
+      "input": {
+        "paper_id": "1912.01214",
+        "dimension": "question"
+      },
+      "output": {
+        "sufficient": true,
+        "rejected_ids": [
+          "1912.01214:c0022",
+          "1912.01214:c0028"
+        ],
+        "reason": "Relevant text and valid source metadata found.",
+        "threshold": 0.25,
+        "check_type": "lexical overlap OR embedding cosine; not entailment"
+      }
+    },
+    {
+      "state": "synthesize",
+      "tool": "answer_generation",
+      "input": {
+        "chunk_ids": [
+          "1912.01214:c0040",
+          "1912.01214:c0041",
+          "1912.01214:c0042"
+        ]
+      },
+      "output": {
+        "raw_answer": "The datasets they experimented with were Europarl test sets and MultiUN test sets.",
+        "fallback": true
+      }
+    },
+    {
+      "state": "validate_citations",
+      "tool": "citation_validator",
+      "output": {
+        "valid": true,
+        "cited_ids": [
+          "E1",
+          "E2",
+          "E3"
+        ],
+        "invalid_ids": [],
+        "check": "identifier membership, not semantic entailment"
+      }
+    }
+  ],
+  "coverage": [
+    {
+      "paper_id": "1912.01214",
+      "dimension": "question",
+      "found": true
+    }
+  ],
+  "retry_count": 0,
+  "elapsed_seconds": 5.246,
+  "verification_enabled": true,
+  "trace_id": "7871ab9a697b",
+  "timestamp_utc": "2026-12-18T13:48:35.783623+00:00"
+}

@@ -1,0 +1,275 @@
+{
+  "answer": "Retrieved evidence excerpts (the model answer did not pass citation checks):\n\n> the Chinese NER dataset MSRA came from news domain BIBREF37.\n\n(5) Weibo NER was built based on text in Chinese social media Sina Weibo BIBREF38, and it contained 4 kinds of entities.\n\n(6) Resume NER was annotated by BIBREF33.\n\nTheir statistics are listed in Table TABREF28. For all datasets, we replace all digits with “0”, and use the BIOES tag schema. For English, we use the Glove 100d pre-trained embedding BIBREF25. For the character encoder, we use 30d randomly initialized character embeddings. More details on models' hyper-parameters can be found in the supplementary material. For Chinese, we used the character embedding and bigram embeddi [E1]\n\n> The comparison between different NER models on English NER datasets is shown in Table TABREF32. The poor performance of the Transformer in the NER datasets was also reported by BIBREF16. Although performance of the Transformer is higher than BIBREF16, it still lags behind the BiLSTM-based models BIBREF5. Nonetheless, the performance is massively enhanced by incorporating the relative positional encoding and unscaled attention into the Transformer. The adaptation not only makes the Transformer achieve superior performance than BiLSTM based models, but also unveil the new state-of-the-art performance in two NER datasets when only the Glove 100d [E2]\n\n> Table 4: The F1 scores on English NER datasets. We only list results based on non-contextualized embeddings, and methods utilized pre-trained language models, pre-trained features, or higher dimension word vectors are excluded. TENER (Ours) uses the Transformer encoder both in the character-level and wordlevel. “w/ scale” means TENER using the scaled attention in Eq.(19). “w/ CNN-char” means TENER using CNN as character encoder instead of AdaTrans. [E3]",
+  "raw_answer": "E1",
+  "sources": {
+    "E1": {
+      "chunk_id": "1911.04474:c0030",
+      "paper_id": "1911.04474",
+      "paper_title": "TENER: Adapting Transformer Encoder for Named Entity Recognition",
+      "section": "Experiment ::: Data",
+      "paragraph_ids": [
+        "1911.04474:s12:p4",
+        "1911.04474:s12:p5",
+        "1911.04474:s12:p6",
+        "1911.04474:s12:p7"
+      ],
+      "paragraph_texts": {
+        "1911.04474:s12:p4": "(4) The corpus of the Chinese NER dataset MSRA came from news domain BIBREF37.",
+        "1911.04474:s12:p5": "(5) Weibo NER was built based on text in Chinese social media Sina Weibo BIBREF38, and it contained 4 kinds of entities.",
+        "1911.04474:s12:p6": "(6) Resume NER was annotated by BIBREF33.",
+        "1911.04474:s12:p7": "Their statistics are listed in Table TABREF28. For all datasets, we replace all digits with “0”, and use the BIOES tag schema. For English, we use the Glove 100d pre-trained embedding BIBREF25. For the character encoder, we use 30d randomly initialized character embeddings. More details on models' hyper-parameters can be found in the supplementary material. For Chinese, we used the character embedding and bigram embedding released by BIBREF33. All pre-trained embeddings are finetuned during training. In order to reduce the impact of randomness, we ran all of our experiments at least three times, and its average F1 score and standard deviation are reported."
+      },
+      "page_number": null,
+      "token_count": 220,
+      "text": "the Chinese NER dataset MSRA came from news domain BIBREF37.\n\n(5) Weibo NER was built based on text in Chinese social media Sina Weibo BIBREF38, and it contained 4 kinds of entities.\n\n(6) Resume NER was annotated by BIBREF33.\n\nTheir statistics are listed in Table TABREF28. For all datasets, we replace all digits with “0”, and use the BIOES tag schema. For English, we use the Glove 100d pre-trained embedding BIBREF25. For the character encoder, we use 30d randomly initialized character embeddings. More details on models' hyper-parameters can be found in the supplementary material. For Chinese, we used the character embedding and bigram embedding released by BIBREF33. All pre-trained embeddings are finetuned during training. In order to reduce the impact of randomness, we ran all of our experiments at least three times, and its average F1",
+      "score": 0.5728039741516113,
+      "dense_score": 0.5728039741516113,
+      "bm25_score": 4.356080784082516,
+      "method": "dense"
+    },
+    "E2": {
+      "chunk_id": "1911.04474:c0034",
+      "paper_id": "1911.04474",
+      "paper_title": "TENER: Adapting Transformer Encoder for Named Entity Recognition",
+      "section": "Experiment ::: Results on English NER datasets",
+      "paragraph_ids": [
+        "1911.04474:s14:p0"
+      ],
+      "paragraph_texts": {
+        "1911.04474:s14:p0": "The comparison between different NER models on English NER datasets is shown in Table TABREF32. The poor performance of the Transformer in the NER datasets was also reported by BIBREF16. Although performance of the Transformer is higher than BIBREF16, it still lags behind the BiLSTM-based models BIBREF5. Nonetheless, the performance is massively enhanced by incorporating the relative positional encoding and unscaled attention into the Transformer. The adaptation not only makes the Transformer achieve superior performance than BiLSTM based models, but also unveil the new state-of-the-art performance in two NER datasets when only the Glove 100d embedding and CNN character embedding are used. The same deterioration of performance was observed when using the scaled attention. Besides, if ELMo was used BIBREF28, the performance of TENER can be further boosted as depicted in Table TABREF33."
+      },
+      "page_number": null,
+      "token_count": 203,
+      "text": "The comparison between different NER models on English NER datasets is shown in Table TABREF32. The poor performance of the Transformer in the NER datasets was also reported by BIBREF16. Although performance of the Transformer is higher than BIBREF16, it still lags behind the BiLSTM-based models BIBREF5. Nonetheless, the performance is massively enhanced by incorporating the relative positional encoding and unscaled attention into the Transformer. The adaptation not only makes the Transformer achieve superior performance than BiLSTM based models, but also unveil the new state-of-the-art performance in two NER datasets when only the Glove 100d embedding and CNN character embedding are used. The same deterioration of performance was observed when using the scaled attention. Besides, if ELMo was used BIBREF28, the performance of TENER can be further boosted as depicted in Table TABREF33.",
+      "score": 0.5664989352226257,
+      "dense_score": 0.5664989352226257,
+      "bm25_score": 1.2217174759167353,
+      "method": "dense"
+    },
+    "E3": {
+      "chunk_id": "1911.04474:c0047",
+      "paper_id": "1911.04474",
+      "paper_title": "TENER: Adapting Transformer Encoder for Named Entity Recognition",
+      "section": "Figure/table caption",
+      "paragraph_ids": [
+        "1911.04474:caption6"
+      ],
+      "paragraph_texts": {
+        "1911.04474:caption6": "Table 4: The F1 scores on English NER datasets. We only list results based on non-contextualized embeddings, and methods utilized pre-trained language models, pre-trained features, or higher dimension word vectors are excluded. TENER (Ours) uses the Transformer encoder both in the character-level and wordlevel. “w/ scale” means TENER using the scaled attention in Eq.(19). “w/ CNN-char” means TENER using CNN as character encoder instead of AdaTrans."
+      },
+      "page_number": null,
+      "token_count": 118,
+      "text": "Table 4: The F1 scores on English NER datasets. We only list results based on non-contextualized embeddings, and methods utilized pre-trained language models, pre-trained features, or higher dimension word vectors are excluded. TENER (Ours) uses the Transformer encoder both in the character-level and wordlevel. “w/ scale” means TENER using the scaled attention in Eq.(19). “w/ CNN-char” means TENER using CNN as character encoder instead of AdaTrans.",
+      "score": 0.5445688962936401,
+      "dense_score": 0.5445688962936401,
+      "bm25_score": 0.8319032126831719,
+      "method": "dense"
+    },
+    "E4": {
+      "chunk_id": "1911.04474:c0053",
+      "paper_id": "1911.04474",
+      "paper_title": "TENER: Adapting Transformer Encoder for Named Entity Recognition",
+      "section": "Figure/table caption",
+      "paragraph_ids": [
+        "1911.04474:caption12"
+      ],
+      "paragraph_texts": {
+        "1911.04474:caption12": "Table 8: The hyper-parameters and hyper-parameter search ranges for Transformer and adapted Transformer in Chinese and English NER datasets."
+      },
+      "page_number": null,
+      "token_count": 30,
+      "text": "Table 8: The hyper-parameters and hyper-parameter search ranges for Transformer and adapted Transformer in Chinese and English NER datasets.",
+      "score": 0.5437113642692566,
+      "dense_score": 0.5437113642692566,
+      "bm25_score": 1.1462469311254844,
+      "method": "dense"
+    },
+    "E5": {
+      "chunk_id": "1911.04474:c0029",
+      "paper_id": "1911.04474",
+      "paper_title": "TENER: Adapting Transformer Encoder for Named Entity Recognition",
+      "section": "Experiment ::: Data",
+      "paragraph_ids": [
+        "1911.04474:s12:p0",
+        "1911.04474:s12:p1",
+        "1911.04474:s12:p2",
+        "1911.04474:s12:p3",
+        "1911.04474:s12:p4",
+        "1911.04474:s12:p5"
+      ],
+      "paragraph_texts": {
+        "1911.04474:s12:p0": "We evaluate our model in two English NER datasets and four Chinese NER datasets.",
+        "1911.04474:s12:p1": "(1) CoNLL2003 is one of the most evaluated English NER datasets, which contains four different named entities: PERSON, LOCATION, ORGANIZATION, and MISC BIBREF34.",
+        "1911.04474:s12:p2": "(2) OntoNotes 5.0 is an English NER dataset whose corpus comes from different domains, such as telephone conversation, newswire. We exclude the New Testaments portion since there is no named entity in it BIBREF8, BIBREF7. This dataset has eleven entity names and seven value types, like CARDINAL, MONEY, LOC.",
+        "1911.04474:s12:p3": "(3) BIBREF35 released OntoNotes 4.0. In this paper, we use the Chinese part. We adopted the same pre-process as BIBREF36.",
+        "1911.04474:s12:p4": "(4) The corpus of the Chinese NER dataset MSRA came from news domain BIBREF37.",
+        "1911.04474:s12:p5": "(5) Weibo NER was built based on text in Chinese social media Sina Weibo BIBREF38, and it contained 4 kinds of entities."
+      },
+      "page_number": null,
+      "token_count": 220,
+      "text": "We evaluate our model in two English NER datasets and four Chinese NER datasets.\n\n(1) CoNLL2003 is one of the most evaluated English NER datasets, which contains four different named entities: PERSON, LOCATION, ORGANIZATION, and MISC BIBREF34.\n\n(2) OntoNotes 5.0 is an English NER dataset whose corpus comes from different domains, such as telephone conversation, newswire. We exclude the New Testaments portion since there is no named entity in it BIBREF8, BIBREF7. This dataset has eleven entity names and seven value types, like CARDINAL, MONEY, LOC.\n\n(3) BIBREF35 released OntoNotes 4.0. In this paper, we use the Chinese part. We adopted the same pre-process as BIBREF36.\n\n(4) The corpus of the Chinese NER dataset MSRA came from news domain BIBREF37.\n\n(5) Weibo NER was built based on text in Chinese social media Sina Weibo BIBREF",
+      "score": 0.5234214067459106,
+      "dense_score": 0.5234214067459106,
+      "bm25_score": 6.071167370473314,
+      "method": "dense"
+    }
+  },
+  "abstained": false,
+  "citation_validation": {
+    "valid": true,
+    "cited_ids": [
+      "E1",
+      "E2",
+      "E3"
+    ],
+    "invalid_ids": [],
+    "check": "identifier membership, not semantic entailment"
+  },
+  "raw_citation_validation": {
+    "valid": false,
+    "cited_ids": [],
+    "invalid_ids": [],
+    "check": "identifier membership, not semantic entailment"
+  },
+  "fallback": true,
+  "plan": {
+    "task": "qa",
+    "question": "Which NER dataset do they use?",
+    "jobs": [
+      {
+        "paper_id": "1911.04474",
+        "dimension": "question",
+        "query": "Which NER dataset do they use?",
+        "section": null
+      }
+    ],
+    "steps": [
+      "plan",
+      "retrieve",
+      "verify",
+      "retry_if_missing",
+      "synthesize",
+      "validate_citations"
+    ],
+    "planner_type": "deterministic task router with evidence-dependent tool decisions"
+  },
+  "trace": [
+    {
+      "state": "plan",
+      "tool": "planner",
+      "input": "Which NER dataset do they use?",
+      "output": {
+        "task": "qa",
+        "question": "Which NER dataset do they use?",
+        "jobs": [
+          {
+            "paper_id": "1911.04474",
+            "dimension": "question",
+            "query": "Which NER dataset do they use?",
+            "section": null
+          }
+        ],
+        "steps": [
+          "plan",
+          "retrieve",
+          "verify",
+          "retry_if_missing",
+          "synthesize",
+          "validate_citations"
+        ],
+        "planner_type": "deterministic task router with evidence-dependent tool decisions"
+      }
+    },
+    {
+      "state": "retrieve",
+      "tool": "research_retrieval",
+      "input": {
+        "paper_id": "1911.04474",
+        "dimension": "question",
+        "query": "Which NER dataset do they use?",
+        "section": null,
+        "method": "dense"
+      },
+      "output": [
+        {
+          "chunk_id": "1911.04474:c0030",
+          "score": 0.5728039741516113
+        },
+        {
+          "chunk_id": "1911.04474:c0034",
+          "score": 0.5664989352226257
+        },
+        {
+          "chunk_id": "1911.04474:c0047",
+          "score": 0.5445688962936401
+        },
+        {
+          "chunk_id": "1911.04474:c0053",
+          "score": 0.5437113642692566
+        },
+        {
+          "chunk_id": "1911.04474:c0029",
+          "score": 0.5234214067459106
+        }
+      ]
+    },
+    {
+      "state": "verify",
+      "tool": "evidence_verification",
+      "input": {
+        "paper_id": "1911.04474",
+        "dimension": "question"
+      },
+      "output": {
+        "sufficient": true,
+        "rejected_ids": [],
+        "reason": "Relevant text and valid source metadata found.",
+        "threshold": 0.25,
+        "check_type": "lexical overlap OR embedding cosine; not entailment"
+      }
+    },
+    {
+      "state": "synthesize",
+      "tool": "answer_generation",
+      "input": {
+        "chunk_ids": [
+          "1911.04474:c0030",
+          "1911.04474:c0034",
+          "1911.04474:c0047",
+          "1911.04474:c0053",
+          "1911.04474:c0029"
+        ]
+      },
+      "output": {
+        "raw_answer": "E1",
+        "fallback": true
+      }
+    },
+    {
+      "state": "validate_citations",
+      "tool": "citation_validator",
+      "output": {
+        "valid": true,
+        "cited_ids": [
+          "E1",
+          "E2",
+          "E3"
+        ],
+        "invalid_ids": [],
+        "check": "identifier membership, not semantic entailment"
+      }
+    }
+  ],
+  "coverage": [
+    {
+      "paper_id": "1911.04474",
+      "dimension": "question",
+      "found": true
+    }
+  ],
+  "retry_count": 0,
+  "elapsed_seconds": 7.692,
+  "verification_enabled": true,
+  "trace_id": "e17c4f54266a",
+  "timestamp_utc": "2026-12-18T13:41:25.190115+00:00"
+}

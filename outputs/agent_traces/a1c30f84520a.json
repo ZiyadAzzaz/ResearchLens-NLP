@@ -1,0 +1,253 @@
+{
+  "answer": "Insufficient evidence in the selected paper(s) to answer this question.",
+  "raw_answer": "Insufficient evidence.",
+  "sources": {
+    "E1": {
+      "chunk_id": "1610.07149:c0041",
+      "paper_id": "1610.07149",
+      "paper_title": "Two are Better than One: An Ensemble of Retrieval- and Generation-Based Dialog Systems",
+      "section": "Figure/table caption",
+      "paragraph_ids": [
+        "1610.07149:caption2"
+      ],
+      "paragraph_texts": {
+        "1610.07149:caption2": "Table 1: Statistics of our datasets."
+      },
+      "page_number": null,
+      "token_count": 10,
+      "text": "Table 1: Statistics of our datasets.",
+      "score": 0.5515216588973999,
+      "dense_score": 0.5515216588973999,
+      "bm25_score": 4.984655964330312,
+      "method": "dense"
+    },
+    "E2": {
+      "chunk_id": "1610.07149:c0023",
+      "paper_id": "1610.07149",
+      "paper_title": "Two are Better than One: An Ensemble of Retrieval- and Generation-Based Dialog Systems",
+      "section": "Experimental Setup",
+      "paragraph_ids": [
+        "1610.07149:s8:p0",
+        "1610.07149:s8:p1",
+        "1610.07149:s8:p2"
+      ],
+      "paragraph_texts": {
+        "1610.07149:s8:p0": "Typically, a very large database of query-reply pairs is a premise for a successful retrieval-based conversation system, because the reply must appear in the database. For RNN-based sequence generators, however, it is time-consuming to train with such a large dataset; RNN's performance may also saturate when we have several million samples.",
+        "1610.07149:s8:p1": "To construct a database for information retrieval, we collected human-human utterances from massive online forums, microblogs, and question-answering communities, such as Sina Weibo, Baidu Zhidao, and Baidu Tieba. We filtered out short and meaningless replies like “...” and “Errr.” In total, the database contains 7 million query-reply pairs for retrieval.",
+        "1610.07149:s8:p2": "For the generation part, we constructed another dataset from various resources in public websites comprising 1,606,741 query-reply pairs. For each query $q$ , we searched for a candidate reply $r^*$ by the retrieval component and obtained a tuple $\\langle q, r^*, r\\rangle $ . As a friendly reminder, $q$ and $r^*$ are the input of biseq2seq, whose output should approximate $r$ . We randomly selected 100k triples for validation and another 6,741 for testing. The train-val-test split remains the same for all competing models."
+      },
+      "page_number": null,
+      "token_count": 220,
+      "text": "Typically, a very large database of query-reply pairs is a premise for a successful retrieval-based conversation system, because the reply must appear in the database. For RNN-based sequence generators, however, it is time-consuming to train with such a large dataset; RNN's performance may also saturate when we have several million samples.\n\nTo construct a database for information retrieval, we collected human-human utterances from massive online forums, microblogs, and question-answering communities, such as Sina Weibo, Baidu Zhidao, and Baidu Tieba. We filtered out short and meaningless replies like “...” and “Errr.” In total, the database contains 7 million query-reply pairs for retrieval.\n\nFor the generation part, we constructed another dataset from various resources in public websites comprising 1,606,741 query-reply pairs. For each query $q$ , we searched for a candidate reply $r^*$ by the retrieval component and obtained a tuple $\\langle q, r",
+      "score": 0.3069240152835846,
+      "dense_score": 0.3069240152835846,
+      "bm25_score": 0.0,
+      "method": "dense"
+    },
+    "E3": {
+      "chunk_id": "1610.07149:c0022",
+      "paper_id": "1610.07149",
+      "paper_title": "Two are Better than One: An Ensemble of Retrieval- and Generation-Based Dialog Systems",
+      "section": "Evaluation",
+      "paragraph_ids": [
+        "1610.07149:s7:p0"
+      ],
+      "paragraph_texts": {
+        "1610.07149:s7:p0": "In this section, we evaluate our model ensemble on Chinese (language) human-computer conversation. We first describe the datasets and settings. Then we compare our approach with strong baselines."
+      },
+      "page_number": null,
+      "token_count": 39,
+      "text": "In this section, we evaluate our model ensemble on Chinese (language) human-computer conversation. We first describe the datasets and settings. Then we compare our approach with strong baselines.",
+      "score": 0.3013094365596771,
+      "dense_score": 0.3013094365596771,
+      "bm25_score": 4.241242725045549,
+      "method": "dense"
+    },
+    "E4": {
+      "chunk_id": "1610.07149:c0003",
+      "paper_id": "1610.07149",
+      "paper_title": "Two are Better than One: An Ensemble of Retrieval- and Generation-Based Dialog Systems",
+      "section": "Introduction",
+      "paragraph_ids": [
+        "1610.07149:s1:p1",
+        "1610.07149:s1:p2",
+        "1610.07149:s1:p3"
+      ],
+      "paragraph_texts": {
+        "1610.07149:s1:p1": "Recently, researchers have paid increasing attention to open-domain, chatbot-style human-computer conversation, because of its important commercial applications, and because it tackles the real challenges of natural language understanding and generation nbciteretrieval1,acl,aaai. For open-domain dialogs, rules and temples would probably fail as we can hardly handle the great diversity of dialog topics and natural language sentences. With the increasing number of human-human conversation utterances available on the Internet, previous studies have developed data-oriented approaches in the open domain, which can be roughly categorized into two groups: retrieval systems and generative systems.",
+        "1610.07149:s1:p2": "When a user issues an utterance (called a query), retrieval systems search for a most similar query in a massive database (which consists of large numbers of query-reply pairs), and respond to the user with the corresponding reply nbciteretrieval1,retrieval2. Through information retrieval, however, we cannot obtain new utterances, that is, all replies have to appear in the database. Also, the ranking of candidate replies is usually judged by surface forms (e.g., word overlaps, tf $\\cdot $ idf features) and hardly addresses the real semantics of natural languages.",
+        "1610.07149:s1:p3": "Generative dialog systems, on the other hand, can synthesize a new sentence as the reply by language models nbciteBoWdialog,acl,aaai. Typically, a recurrent neural network (RNN) captures the query's semantics with one or a few distributed, real-valued vectors (also known as embeddings); another RNN decodes the query embeddings to a reply. Deep neural networks allow complicated interaction by multiple non-linear transformations; RNNs are further suitable for modeling time-series data (e.g., a sequence of words) especially when enhanced with long short term memory (LSTM) or gated recurrent units (GRUs). Despite these, RNN also has its own weakness when applied to dialog systems: the generated sentence tends to be short, universal, and meaningless, for example, “I don't know” nbcitenaacl or “something” nbciteaaai. This is probably because chatbot-like dialogs are highly diversified and a query may not convey sufficient information for the reply. Even though such universal utterances may be suited in certain dialog context, they make users feel boring and lose interest, and thus are not desirable in real applications."
+      },
+      "page_number": null,
+      "token_count": 220,
+      "text": "topics and natural language sentences. With the increasing number of human-human conversation utterances available on the Internet, previous studies have developed data-oriented approaches in the open domain, which can be roughly categorized into two groups: retrieval systems and generative systems.\n\nWhen a user issues an utterance (called a query), retrieval systems search for a most similar query in a massive database (which consists of large numbers of query-reply pairs), and respond to the user with the corresponding reply nbciteretrieval1,retrieval2. Through information retrieval, however, we cannot obtain new utterances, that is, all replies have to appear in the database. Also, the ranking of candidate replies is usually judged by surface forms (e.g., word overlaps, tf $\\cdot $ idf features) and hardly addresses the real semantics of natural languages.\n\nGenerative dialog systems, on the other hand, can synthesize a new sentence as the reply by language models nbciteBoWdialog,acl,aaai. Typically, a recurrent neural network (",
+      "score": 0.29625070095062256,
+      "dense_score": 0.29625070095062256,
+      "bm25_score": 0.0,
+      "method": "dense"
+    },
+    "E5": {
+      "chunk_id": "1610.07149:c0035",
+      "paper_id": "1610.07149",
+      "paper_title": "Two are Better than One: An Ensemble of Retrieval- and Generation-Based Dialog Systems",
+      "section": "Related Work",
+      "paragraph_ids": [
+        "1610.07149:s13:p0",
+        "1610.07149:s13:p1"
+      ],
+      "paragraph_texts": {
+        "1610.07149:s13:p0": "In early years, researchers mainly focus on domain-specific dialog systems, e.g., train routing nbcitetrain, movie information nbcitemovie, and human tutoring nbcitetutor. Typically, a pre-constructed ontology defines a finite set of slots and values, for example, cuisine, location, and price range in a food service dialog system; during human-computer interaction, a state tracker fills plausible values to each slot from user input, and recommend the restaurant that best meets the user's requirement nbcitewebstyle,ACL15statetracking,pseudoN2N.",
+        "1610.07149:s13:p1": "In the open domain, however, such slot-filling approaches would probably fail because of the diversity of topics and natural language utterances. nbciteretrieval1 applies information retrieval techniques to search for related queries and replies. nbciteretrieval2 and nbcitesigir use both shallow hand-crafted features and deep neural networks for matching. nbciteijcai proposes a random walk-style algorithm to rank candidate replies. In addition, their model can introduce additional content (related entities in the dialog context) by searching a knowledge base when a stalemate occurs during human-computer conversation."
+      },
+      "page_number": null,
+      "token_count": 220,
+      "text": "In early years, researchers mainly focus on domain-specific dialog systems, e.g., train routing nbcitetrain, movie information nbcitemovie, and human tutoring nbcitetutor. Typically, a pre-constructed ontology defines a finite set of slots and values, for example, cuisine, location, and price range in a food service dialog system; during human-computer interaction, a state tracker fills plausible values to each slot from user input, and recommend the restaurant that best meets the user's requirement nbcitewebstyle,ACL15statetracking,pseudoN2N.\n\nIn the open domain, however, such slot-filling approaches would probably fail because of the diversity of topics and natural language utterances. nbciteretrieval1 applies information retrieval techniques to search for related queries and replies. nbciteretrieval2 and nbcitesigir use both shallow hand-crafted features and deep neural networks for matching. nbciteijcai proposes a random walk-style algorithm to rank candidate replies. In addition, their model",
+      "score": 0.2734805941581726,
+      "dense_score": 0.2734805941581726,
+      "bm25_score": 0.0,
+      "method": "dense"
+    }
+  },
+  "abstained": true,
+  "citation_validation": {
+    "valid": true,
+    "cited_ids": [],
+    "invalid_ids": []
+  },
+  "fallback": false,
+  "plan": {
+    "task": "qa",
+    "question": "What datasets are used?",
+    "jobs": [
+      {
+        "paper_id": "1610.07149",
+        "dimension": "question",
+        "query": "What datasets are used?",
+        "section": null
+      }
+    ],
+    "steps": [
+      "plan",
+      "retrieve",
+      "verify",
+      "retry_if_missing",
+      "synthesize",
+      "validate_citations"
+    ],
+    "planner_type": "deterministic task router with evidence-dependent tool decisions"
+  },
+  "trace": [
+    {
+      "state": "plan",
+      "tool": "planner",
+      "input": "What datasets are used?",
+      "output": {
+        "task": "qa",
+        "question": "What datasets are used?",
+        "jobs": [
+          {
+            "paper_id": "1610.07149",
+            "dimension": "question",
+            "query": "What datasets are used?",
+            "section": null
+          }
+        ],
+        "steps": [
+          "plan",
+          "retrieve",
+          "verify",
+          "retry_if_missing",
+          "synthesize",
+          "validate_citations"
+        ],
+        "planner_type": "deterministic task router with evidence-dependent tool decisions"
+      }
+    },
+    {
+      "state": "retrieve",
+      "tool": "research_retrieval",
+      "input": {
+        "paper_id": "1610.07149",
+        "dimension": "question",
+        "query": "What datasets are used?",
+        "section": null,
+        "method": "dense"
+      },
+      "output": [
+        {
+          "chunk_id": "1610.07149:c0041",
+          "score": 0.5515216588973999
+        },
+        {
+          "chunk_id": "1610.07149:c0023",
+          "score": 0.3069240152835846
+        },
+        {
+          "chunk_id": "1610.07149:c0022",
+          "score": 0.3013094365596771
+        },
+        {
+          "chunk_id": "1610.07149:c0003",
+          "score": 0.29625070095062256
+        },
+        {
+          "chunk_id": "1610.07149:c0035",
+          "score": 0.2734805941581726
+        }
+      ]
+    },
+    {
+      "state": "verify",
+      "tool": "evidence_verification",
+      "input": {
+        "paper_id": "1610.07149",
+        "dimension": "question"
+      },
+      "output": {
+        "sufficient": true,
+        "rejected_ids": [],
+        "reason": "Relevant text and valid source metadata found.",
+        "threshold": 0.25,
+        "check_type": "lexical overlap OR embedding cosine; not entailment"
+      }
+    },
+    {
+      "state": "synthesize",
+      "tool": "answer_generation",
+      "input": {
+        "chunk_ids": [
+          "1610.07149:c0041",
+          "1610.07149:c0023",
+          "1610.07149:c0022",
+          "1610.07149:c0003",
+          "1610.07149:c0035"
+        ]
+      },
+      "output": {
+        "raw_answer": "Insufficient evidence.",
+        "fallback": false
+      }
+    },
+    {
+      "state": "validate_citations",
+      "tool": "citation_validator",
+      "output": {
+        "valid": true,
+        "cited_ids": [],
+        "invalid_ids": []
+      }
+    }
+  ],
+  "coverage": [
+    {
+      "paper_id": "1610.07149",
+      "dimension": "question",
+      "found": true
+    }
+  ],
+  "retry_count": 0,
+  "elapsed_seconds": 7.364,
+  "verification_enabled": true,
+  "trace_id": "a1c30f84520a",
+  "timestamp_utc": "2026-12-18T13:40:59.539966+00:00"
+}

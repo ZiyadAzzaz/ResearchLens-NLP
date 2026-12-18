@@ -1,0 +1,271 @@
+{
+  "answer": "To conduct annotation, the evidence provided states that the task involves reading and digesting news documents and reader comments to extract facets, generating summaries, and scrutinizing the summaries.\n\nRetrieved context: [E1] [E2] [E3] [E4] [E5]",
+  "answer_body": "To conduct annotation, the evidence provided states that the task involves reading and digesting news documents and reader comments to extract facets, generating summaries, and scrutinizing the summaries.",
+  "raw_answer": "To conduct annotation, the evidence provided states that the task involves reading and digesting news documents and reader comments to extract facets, generating summaries, and scrutinizing the summaries.",
+  "sources": {
+    "E1": {
+      "chunk_id": "1708.01065:c0019",
+      "paper_id": "1708.01065",
+      "paper_title": "Reader-Aware Multi-Document Summarization: An Enhanced Model and The First Dataset",
+      "section": "Data Collection",
+      "paragraph_ids": [
+        "1708.01065:s7:p2",
+        "1708.01065:s7:p3"
+      ],
+      "paragraph_texts": {
+        "1708.01065:s7:p2": "Each topic is assigned to 4 experts, who are major in journalism, to conduct the summary writing. The task of summary writing is divided into two phases, namely, aspect facet identification, and summary generation. For the aspect facet identification, the experts read and digested all the news documents and reader comments under the topic. Then for each aspect, the experts extracted the related facets from the news document. The summaries were generated based on the annotated aspect facets. When selecting facets, one consideration is those facets that are popular in both news documents and reader comments have higher priority. Next, the facets that are popular in news documents have the next priority. The generated summary should cover as many aspects as possible, and should be well-organized using complete sentences with a length restriction of 100 words.",
+        "1708.01065:s7:p3": "After finishing the summary writing procedure, we employed another expert for scrutinizing the summaries. Each summary is checked from five linguistic quality perspectives: grammaticality, non-redundancy, referential clarity, focus, and coherence. Finally, all the model summaries are stored in XML files."
+      },
+      "page_number": null,
+      "token_count": 220,
+      "text": "journalism, to conduct the summary writing. The task of summary writing is divided into two phases, namely, aspect facet identification, and summary generation. For the aspect facet identification, the experts read and digested all the news documents and reader comments under the topic. Then for each aspect, the experts extracted the related facets from the news document. The summaries were generated based on the annotated aspect facets. When selecting facets, one consideration is those facets that are popular in both news documents and reader comments have higher priority. Next, the facets that are popular in news documents have the next priority. The generated summary should cover as many aspects as possible, and should be well-organized using complete sentences with a length restriction of 100 words.\n\nAfter finishing the summary writing procedure, we employed another expert for scrutinizing the summaries. Each summary is checked from five linguistic quality perspectives: grammaticality, non-redundancy, referential clarity, focus, and coherence. Finally, all the model summaries are stored in XML files",
+      "score": 0.35171517729759216,
+      "dense_score": 0.35171517729759216,
+      "bm25_score": 0.0,
+      "method": "dense"
+    },
+    "E2": {
+      "chunk_id": "1708.01065:c0005",
+      "paper_id": "1708.01065",
+      "paper_title": "Reader-Aware Multi-Document Summarization: An Enhanced Model and The First Dataset",
+      "section": "Introduction",
+      "paragraph_ids": [
+        "1708.01065:s1:p4",
+        "1708.01065:s1:p5"
+      ],
+      "paragraph_texts": {
+        "1708.01065:s1:p4": "There is a lack of high-quality dataset suitable for RA-MDS. Existing datasets from DUC and TAC are not appropriate. Therefore, we introduce a new dataset for RA-MDS. We employed some experts to conduct the tasks of data collection, aspect annotation, and summary writing as well as scrutinizing. To our best knowledge, this is the first dataset for RA-MDS.",
+        "1708.01065:s1:p5": "Our contributions are as follows: (1) We investigate the RA-MDS problem and introduce a new dataset for the problem of RA-MDS. To our best knowledge, it is the first dataset for RA-MDS. (2) To tackle the RA-MDS, we extend a VAEs-based MDS framework by jointly considering news documents and reader comments. (3) Experimental results show that reader comments can improve the summarization performance, which also demonstrates the usefulness of the dataset."
+      },
+      "page_number": null,
+      "token_count": 176,
+      "text": "s from DUC and TAC are not appropriate. Therefore, we introduce a new dataset for RA-MDS. We employed some experts to conduct the tasks of data collection, aspect annotation, and summary writing as well as scrutinizing. To our best knowledge, this is the first dataset for RA-MDS.\n\nOur contributions are as follows: (1) We investigate the RA-MDS problem and introduce a new dataset for the problem of RA-MDS. To our best knowledge, it is the first dataset for RA-MDS. (2) To tackle the RA-MDS, we extend a VAEs-based MDS framework by jointly considering news documents and reader comments. (3) Experimental results show that reader comments can improve the summarization performance, which also demonstrates the usefulness of the dataset.",
+      "score": 0.33002638816833496,
+      "dense_score": 0.33002638816833496,
+      "bm25_score": 1.8825656261983048,
+      "method": "dense"
+    },
+    "E3": {
+      "chunk_id": "1708.01065:c0000",
+      "paper_id": "1708.01065",
+      "paper_title": "Reader-Aware Multi-Document Summarization: An Enhanced Model and The First Dataset",
+      "section": "Abstract",
+      "paragraph_ids": [
+        "1708.01065:s0:p0"
+      ],
+      "paragraph_texts": {
+        "1708.01065:s0:p0": "We investigate the problem of reader-aware multi-document summarization (RA-MDS) and introduce a new dataset for this problem. To tackle RA-MDS, we extend a variational auto-encodes (VAEs) based MDS framework by jointly considering news documents and reader comments. To conduct evaluation for summarization performance, we prepare a new dataset. We describe the methods for data collection, aspect annotation, and summary writing as well as scrutinizing by experts. Experimental results show that reader comments can improve the summarization performance, which also demonstrates the usefulness of the proposed dataset. The annotated dataset for RA-MDS is available online."
+      },
+      "page_number": null,
+      "token_count": 146,
+      "text": "We investigate the problem of reader-aware multi-document summarization (RA-MDS) and introduce a new dataset for this problem. To tackle RA-MDS, we extend a variational auto-encodes (VAEs) based MDS framework by jointly considering news documents and reader comments. To conduct evaluation for summarization performance, we prepare a new dataset. We describe the methods for data collection, aspect annotation, and summary writing as well as scrutinizing by experts. Experimental results show that reader comments can improve the summarization performance, which also demonstrates the usefulness of the proposed dataset. The annotated dataset for RA-MDS is available online.",
+      "score": 0.30990147590637207,
+      "dense_score": 0.30990147590637207,
+      "bm25_score": 2.0882255696702465,
+      "method": "dense"
+    },
+    "E4": {
+      "chunk_id": "1708.01065:c0006",
+      "paper_id": "1708.01065",
+      "paper_title": "Reader-Aware Multi-Document Summarization: An Enhanced Model and The First Dataset",
+      "section": "Overview",
+      "paragraph_ids": [
+        "1708.01065:s2:p0"
+      ],
+      "paragraph_texts": {
+        "1708.01065:s2:p0": "As shown in Figure FIGREF7 , our reader-aware news sentence salience framework has three main components: (1) latent semantic modeling; (2) comment weight estimation; (3) joint reconstruction. Consider a dataset INLINEFORM0 and INLINEFORM1 consisting of INLINEFORM2 news sentences and INLINEFORM3 comment sentences respectively from all the documents in a topic (event), represented by bag-of-words vectors. Our proposed news sentence salience estimation framework is extended from VAESum BIBREF6 , which can jointly consider news documents and reader comments. One extension is that, in order to absorb more useful information and filter the noisy data from comments, we design a weight estimation mechanism which can assign a real value INLINEFORM4 for a comment sentence INLINEFORM5 . The comment weight INLINEFORM6 is integrated into the VAEs based sentence modeling and data reconstruction component to handle comments."
+      },
+      "page_number": null,
+      "token_count": 184,
+      "text": "As shown in Figure FIGREF7 , our reader-aware news sentence salience framework has three main components: (1) latent semantic modeling; (2) comment weight estimation; (3) joint reconstruction. Consider a dataset INLINEFORM0 and INLINEFORM1 consisting of INLINEFORM2 news sentences and INLINEFORM3 comment sentences respectively from all the documents in a topic (event), represented by bag-of-words vectors. Our proposed news sentence salience estimation framework is extended from VAESum BIBREF6 , which can jointly consider news documents and reader comments. One extension is that, in order to absorb more useful information and filter the noisy data from comments, we design a weight estimation mechanism which can assign a real value INLINEFORM4 for a comment sentence INLINEFORM5 . The comment weight INLINEFORM6 is integrated into the VAEs based sentence modeling and data reconstruction component to handle comments.",
+      "score": 0.3041728734970093,
+      "dense_score": 0.3041728734970093,
+      "bm25_score": 0.0,
+      "method": "dense"
+    },
+    "E5": {
+      "chunk_id": "1708.01065:c0021",
+      "paper_id": "1708.01065",
+      "paper_title": "Reader-Aware Multi-Document Summarization: An Enhanced Model and The First Dataset",
+      "section": "Data Properties",
+      "paragraph_ids": [
+        "1708.01065:s8:p0"
+      ],
+      "paragraph_texts": {
+        "1708.01065:s8:p0": "The dataset contains 45 topics from those 6 predefined categories. Some examples of topics are “Malaysia Airlines Disappearance”, “Flappy Bird”, “Bitcoin Mt. Gox”, etc. All the topics and categories are listed in Appendix SECREF7 . Each topic contains 10 news documents and 4 model summaries. The length limit of the model summary is 100 words (slitted by space). On average, each topic contains 215 pieces of comments and 940 comment sentences. Each news document contains an average of 27 sentences, and each sentence contains an average of 25 words. 85% of non-stop model summary terms (entities, unigrams, bigrams) appeared in the news documents, and 51% of that appeared in the reader comments. The dataset contains 19k annotated aspect facets."
+      },
+      "page_number": null,
+      "token_count": 175,
+      "text": "The dataset contains 45 topics from those 6 predefined categories. Some examples of topics are “Malaysia Airlines Disappearance”, “Flappy Bird”, “Bitcoin Mt. Gox”, etc. All the topics and categories are listed in Appendix SECREF7 . Each topic contains 10 news documents and 4 model summaries. The length limit of the model summary is 100 words (slitted by space). On average, each topic contains 215 pieces of comments and 940 comment sentences. Each news document contains an average of 27 sentences, and each sentence contains an average of 25 words. 85% of non-stop model summary terms (entities, unigrams, bigrams) appeared in the news documents, and 51% of that appeared in the reader comments. The dataset contains 19k annotated aspect facets.",
+      "score": 0.2948575019836426,
+      "dense_score": 0.2948575019836426,
+      "bm25_score": 0.0,
+      "method": "dense"
+    }
+  },
+  "abstained": false,
+  "citation_mode": "context_provenance",
+  "claim_support_verified": false,
+  "citation_validation": {
+    "valid": true,
+    "cited_ids": [
+      "E1",
+      "E2",
+      "E3",
+      "E4",
+      "E5"
+    ],
+    "invalid_ids": [],
+    "check": "identifier membership, not semantic entailment"
+  },
+  "raw_citation_validation": {
+    "valid": false,
+    "cited_ids": [],
+    "invalid_ids": [],
+    "check": "identifier membership, not semantic entailment"
+  },
+  "fallback": false,
+  "plan": {
+    "task": "qa",
+    "question": "how was annotation conducted?",
+    "jobs": [
+      {
+        "paper_id": "1708.01065",
+        "dimension": "question",
+        "query": "how was annotation conducted?",
+        "section": null
+      }
+    ],
+    "steps": [
+      "plan",
+      "retrieve",
+      "verify",
+      "retry_if_missing",
+      "synthesize",
+      "validate_citations"
+    ],
+    "planner_type": "deterministic task router with evidence-dependent tool decisions"
+  },
+  "trace": [
+    {
+      "state": "plan",
+      "tool": "planner",
+      "input": "how was annotation conducted?",
+      "output": {
+        "task": "qa",
+        "question": "how was annotation conducted?",
+        "jobs": [
+          {
+            "paper_id": "1708.01065",
+            "dimension": "question",
+            "query": "how was annotation conducted?",
+            "section": null
+          }
+        ],
+        "steps": [
+          "plan",
+          "retrieve",
+          "verify",
+          "retry_if_missing",
+          "synthesize",
+          "validate_citations"
+        ],
+        "planner_type": "deterministic task router with evidence-dependent tool decisions"
+      }
+    },
+    {
+      "state": "retrieve",
+      "tool": "research_retrieval",
+      "input": {
+        "paper_id": "1708.01065",
+        "dimension": "question",
+        "query": "how was annotation conducted?",
+        "section": null,
+        "method": "dense"
+      },
+      "output": [
+        {
+          "chunk_id": "1708.01065:c0019",
+          "score": 0.35171517729759216
+        },
+        {
+          "chunk_id": "1708.01065:c0005",
+          "score": 0.33002638816833496
+        },
+        {
+          "chunk_id": "1708.01065:c0000",
+          "score": 0.30990147590637207
+        },
+        {
+          "chunk_id": "1708.01065:c0006",
+          "score": 0.3041728734970093
+        },
+        {
+          "chunk_id": "1708.01065:c0021",
+          "score": 0.2948575019836426
+        }
+      ]
+    },
+    {
+      "state": "verify",
+      "tool": "evidence_verification",
+      "input": {
+        "paper_id": "1708.01065",
+        "dimension": "question"
+      },
+      "output": {
+        "sufficient": true,
+        "rejected_ids": [],
+        "reason": "Relevant text and valid source metadata found.",
+        "threshold": 0.25,
+        "check_type": "lexical overlap OR embedding cosine; not entailment"
+      }
+    },
+    {
+      "state": "synthesize",
+      "tool": "answer_generation",
+      "input": {
+        "chunk_ids": [
+          "1708.01065:c0019",
+          "1708.01065:c0005",
+          "1708.01065:c0000",
+          "1708.01065:c0006",
+          "1708.01065:c0021"
+        ]
+      },
+      "output": {
+        "raw_answer": "To conduct annotation, the evidence provided states that the task involves reading and digesting news documents and reader comments to extract facets, generating summaries, and scrutinizing the summaries.",
+        "fallback": false,
+        "citation_mode": "context_provenance"
+      }
+    },
+    {
+      "state": "validate_citations",
+      "tool": "citation_validator",
+      "output": {
+        "valid": true,
+        "cited_ids": [
+          "E1",
+          "E2",
+          "E3",
+          "E4",
+          "E5"
+        ],
+        "invalid_ids": [],
+        "check": "identifier membership, not semantic entailment"
+      }
+    }
+  ],
+  "coverage": [
+    {
+      "paper_id": "1708.01065",
+      "dimension": "question",
+      "found": true
+    }
+  ],
+  "retry_count": 0,
+  "elapsed_seconds": 16.413,
+  "verification_enabled": true,
+  "trace_id": "1c3fdeb9bc2a",
+  "timestamp_utc": "2026-12-18T13:56:01.989101+00:00"
+}

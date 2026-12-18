@@ -1,0 +1,253 @@
+{
+  "answer": "Insufficient evidence in the selected paper(s) to answer this question.",
+  "raw_answer": "Insufficient evidence.",
+  "sources": {
+    "E1": {
+      "chunk_id": "1906.08871:c0023",
+      "paper_id": "1906.08871",
+      "paper_title": "Advancing Speech Recognition With No Speech Or With Noisy Speech",
+      "section": "Figure/table caption",
+      "paragraph_ids": [
+        "1906.08871:caption0"
+      ],
+      "paragraph_texts": {
+        "1906.08871:caption0": "Fig. 1. EEG channel locations for the cap used in our experiments"
+      },
+      "page_number": null,
+      "token_count": 15,
+      "text": "Fig. 1. EEG channel locations for the cap used in our experiments",
+      "score": 0.5932138562202454,
+      "dense_score": 0.5932138562202454,
+      "bm25_score": 2.1441127991215305,
+      "method": "dense"
+    },
+    "E2": {
+      "chunk_id": "1906.08871:c0015",
+      "paper_id": "1906.08871",
+      "paper_title": "Advancing Speech Recognition With No Speech Or With Noisy Speech",
+      "section": "EEG and Speech feature extraction details",
+      "paragraph_ids": [
+        "1906.08871:s6:p0",
+        "1906.08871:s6:p1"
+      ],
+      "paragraph_texts": {
+        "1906.08871:s6:p0": "EEG signals were sampled at 1000Hz and a fourth order IIR band pass filter with cut off frequencies 0.1Hz and 70Hz was applied. A notch filter with cut off frequency 60 Hz was used to remove the power line noise. EEGlab's BIBREF17 Independent component analysis (ICA) toolbox was used to remove other biological signal artifacts like electrocardiography (ECG), electromyography (EMG), electrooculography (EOG) etc from the EEG signals. We extracted five statistical features for EEG, namely root mean square, zero crossing rate,moving window average,kurtosis and power spectral entropy BIBREF0 . So in total we extracted 31(channels) X 5 or 155 features for EEG signals.The EEG features were extracted at a sampling frequency of 100Hz for each EEG channel.",
+        "1906.08871:s6:p1": "We used spectral entropy because it captures the spectral ( frequency domain) and signal complexity information of EEG. It is also a widely used feature in EEG signal analysis BIBREF18 . Similarly zero crossing rate was chosen as it is a commonly used feature both for speech recognition and bio signal analysis. Remaining features were chosen to capture time domain statistical information. We performed lot of experiments to identify this set of features. Initially we used only spectral entropy and zero crossing rate but we noticed that the performance of the ASR system significantly went up by 20 % when we added the remaining additional features."
+      },
+      "page_number": null,
+      "token_count": 220,
+      "text": "EEG signals were sampled at 1000Hz and a fourth order IIR band pass filter with cut off frequencies 0.1Hz and 70Hz was applied. A notch filter with cut off frequency 60 Hz was used to remove the power line noise. EEGlab's BIBREF17 Independent component analysis (ICA) toolbox was used to remove other biological signal artifacts like electrocardiography (ECG), electromyography (EMG), electrooculography (EOG) etc from the EEG signals. We extracted five statistical features for EEG, namely root mean square, zero crossing rate,moving window average,kurtosis and power spectral entropy BIBREF0 . So in total we extracted 31(channels) X 5 or 155 features for EEG signals.The EEG features were extracted at a sampling frequency of 100Hz for each EEG channel.\n\nWe used spectral entropy because it captures the spectral ( frequency domain) and signal complexity information of EEG. It is also a widely used feature in EEG signal analysis BIBREF18 .",
+      "score": 0.581465482711792,
+      "dense_score": 0.581465482711792,
+      "bm25_score": 4.730425827461679,
+      "method": "dense"
+    },
+    "E3": {
+      "chunk_id": "1906.08871:c0029",
+      "paper_id": "1906.08871",
+      "paper_title": "Advancing Speech Recognition With No Speech Or With Noisy Speech",
+      "section": "Figure/table caption",
+      "paragraph_ids": [
+        "1906.08871:caption6"
+      ],
+      "paragraph_texts": {
+        "1906.08871:caption6": "TABLE III WER ON TEST SET FOR ATTENTION MODEL FOR DATA SET B USING EEG FEATURES FROM ONLY T7 AND T8 ELECTRODES"
+      },
+      "page_number": null,
+      "token_count": 27,
+      "text": "TABLE III WER ON TEST SET FOR ATTENTION MODEL FOR DATA SET B USING EEG FEATURES FROM ONLY T7 AND T8 ELECTRODES",
+      "score": 0.5145264863967896,
+      "dense_score": 0.5145264863967896,
+      "bm25_score": 1.9862675906701488,
+      "method": "dense"
+    },
+    "E4": {
+      "chunk_id": "1906.08871:c0017",
+      "paper_id": "1906.08871",
+      "paper_title": "Advancing Speech Recognition With No Speech Or With Noisy Speech",
+      "section": "EEG Feature Dimension Reduction Algorithm Details",
+      "paragraph_ids": [
+        "1906.08871:s7:p0",
+        "1906.08871:s7:p1"
+      ],
+      "paragraph_texts": {
+        "1906.08871:s7:p0": "After extracting EEG and acoustic features as explained in the previous section, we used non linear methods to do feature dimension reduction in order to obtain set of EEG features which are better representation of acoustic features. We reduced the 155 EEG features to a dimension of 30 by applying Kernel Principle Component Analysis (KPCA) BIBREF19 .We plotted cumulative explained variance versus number of components to identify the right feature dimension as shown in Figure 2. We used KPCA with polynomial kernel of degree 3 BIBREF0 . We further computed delta, delta and delta of those 30 EEG features, thus the final feature dimension of EEG was 90 (30 times 3) for both the data sets.",
+        "1906.08871:s7:p1": "When we used the EEG features for ASR without dimension reduction, the ASR performance went down by 40 %. The non linear dimension reduction of EEG features significantly improved the performance of ASR."
+      },
+      "page_number": null,
+      "token_count": 184,
+      "text": "After extracting EEG and acoustic features as explained in the previous section, we used non linear methods to do feature dimension reduction in order to obtain set of EEG features which are better representation of acoustic features. We reduced the 155 EEG features to a dimension of 30 by applying Kernel Principle Component Analysis (KPCA) BIBREF19 .We plotted cumulative explained variance versus number of components to identify the right feature dimension as shown in Figure 2. We used KPCA with polynomial kernel of degree 3 BIBREF0 . We further computed delta, delta and delta of those 30 EEG features, thus the final feature dimension of EEG was 90 (30 times 3) for both the data sets.\n\nWhen we used the EEG features for ASR without dimension reduction, the ASR performance went down by 40 %. The non linear dimension reduction of EEG features significantly improved the performance of ASR.",
+      "score": 0.5085381269454956,
+      "dense_score": 0.5085381269454956,
+      "bm25_score": 3.442114509393016,
+      "method": "dense"
+    },
+    "E5": {
+      "chunk_id": "1906.08871:c0014",
+      "paper_id": "1906.08871",
+      "paper_title": "Advancing Speech Recognition With No Speech Or With Noisy Speech",
+      "section": "Design of Experiments for building the database",
+      "paragraph_ids": [
+        "1906.08871:s5:p2",
+        "1906.08871:s5:p3",
+        "1906.08871:s5:p4",
+        "1906.08871:s5:p5"
+      ],
+      "paragraph_texts": {
+        "1906.08871:s5:p2": "For data set B, the 8 subjects were asked to repeat the same previous experiment but this time we used background music played from our lab computer to generate a background noise of 65 dB. Here we had 24 speech EEG recording examples for each sentence.",
+        "1906.08871:s5:p3": "We used Brain Vision EEG recording hardware. Our EEG cap had 32 wet EEG electrodes including one electrode as ground as shown in Figure 1. We used EEGLab BIBREF17 to obtain the EEG sensor location mapping. It is based on standard 10-20 EEG sensor placement method for 32 electrodes.",
+        "1906.08871:s5:p4": "For data set A, we used data from first 8 subjects for training the model, remaining two subjects data for validation and test set respectively.",
+        "1906.08871:s5:p5": "For data set B, we used data from first 6 subjects for training the model, remaining two subjects data for validation and test set respectively."
+      },
+      "page_number": null,
+      "token_count": 155,
+      "text": "time we used background music played from our lab computer to generate a background noise of 65 dB. Here we had 24 speech EEG recording examples for each sentence.\n\nWe used Brain Vision EEG recording hardware. Our EEG cap had 32 wet EEG electrodes including one electrode as ground as shown in Figure 1. We used EEGLab BIBREF17 to obtain the EEG sensor location mapping. It is based on standard 10-20 EEG sensor placement method for 32 electrodes.\n\nFor data set A, we used data from first 8 subjects for training the model, remaining two subjects data for validation and test set respectively.\n\nFor data set B, we used data from first 6 subjects for training the model, remaining two subjects data for validation and test set respectively.",
+      "score": 0.4725837707519531,
+      "dense_score": 0.4725837707519531,
+      "bm25_score": 2.4114531952468017,
+      "method": "dense"
+    }
+  },
+  "abstained": true,
+  "citation_validation": {
+    "valid": true,
+    "cited_ids": [],
+    "invalid_ids": []
+  },
+  "fallback": false,
+  "plan": {
+    "task": "qa",
+    "question": "what eeg features were used?",
+    "jobs": [
+      {
+        "paper_id": "1906.08871",
+        "dimension": "question",
+        "query": "what eeg features were used?",
+        "section": null
+      }
+    ],
+    "steps": [
+      "plan",
+      "retrieve",
+      "verify",
+      "retry_if_missing",
+      "synthesize",
+      "validate_citations"
+    ],
+    "planner_type": "deterministic task router with evidence-dependent tool decisions"
+  },
+  "trace": [
+    {
+      "state": "plan",
+      "tool": "planner",
+      "input": "what eeg features were used?",
+      "output": {
+        "task": "qa",
+        "question": "what eeg features were used?",
+        "jobs": [
+          {
+            "paper_id": "1906.08871",
+            "dimension": "question",
+            "query": "what eeg features were used?",
+            "section": null
+          }
+        ],
+        "steps": [
+          "plan",
+          "retrieve",
+          "verify",
+          "retry_if_missing",
+          "synthesize",
+          "validate_citations"
+        ],
+        "planner_type": "deterministic task router with evidence-dependent tool decisions"
+      }
+    },
+    {
+      "state": "retrieve",
+      "tool": "research_retrieval",
+      "input": {
+        "paper_id": "1906.08871",
+        "dimension": "question",
+        "query": "what eeg features were used?",
+        "section": null,
+        "method": "dense"
+      },
+      "output": [
+        {
+          "chunk_id": "1906.08871:c0023",
+          "score": 0.5932138562202454
+        },
+        {
+          "chunk_id": "1906.08871:c0015",
+          "score": 0.581465482711792
+        },
+        {
+          "chunk_id": "1906.08871:c0029",
+          "score": 0.5145264863967896
+        },
+        {
+          "chunk_id": "1906.08871:c0017",
+          "score": 0.5085381269454956
+        },
+        {
+          "chunk_id": "1906.08871:c0014",
+          "score": 0.4725837707519531
+        }
+      ]
+    },
+    {
+      "state": "verify",
+      "tool": "evidence_verification",
+      "input": {
+        "paper_id": "1906.08871",
+        "dimension": "question"
+      },
+      "output": {
+        "sufficient": true,
+        "rejected_ids": [],
+        "reason": "Relevant text and valid source metadata found.",
+        "threshold": 0.25,
+        "check_type": "lexical overlap OR embedding cosine; not entailment"
+      }
+    },
+    {
+      "state": "synthesize",
+      "tool": "answer_generation",
+      "input": {
+        "chunk_ids": [
+          "1906.08871:c0023",
+          "1906.08871:c0015",
+          "1906.08871:c0029",
+          "1906.08871:c0017",
+          "1906.08871:c0014"
+        ]
+      },
+      "output": {
+        "raw_answer": "Insufficient evidence.",
+        "fallback": false
+      }
+    },
+    {
+      "state": "validate_citations",
+      "tool": "citation_validator",
+      "output": {
+        "valid": true,
+        "cited_ids": [],
+        "invalid_ids": []
+      }
+    }
+  ],
+  "coverage": [
+    {
+      "paper_id": "1906.08871",
+      "dimension": "question",
+      "found": true
+    }
+  ],
+  "retry_count": 0,
+  "elapsed_seconds": 5.652,
+  "verification_enabled": true,
+  "trace_id": "582d533bc6c8",
+  "timestamp_utc": "2026-12-18T13:32:18.215446+00:00"
+}

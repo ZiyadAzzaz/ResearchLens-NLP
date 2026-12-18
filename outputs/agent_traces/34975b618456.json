@@ -1,0 +1,281 @@
+{
+  "answer": "Semantic\n\nRetrieved context: [E1] [E2] [E3] [E4] [E5]",
+  "answer_body": "Semantic",
+  "raw_answer": "Semantic",
+  "sources": {
+    "E1": {
+      "chunk_id": "1603.08868:c0012",
+      "paper_id": "1603.08868",
+      "paper_title": "A Readable Read: Automatic Assessment of Language Learning Materials based on Linguistic Complexity",
+      "section": "Features",
+      "paragraph_ids": [
+        "1603.08868:s3:p2",
+        "1603.08868:s3:p3"
+      ],
+      "paragraph_texts": {
+        "1603.08868:s3:p2": "Lexical (Lex): Similar to BIBREF8 , we used information from the Kelly list BIBREF21 , a lexical resource providing a CEFR level and frequencies per lemma based on a corpus of web texts. Thus, this word list is entirely independent from our dataset. Instead of percentages, we used incidence scores (IncSc) per 1000 words to reduce the influence of sentence length on feature values. The IncSc of a category was computed as 1000 divided by the number of tokens in the text or sentence multiplied by the count of the category in the sentence. We calculated the IncSc of words belonging to each CEFR level (#6 - #11). In features #12 and #13 we considered difficult all tokens whose level was above the CEFR level of the text or sentence. We computed also the IncSc of tokens not present in the Kelly list (#14), tokens for which the lemmatizer did not find a corresponding lemma form (# 15), as well as average log frequencies (#16).",
+        "1603.08868:s3:p3": "Morphological (Morph): We included the variation (the ratio of a category to the ratio of lexical tokens - i.e. nouns, verbs, adjectives and adverbs) and the IncSc of all lexical categories together with the IncSc of punctuations, particles, sub- and conjunctions (#34, #51). Some additional features, using insights from L2 teaching material BIBREF20 , captured fine-grained inflectional information such as the IncSc of neuter gender nouns and the ratio of different verb forms to all verbs (#52 - #56). Instead of simple type-token ratio (TTR) we used a bilogarithmic and a square root TTR as in BIBREF3 . Moreover, nominal ratio BIBREF4 , the ratio of pronouns to prepositions BIBREF13 , and two lexical density features were also included: the ratio of lexical words to all non-lexical categories (#48) and to all tokens (#49). Relative structures (#57) consisted of relative adverbs, determiners, pronouns and possessives."
+      },
+      "page_number": null,
+      "token_count": 220,
+      "text": "Kelly list (#14), tokens for which the lemmatizer did not find a corresponding lemma form (# 15), as well as average log frequencies (#16).\n\nMorphological (Morph): We included the variation (the ratio of a category to the ratio of lexical tokens - i.e. nouns, verbs, adjectives and adverbs) and the IncSc of all lexical categories together with the IncSc of punctuations, particles, sub- and conjunctions (#34, #51). Some additional features, using insights from L2 teaching material BIBREF20 , captured fine-grained inflectional information such as the IncSc of neuter gender nouns and the ratio of different verb forms to all verbs (#52 - #56). Instead of simple type-token ratio (TTR) we used a bilogarithmic and a square root TTR as in BIBREF3 . Moreover, nominal ratio BIBREF4 , the ratio of pronouns to prepositions BIBRE",
+      "score": 0.5261983871459961,
+      "dense_score": 0.5261983871459961,
+      "bm25_score": 2.1306114336532995,
+      "method": "dense"
+    },
+    "E2": {
+      "chunk_id": "1603.08868:c0011",
+      "paper_id": "1603.08868",
+      "paper_title": "A Readable Read: Automatic Assessment of Language Learning Materials based on Linguistic Complexity",
+      "section": "Features",
+      "paragraph_ids": [
+        "1603.08868:s3:p2"
+      ],
+      "paragraph_texts": {
+        "1603.08868:s3:p2": "Lexical (Lex): Similar to BIBREF8 , we used information from the Kelly list BIBREF21 , a lexical resource providing a CEFR level and frequencies per lemma based on a corpus of web texts. Thus, this word list is entirely independent from our dataset. Instead of percentages, we used incidence scores (IncSc) per 1000 words to reduce the influence of sentence length on feature values. The IncSc of a category was computed as 1000 divided by the number of tokens in the text or sentence multiplied by the count of the category in the sentence. We calculated the IncSc of words belonging to each CEFR level (#6 - #11). In features #12 and #13 we considered difficult all tokens whose level was above the CEFR level of the text or sentence. We computed also the IncSc of tokens not present in the Kelly list (#14), tokens for which the lemmatizer did not find a corresponding lemma form (# 15), as well as average log frequencies (#16)."
+      },
+      "page_number": null,
+      "token_count": 220,
+      "text": "cal (Lex): Similar to BIBREF8 , we used information from the Kelly list BIBREF21 , a lexical resource providing a CEFR level and frequencies per lemma based on a corpus of web texts. Thus, this word list is entirely independent from our dataset. Instead of percentages, we used incidence scores (IncSc) per 1000 words to reduce the influence of sentence length on feature values. The IncSc of a category was computed as 1000 divided by the number of tokens in the text or sentence multiplied by the count of the category in the sentence. We calculated the IncSc of words belonging to each CEFR level (#6 - #11). In features #12 and #13 we considered difficult all tokens whose level was above the CEFR level of the text or sentence. We computed also the IncSc of tokens not present in the Kelly list (#14), tokens for which the lemmatizer did not find a corresponding lemma form (# 15), as well as average log frequencies (#16).",
+      "score": 0.44593656063079834,
+      "dense_score": 0.44593656063079834,
+      "bm25_score": 1.8910058859423233,
+      "method": "dense"
+    },
+    "E3": {
+      "chunk_id": "1603.08868:c0013",
+      "paper_id": "1603.08868",
+      "paper_title": "A Readable Read: Automatic Assessment of Language Learning Materials based on Linguistic Complexity",
+      "section": "Features",
+      "paragraph_ids": [
+        "1603.08868:s3:p3",
+        "1603.08868:s3:p4",
+        "1603.08868:s3:p5"
+      ],
+      "paragraph_texts": {
+        "1603.08868:s3:p3": "Morphological (Morph): We included the variation (the ratio of a category to the ratio of lexical tokens - i.e. nouns, verbs, adjectives and adverbs) and the IncSc of all lexical categories together with the IncSc of punctuations, particles, sub- and conjunctions (#34, #51). Some additional features, using insights from L2 teaching material BIBREF20 , captured fine-grained inflectional information such as the IncSc of neuter gender nouns and the ratio of different verb forms to all verbs (#52 - #56). Instead of simple type-token ratio (TTR) we used a bilogarithmic and a square root TTR as in BIBREF3 . Moreover, nominal ratio BIBREF4 , the ratio of pronouns to prepositions BIBREF13 , and two lexical density features were also included: the ratio of lexical words to all non-lexical categories (#48) and to all tokens (#49). Relative structures (#57) consisted of relative adverbs, determiners, pronouns and possessives.",
+        "1603.08868:s3:p4": "Syntactic (Synt): Some of these features were based on the length (depth) and the direction of dependency arcs (#17 - #21). We complemented this, among others, with the IncSc of relative clauses in clefts (#26), and the IncSc of pre-and postmodifiers (e.g. adjectives and prepositional phrases) BIBREF4 .",
+        "1603.08868:s3:p5": "Semantic (Sem): Features based on information from SALDO BIBREF23 , a Swedish lexical-semantic resource. We used the average number of senses per token as in BIBREF8 and included also the average number of noun senses per nouns. Once reliable word-sense disambiguation methods become available for Swedish, additional features based on word senses could be taken into consideration here."
+      },
+      "page_number": null,
+      "token_count": 220,
+      "text": "we used a bilogarithmic and a square root TTR as in BIBREF3 . Moreover, nominal ratio BIBREF4 , the ratio of pronouns to prepositions BIBREF13 , and two lexical density features were also included: the ratio of lexical words to all non-lexical categories (#48) and to all tokens (#49). Relative structures (#57) consisted of relative adverbs, determiners, pronouns and possessives.\n\nSyntactic (Synt): Some of these features were based on the length (depth) and the direction of dependency arcs (#17 - #21). We complemented this, among others, with the IncSc of relative clauses in clefts (#26), and the IncSc of pre-and postmodifiers (e.g. adjectives and prepositional phrases) BIBREF4 .\n\nSemantic (Sem): Features based on information from SALDO BIBREF23 , a Swedish lexical-semantic resource. We used the average",
+      "score": 0.4402977228164673,
+      "dense_score": 0.4402977228164673,
+      "bm25_score": 0.5310938719857003,
+      "method": "dense"
+    },
+    "E4": {
+      "chunk_id": "1603.08868:c0010",
+      "paper_id": "1603.08868",
+      "paper_title": "A Readable Read: Automatic Assessment of Language Learning Materials based on Linguistic Complexity",
+      "section": "Features",
+      "paragraph_ids": [
+        "1603.08868:s3:p0",
+        "1603.08868:s3:p1",
+        "1603.08868:s3:p2"
+      ],
+      "paragraph_texts": {
+        "1603.08868:s3:p0": "We developed our features based on information both from previous literature BIBREF9 , BIBREF3 , BIBREF13 , BIBREF4 , BIBREF8 and a grammar book for Swedish L2 learners BIBREF20 . The set of features can be divided in the following five subgroups: length-based, lexical, morphological, syntactic and semantic features (Table TABREF6 ).",
+        "1603.08868:s3:p1": "Length-based (Len): These features include sentence length in number of tokens (#1) and characters (#4), extra-long words (longer than thirteen characters) and the traditional Swedish readability formula, LIX (see section SECREF1 ). For the sentence-level analysis, instead of the ratio of number of tokens to the number of sentences in the text, we considered the number of tokens in one sentence.",
+        "1603.08868:s3:p2": "Lexical (Lex): Similar to BIBREF8 , we used information from the Kelly list BIBREF21 , a lexical resource providing a CEFR level and frequencies per lemma based on a corpus of web texts. Thus, this word list is entirely independent from our dataset. Instead of percentages, we used incidence scores (IncSc) per 1000 words to reduce the influence of sentence length on feature values. The IncSc of a category was computed as 1000 divided by the number of tokens in the text or sentence multiplied by the count of the category in the sentence. We calculated the IncSc of words belonging to each CEFR level (#6 - #11). In features #12 and #13 we considered difficult all tokens whose level was above the CEFR level of the text or sentence. We computed also the IncSc of tokens not present in the Kelly list (#14), tokens for which the lemmatizer did not find a corresponding lemma form (# 15), as well as average log frequencies (#16)."
+      },
+      "page_number": null,
+      "token_count": 220,
+      "text": "We developed our features based on information both from previous literature BIBREF9 , BIBREF3 , BIBREF13 , BIBREF4 , BIBREF8 and a grammar book for Swedish L2 learners BIBREF20 . The set of features can be divided in the following five subgroups: length-based, lexical, morphological, syntactic and semantic features (Table TABREF6 ).\n\nLength-based (Len): These features include sentence length in number of tokens (#1) and characters (#4), extra-long words (longer than thirteen characters) and the traditional Swedish readability formula, LIX (see section SECREF1 ). For the sentence-level analysis, instead of the ratio of number of tokens to the number of sentences in the text, we considered the number of tokens in one sentence.\n\nLexical (Lex): Similar to BIBREF8 , we used information from the Kelly list BIBREF21 , a lexical resource providing a CEFR level and frequencies per lemma based on",
+      "score": 0.4330451488494873,
+      "dense_score": 0.4330451488494873,
+      "bm25_score": 0.5695197812079135,
+      "method": "dense"
+    },
+    "E5": {
+      "chunk_id": "1603.08868:c0021",
+      "paper_id": "1603.08868",
+      "paper_title": "A Readable Read: Automatic Assessment of Language Learning Materials based on Linguistic Complexity",
+      "section": "Sentence-Level Experiments",
+      "paragraph_ids": [
+        "1603.08868:s6:p2",
+        "1603.08868:s6:p3",
+        "1603.08868:s6:p4"
+      ],
+      "paragraph_texts": {
+        "1603.08868:s6:p2": "Although the majority baseline in the case of sentences was 7% higher than the one for texts (Table TABREF9 ), the classification accuracy for sentences using all features was only 63.4%. This is a considerable drop (-18%) in performance compared to the document level (81.3% accuracy). It is possible that the features did not capture differences between the sentences because the amount of context is more limited on the fine-grained level. It is interesting to note that, although there was no substantial performance difference between Lex and All at a document level, the model with all the features performed 7% better at sentence level.",
+        "1603.08868:s6:p3": "Most misclassifications occurred, however, within a distance of one class only, thus the adjacent accuracy of the sentence-level model was still high, 92% (see Table TABREF14 ). Predictions were noticeably more accurate for classes A1, A2 and B1 which had a larger number of instances.",
+        "1603.08868:s6:p4": "In the next step, we applied the sentence-level model on the document-level data to explore how homogeneous texts were in terms of the CEFR level of the sentences they contained. Figure FIGREF15 shows that texts at each CEFR level contain a substantial amount of sentences of the same level of the whole text, but they also include sentences classified as belonging to other CEFR levels."
+      },
+      "page_number": null,
+      "token_count": 220,
+      "text": "classification accuracy for sentences using all features was only 63.4%. This is a considerable drop (-18%) in performance compared to the document level (81.3% accuracy). It is possible that the features did not capture differences between the sentences because the amount of context is more limited on the fine-grained level. It is interesting to note that, although there was no substantial performance difference between Lex and All at a document level, the model with all the features performed 7% better at sentence level.\n\nMost misclassifications occurred, however, within a distance of one class only, thus the adjacent accuracy of the sentence-level model was still high, 92% (see Table TABREF14 ). Predictions were noticeably more accurate for classes A1, A2 and B1 which had a larger number of instances.\n\nIn the next step, we applied the sentence-level model on the document-level data to explore how homogeneous texts were in terms of the CEFR level of the sentences they contained. Figure FIGREF15 shows that texts at each CEFR level contain a substantial",
+      "score": 0.41656291484832764,
+      "dense_score": 0.41656291484832764,
+      "bm25_score": 3.6372842953767037,
+      "method": "dense"
+    }
+  },
+  "abstained": false,
+  "citation_mode": "context_provenance",
+  "claim_support_verified": false,
+  "citation_validation": {
+    "valid": true,
+    "cited_ids": [
+      "E1",
+      "E2",
+      "E3",
+      "E4",
+      "E5"
+    ],
+    "invalid_ids": [],
+    "check": "identifier membership, not semantic entailment"
+  },
+  "raw_citation_validation": {
+    "valid": false,
+    "cited_ids": [],
+    "invalid_ids": [],
+    "check": "identifier membership, not semantic entailment"
+  },
+  "fallback": false,
+  "plan": {
+    "task": "qa",
+    "question": "what linguistics features did they apply?",
+    "jobs": [
+      {
+        "paper_id": "1603.08868",
+        "dimension": "question",
+        "query": "what linguistics features did they apply?",
+        "section": null
+      }
+    ],
+    "steps": [
+      "plan",
+      "retrieve",
+      "verify",
+      "retry_if_missing",
+      "synthesize",
+      "validate_citations"
+    ],
+    "planner_type": "deterministic task router with evidence-dependent tool decisions"
+  },
+  "trace": [
+    {
+      "state": "plan",
+      "tool": "planner",
+      "input": "what linguistics features did they apply?",
+      "output": {
+        "task": "qa",
+        "question": "what linguistics features did they apply?",
+        "jobs": [
+          {
+            "paper_id": "1603.08868",
+            "dimension": "question",
+            "query": "what linguistics features did they apply?",
+            "section": null
+          }
+        ],
+        "steps": [
+          "plan",
+          "retrieve",
+          "verify",
+          "retry_if_missing",
+          "synthesize",
+          "validate_citations"
+        ],
+        "planner_type": "deterministic task router with evidence-dependent tool decisions"
+      }
+    },
+    {
+      "state": "retrieve",
+      "tool": "research_retrieval",
+      "input": {
+        "paper_id": "1603.08868",
+        "dimension": "question",
+        "query": "what linguistics features did they apply?",
+        "section": null,
+        "method": "dense"
+      },
+      "output": [
+        {
+          "chunk_id": "1603.08868:c0012",
+          "score": 0.5261983871459961
+        },
+        {
+          "chunk_id": "1603.08868:c0011",
+          "score": 0.44593656063079834
+        },
+        {
+          "chunk_id": "1603.08868:c0013",
+          "score": 0.4402977228164673
+        },
+        {
+          "chunk_id": "1603.08868:c0010",
+          "score": 0.4330451488494873
+        },
+        {
+          "chunk_id": "1603.08868:c0021",
+          "score": 0.41656291484832764
+        }
+      ]
+    },
+    {
+      "state": "verify",
+      "tool": "evidence_verification",
+      "input": {
+        "paper_id": "1603.08868",
+        "dimension": "question"
+      },
+      "output": {
+        "sufficient": true,
+        "rejected_ids": [],
+        "reason": "Relevant text and valid source metadata found.",
+        "threshold": 0.25,
+        "check_type": "lexical overlap OR embedding cosine; not entailment"
+      }
+    },
+    {
+      "state": "synthesize",
+      "tool": "answer_generation",
+      "input": {
+        "chunk_ids": [
+          "1603.08868:c0012",
+          "1603.08868:c0011",
+          "1603.08868:c0013",
+          "1603.08868:c0010",
+          "1603.08868:c0021"
+        ]
+      },
+      "output": {
+        "raw_answer": "Semantic",
+        "fallback": false,
+        "citation_mode": "context_provenance"
+      }
+    },
+    {
+      "state": "validate_citations",
+      "tool": "citation_validator",
+      "output": {
+        "valid": true,
+        "cited_ids": [
+          "E1",
+          "E2",
+          "E3",
+          "E4",
+          "E5"
+        ],
+        "invalid_ids": [],
+        "check": "identifier membership, not semantic entailment"
+      }
+    }
+  ],
+  "coverage": [
+    {
+      "paper_id": "1603.08868",
+      "dimension": "question",
+      "found": true
+    }
+  ],
+  "retry_count": 0,
+  "elapsed_seconds": 9.593,
+  "verification_enabled": true,
+  "trace_id": "34975b618456",
+  "timestamp_utc": "2026-12-18T13:59:22.661619+00:00"
+}

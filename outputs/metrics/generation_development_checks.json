@@ -1,0 +1,62 @@
+[
+  {
+    "split": "train",
+    "paper_id": "1909.00694",
+    "question": "What is the seed lexicon?",
+    "raw_answer": "Discourse relations",
+    "fallback": true,
+    "abstained": false,
+    "raw_citation_validation": {
+      "valid": false,
+      "cited_ids": [],
+      "invalid_ids": [],
+      "check": "identifier membership, not semantic entailment"
+    },
+    "trace_id": "76ce263c3097"
+  },
+  {
+    "split": "validation",
+    "paper_id": "1912.01214",
+    "question": "which multilingual approaches do they compare with?",
+    "raw_answer": "Cross-lingual Pre-training Based Transfer for Zero-shot Neural Machine Translation | Experiments",
+    "fallback": true,
+    "abstained": false,
+    "raw_citation_validation": {
+      "valid": false,
+      "cited_ids": [],
+      "invalid_ids": [],
+      "check": "identifier membership, not semantic entailment"
+    },
+    "trace_id": "5353cd2fe0c3"
+  },
+  {
+    "split": "validation",
+    "paper_id": "1912.01214",
+    "question": "what are the pivot-based baselines?",
+    "raw_answer": "Cross-lingual transfer for languages without shared vocabularies",
+    "fallback": true,
+    "abstained": false,
+    "raw_citation_validation": {
+      "valid": false,
+      "cited_ids": [],
+      "invalid_ids": [],
+      "check": "identifier membership, not semantic entailment"
+    },
+    "trace_id": "55db8c82d995"
+  },
+  {
+    "split": "validation",
+    "paper_id": "1912.01214",
+    "question": "which datasets did they experiment with?",
+    "raw_answer": "The datasets they experimented with were Europarl test sets and MultiUN test sets.",
+    "fallback": true,
+    "abstained": false,
+    "raw_citation_validation": {
+      "valid": false,
+      "cited_ids": [],
+      "invalid_ids": [],
+      "check": "identifier membership, not semantic entailment"
+    },
+    "trace_id": "7871ab9a697b"
+  }
+]

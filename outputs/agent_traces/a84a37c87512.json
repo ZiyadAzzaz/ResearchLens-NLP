@@ -1,0 +1,267 @@
+{
+  "answer": "Event Representation Learning Enhanced with External Commonsense Knowledge | Experiments\n\nRetrieved context: [E1] [E2] [E3] [E4] [E5]",
+  "answer_body": "Event Representation Learning Enhanced with External Commonsense Knowledge | Experiments",
+  "raw_answer": "Event Representation Learning Enhanced with External Commonsense Knowledge | Experiments",
+  "sources": {
+    "E1": {
+      "chunk_id": "1909.05190:c0049",
+      "paper_id": "1909.05190",
+      "paper_title": "Event Representation Learning Enhanced with External Commonsense Knowledge",
+      "section": "Figure/table caption",
+      "paragraph_ids": [
+        "1909.05190:caption7"
+      ],
+      "paragraph_texts": {
+        "1909.05190:caption7": "Figure 5: Experimental results on S&P 500 index prediction. “+Int” means that we encode the intent information into the original event embeddings."
+      },
+      "page_number": null,
+      "token_count": 34,
+      "text": "Figure 5: Experimental results on S&P 500 index prediction. “+Int” means that we encode the intent information into the original event embeddings.",
+      "score": 0.5119598507881165,
+      "dense_score": 0.5119598507881165,
+      "bm25_score": 4.063700919787137,
+      "method": "dense"
+    },
+    "E2": {
+      "chunk_id": "1909.05190:c0048",
+      "paper_id": "1909.05190",
+      "paper_title": "Event Representation Learning Enhanced with External Commonsense Knowledge",
+      "section": "Figure/table caption",
+      "paragraph_ids": [
+        "1909.05190:caption6"
+      ],
+      "paragraph_texts": {
+        "1909.05190:caption6": "Table 3: Results of script event prediction on the test set. The improvement is significant at p < 0.05. Acc is short for Accuracy."
+      },
+      "page_number": null,
+      "token_count": 30,
+      "text": "Table 3: Results of script event prediction on the test set. The improvement is significant at p < 0.05. Acc is short for Accuracy.",
+      "score": 0.4962303042411804,
+      "dense_score": 0.4962303042411804,
+      "bm25_score": 5.44558794741969,
+      "method": "dense"
+    },
+    "E3": {
+      "chunk_id": "1909.05190:c0033",
+      "paper_id": "1909.05190",
+      "paper_title": "Event Representation Learning Enhanced with External Commonsense Knowledge",
+      "section": "Experiments ::: Script Event Prediction",
+      "paragraph_ids": [
+        "1909.05190:s13:p2"
+      ],
+      "paragraph_texts": {
+        "1909.05190:s13:p2": "BIBREF22 (BIBREF22) and BIBREF21 (BIBREF21) showed that script event prediction is a challenging problem, and even 1% of accuracy improvement is very difficult. Experimental results shown in Table TABREF31 demonstrate that we can achieve more than 1.5% improvements in single model comparison and more than 1.4% improvements in multi-model integration comparison, just by replacing the input embeddings, which confirms that better event understanding can lead to better inference results. An interesting result is that the event embeddings only incorporated with intents achieved the best result against other baselines. This confirms that capturing people's intents is helpful to infer their next plan. In addition, we notice that the event embeddings only incorporated with sentiment also achieve better performance than SGNN. This is mainly because the emotional consistency does also contribute to predicate the subsequent event."
+      },
+      "page_number": null,
+      "token_count": 166,
+      "text": "script event prediction is a challenging problem, and even 1% of accuracy improvement is very difficult. Experimental results shown in Table TABREF31 demonstrate that we can achieve more than 1.5% improvements in single model comparison and more than 1.4% improvements in multi-model integration comparison, just by replacing the input embeddings, which confirms that better event understanding can lead to better inference results. An interesting result is that the event embeddings only incorporated with intents achieved the best result against other baselines. This confirms that capturing people's intents is helpful to infer their next plan. In addition, we notice that the event embeddings only incorporated with sentiment also achieve better performance than SGNN. This is mainly because the emotional consistency does also contribute to predicate the subsequent event.",
+      "score": 0.4960261285305023,
+      "dense_score": 0.4960261285305023,
+      "bm25_score": 4.98770556148198,
+      "method": "dense"
+    },
+    "E4": {
+      "chunk_id": "1909.05190:c0000",
+      "paper_id": "1909.05190",
+      "paper_title": "Event Representation Learning Enhanced with External Commonsense Knowledge",
+      "section": "Abstract",
+      "paragraph_ids": [
+        "1909.05190:s0:p0"
+      ],
+      "paragraph_texts": {
+        "1909.05190:s0:p0": "Prior work has proposed effective methods to learn event representations that can capture syntactic and semantic information over text corpus, demonstrating their effectiveness for downstream tasks such as script event prediction. On the other hand, events extracted from raw texts lacks of commonsense knowledge, such as the intents and emotions of the event participants, which are useful for distinguishing event pairs when there are only subtle differences in their surface realizations. To address this issue, this paper proposes to leverage external commonsense knowledge about the intent and sentiment of the event. Experiments on three event-related tasks, i.e., event similarity, script event prediction and stock market prediction, show that our model obtains much better event embeddings for the tasks, achieving 78% improvements on hard similarity task, yielding more precise inferences on subsequent events under given contexts, and better accuracies in predicting the volatilities of the stock market."
+      },
+      "page_number": null,
+      "token_count": 184,
+      "text": "Prior work has proposed effective methods to learn event representations that can capture syntactic and semantic information over text corpus, demonstrating their effectiveness for downstream tasks such as script event prediction. On the other hand, events extracted from raw texts lacks of commonsense knowledge, such as the intents and emotions of the event participants, which are useful for distinguishing event pairs when there are only subtle differences in their surface realizations. To address this issue, this paper proposes to leverage external commonsense knowledge about the intent and sentiment of the event. Experiments on three event-related tasks, i.e., event similarity, script event prediction and stock market prediction, show that our model obtains much better event embeddings for the tasks, achieving 78% improvements on hard similarity task, yielding more precise inferences on subsequent events under given contexts, and better accuracies in predicting the volatilities of the stock market.",
+      "score": 0.4544842839241028,
+      "dense_score": 0.4544842839241028,
+      "bm25_score": 5.911839756061428,
+      "method": "dense"
+    },
+    "E5": {
+      "chunk_id": "1909.05190:c0022",
+      "paper_id": "1909.05190",
+      "paper_title": "Event Representation Learning Enhanced with External Commonsense Knowledge",
+      "section": "Experiments",
+      "paragraph_ids": [
+        "1909.05190:s7:p0"
+      ],
+      "paragraph_texts": {
+        "1909.05190:s7:p0": "We compare the performance of intent and sentiment powered event embedding model with state-of-the-art baselines on three tasks: event similarity, script event prediction and stock prediction."
+      },
+      "page_number": null,
+      "token_count": 38,
+      "text": "We compare the performance of intent and sentiment powered event embedding model with state-of-the-art baselines on three tasks: event similarity, script event prediction and stock prediction.",
+      "score": 0.4460936486721039,
+      "dense_score": 0.4460936486721039,
+      "bm25_score": 4.498778791423586,
+      "method": "dense"
+    }
+  },
+  "abstained": false,
+  "citation_mode": "context_provenance",
+  "claim_support_verified": false,
+  "citation_validation": {
+    "valid": true,
+    "cited_ids": [
+      "E1",
+      "E2",
+      "E3",
+      "E4",
+      "E5"
+    ],
+    "invalid_ids": [],
+    "check": "identifier membership, not semantic entailment"
+  },
+  "raw_citation_validation": {
+    "valid": false,
+    "cited_ids": [],
+    "invalid_ids": [],
+    "check": "identifier membership, not semantic entailment"
+  },
+  "fallback": false,
+  "plan": {
+    "task": "qa",
+    "question": "How is the event prediction task evaluated?",
+    "jobs": [
+      {
+        "paper_id": "1909.05190",
+        "dimension": "question",
+        "query": "How is the event prediction task evaluated?",
+        "section": null
+      }
+    ],
+    "steps": [
+      "plan",
+      "retrieve",
+      "verify",
+      "retry_if_missing",
+      "synthesize",
+      "validate_citations"
+    ],
+    "planner_type": "deterministic task router with evidence-dependent tool decisions"
+  },
+  "trace": [
+    {
+      "state": "plan",
+      "tool": "planner",
+      "input": "How is the event prediction task evaluated?",
+      "output": {
+        "task": "qa",
+        "question": "How is the event prediction task evaluated?",
+        "jobs": [
+          {
+            "paper_id": "1909.05190",
+            "dimension": "question",
+            "query": "How is the event prediction task evaluated?",
+            "section": null
+          }
+        ],
+        "steps": [
+          "plan",
+          "retrieve",
+          "verify",
+          "retry_if_missing",
+          "synthesize",
+          "validate_citations"
+        ],
+        "planner_type": "deterministic task router with evidence-dependent tool decisions"
+      }
+    },
+    {
+      "state": "retrieve",
+      "tool": "research_retrieval",
+      "input": {
+        "paper_id": "1909.05190",
+        "dimension": "question",
+        "query": "How is the event prediction task evaluated?",
+        "section": null,
+        "method": "dense"
+      },
+      "output": [
+        {
+          "chunk_id": "1909.05190:c0049",
+          "score": 0.5119598507881165
+        },
+        {
+          "chunk_id": "1909.05190:c0048",
+          "score": 0.4962303042411804
+        },
+        {
+          "chunk_id": "1909.05190:c0033",
+          "score": 0.4960261285305023
+        },
+        {
+          "chunk_id": "1909.05190:c0000",
+          "score": 0.4544842839241028
+        },
+        {
+          "chunk_id": "1909.05190:c0022",
+          "score": 0.4460936486721039
+        }
+      ]
+    },
+    {
+      "state": "verify",
+      "tool": "evidence_verification",
+      "input": {
+        "paper_id": "1909.05190",
+        "dimension": "question"
+      },
+      "output": {
+        "sufficient": true,
+        "rejected_ids": [],
+        "reason": "Relevant text and valid source metadata found.",
+        "threshold": 0.25,
+        "check_type": "lexical overlap OR embedding cosine; not entailment"
+      }
+    },
+    {
+      "state": "synthesize",
+      "tool": "answer_generation",
+      "input": {
+        "chunk_ids": [
+          "1909.05190:c0049",
+          "1909.05190:c0048",
+          "1909.05190:c0033",
+          "1909.05190:c0000",
+          "1909.05190:c0022"
+        ]
+      },
+      "output": {
+        "raw_answer": "Event Representation Learning Enhanced with External Commonsense Knowledge | Experiments",
+        "fallback": false,
+        "citation_mode": "context_provenance"
+      }
+    },
+    {
+      "state": "validate_citations",
+      "tool": "citation_validator",
+      "output": {
+        "valid": true,
+        "cited_ids": [
+          "E1",
+          "E2",
+          "E3",
+          "E4",
+          "E5"
+        ],
+        "invalid_ids": [],
+        "check": "identifier membership, not semantic entailment"
+      }
+    }
+  ],
+  "coverage": [
+    {
+      "paper_id": "1909.05190",
+      "dimension": "question",
+      "found": true
+    }
+  ],
+  "retry_count": 0,
+  "elapsed_seconds": 6.854,
+  "verification_enabled": true,
+  "trace_id": "a84a37c87512",
+  "timestamp_utc": "2026-12-18T13:56:26.902385+00:00"
+}

@@ -1,0 +1,258 @@
+{
+  "answer": "Insufficient evidence in the selected paper(s) to answer this question.",
+  "raw_answer": "Insufficient evidence.",
+  "sources": {
+    "E1": {
+      "chunk_id": "2004.02143:c0020",
+      "paper_id": "2004.02143",
+      "paper_title": "Reinforced Multi-task Approach for Multi-hop Question Generation",
+      "section": "Proposed Approach ::: Multi-Hop Question Generation Model ::: Multi-task Learning",
+      "paragraph_ids": [
+        "2004.02143:s8:p0",
+        "2004.02143:s8:p1"
+      ],
+      "paragraph_texts": {
+        "2004.02143:s8:p0": "We introduce the task of answer-aware supporting facts prediction to condition the QG model's encoder with the supporting facts information. Multi-task learning facilitates the QG model to automatically select the supporting facts conditioned on the given answer. This is achieved by using a multi-task learning framework where the answer-aware supporting facts prediction network and Multi-hop QG share a common document encoder (Section SECREF8). The network takes the encoded representation of each candidate sentence $S_i \\in CS$ as input and sentence-wise predictions for the supporting facts. More specifically, we concatenate the first and last hidden state representation of each candidate sentence from the encoder outputs and pass it through a fully-connected layer that outputs a Sigmoid probability for the sentence to be a supporting fact. The architecture of this network is illustrated in Figure FIGREF2 (left). This network is then trained with a binary cross entropy loss and the ground-truth supporting facts labels:",
+        "2004.02143:s8:p1": "where $N$ is the number of document list, $S$ the number of candidate sentences in a particular training example, $\\delta _i^j$ and $p_i^{j}$ represent the ground truth supporting facts label and the output Sigmoid probability, respectively."
+      },
+      "page_number": null,
+      "token_count": 86,
+      "text": "F2 (left). This network is then trained with a binary cross entropy loss and the ground-truth supporting facts labels:\n\nwhere $N$ is the number of document list, $S$ the number of candidate sentences in a particular training example, $\\delta _i^j$ and $p_i^{j}$ represent the ground truth supporting facts label and the output Sigmoid probability, respectively.",
+      "score": 0.38337242603302,
+      "dense_score": 0.38337242603302,
+      "bm25_score": 3.5683399745698567,
+      "method": "dense"
+    },
+    "E2": {
+      "chunk_id": "2004.02143:c0032",
+      "paper_id": "2004.02143",
+      "paper_title": "Reinforced Multi-task Approach for Multi-hop Question Generation",
+      "section": "Experimental Setup ::: Dataset:",
+      "paragraph_ids": [
+        "2004.02143:s14:p0",
+        "2004.02143:s14:p1",
+        "2004.02143:s14:p2"
+      ],
+      "paragraph_texts": {
+        "2004.02143:s14:p0": "We use the HotPotQA BIBREF11 dataset to evaluate our methods. This dataset consists of over 113k Wikipedia-based question-answer pairs, with each question requiring multi-step reasoning across multiple supporting documents to infer the answer. While there exists other multi-hop datasets BIBREF9, BIBREF10, only HotPotQA dataset provides the sentence-level ground-truth labels to locate the supporting facts in the list of documents. We combine the training set ($90,564$) and development set ($7,405$) and randomly split the resulting data, with 80% for training, 10% for development, 10% for testing.",
+        "2004.02143:s14:p1": "We conduct experiments to evaluate the performance of our proposed and other QG methods using the evaluation metrics: BLEU-1, BLEU-2, BLEU-3, BLEU-4 BIBREF39, ROUGE-L BIBREF40 and METEOR BIBREF41.",
+        "2004.02143:s14:p2": "Metric for MultiHoping in QG: To assess the multi-hop capability of the question generation model, we introduce additional metric SF coverage, which measures in terms of F1 score. This metric is similar to MultiHop-Enhanced Reward, where we use the question-aware supporting facts predictions network that takes the generated question and document list as input and predict the supporting facts. F1 score measures the average overlap between the predicted and ground-truth supporting facts as computed in BIBREF11."
+      },
+      "page_number": null,
+      "token_count": 220,
+      "text": "We use the HotPotQA BIBREF11 dataset to evaluate our methods. This dataset consists of over 113k Wikipedia-based question-answer pairs, with each question requiring multi-step reasoning across multiple supporting documents to infer the answer. While there exists other multi-hop datasets BIBREF9, BIBREF10, only HotPotQA dataset provides the sentence-level ground-truth labels to locate the supporting facts in the list of documents. We combine the training set ($90,564$) and development set ($7,405$) and randomly split the resulting data, with 80% for training, 10% for development, 10% for testing.\n\nWe conduct experiments to evaluate the performance of our proposed and other QG methods using the evaluation metrics: BLEU-1, BLEU-2, BLEU-3, BLEU-4 BIBREF39, ROUGE-L BIBREF40 and METEOR BIBREF41.\n\nMetric for MultiHoping in QG: To assess the multi-",
+      "score": 0.3122066259384155,
+      "dense_score": 0.3122066259384155,
+      "bm25_score": 3.8194655705868907,
+      "method": "dense"
+    },
+    "E3": {
+      "chunk_id": "2004.02143:c0029",
+      "paper_id": "2004.02143",
+      "paper_title": "Reinforced Multi-task Approach for Multi-hop Question Generation",
+      "section": "Experimental Setup",
+      "paragraph_ids": [
+        "2004.02143:s13:p0",
+        "2004.02143:s13:p1",
+        "2004.02143:s13:p2"
+      ],
+      "paragraph_texts": {
+        "2004.02143:s13:p0": "With $y^* = \\lbrace y^*_1, y^*_2, \\ldots , y^*_{m}\\rbrace $ as the ground-truth output sequence for a given input sequence $D$, the maximum-likelihood training objective can be written as,",
+        "2004.02143:s13:p1": "We use a mixed-objective learning function BIBREF32, BIBREF33 to train the final network:",
+        "2004.02143:s13:p2": "where $\\gamma _1$, $\\gamma _2$, and $\\gamma _3$ correspond to the weights of $\\mathcal {L}_{rl}$, $\\mathcal {L}_{ml}$, and $\\mathcal {L}_{sp}$, respectively. In our experiments, we use the same vocabulary for both the encoder and decoder. Our vocabulary consists of the top 50,000 frequent words from the training data. We use the development dataset for hyper-parameter tuning. Pre-trained GloVe embeddings BIBREF34 of dimension 300 are used in the document encoding step. The hidden dimension of all the LSTM cells is set to 512. Answer tagging features and supporting facts position features are embedded to 3-dimensional vectors. The dropout BIBREF35 probability $p$ is set to $0.3$. The beam size is set to 4 for beam search. We initialize the model parameters randomly using a Gaussian distribution with Xavier scheme BIBREF36. We first pre-train the network by minimizing only the maximum likelihood (ML) loss. Next, we initialize our model with the pre-trained ML weights and train the network with the mixed-objective learning function. The following values of hyperparameters are found to be optimal: (i) $\\gamma _1=0.99$, $\\gamma _2=0.01$, $\\gamma _3=0.1$, (ii) $d_1=300$, $d_2=d_3=3$, (iii) $\\alpha =0.9, \\beta = 10$, $h=5000$. Adam BIBREF37 optimizer is used to train the model with (i) $ \\beta _{1} = 0.9 $, (ii) $ \\beta _{2} = 0.999 $, and (iii) $ \\epsilon =10^{-8} $. For MTL-QG training, the initial learning rate is set to $0.01$. For our proposed model training the learning rate is set to $0.00001$. We also apply gradient clipping BIBREF38 with range $ [-5, 5] $."
+      },
+      "page_number": null,
+      "token_count": 220,
+      "text": "With $y^* = \\lbrace y^*_1, y^*_2, \\ldots , y^*_{m}\\rbrace $ as the ground-truth output sequence for a given input sequence $D$, the maximum-likelihood training objective can be written as,\n\nWe use a mixed-objective learning function BIBREF32, BIBREF33 to train the final network:\n\nwhere $\\gamma _1$, $\\gamma _2$, and $\\gamma _3$ correspond to the weights of $\\mathcal {L}_{rl}$, $\\mathcal {L}_{ml}$, and $\\mathcal {L}_{sp}$, respectively. In our experiments, we use the same vocabulary for both the encoder and decoder. Our vocabulary consists of the top 50,000 frequent words from the training data. We use the development dataset for hyper-parameter tuning. Pre-trained GloVe embeddings BIBREF34 of dimension 300 are used",
+      "score": 0.31194090843200684,
+      "dense_score": 0.31194090843200684,
+      "bm25_score": 2.991772988365632,
+      "method": "dense"
+    },
+    "E4": {
+      "chunk_id": "2004.02143:c0018",
+      "paper_id": "2004.02143",
+      "paper_title": "Reinforced Multi-task Approach for Multi-hop Question Generation",
+      "section": "Proposed Approach ::: Multi-Hop Question Generation Model ::: Document and Answer Encoder ::: Hierarchical Document Encoding:",
+      "paragraph_ids": [
+        "2004.02143:s7:p3",
+        "2004.02143:s7:p4"
+      ],
+      "paragraph_texts": {
+        "2004.02143:s7:p3": "where $e_{n_i} \\in \\mathbb {R}^{n_i}$ is a vector of 1s. The rows of $sf_i$ denote the supporting fact encoding of the word present in the candidate sentence $S_i$. We denote the supporting facts encoding of a word $w_t$ in the document list $L$ with $s_t \\in \\mathbb {R}^{d_3}$. Since, we also deal with the answer-aware supporting facts predictions in a multi-task setting, therefore, to obtain a supporting facts induced encoder representation, we introduce another Bi-LSTM layer.",
+        "2004.02143:s7:p4": "Similar to the first encoding layer, we concatenate the forward and backward hidden states to obtain the final hidden state representation."
+      },
+      "page_number": null,
+      "token_count": 75,
+      "text": "{d_3}$. Since, we also deal with the answer-aware supporting facts predictions in a multi-task setting, therefore, to obtain a supporting facts induced encoder representation, we introduce another Bi-LSTM layer.\n\nSimilar to the first encoding layer, we concatenate the forward and backward hidden states to obtain the final hidden state representation.",
+      "score": 0.30139297246932983,
+      "dense_score": 0.30139297246932983,
+      "bm25_score": 2.3761713864170453,
+      "method": "dense"
+    },
+    "E5": {
+      "chunk_id": "2004.02143:c0002",
+      "paper_id": "2004.02143",
+      "paper_title": "Reinforced Multi-task Approach for Multi-hop Question Generation",
+      "section": "Introduction",
+      "paragraph_ids": [
+        "2004.02143:s1:p0",
+        "2004.02143:s1:p1"
+      ],
+      "paragraph_texts": {
+        "2004.02143:s1:p0": "In natural language processing (NLP), question generation is considered to be an important yet challenging problem. Given a passage and answer as inputs to the model, the task is to generate a semantically coherent question for the given answer.",
+        "2004.02143:s1:p1": "In the past, question generation has been tackled using rule-based approaches such as question templates BIBREF0 or utilizing named entity information and predictive argument structures of sentences BIBREF1. Recently, neural-based approaches have accomplished impressive results BIBREF2, BIBREF3, BIBREF4 for the task of question generation. The availability of large-scale machine reading comprehension datasets such as SQuAD BIBREF5, NewsQA BIBREF6, MSMARCO BIBREF7 etc. have facilitated research in question answering task. SQuAD BIBREF5 dataset itself has been the de facto choice for most of the previous works in question generation. However, 90% of the questions in SQuAD can be answered from a single sentence BIBREF8, hence former QG systems trained on SQuAD are not capable of distilling and utilizing information from multiple sentences. Recently released multi-hop datasets such as QAngaroo BIBREF9, ComplexWebQuestions BIBREF10 and HotPotQA BIBREF11 are more suitable for building QG systems that required to gather and utilize information across multiple documents as opposed to a single paragraph or sentence."
+      },
+      "page_number": null,
+      "token_count": 220,
+      "text": "In natural language processing (NLP), question generation is considered to be an important yet challenging problem. Given a passage and answer as inputs to the model, the task is to generate a semantically coherent question for the given answer.\n\nIn the past, question generation has been tackled using rule-based approaches such as question templates BIBREF0 or utilizing named entity information and predictive argument structures of sentences BIBREF1. Recently, neural-based approaches have accomplished impressive results BIBREF2, BIBREF3, BIBREF4 for the task of question generation. The availability of large-scale machine reading comprehension datasets such as SQuAD BIBREF5, NewsQA BIBREF6, MSMARCO BIBREF7 etc. have facilitated research in question answering task. SQuAD BIBREF5 dataset itself has been the de facto choice for most of the previous works in question generation. However, 90% of the questions in SQuAD can be answered from a single sentence BIBREF8, hence former QG systems trained on SQuAD are not capable of di",
+      "score": 0.30097049474716187,
+      "dense_score": 0.30097049474716187,
+      "bm25_score": 6.43493652791893,
+      "method": "dense"
+    }
+  },
+  "abstained": true,
+  "citation_validation": {
+    "valid": true,
+    "cited_ids": [],
+    "invalid_ids": []
+  },
+  "fallback": false,
+  "plan": {
+    "task": "qa",
+    "question": "What language is in the dataset?",
+    "jobs": [
+      {
+        "paper_id": "2004.02143",
+        "dimension": "question",
+        "query": "What language is in the dataset?",
+        "section": null
+      }
+    ],
+    "steps": [
+      "plan",
+      "retrieve",
+      "verify",
+      "retry_if_missing",
+      "synthesize",
+      "validate_citations"
+    ],
+    "planner_type": "deterministic task router with evidence-dependent tool decisions"
+  },
+  "trace": [
+    {
+      "state": "plan",
+      "tool": "planner",
+      "input": "What language is in the dataset?",
+      "output": {
+        "task": "qa",
+        "question": "What language is in the dataset?",
+        "jobs": [
+          {
+            "paper_id": "2004.02143",
+            "dimension": "question",
+            "query": "What language is in the dataset?",
+            "section": null
+          }
+        ],
+        "steps": [
+          "plan",
+          "retrieve",
+          "verify",
+          "retry_if_missing",
+          "synthesize",
+          "validate_citations"
+        ],
+        "planner_type": "deterministic task router with evidence-dependent tool decisions"
+      }
+    },
+    {
+      "state": "retrieve",
+      "tool": "research_retrieval",
+      "input": {
+        "paper_id": "2004.02143",
+        "dimension": "question",
+        "query": "What language is in the dataset?",
+        "section": null,
+        "method": "dense"
+      },
+      "output": [
+        {
+          "chunk_id": "2004.02143:c0020",
+          "score": 0.38337242603302
+        },
+        {
+          "chunk_id": "2004.02143:c0032",
+          "score": 0.3122066259384155
+        },
+        {
+          "chunk_id": "2004.02143:c0029",
+          "score": 0.31194090843200684
+        },
+        {
+          "chunk_id": "2004.02143:c0018",
+          "score": 0.30139297246932983
+        },
+        {
+          "chunk_id": "2004.02143:c0002",
+          "score": 0.30097049474716187
+        }
+      ]
+    },
+    {
+      "state": "verify",
+      "tool": "evidence_verification",
+      "input": {
+        "paper_id": "2004.02143",
+        "dimension": "question"
+      },
+      "output": {
+        "sufficient": true,
+        "rejected_ids": [],
+        "reason": "Relevant text and valid source metadata found.",
+        "threshold": 0.25,
+        "check_type": "lexical overlap OR embedding cosine; not entailment"
+      }
+    },
+    {
+      "state": "synthesize",
+      "tool": "answer_generation",
+      "input": {
+        "chunk_ids": [
+          "2004.02143:c0020",
+          "2004.02143:c0032",
+          "2004.02143:c0029",
+          "2004.02143:c0018",
+          "2004.02143:c0002"
+        ]
+      },
+      "output": {
+        "raw_answer": "Insufficient evidence.",
+        "fallback": false,
+        "citation_mode": "abstention"
+      }
+    },
+    {
+      "state": "validate_citations",
+      "tool": "citation_validator",
+      "output": {
+        "valid": true,
+        "cited_ids": [],
+        "invalid_ids": []
+      }
+    }
+  ],
+  "coverage": [
+    {
+      "paper_id": "2004.02143",
+      "dimension": "question",
+      "found": true
+    }
+  ],
+  "retry_count": 0,
+  "elapsed_seconds": 7.306,
+  "verification_enabled": true,
+  "trace_id": "c6f87f92d485",
+  "timestamp_utc": "2026-12-18T13:58:33.133228+00:00"
+}

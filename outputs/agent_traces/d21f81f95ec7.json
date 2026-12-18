@@ -1,0 +1,163 @@
+{
+  "answer": "- Propagation of affective polarity using discourse relations\n- Simple and small seed lexicon required\n- Large raw corpus needed\n- Improves supervised learning results\n\nRetrieved context: [E1]",
+  "answer_body": "- Propagation of affective polarity using discourse relations\n- Simple and small seed lexicon required\n- Large raw corpus needed\n- Improves supervised learning results",
+  "raw_answer": "- Propagation of affective polarity using discourse relations\n- Simple and small seed lexicon required\n- Large raw corpus needed\n- Improves supervised learning results",
+  "sources": {
+    "E1": {
+      "chunk_id": "1909.00694:c0000",
+      "paper_id": "1909.00694",
+      "paper_title": "Minimally Supervised Learning of Affective Events Using Discourse Relations",
+      "section": "Abstract",
+      "paragraph_ids": [
+        "1909.00694:s0:p0"
+      ],
+      "paragraph_texts": {
+        "1909.00694:s0:p0": "Recognizing affective events that trigger positive or negative sentiment has a wide range of natural language processing applications but remains a challenging problem mainly because the polarity of an event is not necessarily predictable from its constituent words. In this paper, we propose to propagate affective polarity using discourse relations. Our method is simple and only requires a very small seed lexicon and a large raw corpus. Our experiments using Japanese data show that our method learns affective events effectively without manually labeled data. It also improves supervised learning results when labeled data are small."
+      },
+      "page_number": null,
+      "token_count": 109,
+      "text": "Recognizing affective events that trigger positive or negative sentiment has a wide range of natural language processing applications but remains a challenging problem mainly because the polarity of an event is not necessarily predictable from its constituent words. In this paper, we propose to propagate affective polarity using discourse relations. Our method is simple and only requires a very small seed lexicon and a large raw corpus. Our experiments using Japanese data show that our method learns affective events effectively without manually labeled data. It also improves supervised learning results when labeled data are small.",
+      "score": 0.08815567195415497,
+      "dense_score": 0.08815567195415497,
+      "bm25_score": 1.2926962683232042,
+      "method": "dense"
+    }
+  },
+  "abstained": false,
+  "citation_mode": "context_provenance",
+  "claim_support_verified": false,
+  "citation_validation": {
+    "valid": true,
+    "cited_ids": [
+      "E1"
+    ],
+    "invalid_ids": [],
+    "check": "identifier membership, not semantic entailment"
+  },
+  "raw_citation_validation": {
+    "valid": false,
+    "cited_ids": [],
+    "invalid_ids": [],
+    "check": "identifier membership, not semantic entailment"
+  },
+  "fallback": false,
+  "plan": {
+    "task": "summary",
+    "question": "Summarize the Abstract section in three short points.",
+    "jobs": [
+      {
+        "paper_id": "1909.00694",
+        "dimension": "summary",
+        "query": "Summarize the Abstract section in three short points.",
+        "section": "Abstract"
+      }
+    ],
+    "steps": [
+      "plan",
+      "retrieve",
+      "verify",
+      "retry_if_missing",
+      "synthesize",
+      "validate_citations"
+    ],
+    "planner_type": "deterministic task router with evidence-dependent tool decisions"
+  },
+  "trace": [
+    {
+      "state": "plan",
+      "tool": "planner",
+      "input": "Summarize the Abstract section in three short points.",
+      "output": {
+        "task": "summary",
+        "question": "Summarize the Abstract section in three short points.",
+        "jobs": [
+          {
+            "paper_id": "1909.00694",
+            "dimension": "summary",
+            "query": "Summarize the Abstract section in three short points.",
+            "section": "Abstract"
+          }
+        ],
+        "steps": [
+          "plan",
+          "retrieve",
+          "verify",
+          "retry_if_missing",
+          "synthesize",
+          "validate_citations"
+        ],
+        "planner_type": "deterministic task router with evidence-dependent tool decisions"
+      }
+    },
+    {
+      "state": "retrieve",
+      "tool": "research_retrieval",
+      "input": {
+        "paper_id": "1909.00694",
+        "dimension": "summary",
+        "query": "Summarize the Abstract section in three short points.",
+        "section": "Abstract",
+        "method": "dense"
+      },
+      "output": [
+        {
+          "chunk_id": "1909.00694:c0000",
+          "score": 0.08815567195415497
+        }
+      ]
+    },
+    {
+      "state": "verify",
+      "tool": "evidence_verification",
+      "input": {
+        "paper_id": "1909.00694",
+        "dimension": "summary"
+      },
+      "output": {
+        "sufficient": true,
+        "rejected_ids": [],
+        "reason": "Relevant text and valid source metadata found.",
+        "threshold": 0.25,
+        "check_type": "lexical overlap OR embedding cosine; not entailment"
+      }
+    },
+    {
+      "state": "synthesize",
+      "tool": "answer_generation",
+      "input": {
+        "chunk_ids": [
+          "1909.00694:c0000"
+        ]
+      },
+      "output": {
+        "raw_answer": "- Propagation of affective polarity using discourse relations\n- Simple and small seed lexicon required\n- Large raw corpus needed\n- Improves supervised learning results",
+        "fallback": false,
+        "citation_mode": "context_provenance"
+      }
+    },
+    {
+      "state": "validate_citations",
+      "tool": "citation_validator",
+      "output": {
+        "valid": true,
+        "cited_ids": [
+          "E1"
+        ],
+        "invalid_ids": [],
+        "check": "identifier membership, not semantic entailment"
+      }
+    }
+  ],
+  "coverage": [
+    {
+      "paper_id": "1909.00694",
+      "dimension": "summary",
+      "found": true
+    }
+  ],
+  "retry_count": 0,
+  "elapsed_seconds": 10.781,
+  "verification_enabled": true,
+  "trace_id": "d21f81f95ec7",
+  "timestamp_utc": "2026-12-18T17:22:10.919417+00:00"
+}

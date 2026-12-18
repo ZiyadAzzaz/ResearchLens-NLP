@@ -1,0 +1,246 @@
+{
+  "answer": "Insufficient evidence in the selected paper(s) to answer this question.",
+  "raw_answer": "Insufficient evidence.",
+  "sources": {
+    "E1": {
+      "chunk_id": "1901.03253:c0018",
+      "paper_id": "1901.03253",
+      "paper_title": "Reverse-Engineering Satire, or\"Paper on Computational Humor Accepted Despite Making Serious Advances\"",
+      "section": "Game description: Unfun.me",
+      "paragraph_ids": [
+        "1901.03253:s2:p11",
+        "1901.03253:s2:p12"
+      ],
+      "paragraph_texts": {
+        "1901.03253:s2:p11": "Satirical and serious headlines. The game requires corpora of satirical as well as serious news headlines as input. Our satirical corpus consists of 9,159 headlines published by the wellknown satirical newspaper The Onion; our serious corpus, of 9,000 headlines drawn from 9 major news websites.",
+        "1901.03253:s2:p12": "Data and code. We make the data collected via Unfun.me, as well as our code for analyzing it, publicly available online BIBREF9 ."
+      },
+      "page_number": null,
+      "token_count": 75,
+      "text": "news headlines as input. Our satirical corpus consists of 9,159 headlines published by the wellknown satirical newspaper The Onion; our serious corpus, of 9,000 headlines drawn from 9 major news websites.\n\nData and code. We make the data collected via Unfun.me, as well as our code for analyzing it, publicly available online BIBREF9 .",
+      "score": 0.20128047466278076,
+      "dense_score": 0.20128047466278076,
+      "bm25_score": 0.0,
+      "method": "dense"
+    },
+    "E2": {
+      "chunk_id": "1901.03253:c0052",
+      "paper_id": "1901.03253",
+      "paper_title": "Reverse-Engineering Satire, or\"Paper on Computational Humor Accepted Despite Making Serious Advances\"",
+      "section": "Conclusion",
+      "paragraph_ids": [
+        "1901.03253:s8:p0"
+      ],
+      "paragraph_texts": {
+        "1901.03253:s8:p0": "Humor is key to human cognition and holds questions and promise for advancing artificial intelligence. We focus on the humorous genre of satirical news headlines and present Unfun.me, an online game for collecting pairs of satirical and similarbutseriouslooking headlines, which precisely reveal the humorcarrying words and the semantic structure in satirical news headlines. We hope that future work will build on these initial results, as well as on the dataset that we publish with this paper BIBREF9 , in order to make further progress on understanding satire and, more generally, the role of humor in intelligence."
+      },
+      "page_number": null,
+      "token_count": 122,
+      "text": "Humor is key to human cognition and holds questions and promise for advancing artificial intelligence. We focus on the humorous genre of satirical news headlines and present Unfun.me, an online game for collecting pairs of satirical and similarbutseriouslooking headlines, which precisely reveal the humorcarrying words and the semantic structure in satirical news headlines. We hope that future work will build on these initial results, as well as on the dataset that we publish with this paper BIBREF9 , in order to make further progress on understanding satire and, more generally, the role of humor in intelligence.",
+      "score": 0.14820538461208344,
+      "dense_score": 0.14820538461208344,
+      "bm25_score": 4.162500555430335,
+      "method": "dense"
+    },
+    "E3": {
+      "chunk_id": "1901.03253:c0054",
+      "paper_id": "1901.03253",
+      "paper_title": "Reverse-Engineering Satire, or\"Paper on Computational Humor Accepted Despite Making Serious Advances\"",
+      "section": "Figure/table caption",
+      "paragraph_ids": [
+        "1901.03253:caption1"
+      ],
+      "paragraph_texts": {
+        "1901.03253:caption1": "Figure 2: (a) Distribution of token-based edit distance in headline pairs collected via Unfun.me. (b) Tradeoff of edit distance vs. seriousness rating (only pairs with at least 2 ratings; with bootstrapped 95% confidence intervals). (c) Distribution of tokenbased edit operations (successful pairs only, cf. Sec. 3). (d) Distribution of chunk-based edit distance (successful pairs only)."
+      },
+      "page_number": null,
+      "token_count": 93,
+      "text": "Figure 2: (a) Distribution of token-based edit distance in headline pairs collected via Unfun.me. (b) Tradeoff of edit distance vs. seriousness rating (only pairs with at least 2 ratings; with bootstrapped 95% confidence intervals). (c) Distribution of tokenbased edit operations (successful pairs only, cf. Sec. 3). (d) Distribution of chunk-based edit distance (successful pairs only).",
+      "score": 0.10910915583372116,
+      "dense_score": 0.10910915583372116,
+      "bm25_score": 0.0,
+      "method": "dense"
+    },
+    "E4": {
+      "chunk_id": "1901.03253:c0056",
+      "paper_id": "1901.03253",
+      "paper_title": "Reverse-Engineering Satire, or\"Paper on Computational Humor Accepted Despite Making Serious Advances\"",
+      "section": "Figure/table caption",
+      "paragraph_ids": [
+        "1901.03253:caption3"
+      ],
+      "paragraph_texts": {
+        "1901.03253:caption3": "Table 2: Distribution of syntactic chunk types in single-substitution pairs (only showing types modified at least once)."
+      },
+      "page_number": null,
+      "token_count": 25,
+      "text": "Table 2: Distribution of syntactic chunk types in single-substitution pairs (only showing types modified at least once).",
+      "score": 0.10102898627519608,
+      "dense_score": 0.10102898627519608,
+      "bm25_score": 0.0,
+      "method": "dense"
+    },
+    "E5": {
+      "chunk_id": "1901.03253:c0050",
+      "paper_id": "1901.03253",
+      "paper_title": "Reverse-Engineering Satire, or\"Paper on Computational Humor Accepted Despite Making Serious Advances\"",
+      "section": "Discussion and future work",
+      "paragraph_ids": [
+        "1901.03253:s7:p8",
+        "1901.03253:s7:p9",
+        "1901.03253:s7:p10"
+      ],
+      "paragraph_texts": {
+        "1901.03253:s7:p8": "Satiricalheadline generation. This points to a way of generating satirical headlines by implementing the falseanalogy template of Table 3 : pick an entity $x$ (e.g., Pepsi) and a central property $P(x)$ of $x$ (e.g., “Pepsi is a popular drink”); then pick another entity $x^{\\prime }$ for which $P(x^{\\prime })$ also holds, but which is opposed to $x$ along one of the axes of Table 3 (e.g., Bordeaux wine, which is in a high/low stature [sublime/mundane] opposition to Pepsi); and finally generate a headline $H(x^{\\prime })$ based on $P(x^{\\prime })$ (e.g., 2018 Bordeaux vintage benefits from outstanding grape harvest) which cannot be seriously formulated for $x$ instead $x^{\\prime }$ , due to the opposition, yielding the satirical $P(x)$0 (e.g., 2018 Pepsi vintage benefits from outstanding highfructose corn harvest, where we analogously replaced grape with highfructose corn, cf. Sec. \"Semantic analysis of aligned corpus\" ). The subtitle of the present paper was also generated this way.",
+        "1901.03253:s7:p9": "Most humans are unaware of the logical templates underlying satire, while machines have difficulties finding entity pairs opposed in specific ways and formulating pithy headline text. We hence see promise in a hybrid system for coupling the respective strengths of humans and machines, where the machine guides the human through the template instantiation process while relying on the human for operations such as finding appropriate entities for substitution etc.",
+        "1901.03253:s7:p10": "Human perception of satirical vs. serious news. Recall that in task 2 (Sec. \"Game description: Unfun.me\" ), players also rate unmodified satirical and serious headlines $g$ with respect to how likely they consider them to be serious. Table 1 shows that, although players are generally good at distinguishing satire from real news, they do make mistakes: 10% of serious headlines are consistently misclassified as satirical (e.g., Schlitz returns, drums up nostalgic drinkers), and 8% of satirical headlines, as serious (e.g., Baltimore looking for safer city to host Super Bowl parade). Studying these misunderstood headlines can yield interesting insights into how readers process news, especially in an age where “fake news” is becoming a ubiquitous scourge. We leave this analysis for future work."
+      },
+      "page_number": null,
+      "token_count": 220,
+      "text": "fructose corn harvest, where we analogously replaced grape with highfructose corn, cf. Sec. \"Semantic analysis of aligned corpus\" ). The subtitle of the present paper was also generated this way.\n\nMost humans are unaware of the logical templates underlying satire, while machines have difficulties finding entity pairs opposed in specific ways and formulating pithy headline text. We hence see promise in a hybrid system for coupling the respective strengths of humans and machines, where the machine guides the human through the template instantiation process while relying on the human for operations such as finding appropriate entities for substitution etc.\n\nHuman perception of satirical vs. serious news. Recall that in task 2 (Sec. \"Game description: Unfun.me\" ), players also rate unmodified satirical and serious headlines $g$ with respect to how likely they consider them to be serious. Table 1 shows that, although players are generally good at distinguishing satire from real news, they do make mistakes: 10% of serious headlines are consistently misclassified as satirical (e.g., Schli",
+      "score": 0.0867399126291275,
+      "dense_score": 0.0867399126291275,
+      "bm25_score": 1.482503393035961,
+      "method": "dense"
+    }
+  },
+  "abstained": true,
+  "citation_validation": {
+    "valid": true,
+    "cited_ids": [],
+    "invalid_ids": []
+  },
+  "fallback": false,
+  "plan": {
+    "task": "qa",
+    "question": "Did they release their dataset?",
+    "jobs": [
+      {
+        "paper_id": "1901.03253",
+        "dimension": "question",
+        "query": "Did they release their dataset?",
+        "section": null
+      }
+    ],
+    "steps": [
+      "plan",
+      "retrieve",
+      "verify",
+      "retry_if_missing",
+      "synthesize",
+      "validate_citations"
+    ],
+    "planner_type": "deterministic task router with evidence-dependent tool decisions"
+  },
+  "trace": [
+    {
+      "state": "plan",
+      "tool": "planner",
+      "input": "Did they release their dataset?",
+      "output": {
+        "task": "qa",
+        "question": "Did they release their dataset?",
+        "jobs": [
+          {
+            "paper_id": "1901.03253",
+            "dimension": "question",
+            "query": "Did they release their dataset?",
+            "section": null
+          }
+        ],
+        "steps": [
+          "plan",
+          "retrieve",
+          "verify",
+          "retry_if_missing",
+          "synthesize",
+          "validate_citations"
+        ],
+        "planner_type": "deterministic task router with evidence-dependent tool decisions"
+      }
+    },
+    {
+      "state": "retrieve",
+      "tool": "research_retrieval",
+      "input": {
+        "paper_id": "1901.03253",
+        "dimension": "question",
+        "query": "Did they release their dataset?",
+        "section": null,
+        "method": "dense"
+      },
+      "output": [
+        {
+          "chunk_id": "1901.03253:c0018",
+          "score": 0.20128047466278076
+        },
+        {
+          "chunk_id": "1901.03253:c0052",
+          "score": 0.14820538461208344
+        },
+        {
+          "chunk_id": "1901.03253:c0054",
+          "score": 0.10910915583372116
+        },
+        {
+          "chunk_id": "1901.03253:c0056",
+          "score": 0.10102898627519608
+        },
+        {
+          "chunk_id": "1901.03253:c0050",
+          "score": 0.0867399126291275
+        }
+      ]
+    },
+    {
+      "state": "verify",
+      "tool": "evidence_verification",
+      "input": {
+        "paper_id": "1901.03253",
+        "dimension": "question"
+      },
+      "output": {
+        "sufficient": true,
+        "reason": "Verification disabled for ablation."
+      }
+    },
+    {
+      "state": "synthesize",
+      "tool": "answer_generation",
+      "input": {
+        "chunk_ids": [
+          "1901.03253:c0018",
+          "1901.03253:c0052",
+          "1901.03253:c0054",
+          "1901.03253:c0056",
+          "1901.03253:c0050"
+        ]
+      },
+      "output": {
+        "raw_answer": "Insufficient evidence.",
+        "fallback": false
+      }
+    },
+    {
+      "state": "validate_citations",
+      "tool": "citation_validator",
+      "output": {
+        "valid": true,
+        "cited_ids": [],
+        "invalid_ids": []
+      }
+    }
+  ],
+  "coverage": [
+    {
+      "paper_id": "1901.03253",
+      "dimension": "question",
+      "found": true
+    }
+  ],
+  "retry_count": 0,
+  "elapsed_seconds": 6.006,
+  "verification_enabled": false,
+  "trace_id": "b7c16978b66a",
+  "timestamp_utc": "2026-12-18T13:37:32.352032+00:00"
+}

@@ -1,0 +1,273 @@
+{
+  "answer": "Retrieved evidence excerpts (the model answer did not pass citation checks):\n\n> Table 5. Cross-validated and hold-out scores (%) according to different metrics (F1, precision, recall, accuracy and area under the curve) for the English and Dutch three best and worst combined feature type systems. [E1]\n\n> hyperparameters are selected by F INLINEFORM1 -score on the positive class. The winning model is then retrained on all held-in data and subsequently tested on a hold-out test set to assess whether the classifier is over- or under-fitting. The holdout represents a random sample ( INLINEFORM2 ) of all data. The folds were randomly stratified splits over the hold-in class distribution. Testing all feature type combinations is a rudimentary form of feature selection and provides insight into which types of features work best for this particular task.\n\nFeature selection over all individual features was not performed because of the large feature sp [E2]\n\n> topic model features, which are described in more detail below. Prior to feature extraction, some data cleaning steps were executed, such as the replacement of hyperlinks and @-replies, removal of superfluous white spaces, and the replacement of abbreviations by their full form (based on an existing mapping dictionary ). Additionally, tokenisation was applied before INLINEFORM0 -gram extraction and sentiment lexicon matching, and stemming was applied prior to extracting topic model features.\n\nAfter pre-processing of the corpus, the following feature types were extracted:\n\nWord INLINEFORM0 -gram bag-of-words: binary features indicating the pre [E3]",
+  "raw_answer": "Word INLINEFORM0 -gram bag-of-words",
+  "sources": {
+    "E1": {
+      "chunk_id": "1801.05617:c0062",
+      "paper_id": "1801.05617",
+      "paper_title": "Automatic Detection of Cyberbullying in Social Media Text",
+      "section": "Figure/table caption",
+      "paragraph_ids": [
+        "1801.05617:caption4"
+      ],
+      "paragraph_texts": {
+        "1801.05617:caption4": "Table 5. Cross-validated and hold-out scores (%) according to different metrics (F1, precision, recall, accuracy and area under the curve) for the English and Dutch three best and worst combined feature type systems."
+      },
+      "page_number": null,
+      "token_count": 48,
+      "text": "Table 5. Cross-validated and hold-out scores (%) according to different metrics (F1, precision, recall, accuracy and area under the curve) for the English and Dutch three best and worst combined feature type systems.",
+      "score": 0.38658076524734497,
+      "dense_score": 0.38658076524734497,
+      "bm25_score": 0.0,
+      "method": "dense"
+    },
+    "E2": {
+      "chunk_id": "1801.05617:c0039",
+      "paper_id": "1801.05617",
+      "paper_title": "Automatic Detection of Cyberbullying in Social Media Text",
+      "section": "Experimental Setup",
+      "paragraph_ids": [
+        "1801.05617:s12:p3",
+        "1801.05617:s12:p4",
+        "1801.05617:s12:p5"
+      ],
+      "paragraph_texts": {
+        "1801.05617:s12:p3": "The classifier was optimised for feature type (cf. Section SECREF38 ) and hyperparameter combinations (cf. Table TABREF37 ). Model selection was done using 10-fold cross validation in grid search over all possible feature types (i.e., groups of similar features, like different orders of INLINEFORM0 -gram bag-of-words features) and hyperparameter configurations. The best performing hyperparameters are selected by F INLINEFORM1 -score on the positive class. The winning model is then retrained on all held-in data and subsequently tested on a hold-out test set to assess whether the classifier is over- or under-fitting. The holdout represents a random sample ( INLINEFORM2 ) of all data. The folds were randomly stratified splits over the hold-in class distribution. Testing all feature type combinations is a rudimentary form of feature selection and provides insight into which types of features work best for this particular task.",
+        "1801.05617:s12:p4": "Feature selection over all individual features was not performed because of the large feature space (NL: 795,072 and EN: 871,296 individual features). BIBREF59 , among other researchers, demonstrated the importance of joint optimisation, where feature selection and hyperparameter optimisation are performed simultaneously, since the techniques mutually influence each other.",
+        "1801.05617:s12:p5": "The optimised models are evaluated against two baseline systems: i) an unoptimised linear-kernel SVM (configured with default parameter settings) based on word INLINEFORM0 -grams only and, ii) a keyword-based system that marks posts as positive for cyberbullying if they contain a word from existing vocabulary lists composed by aggressive language and profanity terms."
+      },
+      "page_number": null,
+      "token_count": 220,
+      "text": "hyperparameters are selected by F INLINEFORM1 -score on the positive class. The winning model is then retrained on all held-in data and subsequently tested on a hold-out test set to assess whether the classifier is over- or under-fitting. The holdout represents a random sample ( INLINEFORM2 ) of all data. The folds were randomly stratified splits over the hold-in class distribution. Testing all feature type combinations is a rudimentary form of feature selection and provides insight into which types of features work best for this particular task.\n\nFeature selection over all individual features was not performed because of the large feature space (NL: 795,072 and EN: 871,296 individual features). BIBREF59 , among other researchers, demonstrated the importance of joint optimisation, where feature selection and hyperparameter optimisation are performed simultaneously, since the techniques mutually influence each other.\n\nThe optimised models are evaluated against two baseline systems: i) an unoptimised linear-kernel SVM (configured with default parameter",
+      "score": 0.3649994730949402,
+      "dense_score": 0.3649994730949402,
+      "bm25_score": 3.2708110149910175,
+      "method": "dense"
+    },
+    "E3": {
+      "chunk_id": "1801.05617:c0042",
+      "paper_id": "1801.05617",
+      "paper_title": "Automatic Detection of Cyberbullying in Social Media Text",
+      "section": "Pre-processing and Feature Engineering",
+      "paragraph_ids": [
+        "1801.05617:s13:p1",
+        "1801.05617:s13:p2",
+        "1801.05617:s13:p3",
+        "1801.05617:s13:p4",
+        "1801.05617:s13:p5"
+      ],
+      "paragraph_texts": {
+        "1801.05617:s13:p1": "We experimentally tested whether cyberbullying events can be recognised automatically by lexical markers in a post. To this end, all posts were represented by a number of information sources (or features) including lexical features like bags-of-words, sentiment lexicon features and topic model features, which are described in more detail below. Prior to feature extraction, some data cleaning steps were executed, such as the replacement of hyperlinks and @-replies, removal of superfluous white spaces, and the replacement of abbreviations by their full form (based on an existing mapping dictionary ). Additionally, tokenisation was applied before INLINEFORM0 -gram extraction and sentiment lexicon matching, and stemming was applied prior to extracting topic model features.",
+        "1801.05617:s13:p2": "After pre-processing of the corpus, the following feature types were extracted:",
+        "1801.05617:s13:p3": "Word INLINEFORM0 -gram bag-of-words: binary features indicating the presence of word unigrams, bigrams and trigrams.",
+        "1801.05617:s13:p4": "Character INLINEFORM0 -gram bag-of-words: binary features indicating the presence of character bigrams, trigrams and fourgrams (without crossing word boundaries). Character INLINEFORM1 -grams provide some abstraction from the word level and provide robustness to the spelling variation that characterises social media data.",
+        "1801.05617:s13:p5": "Term lists: one binary feature derived for each one out of six lists, indicating the presence of an item from the list in a post: proper names, `allness' indicators (e.g. always, everybody), diminishers (e.g. slightly, relatively), intensifiers (e.g. absolutely, amazingly), negation words and aggressive language and profanity words. Person alternation is a binary feature indicating whether the combination of a first and second person pronoun occurs in order to capture interpersonal intent."
+      },
+      "page_number": null,
+      "token_count": 220,
+      "text": "topic model features, which are described in more detail below. Prior to feature extraction, some data cleaning steps were executed, such as the replacement of hyperlinks and @-replies, removal of superfluous white spaces, and the replacement of abbreviations by their full form (based on an existing mapping dictionary ). Additionally, tokenisation was applied before INLINEFORM0 -gram extraction and sentiment lexicon matching, and stemming was applied prior to extracting topic model features.\n\nAfter pre-processing of the corpus, the following feature types were extracted:\n\nWord INLINEFORM0 -gram bag-of-words: binary features indicating the presence of word unigrams, bigrams and trigrams.\n\nCharacter INLINEFORM0 -gram bag-of-words: binary features indicating the presence of character bigrams, trigrams and fourgrams (without crossing word boundaries). Character INLINEFORM1 -grams provide some abstraction from the word level and provide robustness to the spelling variation that characterises social media data.\n\nTerm lists: one binary feature derived for each one out of six",
+      "score": 0.3598439693450928,
+      "dense_score": 0.3598439693450928,
+      "bm25_score": 2.9761822999428036,
+      "method": "dense"
+    },
+    "E4": {
+      "chunk_id": "1801.05617:c0038",
+      "paper_id": "1801.05617",
+      "paper_title": "Automatic Detection of Cyberbullying in Social Media Text",
+      "section": "Experimental Setup",
+      "paragraph_ids": [
+        "1801.05617:s12:p2",
+        "1801.05617:s12:p3"
+      ],
+      "paragraph_texts": {
+        "1801.05617:s12:p2": "For the automatic detection of cyberbullying, we performed binary classification experiments using a linear kernel support vector machine (SVM) implemented in LIBLINEAR BIBREF57 by making use of Scikit-learn BIBREF58 , a machine learning library for Python. The motivation behind this is twofold: i) support vector machines (SVMs) have proven to work well for tasks similar to the ones under investigation BIBREF38 and ii) LIBLINEAR allows fast training of large-scale data which allow for a linear mapping (which was confirmed after a series of preliminary experiments using LIBSVM with linear, RBF and polynomial kernels).",
+        "1801.05617:s12:p3": "The classifier was optimised for feature type (cf. Section SECREF38 ) and hyperparameter combinations (cf. Table TABREF37 ). Model selection was done using 10-fold cross validation in grid search over all possible feature types (i.e., groups of similar features, like different orders of INLINEFORM0 -gram bag-of-words features) and hyperparameter configurations. The best performing hyperparameters are selected by F INLINEFORM1 -score on the positive class. The winning model is then retrained on all held-in data and subsequently tested on a hold-out test set to assess whether the classifier is over- or under-fitting. The holdout represents a random sample ( INLINEFORM2 ) of all data. The folds were randomly stratified splits over the hold-in class distribution. Testing all feature type combinations is a rudimentary form of feature selection and provides insight into which types of features work best for this particular task."
+      },
+      "page_number": null,
+      "token_count": 220,
+      "text": "BREF58 , a machine learning library for Python. The motivation behind this is twofold: i) support vector machines (SVMs) have proven to work well for tasks similar to the ones under investigation BIBREF38 and ii) LIBLINEAR allows fast training of large-scale data which allow for a linear mapping (which was confirmed after a series of preliminary experiments using LIBSVM with linear, RBF and polynomial kernels).\n\nThe classifier was optimised for feature type (cf. Section SECREF38 ) and hyperparameter combinations (cf. Table TABREF37 ). Model selection was done using 10-fold cross validation in grid search over all possible feature types (i.e., groups of similar features, like different orders of INLINEFORM0 -gram bag-of-words features) and hyperparameter configurations. The best performing hyperparameters are selected by F INLINEFORM1 -score on the positive class. The winning model is then retrained on all held-in data and subsequently tested on a hold-out",
+      "score": 0.3452874422073364,
+      "dense_score": 0.3452874422073364,
+      "bm25_score": 2.4822896281768916,
+      "method": "dense"
+    },
+    "E5": {
+      "chunk_id": "1801.05617:c0047",
+      "paper_id": "1801.05617",
+      "paper_title": "Automatic Detection of Cyberbullying in Social Media Text",
+      "section": "Results",
+      "paragraph_ids": [
+        "1801.05617:s14:p1"
+      ],
+      "paragraph_texts": {
+        "1801.05617:s14:p1": "Table TABREF45 gives us an indication of which feature type combinations score best and hence contribute most to this task. A total of 31 feature type combinations, each with 28 different hyperparameter sets have been tested. Table TABREF45 shows the results for the three best scoring systems by included feature types with optimised hyperparameters. The maximum attained F INLINEFORM0 -score in cross-validation is 64.26% for English and 61.20% for Dutch and shows that the classifier benefits from a variety of feature types. The results on the holdout test set show that the trained systems generalise well on unseen data, indicating little under- or overfitting. The simple keyword-matching baseline system has the lowest performance for both languages even though it obtains high recall for English, suggesting that profane language characterises many cyberbullying-related posts. Feature group and hyperparameter optimisation provides a considerable performance increase over the unoptimised word INLINEFORM1 -gram baseline system. The top-scoring systems for each language do not differ a lot in performance, except the best system for Dutch, which trades recall for precision when compared to the runner-ups."
+      },
+      "page_number": null,
+      "token_count": 220,
+      "text": "of which feature type combinations score best and hence contribute most to this task. A total of 31 feature type combinations, each with 28 different hyperparameter sets have been tested. Table TABREF45 shows the results for the three best scoring systems by included feature types with optimised hyperparameters. The maximum attained F INLINEFORM0 -score in cross-validation is 64.26% for English and 61.20% for Dutch and shows that the classifier benefits from a variety of feature types. The results on the holdout test set show that the trained systems generalise well on unseen data, indicating little under- or overfitting. The simple keyword-matching baseline system has the lowest performance for both languages even though it obtains high recall for English, suggesting that profane language characterises many cyberbullying-related posts. Feature group and hyperparameter optimisation provides a considerable performance increase over the unoptimised word INLINEFORM1 -gram baseline system. The top-scoring systems for each language do not differ a lot in performance, except the",
+      "score": 0.32944750785827637,
+      "dense_score": 0.32944750785827637,
+      "bm25_score": 0.0,
+      "method": "dense"
+    }
+  },
+  "abstained": false,
+  "citation_validation": {
+    "valid": true,
+    "cited_ids": [
+      "E1",
+      "E2",
+      "E3"
+    ],
+    "invalid_ids": [],
+    "check": "identifier membership, not semantic entailment"
+  },
+  "raw_citation_validation": {
+    "valid": false,
+    "cited_ids": [],
+    "invalid_ids": [],
+    "check": "identifier membership, not semantic entailment"
+  },
+  "fallback": true,
+  "plan": {
+    "task": "qa",
+    "question": "What features are used?",
+    "jobs": [
+      {
+        "paper_id": "1801.05617",
+        "dimension": "question",
+        "query": "What features are used?",
+        "section": null
+      }
+    ],
+    "steps": [
+      "plan",
+      "retrieve",
+      "verify",
+      "retry_if_missing",
+      "synthesize",
+      "validate_citations"
+    ],
+    "planner_type": "deterministic task router with evidence-dependent tool decisions"
+  },
+  "trace": [
+    {
+      "state": "plan",
+      "tool": "planner",
+      "input": "What features are used?",
+      "output": {
+        "task": "qa",
+        "question": "What features are used?",
+        "jobs": [
+          {
+            "paper_id": "1801.05617",
+            "dimension": "question",
+            "query": "What features are used?",
+            "section": null
+          }
+        ],
+        "steps": [
+          "plan",
+          "retrieve",
+          "verify",
+          "retry_if_missing",
+          "synthesize",
+          "validate_citations"
+        ],
+        "planner_type": "deterministic task router with evidence-dependent tool decisions"
+      }
+    },
+    {
+      "state": "retrieve",
+      "tool": "research_retrieval",
+      "input": {
+        "paper_id": "1801.05617",
+        "dimension": "question",
+        "query": "What features are used?",
+        "section": null,
+        "method": "dense"
+      },
+      "output": [
+        {
+          "chunk_id": "1801.05617:c0062",
+          "score": 0.38658076524734497
+        },
+        {
+          "chunk_id": "1801.05617:c0039",
+          "score": 0.3649994730949402
+        },
+        {
+          "chunk_id": "1801.05617:c0042",
+          "score": 0.3598439693450928
+        },
+        {
+          "chunk_id": "1801.05617:c0038",
+          "score": 0.3452874422073364
+        },
+        {
+          "chunk_id": "1801.05617:c0047",
+          "score": 0.32944750785827637
+        }
+      ]
+    },
+    {
+      "state": "verify",
+      "tool": "evidence_verification",
+      "input": {
+        "paper_id": "1801.05617",
+        "dimension": "question"
+      },
+      "output": {
+        "sufficient": true,
+        "rejected_ids": [],
+        "reason": "Relevant text and valid source metadata found.",
+        "threshold": 0.25,
+        "check_type": "lexical overlap OR embedding cosine; not entailment"
+      }
+    },
+    {
+      "state": "synthesize",
+      "tool": "answer_generation",
+      "input": {
+        "chunk_ids": [
+          "1801.05617:c0062",
+          "1801.05617:c0039",
+          "1801.05617:c0042",
+          "1801.05617:c0038",
+          "1801.05617:c0047"
+        ]
+      },
+      "output": {
+        "raw_answer": "Word INLINEFORM0 -gram bag-of-words",
+        "fallback": true
+      }
+    },
+    {
+      "state": "validate_citations",
+      "tool": "citation_validator",
+      "output": {
+        "valid": true,
+        "cited_ids": [
+          "E1",
+          "E2",
+          "E3"
+        ],
+        "invalid_ids": [],
+        "check": "identifier membership, not semantic entailment"
+      }
+    }
+  ],
+  "coverage": [
+    {
+      "paper_id": "1801.05617",
+      "dimension": "question",
+      "found": true
+    }
+  ],
+  "retry_count": 0,
+  "elapsed_seconds": 12.483,
+  "verification_enabled": true,
+  "trace_id": "db1a6c3cc6ac",
+  "timestamp_utc": "2026-12-18T13:41:14.930681+00:00"
+}

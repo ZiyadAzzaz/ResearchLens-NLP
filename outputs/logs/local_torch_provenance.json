@@ -1,0 +1,12 @@
+{
+  "source": "D:\\Anaconda\\envs\\rag\\Lib\\site-packages",
+  "target": "E:\\Azzaz CAI\\AI TERM 7\\Natural Language Processing\\project-nlp\\.envs\\NLP\\Lib\\site-packages",
+  "items": [
+    "torch",
+    "torchgen",
+    "functorch",
+    "torch-2.13.0.dist-info"
+  ],
+  "reason": "Reuse compatible local CPU wheel installation; CUDA download too slow.",
+  "abi": "cp311-win_amd64"
+}

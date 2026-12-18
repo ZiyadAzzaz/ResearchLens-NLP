@@ -1,0 +1,15 @@
+{
+  "python": "3.11.18 | packaged by conda-forge | (main, Oct 26 2026, 11:29:07) [MSC v.1944 64 bit (AMD64)]",
+  "executable": "E:\\Azzaz CAI\\AI TERM 7\\Natural Language Processing\\project-nlp\\.envs\\NLP\\python.exe",
+  "platform": "Windows-10-10.0.26300-SP0",
+  "cpu": "11th Gen Intel(R) Core(TM) i7-11370H @ 3.30GHz",
+  "ram_gb": 15.79,
+  "physical_cpu_cores": 4,
+  "logical_cpu_cores": 8,
+  "disk_free_gb": 148.46,
+  "torch": "2.13.0+cpu",
+  "cuda_available": false,
+  "nvidia_hardware": [
+    "NVIDIA GeForce RTX 3050 Laptop GPU, 4096 MiB, 565.90"
+  ]
+}

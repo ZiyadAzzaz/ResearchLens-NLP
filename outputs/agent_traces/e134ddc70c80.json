@@ -1,0 +1,201 @@
+{
+  "answer": "Retrieved evidence excerpts (the model answer did not pass citation checks):\n\n> We use the publicly available Europarl v9 parallel data set for training German (De) and English (En) languages. We use 1.8M sentences of this corpus and build models in English to German and vice versa. To segment initial words (i.e. before any subword processing) we use the Moses word tokenizer and detokenizer. We evaluate with the NewsTest2013 and NewsTest2014 datasets from the WMT 2014 news translation track. [E1]\n\n> Table 2: BLEU scores from German-English (De-En) and English-German (En-De) experiments on NewsTest2013 (NT13) and NewsTest2014 (NT14) along with their vocabulary sizes, class imbalance D, and mean sequence length µ. [E2]",
+  "raw_answer": "German (De) and English (En)",
+  "sources": {
+    "E1": {
+      "chunk_id": "2004.02334:c0017",
+      "paper_id": "2004.02334",
+      "paper_title": "Neural Machine Translation with Imbalanced Classes",
+      "section": "Experimental Setup ::: Dataset",
+      "paragraph_ids": [
+        "2004.02334:s7:p0"
+      ],
+      "paragraph_texts": {
+        "2004.02334:s7:p0": "We use the publicly available Europarl v9 parallel data set for training German (De) and English (En) languages. We use 1.8M sentences of this corpus and build models in English to German and vice versa. To segment initial words (i.e. before any subword processing) we use the Moses word tokenizer and detokenizer. We evaluate with the NewsTest2013 and NewsTest2014 datasets from the WMT 2014 news translation track."
+      },
+      "page_number": null,
+      "token_count": 99,
+      "text": "We use the publicly available Europarl v9 parallel data set for training German (De) and English (En) languages. We use 1.8M sentences of this corpus and build models in English to German and vice versa. To segment initial words (i.e. before any subword processing) we use the Moses word tokenizer and detokenizer. We evaluate with the NewsTest2013 and NewsTest2014 datasets from the WMT 2014 news translation track.",
+      "score": 0.28434616327285767,
+      "dense_score": 0.28434616327285767,
+      "bm25_score": 2.6795784837342054,
+      "method": "dense"
+    },
+    "E2": {
+      "chunk_id": "2004.02334:c0043",
+      "paper_id": "2004.02334",
+      "paper_title": "Neural Machine Translation with Imbalanced Classes",
+      "section": "Figure/table caption",
+      "paragraph_ids": [
+        "2004.02334:caption5"
+      ],
+      "paragraph_texts": {
+        "2004.02334:caption5": "Table 2: BLEU scores from German-English (De-En) and English-German (En-De) experiments on NewsTest2013 (NT13) and NewsTest2014 (NT14) along with their vocabulary sizes, class imbalance D, and mean sequence length µ."
+      },
+      "page_number": null,
+      "token_count": 61,
+      "text": "Table 2: BLEU scores from German-English (De-En) and English-German (En-De) experiments on NewsTest2013 (NT13) and NewsTest2014 (NT14) along with their vocabulary sizes, class imbalance D, and mean sequence length µ.",
+      "score": 0.2819795608520508,
+      "dense_score": 0.2819795608520508,
+      "bm25_score": 0.0,
+      "method": "dense"
+    }
+  },
+  "abstained": false,
+  "citation_validation": {
+    "valid": true,
+    "cited_ids": [
+      "E1",
+      "E2"
+    ],
+    "invalid_ids": [],
+    "check": "identifier membership, not semantic entailment"
+  },
+  "raw_citation_validation": {
+    "valid": false,
+    "cited_ids": [],
+    "invalid_ids": [],
+    "check": "identifier membership, not semantic entailment"
+  },
+  "fallback": true,
+  "plan": {
+    "task": "qa",
+    "question": "Which languages are explored?",
+    "jobs": [
+      {
+        "paper_id": "2004.02334",
+        "dimension": "question",
+        "query": "Which languages are explored?",
+        "section": null
+      }
+    ],
+    "steps": [
+      "plan",
+      "retrieve",
+      "verify",
+      "retry_if_missing",
+      "synthesize",
+      "validate_citations"
+    ],
+    "planner_type": "deterministic task router with evidence-dependent tool decisions"
+  },
+  "trace": [
+    {
+      "state": "plan",
+      "tool": "planner",
+      "input": "Which languages are explored?",
+      "output": {
+        "task": "qa",
+        "question": "Which languages are explored?",
+        "jobs": [
+          {
+            "paper_id": "2004.02334",
+            "dimension": "question",
+            "query": "Which languages are explored?",
+            "section": null
+          }
+        ],
+        "steps": [
+          "plan",
+          "retrieve",
+          "verify",
+          "retry_if_missing",
+          "synthesize",
+          "validate_citations"
+        ],
+        "planner_type": "deterministic task router with evidence-dependent tool decisions"
+      }
+    },
+    {
+      "state": "retrieve",
+      "tool": "research_retrieval",
+      "input": {
+        "paper_id": "2004.02334",
+        "dimension": "question",
+        "query": "Which languages are explored?",
+        "section": null,
+        "method": "dense"
+      },
+      "output": [
+        {
+          "chunk_id": "2004.02334:c0017",
+          "score": 0.28434616327285767
+        },
+        {
+          "chunk_id": "2004.02334:c0043",
+          "score": 0.2819795608520508
+        },
+        {
+          "chunk_id": "2004.02334:c0033",
+          "score": 0.24992632865905762
+        },
+        {
+          "chunk_id": "2004.02334:c0020",
+          "score": 0.2400464117527008
+        },
+        {
+          "chunk_id": "2004.02334:c0012",
+          "score": 0.21279849112033844
+        }
+      ]
+    },
+    {
+      "state": "verify",
+      "tool": "evidence_verification",
+      "input": {
+        "paper_id": "2004.02334",
+        "dimension": "question"
+      },
+      "output": {
+        "sufficient": true,
+        "rejected_ids": [
+          "2004.02334:c0033",
+          "2004.02334:c0020",
+          "2004.02334:c0012"
+        ],
+        "reason": "Relevant text and valid source metadata found.",
+        "threshold": 0.25,
+        "check_type": "lexical overlap OR embedding cosine; not entailment"
+      }
+    },
+    {
+      "state": "synthesize",
+      "tool": "answer_generation",
+      "input": {
+        "chunk_ids": [
+          "2004.02334:c0017",
+          "2004.02334:c0043"
+        ]
+      },
+      "output": {
+        "raw_answer": "German (De) and English (En)",
+        "fallback": true
+      }
+    },
+    {
+      "state": "validate_citations",
+      "tool": "citation_validator",
+      "output": {
+        "valid": true,
+        "cited_ids": [
+          "E1",
+          "E2"
+        ],
+        "invalid_ids": [],
+        "check": "identifier membership, not semantic entailment"
+      }
+    }
+  ],
+  "coverage": [
+    {
+      "paper_id": "2004.02334",
+      "dimension": "question",
+      "found": true
+    }
+  ],
+  "retry_count": 0,
+  "elapsed_seconds": 2.756,
+  "verification_enabled": true,
+  "trace_id": "e134ddc70c80",
+  "timestamp_utc": "2026-12-18T13:38:32.917221+00:00"
+}

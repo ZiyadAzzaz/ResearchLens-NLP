@@ -1,0 +1,247 @@
+{
+  "answer": "Insufficient evidence in the selected paper(s) to answer this question.",
+  "raw_answer": "Insufficient evidence.",
+  "sources": {
+    "E1": {
+      "chunk_id": "1905.00472:c0027",
+      "paper_id": "1905.00472",
+      "paper_title": "A system for the 2019 Sentiment, Emotion and Cognitive State Task of DARPAs LORELEI project",
+      "section": "Results",
+      "paragraph_ids": [
+        "1905.00472:s11:p1"
+      ],
+      "paragraph_texts": {
+        "1905.00472:s11:p1": "Table 6 present the official evaluation results for English and Spanish. Some information is missing since at the time of submission only partial score had been made public. As previously mentioned, the pre-trained state-of-the-art models (model I) were directly applied to the evaluation data without any adaptation. These performed reasonably well for the English data. Among the submissions of the SEC Task pilot, our systems outperformed the other competitors for both languages."
+      },
+      "page_number": null,
+      "token_count": 83,
+      "text": "English and Spanish. Some information is missing since at the time of submission only partial score had been made public. As previously mentioned, the pre-trained state-of-the-art models (model I) were directly applied to the evaluation data without any adaptation. These performed reasonably well for the English data. Among the submissions of the SEC Task pilot, our systems outperformed the other competitors for both languages.",
+      "score": 0.42768627405166626,
+      "dense_score": 0.42768627405166626,
+      "bm25_score": 5.440860047025024,
+      "method": "dense"
+    },
+    "E2": {
+      "chunk_id": "1905.00472:c0026",
+      "paper_id": "1905.00472",
+      "paper_title": "A system for the 2019 Sentiment, Emotion and Cognitive State Task of DARPAs LORELEI project",
+      "section": "Results",
+      "paragraph_ids": [
+        "1905.00472:s11:p0",
+        "1905.00472:s11:p1"
+      ],
+      "paragraph_texts": {
+        "1905.00472:s11:p0": "Model performance during train is presented in Table 5 . While all the models outperformed the baselines, not all of them did so with a significant margin due to the robustness of the baselines selected. The ones found to be significantly better than the baselines were models IIb (Domain-specific) and IIc (Twitter-only) (permutation test, $n = 10^5$ both $p < 0.05$ ). The difference in precision between model IIb and IIc points out to the former making the wrong predictions for news articles. These errors are most likely in selecting the wrong supporting segment. Moreover, even though models IIa-c only produce negative labels, they still achieve improved performance over the state-of-the-art systems, highlighting the highly skewed nature of the training dataset.",
+        "1905.00472:s11:p1": "Table 6 present the official evaluation results for English and Spanish. Some information is missing since at the time of submission only partial score had been made public. As previously mentioned, the pre-trained state-of-the-art models (model I) were directly applied to the evaluation data without any adaptation. These performed reasonably well for the English data. Among the submissions of the SEC Task pilot, our systems outperformed the other competitors for both languages."
+      },
+      "page_number": null,
+      "token_count": 220,
+      "text": "Model performance during train is presented in Table 5 . While all the models outperformed the baselines, not all of them did so with a significant margin due to the robustness of the baselines selected. The ones found to be significantly better than the baselines were models IIb (Domain-specific) and IIc (Twitter-only) (permutation test, $n = 10^5$ both $p < 0.05$ ). The difference in precision between model IIb and IIc points out to the former making the wrong predictions for news articles. These errors are most likely in selecting the wrong supporting segment. Moreover, even though models IIa-c only produce negative labels, they still achieve improved performance over the state-of-the-art systems, highlighting the highly skewed nature of the training dataset.\n\nTable 6 present the official evaluation results for English and Spanish. Some information is missing since at the time of submission only partial score had been made public. As previously mentioned, the pre-trained state-of-the-art models (model",
+      "score": 0.36096054315567017,
+      "dense_score": 0.36096054315567017,
+      "bm25_score": 4.155607188132327,
+      "method": "dense"
+    },
+    "E3": {
+      "chunk_id": "1905.00472:c0004",
+      "paper_id": "1905.00472",
+      "paper_title": "A system for the 2019 Sentiment, Emotion and Cognitive State Task of DARPAs LORELEI project",
+      "section": "Introduction",
+      "paragraph_ids": [
+        "1905.00472:s1:p1",
+        "1905.00472:s1:p2"
+      ],
+      "paragraph_texts": {
+        "1905.00472:s1:p1": "Opinion mining and sentiment analysis techniques offer a viable way of addressing these needs, with complementary insights to what keyword searches or topic and event extraction might offer BIBREF8 . Studies have shown that sentiment analysis of social media during crises can be useful to support response coordination BIBREF9 or provide information about which audiences might be affected by emerging risk events BIBREF10 . For example, identifying tweets labeled as “fear” might support responders on assessing mental health effects among the affected population BIBREF11 . Given the critical and global nature of the HADR events, tools must process information quickly, from a variety of sources and languages, making it easily accessible to first responders and decision makers for damage assessment and to launch relief efforts accordingly BIBREF12 , BIBREF13 . However, research efforts in these tasks are primarily focused on high resource languages such as English, even though such crises may happen anywhere in the world.",
+        "1905.00472:s1:p2": "The LORELEI program provides a framework for developing and testing systems for real-time humanitarian crises response in the context of low-resource languages. The working scenario is as follows: a sudden state of danger requiring immediate action has been identified in a region which communicates in a low resource language. Under strict time constraints, participants are expected to build systems that can: translate documents as necessary, identify relevant named entities and identify the underlying situation BIBREF14 . Situational information is encoded in the form of Situation Frames — data structures with fields identifying and characterizing the crisis type. The program's objective is the rapid deployment of systems that can process text or speech audio from a variety of sources, including newscasts, news articles, blogs and social media posts, all in the local language, and populate these Situation Frames. While the task of identifying Situation Frames is similar to existing tasks in literature (e.g., slot filling), it is defined by the very limited availability of data BIBREF15 . This lack of data requires the use of simpler but more robust models and the utilization of transfer learning or data augmentation techniques."
+      },
+      "page_number": null,
+      "token_count": 220,
+      "text": ", research efforts in these tasks are primarily focused on high resource languages such as English, even though such crises may happen anywhere in the world.\n\nThe LORELEI program provides a framework for developing and testing systems for real-time humanitarian crises response in the context of low-resource languages. The working scenario is as follows: a sudden state of danger requiring immediate action has been identified in a region which communicates in a low resource language. Under strict time constraints, participants are expected to build systems that can: translate documents as necessary, identify relevant named entities and identify the underlying situation BIBREF14 . Situational information is encoded in the form of Situation Frames — data structures with fields identifying and characterizing the crisis type. The program's objective is the rapid deployment of systems that can process text or speech audio from a variety of sources, including newscasts, news articles, blogs and social media posts, all in the local language, and populate these Situation Frames. While the task of identifying Situation Frames is similar to existing tasks in literature (e.g., slot filling), it is defined by",
+      "score": 0.333341509103775,
+      "dense_score": 0.333341509103775,
+      "bm25_score": 5.481348918059322,
+      "method": "dense"
+    },
+    "E4": {
+      "chunk_id": "1905.00472:c0000",
+      "paper_id": "1905.00472",
+      "paper_title": "A system for the 2019 Sentiment, Emotion and Cognitive State Task of DARPAs LORELEI project",
+      "section": "Abstract",
+      "paragraph_ids": [
+        "1905.00472:s0:p0"
+      ],
+      "paragraph_texts": {
+        "1905.00472:s0:p0": "During the course of a Humanitarian Assistance-Disaster Relief (HADR) crisis, that can happen anywhere in the world, real-time information is often posted online by the people in need of help which, in turn, can be used by different stakeholders involved with management of the crisis. Automated processing of such posts can considerably improve the effectiveness of such efforts; for example, understanding the aggregated emotion from affected populations in specific areas may help inform decision-makers on how to best allocate resources for an effective disaster response. However, these efforts may be severely limited by the availability of resources for the local language. The ongoing DARPA project Low Resource Languages for Emergent Incidents (LORELEI) aims to further language processing technologies for low resource languages in the context of such a humanitarian crisis. In this work, we describe our submission for the 2019 Sentiment, Emotion and Cognitive state (SEC) pilot task of the LORELEI project. We describe a collection of sentiment analysis systems included in our submission along with the features extracted. Our fielded systems obtained the best results in both English and Spanish language evaluations of the SEC pilot task."
+      },
+      "page_number": null,
+      "token_count": 220,
+      "text": "During the course of a Humanitarian Assistance-Disaster Relief (HADR) crisis, that can happen anywhere in the world, real-time information is often posted online by the people in need of help which, in turn, can be used by different stakeholders involved with management of the crisis. Automated processing of such posts can considerably improve the effectiveness of such efforts; for example, understanding the aggregated emotion from affected populations in specific areas may help inform decision-makers on how to best allocate resources for an effective disaster response. However, these efforts may be severely limited by the availability of resources for the local language. The ongoing DARPA project Low Resource Languages for Emergent Incidents (LORELEI) aims to further language processing technologies for low resource languages in the context of such a humanitarian crisis. In this work, we describe our submission for the 2019 Sentiment, Emotion and Cognitive state (SEC) pilot task of the LORELEI project. We describe a collection of sentiment analysis systems included in our submission along with the features extracted. Our fielded systems obtained the best results in both English and Spanish language evaluations of",
+      "score": 0.3196536898612976,
+      "dense_score": 0.3196536898612976,
+      "bm25_score": 3.473582452055579,
+      "method": "dense"
+    },
+    "E5": {
+      "chunk_id": "1905.00472:c0009",
+      "paper_id": "1905.00472",
+      "paper_title": "A system for the 2019 Sentiment, Emotion and Cognitive State Task of DARPAs LORELEI project",
+      "section": "Problem Definition",
+      "paragraph_ids": [
+        "1905.00472:s3:p0"
+      ],
+      "paragraph_texts": {
+        "1905.00472:s3:p0": "This section describes the SEC task in the LORELEI program along with the dataset, evaluation conditions and metrics."
+      },
+      "page_number": null,
+      "token_count": 23,
+      "text": "This section describes the SEC task in the LORELEI program along with the dataset, evaluation conditions and metrics.",
+      "score": 0.2647705674171448,
+      "dense_score": 0.2647705674171448,
+      "bm25_score": 1.364487899475243,
+      "method": "dense"
+    }
+  },
+  "abstained": true,
+  "citation_validation": {
+    "valid": true,
+    "cited_ids": [],
+    "invalid_ids": []
+  },
+  "fallback": false,
+  "plan": {
+    "task": "qa",
+    "question": "Did the system perform well on low-resource languages?",
+    "jobs": [
+      {
+        "paper_id": "1905.00472",
+        "dimension": "question",
+        "query": "Did the system perform well on low-resource languages?",
+        "section": null
+      }
+    ],
+    "steps": [
+      "plan",
+      "retrieve",
+      "verify",
+      "retry_if_missing",
+      "synthesize",
+      "validate_citations"
+    ],
+    "planner_type": "deterministic task router with evidence-dependent tool decisions"
+  },
+  "trace": [
+    {
+      "state": "plan",
+      "tool": "planner",
+      "input": "Did the system perform well on low-resource languages?",
+      "output": {
+        "task": "qa",
+        "question": "Did the system perform well on low-resource languages?",
+        "jobs": [
+          {
+            "paper_id": "1905.00472",
+            "dimension": "question",
+            "query": "Did the system perform well on low-resource languages?",
+            "section": null
+          }
+        ],
+        "steps": [
+          "plan",
+          "retrieve",
+          "verify",
+          "retry_if_missing",
+          "synthesize",
+          "validate_citations"
+        ],
+        "planner_type": "deterministic task router with evidence-dependent tool decisions"
+      }
+    },
+    {
+      "state": "retrieve",
+      "tool": "research_retrieval",
+      "input": {
+        "paper_id": "1905.00472",
+        "dimension": "question",
+        "query": "Did the system perform well on low-resource languages?",
+        "section": null,
+        "method": "dense"
+      },
+      "output": [
+        {
+          "chunk_id": "1905.00472:c0027",
+          "score": 0.42768627405166626
+        },
+        {
+          "chunk_id": "1905.00472:c0026",
+          "score": 0.36096054315567017
+        },
+        {
+          "chunk_id": "1905.00472:c0004",
+          "score": 0.333341509103775
+        },
+        {
+          "chunk_id": "1905.00472:c0000",
+          "score": 0.3196536898612976
+        },
+        {
+          "chunk_id": "1905.00472:c0009",
+          "score": 0.2647705674171448
+        }
+      ]
+    },
+    {
+      "state": "verify",
+      "tool": "evidence_verification",
+      "input": {
+        "paper_id": "1905.00472",
+        "dimension": "question"
+      },
+      "output": {
+        "sufficient": true,
+        "rejected_ids": [],
+        "reason": "Relevant text and valid source metadata found.",
+        "threshold": 0.25,
+        "check_type": "lexical overlap OR embedding cosine; not entailment"
+      }
+    },
+    {
+      "state": "synthesize",
+      "tool": "answer_generation",
+      "input": {
+        "chunk_ids": [
+          "1905.00472:c0027",
+          "1905.00472:c0026",
+          "1905.00472:c0004",
+          "1905.00472:c0000",
+          "1905.00472:c0009"
+        ]
+      },
+      "output": {
+        "raw_answer": "Insufficient evidence.",
+        "fallback": false
+      }
+    },
+    {
+      "state": "validate_citations",
+      "tool": "citation_validator",
+      "output": {
+        "valid": true,
+        "cited_ids": [],
+        "invalid_ids": []
+      }
+    }
+  ],
+  "coverage": [
+    {
+      "paper_id": "1905.00472",
+      "dimension": "question",
+      "found": true
+    }
+  ],
+  "retry_count": 0,
+  "elapsed_seconds": 8.393,
+  "verification_enabled": true,
+  "trace_id": "4d218e667117",
+  "timestamp_utc": "2026-12-18T13:37:53.394465+00:00"
+}

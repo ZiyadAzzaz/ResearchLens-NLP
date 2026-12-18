@@ -1,0 +1,267 @@
+{
+  "answer": "Retrieved evidence excerpts (the model answer did not pass citation checks):\n\n> This research is based upon work supported in part by the Office of the Director of National Intelligence (ODNI), Intelligence Advanced Research Projects Activity (IARPA), via contract # FA8650-17-C-9116, and by research sponsored by Air Force Research Laboratory (AFRL) under agreement number FA8750-19-1-1000. The views and conclusions contained herein are those of the authors and should not be interpreted as necessarily representing the official policies, either expressed or implied, of ODNI, IARPA, Air Force Laboratory, DARPA, or the U.S. Government. The U.S. Government is authorized to reproduce and distribute reprints for governmental pur [E1]\n\n> Untreated, class imbalance leads to bias based on class frequencies. Specifically, classification learning algorithms focus on frequent classes while paying relatively less importance to infrequent classes. Frequency-based bias leads to a poor recall of infrequent classes.\n\nWhen a model is used in a domain mismatch scenario, i.e. where a test set's distribution does not match the training set's distribution, model performance generally degrades. It is not surprising that frequency-biased classifiers show particular degradation in domain mismatch scenarios, as types that were infrequent in the training distribution and were ignored by learning [E2]\n\n> Table 3: Correlation analysis of class rank vs precision and class rank vs recall on De-En NMT experiments. All numbers are Pearson correlation coefficients. Rows are in descending order by target vocabulary size (i.e number of classes), and retain the same IDs as in Table 2 for cross-referencing. Correlation indicates the undesired bias on classes based on class frequency. A smaller BPE vocabulary undoes some of the correlations due to the reduction in class imbalance. [E3]",
+  "raw_answer": "De-En NMT",
+  "sources": {
+    "E1": {
+      "chunk_id": "2004.02334:c0037",
+      "paper_id": "2004.02334",
+      "paper_title": "Neural Machine Translation with Imbalanced Classes",
+      "section": "Acknowledgments",
+      "paragraph_ids": [
+        "2004.02334:s18:p0"
+      ],
+      "paragraph_texts": {
+        "2004.02334:s18:p0": "This research is based upon work supported in part by the Office of the Director of National Intelligence (ODNI), Intelligence Advanced Research Projects Activity (IARPA), via contract # FA8650-17-C-9116, and by research sponsored by Air Force Research Laboratory (AFRL) under agreement number FA8750-19-1-1000. The views and conclusions contained herein are those of the authors and should not be interpreted as necessarily representing the official policies, either expressed or implied, of ODNI, IARPA, Air Force Laboratory, DARPA, or the U.S. Government. The U.S. Government is authorized to reproduce and distribute reprints for governmental purposes notwithstanding any copyright annotation therein."
+      },
+      "page_number": null,
+      "token_count": 155,
+      "text": "This research is based upon work supported in part by the Office of the Director of National Intelligence (ODNI), Intelligence Advanced Research Projects Activity (IARPA), via contract # FA8650-17-C-9116, and by research sponsored by Air Force Research Laboratory (AFRL) under agreement number FA8750-19-1-1000. The views and conclusions contained herein are those of the authors and should not be interpreted as necessarily representing the official policies, either expressed or implied, of ODNI, IARPA, Air Force Laboratory, DARPA, or the U.S. Government. The U.S. Government is authorized to reproduce and distribute reprints for governmental purposes notwithstanding any copyright annotation therein.",
+      "score": 0.3020128905773163,
+      "dense_score": 0.3020128905773163,
+      "bm25_score": 0.0,
+      "method": "dense"
+    },
+    "E2": {
+      "chunk_id": "2004.02334:c0009",
+      "paper_id": "2004.02334",
+      "paper_title": "Neural Machine Translation with Imbalanced Classes",
+      "section": "Classifier based NLG ::: Balanced Classes for Token Classifier",
+      "paragraph_ids": [
+        "2004.02334:s3:p0",
+        "2004.02334:s3:p1",
+        "2004.02334:s3:p2"
+      ],
+      "paragraph_texts": {
+        "2004.02334:s3:p0": "Untreated, class imbalance leads to bias based on class frequencies. Specifically, classification learning algorithms focus on frequent classes while paying relatively less importance to infrequent classes. Frequency-based bias leads to a poor recall of infrequent classes.",
+        "2004.02334:s3:p1": "When a model is used in a domain mismatch scenario, i.e. where a test set's distribution does not match the training set's distribution, model performance generally degrades. It is not surprising that frequency-biased classifiers show particular degradation in domain mismatch scenarios, as types that were infrequent in the training distribution and were ignored by learning algorithm may appear with high frequency in the newer domain. koehn2017sixchallenges showed empirical evidence of poor generalization of NMT to out-of-domain datasets.",
+        "2004.02334:s3:p2": "In other classification tasks, where each instance is classified independently, methods such as up-sampling the infrequent classes and down-sampling frequent classes are used. In NMT, since the classification is done within the context of sequences, it is possible to accomplish the objective of balancing by altering the lengths of sequences. This phenomenon of achieving balance by altering the sequence lengths is indirectly achieved by, e.g., BPE subword segmentation BIBREF5."
+      },
+      "page_number": null,
+      "token_count": 220,
+      "text": "Untreated, class imbalance leads to bias based on class frequencies. Specifically, classification learning algorithms focus on frequent classes while paying relatively less importance to infrequent classes. Frequency-based bias leads to a poor recall of infrequent classes.\n\nWhen a model is used in a domain mismatch scenario, i.e. where a test set's distribution does not match the training set's distribution, model performance generally degrades. It is not surprising that frequency-biased classifiers show particular degradation in domain mismatch scenarios, as types that were infrequent in the training distribution and were ignored by learning algorithm may appear with high frequency in the newer domain. koehn2017sixchallenges showed empirical evidence of poor generalization of NMT to out-of-domain datasets.\n\nIn other classification tasks, where each instance is classified independently, methods such as up-sampling the infrequent classes and down-sampling frequent classes are used. In NMT, since the classification is done within the context of sequences, it",
+      "score": 0.2937626540660858,
+      "dense_score": 0.2937626540660858,
+      "bm25_score": 2.4012849199666393,
+      "method": "dense"
+    },
+    "E3": {
+      "chunk_id": "2004.02334:c0044",
+      "paper_id": "2004.02334",
+      "paper_title": "Neural Machine Translation with Imbalanced Classes",
+      "section": "Figure/table caption",
+      "paragraph_ids": [
+        "2004.02334:caption6"
+      ],
+      "paragraph_texts": {
+        "2004.02334:caption6": "Table 3: Correlation analysis of class rank vs precision and class rank vs recall on De-En NMT experiments. All numbers are Pearson correlation coefficients. Rows are in descending order by target vocabulary size (i.e number of classes), and retain the same IDs as in Table 2 for cross-referencing. Correlation indicates the undesired bias on classes based on class frequency. A smaller BPE vocabulary undoes some of the correlations due to the reduction in class imbalance."
+      },
+      "page_number": null,
+      "token_count": 98,
+      "text": "Table 3: Correlation analysis of class rank vs precision and class rank vs recall on De-En NMT experiments. All numbers are Pearson correlation coefficients. Rows are in descending order by target vocabulary size (i.e number of classes), and retain the same IDs as in Table 2 for cross-referencing. Correlation indicates the undesired bias on classes based on class frequency. A smaller BPE vocabulary undoes some of the correlations due to the reduction in class imbalance.",
+      "score": 0.2920750379562378,
+      "dense_score": 0.2920750379562378,
+      "bm25_score": 0.0,
+      "method": "dense"
+    },
+    "E4": {
+      "chunk_id": "2004.02334:c0024",
+      "paper_id": "2004.02334",
+      "paper_title": "Neural Machine Translation with Imbalanced Classes",
+      "section": "Measuring Classifier Bias due to Imbalance",
+      "paragraph_ids": [
+        "2004.02334:s10:p0"
+      ],
+      "paragraph_texts": {
+        "2004.02334:s10:p0": "In a typical classification setting with imbalanced classes, the classifier learns an undesired bias based on frequencies. Specifically, a biased classifier overclassifies frequent classes, leading to over recall but poor precision of frequent words, and underclassifies rare classes, leading to poor recall of rare words. An improvement in balancing the class distribution, therefore, debiases in this regard, leading to improvement in the precision of frequent classes as well as recall of infrequent classes. BLEU focuses only on the precision of classes; except for adding a global brevity penalty, it is ignorant to the poor recall of infrequent classes. Therefore, the numbers reported in Table TABREF15 capture only a part of the improvement from balanced classes. In this section we perform a detailed analysis of the impact of class balancing by considering both precision and recall of classes. We accomplish this in two stages: First, we define a method to measure the bias of the model for classes based on their frequencies. Second, we track the bias in relation to vocabulary size and class imbalance on all our experiments."
+      },
+      "page_number": null,
+      "token_count": 46,
+      "text": "accomplish this in two stages: First, we define a method to measure the bias of the model for classes based on their frequencies. Second, we track the bias in relation to vocabulary size and class imbalance on all our experiments.",
+      "score": 0.28580838441848755,
+      "dense_score": 0.28580838441848755,
+      "bm25_score": 0.0,
+      "method": "dense"
+    },
+    "E5": {
+      "chunk_id": "2004.02334:c0002",
+      "paper_id": "2004.02334",
+      "paper_title": "Neural Machine Translation with Imbalanced Classes",
+      "section": "Introduction",
+      "paragraph_ids": [
+        "2004.02334:s1:p1",
+        "2004.02334:s1:p2",
+        "2004.02334:s1:p3"
+      ],
+      "paragraph_texts": {
+        "2004.02334:s1:p1": "Since the parameters of ML classification models are estimated from training data, certain biases in the training data affect the final performance of model. Among those biases, class imbalance is a topic of our interest. Class imbalance is said to exist when one or more classes are not of approximately equal frequency in data. The effect of class imbalance has been extensively studied in several domains where classifiers are used (see Section SECREF32). With neural networks, the imbalanced learning is mostly targeted to computer vision tasks; NLP tasks are underexplored BIBREF4. Word types in natural language models follow a Zipfian distribution, i.e. in any natural language corpus, we observe that a few types are extremely frequent and the vast number of others lie on the long tail of infrequency. The Zipfian distribution thus causes two problems to the classifier based NLG systems:",
+        "2004.02334:s1:p2": "Open-ended Vocabulary: Treating each word type in the vocabulary as a class of ML classifier does not cover the entire vocabulary, because the vocabulary is open-ended and classifiers model a finite set of classes only.",
+        "2004.02334:s1:p3": "Imbalanced Classes: There are a few extremely frequent types and many infrequent types, causing an extreme imbalance. Such an imbalance, in other domains where classifiers are used, has been known to cause undesired biases and severe degradation in the performance BIBREF4."
+      },
+      "page_number": null,
+      "token_count": 220,
+      "text": "exist when one or more classes are not of approximately equal frequency in data. The effect of class imbalance has been extensively studied in several domains where classifiers are used (see Section SECREF32). With neural networks, the imbalanced learning is mostly targeted to computer vision tasks; NLP tasks are underexplored BIBREF4. Word types in natural language models follow a Zipfian distribution, i.e. in any natural language corpus, we observe that a few types are extremely frequent and the vast number of others lie on the long tail of infrequency. The Zipfian distribution thus causes two problems to the classifier based NLG systems:\n\nOpen-ended Vocabulary: Treating each word type in the vocabulary as a class of ML classifier does not cover the entire vocabulary, because the vocabulary is open-ended and classifiers model a finite set of classes only.\n\nImbalanced Classes: There are a few extremely frequent types and many infrequent types, causing an extreme imbalance. Such an imbalance, in other domains where class",
+      "score": 0.2828614115715027,
+      "dense_score": 0.2828614115715027,
+      "bm25_score": 0.0,
+      "method": "dense"
+    }
+  },
+  "abstained": false,
+  "citation_validation": {
+    "valid": true,
+    "cited_ids": [
+      "E1",
+      "E2",
+      "E3"
+    ],
+    "invalid_ids": [],
+    "check": "identifier membership, not semantic entailment"
+  },
+  "raw_citation_validation": {
+    "valid": false,
+    "cited_ids": [],
+    "invalid_ids": [],
+    "check": "identifier membership, not semantic entailment"
+  },
+  "fallback": true,
+  "plan": {
+    "task": "qa",
+    "question": "What datasets do they look at?",
+    "jobs": [
+      {
+        "paper_id": "2004.02334",
+        "dimension": "question",
+        "query": "What datasets do they look at?",
+        "section": null
+      }
+    ],
+    "steps": [
+      "plan",
+      "retrieve",
+      "verify",
+      "retry_if_missing",
+      "synthesize",
+      "validate_citations"
+    ],
+    "planner_type": "deterministic task router with evidence-dependent tool decisions"
+  },
+  "trace": [
+    {
+      "state": "plan",
+      "tool": "planner",
+      "input": "What datasets do they look at?",
+      "output": {
+        "task": "qa",
+        "question": "What datasets do they look at?",
+        "jobs": [
+          {
+            "paper_id": "2004.02334",
+            "dimension": "question",
+            "query": "What datasets do they look at?",
+            "section": null
+          }
+        ],
+        "steps": [
+          "plan",
+          "retrieve",
+          "verify",
+          "retry_if_missing",
+          "synthesize",
+          "validate_citations"
+        ],
+        "planner_type": "deterministic task router with evidence-dependent tool decisions"
+      }
+    },
+    {
+      "state": "retrieve",
+      "tool": "research_retrieval",
+      "input": {
+        "paper_id": "2004.02334",
+        "dimension": "question",
+        "query": "What datasets do they look at?",
+        "section": null,
+        "method": "dense"
+      },
+      "output": [
+        {
+          "chunk_id": "2004.02334:c0037",
+          "score": 0.3020128905773163
+        },
+        {
+          "chunk_id": "2004.02334:c0009",
+          "score": 0.2937626540660858
+        },
+        {
+          "chunk_id": "2004.02334:c0044",
+          "score": 0.2920750379562378
+        },
+        {
+          "chunk_id": "2004.02334:c0024",
+          "score": 0.28580838441848755
+        },
+        {
+          "chunk_id": "2004.02334:c0002",
+          "score": 0.2828614115715027
+        }
+      ]
+    },
+    {
+      "state": "verify",
+      "tool": "evidence_verification",
+      "input": {
+        "paper_id": "2004.02334",
+        "dimension": "question"
+      },
+      "output": {
+        "sufficient": true,
+        "rejected_ids": [],
+        "reason": "Relevant text and valid source metadata found.",
+        "threshold": 0.25,
+        "check_type": "lexical overlap OR embedding cosine; not entailment"
+      }
+    },
+    {
+      "state": "synthesize",
+      "tool": "answer_generation",
+      "input": {
+        "chunk_ids": [
+          "2004.02334:c0037",
+          "2004.02334:c0009",
+          "2004.02334:c0044",
+          "2004.02334:c0024",
+          "2004.02334:c0002"
+        ]
+      },
+      "output": {
+        "raw_answer": "De-En NMT",
+        "fallback": true
+      }
+    },
+    {
+      "state": "validate_citations",
+      "tool": "citation_validator",
+      "output": {
+        "valid": true,
+        "cited_ids": [
+          "E1",
+          "E2",
+          "E3"
+        ],
+        "invalid_ids": [],
+        "check": "identifier membership, not semantic entailment"
+      }
+    }
+  ],
+  "coverage": [
+    {
+      "paper_id": "2004.02334",
+      "dimension": "question",
+      "found": true
+    }
+  ],
+  "retry_count": 0,
+  "elapsed_seconds": 7.159,
+  "verification_enabled": true,
+  "trace_id": "0f1abb49cce8",
+  "timestamp_utc": "2026-12-18T13:40:34.769226+00:00"
+}

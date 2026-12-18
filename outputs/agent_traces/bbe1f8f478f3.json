@@ -1,0 +1,246 @@
+{
+  "answer": "Insufficient evidence in the selected paper(s) to answer this question.",
+  "raw_answer": "Insufficient evidence.",
+  "sources": {
+    "E1": {
+      "chunk_id": "1911.03090:c0009",
+      "paper_id": "1911.03090",
+      "paper_title": "What Would Elsa Do? Freezing Layers During Transformer Fine-Tuning",
+      "section": "Experimental Setup ::: Models and Datasets",
+      "paragraph_ids": [
+        "1911.03090:s5:p0",
+        "1911.03090:s5:p1",
+        "1911.03090:s5:p2"
+      ],
+      "paragraph_texts": {
+        "1911.03090:s5:p0": "We choose BERT BIBREF0 and RoBERTa BIBREF2 as the subjects of our study, since they represent state of the art and the same architecture. XLNet BIBREF1 is another alternative; however, they use a slightly different attention structure, and our preliminary experiments encountered difficulties in reproducibility with the Transformers library. Each model has base and large variants that contain 12 and 24 layers, respectively. We denote them by appending the variant name as a subscript to the model name.",
+        "1911.03090:s5:p1": "Within each variant, the two models display slight variability in parameter count—110 and 125 million in the base variant, and 335 and 355 in the large one. These differences are mostly attributed to RoBERTa using many more embedding parameters—exactly 63% more for both variants. For in-depth, layerwise statistics, see Table TABREF4.",
+        "1911.03090:s5:p2": "For our datasets, we use the GLUE benchmark, which comprises the tasks in natural language inference, sentiment classification, linguistic acceptability, and semantic similarity. Specifically, for natural language inference (NLI), it provides the Multigenre NLI (MNLI; BIBREF16), Question NLI (QNLI; BIBREF10), Recognizing Textual Entailment (RTE; BIBREF17), and Winograd NLI BIBREF18 datasets. For semantic textual similarity and paraphrasing, it contains the Microsoft Research Paraphrase Corpus (MRPC; BIBREF19), the Semantic Textual Similarity Benchmark (STS-B; BIBREF20), and Quora Question Pairs (QQP; BIBREF21). Finally, its single-sentence tasks consist of the binary-polarity Stanford Sentiment Treebank (SST-2; BIBREF22) and the Corpus of Linguistic Acceptability (CoLA; BIBREF23)."
+      },
+      "page_number": null,
+      "token_count": 220,
+      "text": "We choose BERT BIBREF0 and RoBERTa BIBREF2 as the subjects of our study, since they represent state of the art and the same architecture. XLNet BIBREF1 is another alternative; however, they use a slightly different attention structure, and our preliminary experiments encountered difficulties in reproducibility with the Transformers library. Each model has base and large variants that contain 12 and 24 layers, respectively. We denote them by appending the variant name as a subscript to the model name.\n\nWithin each variant, the two models display slight variability in parameter count—110 and 125 million in the base variant, and 335 and 355 in the large one. These differences are mostly attributed to RoBERTa using many more embedding parameters—exactly 63% more for both variants. For in-depth, layerwise statistics, see Table TABREF4.\n\nFor our datasets, we use the GLUE benchmark, which comprises the tasks in natural language inference, sentiment classification, linguistic acceptability, and semantic similarity. Specifically, for natural language inference (NLI), it provides the",
+      "score": 0.2776694595813751,
+      "dense_score": 0.2776694595813751,
+      "bm25_score": 6.276837638957702,
+      "method": "dense"
+    },
+    "E2": {
+      "chunk_id": "1911.03090:c0020",
+      "paper_id": "1911.03090",
+      "paper_title": "What Would Elsa Do? Freezing Layers During Transformer Fine-Tuning",
+      "section": "Figure/table caption",
+      "paragraph_ids": [
+        "1911.03090:caption1"
+      ],
+      "paragraph_texts": {
+        "1911.03090:caption1": "Table 2: Reproduced results of BERT and RoBERTa on the development sets."
+      },
+      "page_number": null,
+      "token_count": 14,
+      "text": "Table 2: Reproduced results of BERT and RoBERTa on the development sets.",
+      "score": 0.27426448464393616,
+      "dense_score": 0.27426448464393616,
+      "bm25_score": 2.495446126326879,
+      "method": "dense"
+    },
+    "E3": {
+      "chunk_id": "1911.03090:c0019",
+      "paper_id": "1911.03090",
+      "paper_title": "What Would Elsa Do? Freezing Layers During Transformer Fine-Tuning",
+      "section": "Figure/table caption",
+      "paragraph_ids": [
+        "1911.03090:caption0"
+      ],
+      "paragraph_texts": {
+        "1911.03090:caption0": "Table 1: Parameter statistics for the base and large variants of BERT and RoBERTa. Note that “per-layer” indicates the number of parameters in one intermediate layer, which is more relevant to our study."
+      },
+      "page_number": null,
+      "token_count": 41,
+      "text": "Table 1: Parameter statistics for the base and large variants of BERT and RoBERTa. Note that “per-layer” indicates the number of parameters in one intermediate layer, which is more relevant to our study.",
+      "score": 0.2559286057949066,
+      "dense_score": 0.2559286057949066,
+      "bm25_score": 3.805725530264243,
+      "method": "dense"
+    },
+    "E4": {
+      "chunk_id": "1911.03090:c0014",
+      "paper_id": "1911.03090",
+      "paper_title": "What Would Elsa Do? Freezing Layers During Transformer Fine-Tuning",
+      "section": "Analysis ::: Operating Points",
+      "paragraph_ids": [
+        "1911.03090:s7:p1"
+      ],
+      "paragraph_texts": {
+        "1911.03090:s7:p1": "From the reported results in Tables TABREF6–TABREF9, fine-tuning the last output layer and task-specific layers is insufficient for all tasks—see the rows corresponding to 0, 12, and 24 frozen layers. However, we find that the first half of the model is unnecessary; the base models, for example, need fine-tuning of only 3–5 layers out of the 12 to reach 90% of the original quality—see Table TABREF7, middle subrow of each row group. Similarly, fine-tuning only a fourth of the layers is sufficient for the large models (see Table TABREF9); only 6 layers out of 24 for BERT and 7 for RoBERTa."
+      },
+      "page_number": null,
+      "token_count": 46,
+      "text": "subrow of each row group. Similarly, fine-tuning only a fourth of the layers is sufficient for the large models (see Table TABREF9); only 6 layers out of 24 for BERT and 7 for RoBERTa.",
+      "score": 0.24252639710903168,
+      "dense_score": 0.24252639710903168,
+      "bm25_score": 3.892715572112481,
+      "method": "dense"
+    },
+    "E5": {
+      "chunk_id": "1911.03090:c0016",
+      "paper_id": "1911.03090",
+      "paper_title": "What Would Elsa Do? Freezing Layers During Transformer Fine-Tuning",
+      "section": "Analysis ::: Per-Layer Study",
+      "paragraph_ids": [
+        "1911.03090:s8:p1",
+        "1911.03090:s8:p2"
+      ],
+      "paragraph_texts": {
+        "1911.03090:s8:p1": "When every component except the output layer and the task-specific layer is frozen, the fine-tuned model achieves only 64% of the original quality, on average. As more layers are fine-tuned, the model effectiveness often improves drastically—see CoLA and STS-B, the first and fourth vertical pairs of subfigures from the left. This demonstrates that gains decompose nonadditively with respect to the number of frozen initial layers. Fine-tuning subsequent layers shows diminishing returns, with every model rapidly approaching the baseline quality at fine-tuning half of the network; hence, we believe that half is a reasonable cutoff point for characterizing the models.",
+        "1911.03090:s8:p2": "Finally, for the large variants of BERT and RoBERTa on SST-2 (second subfigure from both the top and the left), we observe a surprisingly consistent increase in quality when freezing 12–16 layers. This finding suggests that these models may be overparameterized for SST-2."
+      },
+      "page_number": null,
+      "token_count": 101,
+      "text": "shing returns, with every model rapidly approaching the baseline quality at fine-tuning half of the network; hence, we believe that half is a reasonable cutoff point for characterizing the models.\n\nFinally, for the large variants of BERT and RoBERTa on SST-2 (second subfigure from both the top and the left), we observe a surprisingly consistent increase in quality when freezing 12–16 layers. This finding suggests that these models may be overparameterized for SST-2.",
+      "score": 0.20627132058143616,
+      "dense_score": 0.20627132058143616,
+      "bm25_score": 3.3759825656738625,
+      "method": "dense"
+    }
+  },
+  "abstained": true,
+  "citation_validation": {
+    "valid": true,
+    "cited_ids": [],
+    "invalid_ids": []
+  },
+  "fallback": false,
+  "plan": {
+    "task": "qa",
+    "question": "Do they test against the large version of RoBERTa?",
+    "jobs": [
+      {
+        "paper_id": "1911.03090",
+        "dimension": "question",
+        "query": "Do they test against the large version of RoBERTa?",
+        "section": null
+      }
+    ],
+    "steps": [
+      "plan",
+      "retrieve",
+      "verify",
+      "retry_if_missing",
+      "synthesize",
+      "validate_citations"
+    ],
+    "planner_type": "deterministic task router with evidence-dependent tool decisions"
+  },
+  "trace": [
+    {
+      "state": "plan",
+      "tool": "planner",
+      "input": "Do they test against the large version of RoBERTa?",
+      "output": {
+        "task": "qa",
+        "question": "Do they test against the large version of RoBERTa?",
+        "jobs": [
+          {
+            "paper_id": "1911.03090",
+            "dimension": "question",
+            "query": "Do they test against the large version of RoBERTa?",
+            "section": null
+          }
+        ],
+        "steps": [
+          "plan",
+          "retrieve",
+          "verify",
+          "retry_if_missing",
+          "synthesize",
+          "validate_citations"
+        ],
+        "planner_type": "deterministic task router with evidence-dependent tool decisions"
+      }
+    },
+    {
+      "state": "retrieve",
+      "tool": "research_retrieval",
+      "input": {
+        "paper_id": "1911.03090",
+        "dimension": "question",
+        "query": "Do they test against the large version of RoBERTa?",
+        "section": null,
+        "method": "dense"
+      },
+      "output": [
+        {
+          "chunk_id": "1911.03090:c0009",
+          "score": 0.2776694595813751
+        },
+        {
+          "chunk_id": "1911.03090:c0020",
+          "score": 0.27426448464393616
+        },
+        {
+          "chunk_id": "1911.03090:c0019",
+          "score": 0.2559286057949066
+        },
+        {
+          "chunk_id": "1911.03090:c0014",
+          "score": 0.24252639710903168
+        },
+        {
+          "chunk_id": "1911.03090:c0016",
+          "score": 0.20627132058143616
+        }
+      ]
+    },
+    {
+      "state": "verify",
+      "tool": "evidence_verification",
+      "input": {
+        "paper_id": "1911.03090",
+        "dimension": "question"
+      },
+      "output": {
+        "sufficient": true,
+        "reason": "Verification disabled for ablation."
+      }
+    },
+    {
+      "state": "synthesize",
+      "tool": "answer_generation",
+      "input": {
+        "chunk_ids": [
+          "1911.03090:c0009",
+          "1911.03090:c0020",
+          "1911.03090:c0019",
+          "1911.03090:c0014",
+          "1911.03090:c0016"
+        ]
+      },
+      "output": {
+        "raw_answer": "Insufficient evidence.",
+        "fallback": false
+      }
+    },
+    {
+      "state": "validate_citations",
+      "tool": "citation_validator",
+      "output": {
+        "valid": true,
+        "cited_ids": [],
+        "invalid_ids": []
+      }
+    }
+  ],
+  "coverage": [
+    {
+      "paper_id": "1911.03090",
+      "dimension": "question",
+      "found": true
+    }
+  ],
+  "retry_count": 0,
+  "elapsed_seconds": 6.281,
+  "verification_enabled": false,
+  "trace_id": "bbe1f8f478f3",
+  "timestamp_utc": "2026-12-18T13:37:22.454018+00:00"
+}

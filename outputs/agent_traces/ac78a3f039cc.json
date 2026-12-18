@@ -1,0 +1,265 @@
+{
+  "answer": "Retrieved evidence excerpts (the model answer did not pass citation checks):\n\n> ) which have an optimal threshold at -0.3. Also as we will see, the results proved us right achieving the best recall, yet not surpassing the precision score. This is a crucial aspect of the F-1 measure, as it is the harmonic mean it will push stronger and not linearly the result towards the lower end, so if decreasing the threshold, increases the recall linearly and decreases also the precision linearly, balancing both will consequently yield a better F-1 score.\n\nAlthough in Fig. FIGREF26, the curve fitted is parabolic, in the interval between -0.2 and 0, the score is almost linear (and strongly monotone decreasing) giving a good indication  [E1]\n\n> samples without any prediction. We did not assign any labels to them, as such post-process could be hurtful in the test set, although in the development it yielded the best result (fixing null).\n\nIn Table TABREF27, the results of the one-vs-all approach regarding the true negative, false positives, false negatives and true positives for the different threshold 0, -0.25 and LCA are shown. Applying other threshold than 0 caused the number of true positives to increase without much hurting the number of true negatives. In fact, the number of false positives and false negatives became much more similar for -0.25 and LCA than for 0. This results i [E2]\n\n> Table 5: Results of subtask A, best micro F-1 score by team [E3]",
+  "raw_answer": "Yes, the paper reports F1-scores with and without post-processing for the second task.",
+  "sources": {
+    "E1": {
+      "chunk_id": "1908.06493:c0020",
+      "paper_id": "1908.06493",
+      "paper_title": "TwistBytes -- Hierarchical Classification at GermEval 2019: walking the fine line (of recall and precision)",
+      "section": "Experiments ::: Preliminary Experiments on Development Set",
+      "paragraph_ids": [
+        "1908.06493:s12:p3",
+        "1908.06493:s12:p4",
+        "1908.06493:s12:p5"
+      ],
+      "paragraph_texts": {
+        "1908.06493:s12:p3": "In Fig. FIGREF26, a graph showing the dependency between the threshold set and the micro F-1 score achieved in the development set is depicted. The curve fitted was $a*x^2+b*x+c$ which has the maximum at approx. -0.2. We chose -0.25 in the expectation that the test set would not be exactly as the development set and based on our previous experience with other multi-label datasets (such as the RCv1-v2) which have an optimal threshold at -0.3. Also as we will see, the results proved us right achieving the best recall, yet not surpassing the precision score. This is a crucial aspect of the F-1 measure, as it is the harmonic mean it will push stronger and not linearly the result towards the lower end, so if decreasing the threshold, increases the recall linearly and decreases also the precision linearly, balancing both will consequently yield a better F-1 score.",
+        "1908.06493:s12:p4": "Although in Fig. FIGREF26, the curve fitted is parabolic, in the interval between -0.2 and 0, the score is almost linear (and strongly monotone decreasing) giving a good indication that at least -0.2 should be a good threshold to produce a higher F-1 score without any loss.",
+        "1908.06493:s12:p5": "Even with such a low threshold as -0.25, there were samples without any prediction. We did not assign any labels to them, as such post-process could be hurtful in the test set, although in the development it yielded the best result (fixing null)."
+      },
+      "page_number": null,
+      "token_count": 220,
+      "text": ") which have an optimal threshold at -0.3. Also as we will see, the results proved us right achieving the best recall, yet not surpassing the precision score. This is a crucial aspect of the F-1 measure, as it is the harmonic mean it will push stronger and not linearly the result towards the lower end, so if decreasing the threshold, increases the recall linearly and decreases also the precision linearly, balancing both will consequently yield a better F-1 score.\n\nAlthough in Fig. FIGREF26, the curve fitted is parabolic, in the interval between -0.2 and 0, the score is almost linear (and strongly monotone decreasing) giving a good indication that at least -0.2 should be a good threshold to produce a higher F-1 score without any loss.\n\nEven with such a low threshold as -0.25, there were samples without any prediction. We did not assign any labels to them, as such post-process could be hurtful in the test set, although in the development it yielded the best result (fixing null",
+      "score": 0.453682541847229,
+      "dense_score": 0.453682541847229,
+      "bm25_score": 6.635891063301743,
+      "method": "dense"
+    },
+    "E2": {
+      "chunk_id": "1908.06493:c0021",
+      "paper_id": "1908.06493",
+      "paper_title": "TwistBytes -- Hierarchical Classification at GermEval 2019: walking the fine line (of recall and precision)",
+      "section": "Experiments ::: Preliminary Experiments on Development Set",
+      "paragraph_ids": [
+        "1908.06493:s12:p5",
+        "1908.06493:s12:p6"
+      ],
+      "paragraph_texts": {
+        "1908.06493:s12:p5": "Even with such a low threshold as -0.25, there were samples without any prediction. We did not assign any labels to them, as such post-process could be hurtful in the test set, although in the development it yielded the best result (fixing null).",
+        "1908.06493:s12:p6": "In Table TABREF27, the results of the one-vs-all approach regarding the true negative, false positives, false negatives and true positives for the different threshold 0, -0.25 and LCA are shown. Applying other threshold than 0 caused the number of true positives to increase without much hurting the number of true negatives. In fact, the number of false positives and false negatives became much more similar for -0.25 and LCA than for 0. This results in the score of recall and precision being also similar, in a way that the micro F-1 is increased. Also, the threshold -0.25 resulted that the number of false positive is greater than the number of false negatives, than for example -0.2. LCA produced similar results, but was more conservative having a lower false positive and higher true negative and false negative score."
+      },
+      "page_number": null,
+      "token_count": 220,
+      "text": "samples without any prediction. We did not assign any labels to them, as such post-process could be hurtful in the test set, although in the development it yielded the best result (fixing null).\n\nIn Table TABREF27, the results of the one-vs-all approach regarding the true negative, false positives, false negatives and true positives for the different threshold 0, -0.25 and LCA are shown. Applying other threshold than 0 caused the number of true positives to increase without much hurting the number of true negatives. In fact, the number of false positives and false negatives became much more similar for -0.25 and LCA than for 0. This results in the score of recall and precision being also similar, in a way that the micro F-1 is increased. Also, the threshold -0.25 resulted that the number of false positive is greater than the number of false negatives, than for example -0.2. LCA produced similar results, but was more conservative having a lower false positive and higher true",
+      "score": 0.38841670751571655,
+      "dense_score": 0.38841670751571655,
+      "bm25_score": 7.340789410171657,
+      "method": "dense"
+    },
+    "E3": {
+      "chunk_id": "1908.06493:c0035",
+      "paper_id": "1908.06493",
+      "paper_title": "TwistBytes -- Hierarchical Classification at GermEval 2019: walking the fine line (of recall and precision)",
+      "section": "Figure/table caption",
+      "paragraph_ids": [
+        "1908.06493:caption6"
+      ],
+      "paragraph_texts": {
+        "1908.06493:caption6": "Table 5: Results of subtask A, best micro F-1 score by team"
+      },
+      "page_number": null,
+      "token_count": 18,
+      "text": "Table 5: Results of subtask A, best micro F-1 score by team",
+      "score": 0.3716137409210205,
+      "dense_score": 0.3716137409210205,
+      "bm25_score": 0.0,
+      "method": "dense"
+    },
+    "E4": {
+      "chunk_id": "1908.06493:c0036",
+      "paper_id": "1908.06493",
+      "paper_title": "TwistBytes -- Hierarchical Classification at GermEval 2019: walking the fine line (of recall and precision)",
+      "section": "Figure/table caption",
+      "paragraph_ids": [
+        "1908.06493:caption7"
+      ],
+      "paragraph_texts": {
+        "1908.06493:caption7": "Table 6: Results of subtask B, best micro F-1 score by team"
+      },
+      "page_number": null,
+      "token_count": 18,
+      "text": "Table 6: Results of subtask B, best micro F-1 score by team",
+      "score": 0.36456072330474854,
+      "dense_score": 0.36456072330474854,
+      "bm25_score": 0.0,
+      "method": "dense"
+    },
+    "E5": {
+      "chunk_id": "1908.06493:c0032",
+      "paper_id": "1908.06493",
+      "paper_title": "TwistBytes -- Hierarchical Classification at GermEval 2019: walking the fine line (of recall and precision)",
+      "section": "Figure/table caption",
+      "paragraph_ids": [
+        "1908.06493:caption3"
+      ],
+      "paragraph_texts": {
+        "1908.06493:caption3": "Table 2: Micro F-1 scores of different approaches on the development set, best four values marked in bold"
+      },
+      "page_number": null,
+      "token_count": 22,
+      "text": "Table 2: Micro F-1 scores of different approaches on the development set, best four values marked in bold",
+      "score": 0.3511771559715271,
+      "dense_score": 0.3511771559715271,
+      "bm25_score": 2.046847157619418,
+      "method": "dense"
+    }
+  },
+  "abstained": false,
+  "citation_validation": {
+    "valid": true,
+    "cited_ids": [
+      "E1",
+      "E2",
+      "E3"
+    ],
+    "invalid_ids": [],
+    "check": "identifier membership, not semantic entailment"
+  },
+  "raw_citation_validation": {
+    "valid": false,
+    "cited_ids": [],
+    "invalid_ids": [],
+    "check": "identifier membership, not semantic entailment"
+  },
+  "fallback": true,
+  "plan": {
+    "task": "qa",
+    "question": "Does the paper report F1-scores with and without post-processing for the second task?",
+    "jobs": [
+      {
+        "paper_id": "1908.06493",
+        "dimension": "question",
+        "query": "Does the paper report F1-scores with and without post-processing for the second task?",
+        "section": null
+      }
+    ],
+    "steps": [
+      "plan",
+      "retrieve",
+      "verify",
+      "retry_if_missing",
+      "synthesize",
+      "validate_citations"
+    ],
+    "planner_type": "deterministic task router with evidence-dependent tool decisions"
+  },
+  "trace": [
+    {
+      "state": "plan",
+      "tool": "planner",
+      "input": "Does the paper report F1-scores with and without post-processing for the second task?",
+      "output": {
+        "task": "qa",
+        "question": "Does the paper report F1-scores with and without post-processing for the second task?",
+        "jobs": [
+          {
+            "paper_id": "1908.06493",
+            "dimension": "question",
+            "query": "Does the paper report F1-scores with and without post-processing for the second task?",
+            "section": null
+          }
+        ],
+        "steps": [
+          "plan",
+          "retrieve",
+          "verify",
+          "retry_if_missing",
+          "synthesize",
+          "validate_citations"
+        ],
+        "planner_type": "deterministic task router with evidence-dependent tool decisions"
+      }
+    },
+    {
+      "state": "retrieve",
+      "tool": "research_retrieval",
+      "input": {
+        "paper_id": "1908.06493",
+        "dimension": "question",
+        "query": "Does the paper report F1-scores with and without post-processing for the second task?",
+        "section": null,
+        "method": "dense"
+      },
+      "output": [
+        {
+          "chunk_id": "1908.06493:c0020",
+          "score": 0.453682541847229
+        },
+        {
+          "chunk_id": "1908.06493:c0021",
+          "score": 0.38841670751571655
+        },
+        {
+          "chunk_id": "1908.06493:c0035",
+          "score": 0.3716137409210205
+        },
+        {
+          "chunk_id": "1908.06493:c0036",
+          "score": 0.36456072330474854
+        },
+        {
+          "chunk_id": "1908.06493:c0032",
+          "score": 0.3511771559715271
+        }
+      ]
+    },
+    {
+      "state": "verify",
+      "tool": "evidence_verification",
+      "input": {
+        "paper_id": "1908.06493",
+        "dimension": "question"
+      },
+      "output": {
+        "sufficient": true,
+        "rejected_ids": [],
+        "reason": "Relevant text and valid source metadata found.",
+        "threshold": 0.25,
+        "check_type": "lexical overlap OR embedding cosine; not entailment"
+      }
+    },
+    {
+      "state": "synthesize",
+      "tool": "answer_generation",
+      "input": {
+        "chunk_ids": [
+          "1908.06493:c0020",
+          "1908.06493:c0021",
+          "1908.06493:c0035",
+          "1908.06493:c0036",
+          "1908.06493:c0032"
+        ]
+      },
+      "output": {
+        "raw_answer": "Yes, the paper reports F1-scores with and without post-processing for the second task.",
+        "fallback": true
+      }
+    },
+    {
+      "state": "validate_citations",
+      "tool": "citation_validator",
+      "output": {
+        "valid": true,
+        "cited_ids": [
+          "E1",
+          "E2",
+          "E3"
+        ],
+        "invalid_ids": [],
+        "check": "identifier membership, not semantic entailment"
+      }
+    }
+  ],
+  "coverage": [
+    {
+      "paper_id": "1908.06493",
+      "dimension": "question",
+      "found": true
+    }
+  ],
+  "retry_count": 0,
+  "elapsed_seconds": 10.328,
+  "verification_enabled": true,
+  "trace_id": "ac78a3f039cc",
+  "timestamp_utc": "2026-12-18T13:39:43.791105+00:00"
+}

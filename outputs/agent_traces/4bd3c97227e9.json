@@ -1,0 +1,245 @@
+{
+  "answer": "Insufficient evidence in the selected paper(s) to answer this question.",
+  "raw_answer": "Insufficient evidence.",
+  "sources": {
+    "E1": {
+      "chunk_id": "2004.04478:c0045",
+      "paper_id": "2004.04478",
+      "paper_title": "Recommendation Chart of Domains for Cross-Domain Sentiment Analysis:Findings of A 20 Domain Study",
+      "section": "Figure/table caption",
+      "paragraph_ids": [
+        "2004.04478:caption4"
+      ],
+      "paragraph_texts": {
+        "2004.04478:caption4": "Table 4: Precision and Normalised Ranking Accuracy (NRA) for top-K source domain matching over all domains."
+      },
+      "page_number": null,
+      "token_count": 24,
+      "text": "Table 4: Precision and Normalised Ranking Accuracy (NRA) for top-K source domain matching over all domains.",
+      "score": 0.5931635499000549,
+      "dense_score": 0.5931635499000549,
+      "bm25_score": 4.566410224183617,
+      "method": "dense"
+    },
+    "E2": {
+      "chunk_id": "2004.04478:c0001",
+      "paper_id": "2004.04478",
+      "paper_title": "Recommendation Chart of Domains for Cross-Domain Sentiment Analysis:Findings of A 20 Domain Study",
+      "section": "Abstract",
+      "paragraph_ids": [
+        "2004.04478:s0:p0"
+      ],
+      "paragraph_texts": {
+        "2004.04478:s0:p0": "Cross-domain sentiment analysis (CDSA) helps to address the problem of data scarcity in scenarios where labelled data for a domain (known as the target domain) is unavailable or insufficient. However, the decision to choose a domain (known as the source domain) to leverage from is, at best, intuitive. In this paper, we investigate text similarity metrics to facilitate source domain selection for CDSA. We report results on 20 domains (all possible pairs) using 11 similarity metrics. Specifically, we compare CDSA performance with these metrics for different domain-pairs to enable the selection of a suitable source domain, given a target domain. These metrics include two novel metrics for evaluating domain adaptability to help source domain selection of labelled data and utilize word and sentence-based embeddings as metrics for unlabelled data. The goal of our experiments is a recommendation chart that gives the K best source domains for CDSA for a given target domain. We show that the best K source domains returned by our similarity metrics have a precision of over 50%, for varying values of K."
+      },
+      "page_number": null,
+      "token_count": 44,
+      "text": "that gives the K best source domains for CDSA for a given target domain. We show that the best K source domains returned by our similarity metrics have a precision of over 50%, for varying values of K.",
+      "score": 0.502446174621582,
+      "dense_score": 0.502446174621582,
+      "bm25_score": 6.218583308079756,
+      "method": "dense"
+    },
+    "E3": {
+      "chunk_id": "2004.04478:c0041",
+      "paper_id": "2004.04478",
+      "paper_title": "Recommendation Chart of Domains for Cross-Domain Sentiment Analysis:Findings of A 20 Domain Study",
+      "section": "Figure/table caption",
+      "paragraph_ids": [
+        "2004.04478:caption0"
+      ],
+      "paragraph_texts": {
+        "2004.04478:caption0": "Table 1: Accuracy percentage for all train-test pairs. Domains on rows are source domains and columns are target domains. Domain labels are D1: Amazon Instant Video, D2: Automotive, D3: Baby, D4: Beauty, D5: Books, D6: Clothing Accessories, D7: Electronics, D8: Health, D9: Home, D10: Kitchen, D11: Movies TV, D12: Music, D13: Office Products, D14: Patio, D15: Pet Supplies, D15: Shoes, D16: Software, D17: Sports Outdoors, D18: Tools Home Improvement, D19: Toys Games, D20: Video Games."
+      },
+      "page_number": null,
+      "token_count": 143,
+      "text": "Table 1: Accuracy percentage for all train-test pairs. Domains on rows are source domains and columns are target domains. Domain labels are D1: Amazon Instant Video, D2: Automotive, D3: Baby, D4: Beauty, D5: Books, D6: Clothing Accessories, D7: Electronics, D8: Health, D9: Home, D10: Kitchen, D11: Movies TV, D12: Music, D13: Office Products, D14: Patio, D15: Pet Supplies, D15: Shoes, D16: Software, D17: Sports Outdoors, D18: Tools Home Improvement, D19: Toys Games, D20: Video Games.",
+      "score": 0.4980720281600952,
+      "dense_score": 0.4980720281600952,
+      "bm25_score": 5.03546755677316,
+      "method": "dense"
+    },
+    "E4": {
+      "chunk_id": "2004.04478:c0033",
+      "paper_id": "2004.04478",
+      "paper_title": "Recommendation Chart of Domains for Cross-Domain Sentiment Analysis:Findings of A 20 Domain Study",
+      "section": "Results",
+      "paragraph_ids": [
+        "2004.04478:s17:p5",
+        "2004.04478:s17:p6",
+        "2004.04478:s17:p7"
+      ],
+      "paragraph_texts": {
+        "2004.04478:s17:p5": "Figure FIGREF36 shows the number of true positives (precision) when K = 5 for each metric over the top 10 domains. The X-axis denotes the domains, whereas the Y-axis in the bar graph indicates the precision achieved by all metrics in each domain. We observe that the highest precision attained is 5, by 4 different metrics. We also observe that all the metrics reach a precision of at least 1. A similar observation is made for the remaining domains as well. Figure FIGREF37 displays the RA values of K = 5 in each metric for the top 10 domains. Here, the highest number of correct source domain rankings attained is 4 by ULM6 (ELMo) for domain D5.",
+        "2004.04478:s17:p6": "Table TABREF33 shows results for different values of K in terms of precision percentage and normalized RA (NRA) over all domains. Normalized RA is RA scaled between 0 to 1. For example, entries 45.00 and 0.200 indicate that there is 45% precision with NRA of 0.200 for the top 3 source domains.",
+        "2004.04478:s17:p7": "These are the values when the metric LM1 (Significant Words Overlap) is used to predict the top 3 source domains for all target domains. Best figures for precision and NRA have been shown in bold for all values of K in both labelled as well as unlabelled data metrics. ULM7 (Universal Sentence Encoder) outperforms all other metrics in terms of both precision and NRA for K = 3, 5, and 7. When K = 10, however, ULM6 (ELMo) outperforms ULM7 marginally at the cost of a 0.02 degradation in terms of NRA. For K = 3 and 5, ULM2 (Doc2Vec) has the least precision percentage and NRA, but UML3 (GloVe) and ULM5 (FastText Sentence) take the lowest pedestal for K = 7 and K = 10 respectively, in terms of precision percentage."
+      },
+      "page_number": null,
+      "token_count": 220,
+      "text": "is made for the remaining domains as well. Figure FIGREF37 displays the RA values of K = 5 in each metric for the top 10 domains. Here, the highest number of correct source domain rankings attained is 4 by ULM6 (ELMo) for domain D5.\n\nTable TABREF33 shows results for different values of K in terms of precision percentage and normalized RA (NRA) over all domains. Normalized RA is RA scaled between 0 to 1. For example, entries 45.00 and 0.200 indicate that there is 45% precision with NRA of 0.200 for the top 3 source domains.\n\nThese are the values when the metric LM1 (Significant Words Overlap) is used to predict the top 3 source domains for all target domains. Best figures for precision and NRA have been shown in bold for all values of K in both labelled as well as unlabelled data metrics. ULM7 (Universal Sentence Encoder) outperforms all other metrics in terms of both precision and NRA for K = 3, 5,",
+      "score": 0.4930568337440491,
+      "dense_score": 0.4930568337440491,
+      "bm25_score": 6.660048004314554,
+      "method": "dense"
+    },
+    "E5": {
+      "chunk_id": "2004.04478:c0047",
+      "paper_id": "2004.04478",
+      "paper_title": "Recommendation Chart of Domains for Cross-Domain Sentiment Analysis:Findings of A 20 Domain Study",
+      "section": "Figure/table caption",
+      "paragraph_ids": [
+        "2004.04478:caption6"
+      ],
+      "paragraph_texts": {
+        "2004.04478:caption6": "Figure 3: Ranking Accuracy for K=5 over top 10 domains. Ranking accuracy is the number of predicted source domains which are ranked correctly by the metric."
+      },
+      "page_number": null,
+      "token_count": 31,
+      "text": "Figure 3: Ranking Accuracy for K=5 over top 10 domains. Ranking accuracy is the number of predicted source domains which are ranked correctly by the metric.",
+      "score": 0.4554058313369751,
+      "dense_score": 0.4554058313369751,
+      "bm25_score": 5.590014499217679,
+      "method": "dense"
+    }
+  },
+  "abstained": true,
+  "citation_validation": {
+    "valid": true,
+    "cited_ids": [],
+    "invalid_ids": []
+  },
+  "fallback": false,
+  "plan": {
+    "task": "qa",
+    "question": "What 20 domains are available for selection of source domain?",
+    "jobs": [
+      {
+        "paper_id": "2004.04478",
+        "dimension": "question",
+        "query": "What 20 domains are available for selection of source domain?",
+        "section": null
+      }
+    ],
+    "steps": [
+      "plan",
+      "retrieve",
+      "verify",
+      "retry_if_missing",
+      "synthesize",
+      "validate_citations"
+    ],
+    "planner_type": "deterministic task router with evidence-dependent tool decisions"
+  },
+  "trace": [
+    {
+      "state": "plan",
+      "tool": "planner",
+      "input": "What 20 domains are available for selection of source domain?",
+      "output": {
+        "task": "qa",
+        "question": "What 20 domains are available for selection of source domain?",
+        "jobs": [
+          {
+            "paper_id": "2004.04478",
+            "dimension": "question",
+            "query": "What 20 domains are available for selection of source domain?",
+            "section": null
+          }
+        ],
+        "steps": [
+          "plan",
+          "retrieve",
+          "verify",
+          "retry_if_missing",
+          "synthesize",
+          "validate_citations"
+        ],
+        "planner_type": "deterministic task router with evidence-dependent tool decisions"
+      }
+    },
+    {
+      "state": "retrieve",
+      "tool": "research_retrieval",
+      "input": {
+        "paper_id": "2004.04478",
+        "dimension": "question",
+        "query": "What 20 domains are available for selection of source domain?",
+        "section": null,
+        "method": "dense"
+      },
+      "output": [
+        {
+          "chunk_id": "2004.04478:c0045",
+          "score": 0.5931635499000549
+        },
+        {
+          "chunk_id": "2004.04478:c0001",
+          "score": 0.502446174621582
+        },
+        {
+          "chunk_id": "2004.04478:c0041",
+          "score": 0.4980720281600952
+        },
+        {
+          "chunk_id": "2004.04478:c0033",
+          "score": 0.4930568337440491
+        },
+        {
+          "chunk_id": "2004.04478:c0047",
+          "score": 0.4554058313369751
+        }
+      ]
+    },
+    {
+      "state": "verify",
+      "tool": "evidence_verification",
+      "input": {
+        "paper_id": "2004.04478",
+        "dimension": "question"
+      },
+      "output": {
+        "sufficient": true,
+        "reason": "Verification disabled for ablation."
+      }
+    },
+    {
+      "state": "synthesize",
+      "tool": "answer_generation",
+      "input": {
+        "chunk_ids": [
+          "2004.04478:c0045",
+          "2004.04478:c0001",
+          "2004.04478:c0041",
+          "2004.04478:c0033",
+          "2004.04478:c0047"
+        ]
+      },
+      "output": {
+        "raw_answer": "Insufficient evidence.",
+        "fallback": false,
+        "citation_mode": "abstention"
+      }
+    },
+    {
+      "state": "validate_citations",
+      "tool": "citation_validator",
+      "output": {
+        "valid": true,
+        "cited_ids": [],
+        "invalid_ids": []
+      }
+    }
+  ],
+  "coverage": [
+    {
+      "paper_id": "2004.04478",
+      "dimension": "question",
+      "found": true
+    }
+  ],
+  "retry_count": 0,
+  "elapsed_seconds": 4.973,
+  "verification_enabled": false,
+  "trace_id": "4bd3c97227e9",
+  "timestamp_utc": "2026-12-18T13:51:53.256276+00:00"
+}

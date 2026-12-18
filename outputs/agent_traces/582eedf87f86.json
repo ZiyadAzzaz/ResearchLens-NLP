@@ -1,0 +1,261 @@
+{
+  "answer": "Retrieved evidence excerpts (the model answer did not pass citation checks):\n\n> Table 2: Results of the paraphrase and semantic similarity in Twitter task. [E1]\n\n> We evaluated our model using two classification tasks: Tweet semantic relatedness and Tweet sentiment classification. [E2]\n\n> The first evaluation is based on the SemEval 2015-Task 1: Paraphrase and Semantic Similarity in Twitter BIBREF10 . Given a pair of tweets, the goal is to predict their semantic equivalence (i.e., if they express the same or very similar meaning), through a binary yes/no judgement. The dataset provided for this task contains 18K tweet pairs for training and 1K pairs for testing, with INLINEFORM0 of these pairs being paraphrases, and INLINEFORM1 non-paraphrases. We first extract the vector representation of all the tweets in the dataset using our Tweet2Vec model. We use two features to represent a tweet pair. Given two tweet vectors INLINEFORM2 [E3]",
+  "raw_answer": "Tweet2Vec",
+  "sources": {
+    "E1": {
+      "chunk_id": "1607.07514:c0025",
+      "paper_id": "1607.07514",
+      "paper_title": "Tweet2Vec: Learning Tweet Embeddings Using Character-level CNN-LSTM Encoder-Decoder",
+      "section": "Figure/table caption",
+      "paragraph_ids": [
+        "1607.07514:caption1"
+      ],
+      "paragraph_texts": {
+        "1607.07514:caption1": "Table 2: Results of the paraphrase and semantic similarity in Twitter task."
+      },
+      "page_number": null,
+      "token_count": 16,
+      "text": "Table 2: Results of the paraphrase and semantic similarity in Twitter task.",
+      "score": 0.6811484694480896,
+      "dense_score": 0.6811484694480896,
+      "bm25_score": 8.085947491917066,
+      "method": "dense"
+    },
+    "E2": {
+      "chunk_id": "1607.07514:c0017",
+      "paper_id": "1607.07514",
+      "paper_title": "Tweet2Vec: Learning Tweet Embeddings Using Character-level CNN-LSTM Encoder-Decoder",
+      "section": "Experiments",
+      "paragraph_ids": [
+        "1607.07514:s7:p0"
+      ],
+      "paragraph_texts": {
+        "1607.07514:s7:p0": "We evaluated our model using two classification tasks: Tweet semantic relatedness and Tweet sentiment classification."
+      },
+      "page_number": null,
+      "token_count": 22,
+      "text": "We evaluated our model using two classification tasks: Tweet semantic relatedness and Tweet sentiment classification.",
+      "score": 0.6536120176315308,
+      "dense_score": 0.6536120176315308,
+      "bm25_score": 3.0786216368491846,
+      "method": "dense"
+    },
+    "E3": {
+      "chunk_id": "1607.07514:c0018",
+      "paper_id": "1607.07514",
+      "paper_title": "Tweet2Vec: Learning Tweet Embeddings Using Character-level CNN-LSTM Encoder-Decoder",
+      "section": "Semantic Relatedness",
+      "paragraph_ids": [
+        "1607.07514:s8:p0"
+      ],
+      "paragraph_texts": {
+        "1607.07514:s8:p0": "The first evaluation is based on the SemEval 2015-Task 1: Paraphrase and Semantic Similarity in Twitter BIBREF10 . Given a pair of tweets, the goal is to predict their semantic equivalence (i.e., if they express the same or very similar meaning), through a binary yes/no judgement. The dataset provided for this task contains 18K tweet pairs for training and 1K pairs for testing, with INLINEFORM0 of these pairs being paraphrases, and INLINEFORM1 non-paraphrases. We first extract the vector representation of all the tweets in the dataset using our Tweet2Vec model. We use two features to represent a tweet pair. Given two tweet vectors INLINEFORM2 and INLINEFORM3 , we compute their element-wise product INLINEFORM4 and their absolute difference INLINEFORM5 and concatenate them together (Similar to BIBREF11 ). We then train a logistic regression model on these features using the dataset. Cross-validation is used for tuning the threshold for classification. In contrast to our model, most of the methods used for this task were largely based on extensive use of feature engineering, or a combination of feature engineering with semantic spaces. Table 2 shows the performance of our model compared to the top four models in the SemEval 2015 competition, and also a model that was trained using ParagraphVec. Our model (Tweet2Vec) outperforms all these models, without resorting to extensive task-specific feature engineering."
+      },
+      "page_number": null,
+      "token_count": 220,
+      "text": "The first evaluation is based on the SemEval 2015-Task 1: Paraphrase and Semantic Similarity in Twitter BIBREF10 . Given a pair of tweets, the goal is to predict their semantic equivalence (i.e., if they express the same or very similar meaning), through a binary yes/no judgement. The dataset provided for this task contains 18K tweet pairs for training and 1K pairs for testing, with INLINEFORM0 of these pairs being paraphrases, and INLINEFORM1 non-paraphrases. We first extract the vector representation of all the tweets in the dataset using our Tweet2Vec model. We use two features to represent a tweet pair. Given two tweet vectors INLINEFORM2 and INLINEFORM3 , we compute their element-wise product INLINEFORM4 and their absolute difference INLINEFORM5 and concatenate them together (Similar to BIBREF11 ). We then train a logistic regression model on these features using the dataset. Cross-validation is",
+      "score": 0.6434401273727417,
+      "dense_score": 0.6434401273727417,
+      "bm25_score": 8.327750762119129,
+      "method": "dense"
+    },
+    "E4": {
+      "chunk_id": "1607.07514:c0022",
+      "paper_id": "1607.07514",
+      "paper_title": "Tweet2Vec: Learning Tweet Embeddings Using Character-level CNN-LSTM Encoder-Decoder",
+      "section": "Conclusion and Future Work",
+      "paragraph_ids": [
+        "1607.07514:s10:p0",
+        "1607.07514:s10:p1"
+      ],
+      "paragraph_texts": {
+        "1607.07514:s10:p0": "In this paper, we presented Tweet2Vec, a novel method for generating general-purpose vector representation of tweets, using a character-level CNN-LSTM encoder-decoder architecture. To the best of our knowledge, ours is the first attempt at learning and applying character-level tweet embeddings. Our character-level model can deal with the noisy and peculiar nature of tweets better than methods that generate embeddings at the word level. Our model is also robust to synonyms with the help of our data augmentation technique using WordNet.",
+        "1607.07514:s10:p1": "The vector representations generated by our model are generic, and thus can be applied to tasks of different nature. We evaluated our model using two different SemEval 2015 tasks: Twitter semantic relatedness, and sentiment classification. Simple, off-the-shelf logistic regression classifiers trained using the vector representations generated by our model outperformed the top-performing methods for both tasks, without the need for any extensive feature engineering. This was despite the fact that due to resource limitations, our Tweet2Vec model was trained on a relatively small set (3 million tweets). Also, our method outperformed ParagraphVec, which is an extension of Word2Vec to handle sentences. This is a small but noteworthy illustration of why our tweet embeddings are best-suited to deal with the noise and idiosyncrasies of tweets."
+      },
+      "page_number": null,
+      "token_count": 220,
+      "text": "In this paper, we presented Tweet2Vec, a novel method for generating general-purpose vector representation of tweets, using a character-level CNN-LSTM encoder-decoder architecture. To the best of our knowledge, ours is the first attempt at learning and applying character-level tweet embeddings. Our character-level model can deal with the noisy and peculiar nature of tweets better than methods that generate embeddings at the word level. Our model is also robust to synonyms with the help of our data augmentation technique using WordNet.\n\nThe vector representations generated by our model are generic, and thus can be applied to tasks of different nature. We evaluated our model using two different SemEval 2015 tasks: Twitter semantic relatedness, and sentiment classification. Simple, off-the-shelf logistic regression classifiers trained using the vector representations generated by our model outperformed the top-performing methods for both tasks, without the need for any extensive feature engineering. This was despite the fact that due to resource",
+      "score": 0.6070417165756226,
+      "dense_score": 0.6070417165756226,
+      "bm25_score": 5.814664671184612,
+      "method": "dense"
+    },
+    "E5": {
+      "chunk_id": "1607.07514:c0000",
+      "paper_id": "1607.07514",
+      "paper_title": "Tweet2Vec: Learning Tweet Embeddings Using Character-level CNN-LSTM Encoder-Decoder",
+      "section": "Abstract",
+      "paragraph_ids": [
+        "1607.07514:s0:p0"
+      ],
+      "paragraph_texts": {
+        "1607.07514:s0:p0": "We present Tweet2Vec, a novel method for generating general-purpose vector representation of tweets. The model learns tweet embeddings using character-level CNN-LSTM encoder-decoder. We trained our model on 3 million, randomly selected English-language tweets. The model was evaluated using two methods: tweet semantic similarity and tweet sentiment categorization, outperforming the previous state-of-the-art in both tasks. The evaluations demonstrate the power of the tweet embeddings generated by our model for various tweet categorization tasks. The vector representations generated by our model are generic, and hence can be applied to a variety of tasks. Though the model presented in this paper is trained on English-language tweets, the method presented can be used to learn tweet embeddings for different languages."
+      },
+      "page_number": null,
+      "token_count": 192,
+      "text": "We present Tweet2Vec, a novel method for generating general-purpose vector representation of tweets. The model learns tweet embeddings using character-level CNN-LSTM encoder-decoder. We trained our model on 3 million, randomly selected English-language tweets. The model was evaluated using two methods: tweet semantic similarity and tweet sentiment categorization, outperforming the previous state-of-the-art in both tasks. The evaluations demonstrate the power of the tweet embeddings generated by our model for various tweet categorization tasks. The vector representations generated by our model are generic, and hence can be applied to a variety of tasks. Though the model presented in this paper is trained on English-language tweets, the method presented can be used to learn tweet embeddings for different languages.",
+      "score": 0.5757336616516113,
+      "dense_score": 0.5757336616516113,
+      "bm25_score": 9.903574455420797,
+      "method": "dense"
+    }
+  },
+  "abstained": false,
+  "citation_validation": {
+    "valid": true,
+    "cited_ids": [
+      "E1",
+      "E2",
+      "E3"
+    ],
+    "invalid_ids": [],
+    "check": "identifier membership, not semantic entailment"
+  },
+  "raw_citation_validation": {
+    "valid": false,
+    "cited_ids": [],
+    "invalid_ids": [],
+    "check": "identifier membership, not semantic entailment"
+  },
+  "fallback": true,
+  "plan": {
+    "task": "qa",
+    "question": "what are the previous state of the art for tweet semantic similarity?",
+    "jobs": [
+      {
+        "paper_id": "1607.07514",
+        "dimension": "question",
+        "query": "what are the previous state of the art for tweet semantic similarity?",
+        "section": null
+      }
+    ],
+    "steps": [
+      "plan",
+      "retrieve",
+      "verify",
+      "retry_if_missing",
+      "synthesize",
+      "validate_citations"
+    ],
+    "planner_type": "deterministic task router with evidence-dependent tool decisions"
+  },
+  "trace": [
+    {
+      "state": "plan",
+      "tool": "planner",
+      "input": "what are the previous state of the art for tweet semantic similarity?",
+      "output": {
+        "task": "qa",
+        "question": "what are the previous state of the art for tweet semantic similarity?",
+        "jobs": [
+          {
+            "paper_id": "1607.07514",
+            "dimension": "question",
+            "query": "what are the previous state of the art for tweet semantic similarity?",
+            "section": null
+          }
+        ],
+        "steps": [
+          "plan",
+          "retrieve",
+          "verify",
+          "retry_if_missing",
+          "synthesize",
+          "validate_citations"
+        ],
+        "planner_type": "deterministic task router with evidence-dependent tool decisions"
+      }
+    },
+    {
+      "state": "retrieve",
+      "tool": "research_retrieval",
+      "input": {
+        "paper_id": "1607.07514",
+        "dimension": "question",
+        "query": "what are the previous state of the art for tweet semantic similarity?",
+        "section": null,
+        "method": "dense"
+      },
+      "output": [
+        {
+          "chunk_id": "1607.07514:c0025",
+          "score": 0.6811484694480896
+        },
+        {
+          "chunk_id": "1607.07514:c0017",
+          "score": 0.6536120176315308
+        },
+        {
+          "chunk_id": "1607.07514:c0018",
+          "score": 0.6434401273727417
+        },
+        {
+          "chunk_id": "1607.07514:c0022",
+          "score": 0.6070417165756226
+        },
+        {
+          "chunk_id": "1607.07514:c0000",
+          "score": 0.5757336616516113
+        }
+      ]
+    },
+    {
+      "state": "verify",
+      "tool": "evidence_verification",
+      "input": {
+        "paper_id": "1607.07514",
+        "dimension": "question"
+      },
+      "output": {
+        "sufficient": true,
+        "rejected_ids": [],
+        "reason": "Relevant text and valid source metadata found.",
+        "threshold": 0.25,
+        "check_type": "lexical overlap OR embedding cosine; not entailment"
+      }
+    },
+    {
+      "state": "synthesize",
+      "tool": "answer_generation",
+      "input": {
+        "chunk_ids": [
+          "1607.07514:c0025",
+          "1607.07514:c0017",
+          "1607.07514:c0018",
+          "1607.07514:c0022",
+          "1607.07514:c0000"
+        ]
+      },
+      "output": {
+        "raw_answer": "Tweet2Vec",
+        "fallback": true
+      }
+    },
+    {
+      "state": "validate_citations",
+      "tool": "citation_validator",
+      "output": {
+        "valid": true,
+        "cited_ids": [
+          "E1",
+          "E2",
+          "E3"
+        ],
+        "invalid_ids": [],
+        "check": "identifier membership, not semantic entailment"
+      }
+    }
+  ],
+  "coverage": [
+    {
+      "paper_id": "1607.07514",
+      "dimension": "question",
+      "found": true
+    }
+  ],
+  "retry_count": 0,
+  "elapsed_seconds": 5.924,
+  "verification_enabled": true,
+  "trace_id": "582eedf87f86",
+  "timestamp_utc": "2026-12-18T13:44:01.039553+00:00"
+}

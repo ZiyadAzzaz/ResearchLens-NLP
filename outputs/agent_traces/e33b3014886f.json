@@ -1,0 +1,265 @@
+{
+  "answer": "Retrieved evidence excerpts (the model answer did not pass citation checks):\n\n> Table 3: Inter-annotator agreement combinations and sample tweets. [E1]\n\n> -2 tweets in the same fashion as in R1. Table TABREF18 records annotation details.\n\nGrouping Type-1 and Type-2 tweets with unanimous labels in R2 (bold columns in Table TABREF18 ), we had our second part of human-labeled dataset (Part-2). [E2]\n\n> Table 10: Counts of tweets containing the queried hashtags only, and their subsets of tweets with URL embedded. [E3]",
+  "raw_answer": "Classifier INLINEFORM0",
+  "sources": {
+    "E1": {
+      "chunk_id": "1901.10619:c0042",
+      "paper_id": "1901.10619",
+      "paper_title": "Twitter Job/Employment Corpus: A Dataset of Job-Related Discourse Built with Humans in the Loop",
+      "section": "Figure/table caption",
+      "paragraph_ids": [
+        "1901.10619:caption2"
+      ],
+      "paragraph_texts": {
+        "1901.10619:caption2": "Table 3: Inter-annotator agreement combinations and sample tweets."
+      },
+      "page_number": null,
+      "token_count": 16,
+      "text": "Table 3: Inter-annotator agreement combinations and sample tweets.",
+      "score": 0.5014098286628723,
+      "dense_score": 0.5014098286628723,
+      "bm25_score": 1.3115349021691343,
+      "method": "dense"
+    },
+    "E2": {
+      "chunk_id": "1901.10619:c0019",
+      "paper_id": "1901.10619",
+      "paper_title": "Twitter Job/Employment Corpus: A Dataset of Job-Related Discourse Built with Humans in the Loop",
+      "section": "Crowdsourced Annotation R2",
+      "paragraph_ids": [
+        "1901.10619:s8:p3",
+        "1901.10619:s8:p4"
+      ],
+      "paragraph_texts": {
+        "1901.10619:s8:p3": "Crowdworkers again were asked to annotate this combination of Type-1 and Type-2 tweets in the same fashion as in R1. Table TABREF18 records annotation details.",
+        "1901.10619:s8:p4": "Grouping Type-1 and Type-2 tweets with unanimous labels in R2 (bold columns in Table TABREF18 ), we had our second part of human-labeled dataset (Part-2)."
+      },
+      "page_number": null,
+      "token_count": 70,
+      "text": "-2 tweets in the same fashion as in R1. Table TABREF18 records annotation details.\n\nGrouping Type-1 and Type-2 tweets with unanimous labels in R2 (bold columns in Table TABREF18 ), we had our second part of human-labeled dataset (Part-2).",
+      "score": 0.4945213198661804,
+      "dense_score": 0.4945213198661804,
+      "bm25_score": 2.4138850043392157,
+      "method": "dense"
+    },
+    "E3": {
+      "chunk_id": "1901.10619:c0049",
+      "paper_id": "1901.10619",
+      "paper_title": "Twitter Job/Employment Corpus: A Dataset of Job-Related Discourse Built with Humans in the Loop",
+      "section": "Figure/table caption",
+      "paragraph_ids": [
+        "1901.10619:caption9"
+      ],
+      "paragraph_texts": {
+        "1901.10619:caption9": "Table 10: Counts of tweets containing the queried hashtags only, and their subsets of tweets with URL embedded."
+      },
+      "page_number": null,
+      "token_count": 30,
+      "text": "Table 10: Counts of tweets containing the queried hashtags only, and their subsets of tweets with URL embedded.",
+      "score": 0.4904292821884155,
+      "dense_score": 0.4904292821884155,
+      "bm25_score": 2.7008685925568265,
+      "method": "dense"
+    },
+    "E4": {
+      "chunk_id": "1901.10619:c0047",
+      "paper_id": "1901.10619",
+      "paper_title": "Twitter Job/Employment Corpus: A Dataset of Job-Related Discourse Built with Humans in the Loop",
+      "section": "Figure/table caption",
+      "paragraph_ids": [
+        "1901.10619:caption7"
+      ],
+      "paragraph_texts": {
+        "1901.10619:caption7": "Table 9: Estimated effective recalls for different trained models (C1, C2, C3 and C5) to identify job-related tweets in real world setting."
+      },
+      "page_number": null,
+      "token_count": 34,
+      "text": "Table 9: Estimated effective recalls for different trained models (C1, C2, C3 and C5) to identify job-related tweets in real world setting.",
+      "score": 0.4839702844619751,
+      "dense_score": 0.4839702844619751,
+      "bm25_score": 1.1761462070386604,
+      "method": "dense"
+    },
+    "E5": {
+      "chunk_id": "1901.10619:c0011",
+      "paper_id": "1901.10619",
+      "paper_title": "Twitter Job/Employment Corpus: A Dataset of Job-Related Discourse Built with Humans in the Loop",
+      "section": "Initial Classifier 𝐂 0 \\mathbf {C_0}",
+      "paragraph_ids": [
+        "1901.10619:s5:p0",
+        "1901.10619:s5:p1",
+        "1901.10619:s5:p2"
+      ],
+      "paragraph_texts": {
+        "1901.10619:s5:p0": "In order to identify probable job-related tweets which are talking about paid positions of regular employment while excluding noises (such as students discussing homework or school-related activities, or people complimenting others), we defined a simple term-matching classifier with inclusion and exclusion terms in the first step (see Table TABREF9 ).",
+        "1901.10619:s5:p1": "Classifier INLINEFORM0 consists of two rules: the matched tweet must contain at least one word in the Include lexicon and it cannot contain any word in the Exclude lexicon. Before applying filtering rules, we pre-processed each tweet by (1) converting all words to lower cases; (2) stripping out punctuation and special characters; and (3) normalizing the tweets by mapping out-of-vocabulary phrases (such as abbreviations and acronyms) to standard phrases using a dictionary of more than 5,400 slang terms in the Internet.",
+        "1901.10619:s5:p2": "This filtering yielded over 40,000 matched tweets having at least five words, referred as job-likely."
+      },
+      "page_number": null,
+      "token_count": 211,
+      "text": "In order to identify probable job-related tweets which are talking about paid positions of regular employment while excluding noises (such as students discussing homework or school-related activities, or people complimenting others), we defined a simple term-matching classifier with inclusion and exclusion terms in the first step (see Table TABREF9 ).\n\nClassifier INLINEFORM0 consists of two rules: the matched tweet must contain at least one word in the Include lexicon and it cannot contain any word in the Exclude lexicon. Before applying filtering rules, we pre-processed each tweet by (1) converting all words to lower cases; (2) stripping out punctuation and special characters; and (3) normalizing the tweets by mapping out-of-vocabulary phrases (such as abbreviations and acronyms) to standard phrases using a dictionary of more than 5,400 slang terms in the Internet.\n\nThis filtering yielded over 40,000 matched tweets having at least five words, referred as job-likely.",
+      "score": 0.468189537525177,
+      "dense_score": 0.468189537525177,
+      "bm25_score": 2.691232958708072,
+      "method": "dense"
+    }
+  },
+  "abstained": false,
+  "citation_validation": {
+    "valid": true,
+    "cited_ids": [
+      "E1",
+      "E2",
+      "E3"
+    ],
+    "invalid_ids": [],
+    "check": "identifier membership, not semantic entailment"
+  },
+  "raw_citation_validation": {
+    "valid": false,
+    "cited_ids": [],
+    "invalid_ids": [],
+    "check": "identifier membership, not semantic entailment"
+  },
+  "fallback": true,
+  "plan": {
+    "task": "qa",
+    "question": "How are the tweets selected?",
+    "jobs": [
+      {
+        "paper_id": "1901.10619",
+        "dimension": "question",
+        "query": "How are the tweets selected?",
+        "section": null
+      }
+    ],
+    "steps": [
+      "plan",
+      "retrieve",
+      "verify",
+      "retry_if_missing",
+      "synthesize",
+      "validate_citations"
+    ],
+    "planner_type": "deterministic task router with evidence-dependent tool decisions"
+  },
+  "trace": [
+    {
+      "state": "plan",
+      "tool": "planner",
+      "input": "How are the tweets selected?",
+      "output": {
+        "task": "qa",
+        "question": "How are the tweets selected?",
+        "jobs": [
+          {
+            "paper_id": "1901.10619",
+            "dimension": "question",
+            "query": "How are the tweets selected?",
+            "section": null
+          }
+        ],
+        "steps": [
+          "plan",
+          "retrieve",
+          "verify",
+          "retry_if_missing",
+          "synthesize",
+          "validate_citations"
+        ],
+        "planner_type": "deterministic task router with evidence-dependent tool decisions"
+      }
+    },
+    {
+      "state": "retrieve",
+      "tool": "research_retrieval",
+      "input": {
+        "paper_id": "1901.10619",
+        "dimension": "question",
+        "query": "How are the tweets selected?",
+        "section": null,
+        "method": "dense"
+      },
+      "output": [
+        {
+          "chunk_id": "1901.10619:c0042",
+          "score": 0.5014098286628723
+        },
+        {
+          "chunk_id": "1901.10619:c0019",
+          "score": 0.4945213198661804
+        },
+        {
+          "chunk_id": "1901.10619:c0049",
+          "score": 0.4904292821884155
+        },
+        {
+          "chunk_id": "1901.10619:c0047",
+          "score": 0.4839702844619751
+        },
+        {
+          "chunk_id": "1901.10619:c0011",
+          "score": 0.468189537525177
+        }
+      ]
+    },
+    {
+      "state": "verify",
+      "tool": "evidence_verification",
+      "input": {
+        "paper_id": "1901.10619",
+        "dimension": "question"
+      },
+      "output": {
+        "sufficient": true,
+        "rejected_ids": [],
+        "reason": "Relevant text and valid source metadata found.",
+        "threshold": 0.25,
+        "check_type": "lexical overlap OR embedding cosine; not entailment"
+      }
+    },
+    {
+      "state": "synthesize",
+      "tool": "answer_generation",
+      "input": {
+        "chunk_ids": [
+          "1901.10619:c0042",
+          "1901.10619:c0019",
+          "1901.10619:c0049",
+          "1901.10619:c0047",
+          "1901.10619:c0011"
+        ]
+      },
+      "output": {
+        "raw_answer": "Classifier INLINEFORM0",
+        "fallback": true
+      }
+    },
+    {
+      "state": "validate_citations",
+      "tool": "citation_validator",
+      "output": {
+        "valid": true,
+        "cited_ids": [
+          "E1",
+          "E2",
+          "E3"
+        ],
+        "invalid_ids": [],
+        "check": "identifier membership, not semantic entailment"
+      }
+    }
+  ],
+  "coverage": [
+    {
+      "paper_id": "1901.10619",
+      "dimension": "question",
+      "found": true
+    }
+  ],
+  "retry_count": 0,
+  "elapsed_seconds": 5.666,
+  "verification_enabled": true,
+  "trace_id": "e33b3014886f",
+  "timestamp_utc": "2026-12-18T13:43:13.888473+00:00"
+}

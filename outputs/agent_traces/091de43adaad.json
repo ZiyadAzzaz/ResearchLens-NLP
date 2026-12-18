@@ -1,0 +1,169 @@
+{
+  "answer": "Insufficient evidence in the selected paper(s) to answer this question.",
+  "raw_answer": "Insufficient evidence.",
+  "sources": {
+    "E1": {
+      "chunk_id": "1708.03312:c0003",
+      "paper_id": "1708.03312",
+      "paper_title": "Radical-level Ideograph Encoder for RNN-based Sentiment Analysis of Chinese and Japanese",
+      "section": "Methodology",
+      "paragraph_ids": [
+        "1708.03312:s2:p0"
+      ],
+      "paragraph_texts": {
+        "1708.03312:s2:p0": "The architecture of our proposed model is as shown in Fig. FIGREF3 . It looks similar to the character-aware neural language model proposed by BIBREF1 , but we represent a word by the sequence of radical embeddings instead of character embeddings. Besides, unlike the former model, there are no highway layers in the proposed model, because we find that highway layers do not bring significant improvements to our proposed model (see Section SECREF31 )."
+      },
+      "page_number": null,
+      "token_count": 98,
+      "text": "The architecture of our proposed model is as shown in Fig. FIGREF3 . It looks similar to the character-aware neural language model proposed by BIBREF1 , but we represent a word by the sequence of radical embeddings instead of character embeddings. Besides, unlike the former model, there are no highway layers in the proposed model, because we find that highway layers do not bring significant improvements to our proposed model (see Section SECREF31 ).",
+      "score": 0.3157282769680023,
+      "dense_score": 0.3157282769680023,
+      "bm25_score": 4.160504239415856,
+      "method": "dense"
+    }
+  },
+  "abstained": true,
+  "citation_validation": {
+    "valid": true,
+    "cited_ids": [],
+    "invalid_ids": []
+  },
+  "fallback": false,
+  "plan": {
+    "task": "qa",
+    "question": "what are the state of the art models?",
+    "jobs": [
+      {
+        "paper_id": "1708.03312",
+        "dimension": "question",
+        "query": "what are the state of the art models?",
+        "section": null
+      }
+    ],
+    "steps": [
+      "plan",
+      "retrieve",
+      "verify",
+      "retry_if_missing",
+      "synthesize",
+      "validate_citations"
+    ],
+    "planner_type": "deterministic task router with evidence-dependent tool decisions"
+  },
+  "trace": [
+    {
+      "state": "plan",
+      "tool": "planner",
+      "input": "what are the state of the art models?",
+      "output": {
+        "task": "qa",
+        "question": "what are the state of the art models?",
+        "jobs": [
+          {
+            "paper_id": "1708.03312",
+            "dimension": "question",
+            "query": "what are the state of the art models?",
+            "section": null
+          }
+        ],
+        "steps": [
+          "plan",
+          "retrieve",
+          "verify",
+          "retry_if_missing",
+          "synthesize",
+          "validate_citations"
+        ],
+        "planner_type": "deterministic task router with evidence-dependent tool decisions"
+      }
+    },
+    {
+      "state": "retrieve",
+      "tool": "research_retrieval",
+      "input": {
+        "paper_id": "1708.03312",
+        "dimension": "question",
+        "query": "what are the state of the art models?",
+        "section": null,
+        "method": "dense"
+      },
+      "output": [
+        {
+          "chunk_id": "1708.03312:c0003",
+          "score": 0.3157282769680023
+        },
+        {
+          "chunk_id": "1708.03312:c0026",
+          "score": 0.22455503046512604
+        },
+        {
+          "chunk_id": "1708.03312:c0024",
+          "score": 0.19873492419719696
+        },
+        {
+          "chunk_id": "1708.03312:c0001",
+          "score": 0.19642607867717743
+        },
+        {
+          "chunk_id": "1708.03312:c0011",
+          "score": 0.19081784784793854
+        }
+      ]
+    },
+    {
+      "state": "verify",
+      "tool": "evidence_verification",
+      "input": {
+        "paper_id": "1708.03312",
+        "dimension": "question"
+      },
+      "output": {
+        "sufficient": true,
+        "rejected_ids": [
+          "1708.03312:c0026",
+          "1708.03312:c0024",
+          "1708.03312:c0001",
+          "1708.03312:c0011"
+        ],
+        "reason": "Relevant text and valid source metadata found.",
+        "threshold": 0.25,
+        "check_type": "lexical overlap OR embedding cosine; not entailment"
+      }
+    },
+    {
+      "state": "synthesize",
+      "tool": "answer_generation",
+      "input": {
+        "chunk_ids": [
+          "1708.03312:c0003"
+        ]
+      },
+      "output": {
+        "raw_answer": "Insufficient evidence.",
+        "fallback": false,
+        "citation_mode": "abstention"
+      }
+    },
+    {
+      "state": "validate_citations",
+      "tool": "citation_validator",
+      "output": {
+        "valid": true,
+        "cited_ids": [],
+        "invalid_ids": []
+      }
+    }
+  ],
+  "coverage": [
+    {
+      "paper_id": "1708.03312",
+      "dimension": "question",
+      "found": true
+    }
+  ],
+  "retry_count": 0,
+  "elapsed_seconds": 3.693,
+  "verification_enabled": true,
+  "trace_id": "091de43adaad",
+  "timestamp_utc": "2026-12-18T13:59:27.573589+00:00"
+}

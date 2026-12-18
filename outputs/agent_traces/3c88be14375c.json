@@ -1,0 +1,269 @@
+{
+  "answer": "Retrieved evidence excerpts (the model answer did not pass citation checks):\n\n> SLA modeling is actually the word level classification task, so we use area under the ROC curve (AUC) BIBREF32 and $F_{1}$ score BIBREF33 as evaluation metric.\n\nAUC is calculated as:\n\nwhere $P(\\cdot )$ is the probability, $s(\\cdot )$ is the trained classifier, $x_{1}$ is the instance randomly extracted from positive samples, and $x_{2}$ is the instance randomly extracted from negative samples.\n\n$F_{1}$ is calculated as\n\nwhere $precision$ and $recall$ are the precision rate and recall rate of the trained model. [E1]\n\n> Fig. 4. Comparison of our method and baselines on training data of different sizes [E2]\n\n> Fig. 1. (A) Illustration of an example of SLA modeling task. (B) Illustration of two kinds of low-resource phenomenons and the comparison of our method and existing methods. [E3]",
+  "raw_answer": "AUC and $F_{1}$ score are the evaluation metrics used.",
+  "sources": {
+    "E1": {
+      "chunk_id": "1908.09283:c0026",
+      "paper_id": "1908.09283",
+      "paper_title": "Multi-task Learning for Low-resource Second Language Acquisition Modeling",
+      "section": "Experiments ::: Metric",
+      "paragraph_ids": [
+        "1908.09283:s8:p0",
+        "1908.09283:s8:p1",
+        "1908.09283:s8:p2",
+        "1908.09283:s8:p3",
+        "1908.09283:s8:p4"
+      ],
+      "paragraph_texts": {
+        "1908.09283:s8:p0": "SLA modeling is actually the word level classification task, so we use area under the ROC curve (AUC) BIBREF32 and $F_{1}$ score BIBREF33 as evaluation metric.",
+        "1908.09283:s8:p1": "AUC is calculated as:",
+        "1908.09283:s8:p2": "where $P(\\cdot )$ is the probability, $s(\\cdot )$ is the trained classifier, $x_{1}$ is the instance randomly extracted from positive samples, and $x_{2}$ is the instance randomly extracted from negative samples.",
+        "1908.09283:s8:p3": "$F_{1}$ is calculated as",
+        "1908.09283:s8:p4": "where $precision$ and $recall$ are the precision rate and recall rate of the trained model."
+      },
+      "page_number": null,
+      "token_count": 140,
+      "text": "SLA modeling is actually the word level classification task, so we use area under the ROC curve (AUC) BIBREF32 and $F_{1}$ score BIBREF33 as evaluation metric.\n\nAUC is calculated as:\n\nwhere $P(\\cdot )$ is the probability, $s(\\cdot )$ is the trained classifier, $x_{1}$ is the instance randomly extracted from positive samples, and $x_{2}$ is the instance randomly extracted from negative samples.\n\n$F_{1}$ is calculated as\n\nwhere $precision$ and $recall$ are the precision rate and recall rate of the trained model.",
+      "score": 0.39719152450561523,
+      "dense_score": 0.39719152450561523,
+      "bm25_score": 5.5449703161871,
+      "method": "dense"
+    },
+    "E2": {
+      "chunk_id": "1908.09283:c0043",
+      "paper_id": "1908.09283",
+      "paper_title": "Multi-task Learning for Low-resource Second Language Acquisition Modeling",
+      "section": "Figure/table caption",
+      "paragraph_ids": [
+        "1908.09283:caption4"
+      ],
+      "paragraph_texts": {
+        "1908.09283:caption4": "Fig. 4. Comparison of our method and baselines on training data of different sizes"
+      },
+      "page_number": null,
+      "token_count": 17,
+      "text": "Fig. 4. Comparison of our method and baselines on training data of different sizes",
+      "score": 0.33059775829315186,
+      "dense_score": 0.33059775829315186,
+      "bm25_score": 0.0,
+      "method": "dense"
+    },
+    "E3": {
+      "chunk_id": "1908.09283:c0039",
+      "paper_id": "1908.09283",
+      "paper_title": "Multi-task Learning for Low-resource Second Language Acquisition Modeling",
+      "section": "Figure/table caption",
+      "paragraph_ids": [
+        "1908.09283:caption0"
+      ],
+      "paragraph_texts": {
+        "1908.09283:caption0": "Fig. 1. (A) Illustration of an example of SLA modeling task. (B) Illustration of two kinds of low-resource phenomenons and the comparison of our method and existing methods."
+      },
+      "page_number": null,
+      "token_count": 40,
+      "text": "Fig. 1. (A) Illustration of an example of SLA modeling task. (B) Illustration of two kinds of low-resource phenomenons and the comparison of our method and existing methods.",
+      "score": 0.28793394565582275,
+      "dense_score": 0.28793394565582275,
+      "bm25_score": 1.03863809598199,
+      "method": "dense"
+    },
+    "E4": {
+      "chunk_id": "1908.09283:c0037",
+      "paper_id": "1908.09283",
+      "paper_title": "Multi-task Learning for Low-resource Second Language Acquisition Modeling",
+      "section": "Model Analysis ::: Visualization",
+      "paragraph_ids": [
+        "1908.09283:s14:p0",
+        "1908.09283:s14:p1"
+      ],
+      "paragraph_texts": {
+        "1908.09283:s14:p0": "In this part, we will show what meta encoder has learned from three datasets by multi-task learning.",
+        "1908.09283:s14:p1": "We cluster the user embedding with k-means algorithm ($k=4$), and calculate the average accuracy of each user and the overall average accuracy of each cluster. Embeddings are processed by t-SNE BIBREF34 for visualization, as shown in Fig. FIGREF42, every point represents a user and its color represents the average accuracy of this user. Red means low accuracy and blue means high. The four large points indicate the center of clustering, and the value pointing to the point is the overall average accuracy of the corresponding cluster. It can be found that students with good grades and students with poor grades can be distinguished very well according to their user embeddings, so the user embedding trained by our model contains rich information for the final prediction."
+      },
+      "page_number": null,
+      "token_count": 190,
+      "text": "In this part, we will show what meta encoder has learned from three datasets by multi-task learning.\n\nWe cluster the user embedding with k-means algorithm ($k=4$), and calculate the average accuracy of each user and the overall average accuracy of each cluster. Embeddings are processed by t-SNE BIBREF34 for visualization, as shown in Fig. FIGREF42, every point represents a user and its color represents the average accuracy of this user. Red means low accuracy and blue means high. The four large points indicate the center of clustering, and the value pointing to the point is the overall average accuracy of the corresponding cluster. It can be found that students with good grades and students with poor grades can be distinguished very well according to their user embeddings, so the user embedding trained by our model contains rich information for the final prediction.",
+      "score": 0.27873677015304565,
+      "dense_score": 0.27873677015304565,
+      "bm25_score": 4.193628100054751,
+      "method": "dense"
+    },
+    "E5": {
+      "chunk_id": "1908.09283:c0033",
+      "paper_id": "1908.09283",
+      "paper_title": "Multi-task Learning for Low-resource Second Language Acquisition Modeling",
+      "section": "Experiments ::: Experiment in the Non-low-resource Scenario",
+      "paragraph_ids": [
+        "1908.09283:s11:p2"
+      ],
+      "paragraph_texts": {
+        "1908.09283:s11:p2": "As shown in Table TABREF30, it can be found that although the improvement is not very big, our method surpasses all existing methods on all three datasets and refreshes the best scores on all three datasets. Especially for the smallest dataset fr_en, our method obtains the most improvement than ours-MTL. As for the largest dataset en_es, our method also improves the AUC score by 0.003 over the best existing method GBDT+RNN. Therefore, our method also gains improvement slightly in the non-low-resource scenario."
+      },
+      "page_number": null,
+      "token_count": 79,
+      "text": "three datasets. Especially for the smallest dataset fr_en, our method obtains the most improvement than ours-MTL. As for the largest dataset en_es, our method also improves the AUC score by 0.003 over the best existing method GBDT+RNN. Therefore, our method also gains improvement slightly in the non-low-resource scenario.",
+      "score": 0.27009493112564087,
+      "dense_score": 0.27009493112564087,
+      "bm25_score": 1.5280794133398328,
+      "method": "dense"
+    }
+  },
+  "abstained": false,
+  "citation_validation": {
+    "valid": true,
+    "cited_ids": [
+      "E1",
+      "E2",
+      "E3"
+    ],
+    "invalid_ids": [],
+    "check": "identifier membership, not semantic entailment"
+  },
+  "raw_citation_validation": {
+    "valid": false,
+    "cited_ids": [],
+    "invalid_ids": [],
+    "check": "identifier membership, not semantic entailment"
+  },
+  "fallback": true,
+  "plan": {
+    "task": "qa",
+    "question": "What are the evaluation metrics used?",
+    "jobs": [
+      {
+        "paper_id": "1908.09283",
+        "dimension": "question",
+        "query": "What are the evaluation metrics used?",
+        "section": null
+      }
+    ],
+    "steps": [
+      "plan",
+      "retrieve",
+      "verify",
+      "retry_if_missing",
+      "synthesize",
+      "validate_citations"
+    ],
+    "planner_type": "deterministic task router with evidence-dependent tool decisions"
+  },
+  "trace": [
+    {
+      "state": "plan",
+      "tool": "planner",
+      "input": "What are the evaluation metrics used?",
+      "output": {
+        "task": "qa",
+        "question": "What are the evaluation metrics used?",
+        "jobs": [
+          {
+            "paper_id": "1908.09283",
+            "dimension": "question",
+            "query": "What are the evaluation metrics used?",
+            "section": null
+          }
+        ],
+        "steps": [
+          "plan",
+          "retrieve",
+          "verify",
+          "retry_if_missing",
+          "synthesize",
+          "validate_citations"
+        ],
+        "planner_type": "deterministic task router with evidence-dependent tool decisions"
+      }
+    },
+    {
+      "state": "retrieve",
+      "tool": "research_retrieval",
+      "input": {
+        "paper_id": "1908.09283",
+        "dimension": "question",
+        "query": "What are the evaluation metrics used?",
+        "section": null,
+        "method": "dense"
+      },
+      "output": [
+        {
+          "chunk_id": "1908.09283:c0026",
+          "score": 0.39719152450561523
+        },
+        {
+          "chunk_id": "1908.09283:c0043",
+          "score": 0.33059775829315186
+        },
+        {
+          "chunk_id": "1908.09283:c0039",
+          "score": 0.28793394565582275
+        },
+        {
+          "chunk_id": "1908.09283:c0037",
+          "score": 0.27873677015304565
+        },
+        {
+          "chunk_id": "1908.09283:c0033",
+          "score": 0.27009493112564087
+        }
+      ]
+    },
+    {
+      "state": "verify",
+      "tool": "evidence_verification",
+      "input": {
+        "paper_id": "1908.09283",
+        "dimension": "question"
+      },
+      "output": {
+        "sufficient": true,
+        "rejected_ids": [],
+        "reason": "Relevant text and valid source metadata found.",
+        "threshold": 0.25,
+        "check_type": "lexical overlap OR embedding cosine; not entailment"
+      }
+    },
+    {
+      "state": "synthesize",
+      "tool": "answer_generation",
+      "input": {
+        "chunk_ids": [
+          "1908.09283:c0026",
+          "1908.09283:c0043",
+          "1908.09283:c0039",
+          "1908.09283:c0037",
+          "1908.09283:c0033"
+        ]
+      },
+      "output": {
+        "raw_answer": "AUC and $F_{1}$ score are the evaluation metrics used.",
+        "fallback": true
+      }
+    },
+    {
+      "state": "validate_citations",
+      "tool": "citation_validator",
+      "output": {
+        "valid": true,
+        "cited_ids": [
+          "E1",
+          "E2",
+          "E3"
+        ],
+        "invalid_ids": [],
+        "check": "identifier membership, not semantic entailment"
+      }
+    }
+  ],
+  "coverage": [
+    {
+      "paper_id": "1908.09283",
+      "dimension": "question",
+      "found": true
+    }
+  ],
+  "retry_count": 0,
+  "elapsed_seconds": 11.769,
+  "verification_enabled": true,
+  "trace_id": "3c88be14375c",
+  "timestamp_utc": "2026-12-18T13:40:49.893663+00:00"
+}

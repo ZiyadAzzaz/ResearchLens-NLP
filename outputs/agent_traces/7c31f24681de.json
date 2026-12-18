@@ -1,0 +1,249 @@
+{
+  "answer": "Insufficient evidence in the selected paper(s) to answer this question.",
+  "raw_answer": "Insufficient evidence.",
+  "sources": {
+    "E1": {
+      "chunk_id": "2002.06851:c0025",
+      "paper_id": "2002.06851",
+      "paper_title": "GameWikiSum: a Novel Large Multi-Document Summarization Dataset",
+      "section": "Figure/table caption",
+      "paragraph_ids": [
+        "2002.06851:caption1"
+      ],
+      "paragraph_texts": {
+        "2002.06851:caption1": "Table 2: Sizes and unigram recall of single (marked with *) and multi-document summarization datasets. Recall is computed with reference summaries given the input documents."
+      },
+      "page_number": null,
+      "token_count": 40,
+      "text": "Table 2: Sizes and unigram recall of single (marked with *) and multi-document summarization datasets. Recall is computed with reference summaries given the input documents.",
+      "score": 0.3658421039581299,
+      "dense_score": 0.3658421039581299,
+      "bm25_score": 2.6835555206409656,
+      "method": "dense"
+    },
+    "E2": {
+      "chunk_id": "2002.06851:c0021",
+      "paper_id": "2002.06851",
+      "paper_title": "GameWikiSum: a Novel Large Multi-Document Summarization Dataset",
+      "section": "Related Work",
+      "paragraph_ids": [
+        "2002.06851:s10:p0",
+        "2002.06851:s10:p1",
+        "2002.06851:s10:p2"
+      ],
+      "paragraph_texts": {
+        "2002.06851:s10:p0": "To the best of our knowledge, DUC and TAC are the first multi-document summarization datasets. They contain documents about the same event and human-written summaries. Unsurprisingly, this approach does not scale and they could only collect hundreds of samples as shown in Table TABREF12.",
+        "2002.06851:s10:p1": "zopf2016next applied a similar strategy using Wikipedia, where they asked annotators to first tag and extract information nuggets from the lead section of Wikipedia articles. In a further step, the same annotators searched for source documents using web search engines. As the whole process depends on humans, they could only collect around one thousand samples. Other attempts such as BIBREF11 have been made using Twitter, but the resulting dataset size was even smaller.",
+        "2002.06851:s10:p2": "Only the recent work of wiki2018 addresses the automatic creation of a large-scale multi-document summarization corpus, WikiSum. Summaries are lead sections of Wikipedia pages and input documents a mixture of 1) its citations from the reference section 2) results from search engines using the title of the Wikipedia page as the query. However, references (provided by contributors) are needed for their model to generate lead sections which are not garbaged texts, as shown in the experiments BIBREF3. Consequently, this dataset is unusable for real use-cases. Similarly, zopf-2018-auto propose a multilingual Multi-Document dataset of approximately $7\\,000$ examples based on English and German Wikipedia articles. We, however, are focused on the video game domain and provide twice more samples."
+      },
+      "page_number": null,
+      "token_count": 220,
+      "text": "To the best of our knowledge, DUC and TAC are the first multi-document summarization datasets. They contain documents about the same event and human-written summaries. Unsurprisingly, this approach does not scale and they could only collect hundreds of samples as shown in Table TABREF12.\n\nzopf2016next applied a similar strategy using Wikipedia, where they asked annotators to first tag and extract information nuggets from the lead section of Wikipedia articles. In a further step, the same annotators searched for source documents using web search engines. As the whole process depends on humans, they could only collect around one thousand samples. Other attempts such as BIBREF11 have been made using Twitter, but the resulting dataset size was even smaller.\n\nOnly the recent work of wiki2018 addresses the automatic creation of a large-scale multi-document summarization corpus, WikiSum. Summaries are lead sections of Wikipedia pages and input documents a mixture of 1) its citations from the reference section 2) results",
+      "score": 0.2786587178707123,
+      "dense_score": 0.2786587178707123,
+      "bm25_score": 3.883982956611026,
+      "method": "dense"
+    },
+    "E3": {
+      "chunk_id": "2002.06851:c0024",
+      "paper_id": "2002.06851",
+      "paper_title": "GameWikiSum: a Novel Large Multi-Document Summarization Dataset",
+      "section": "Figure/table caption",
+      "paragraph_ids": [
+        "2002.06851:caption0"
+      ],
+      "paragraph_texts": {
+        "2002.06851:caption0": "Table 1: Percentiles for different aspects of GameWikiSum. Size is in number of words. ROUGE scores are computed with a summary given its reviews."
+      },
+      "page_number": null,
+      "token_count": 33,
+      "text": "Table 1: Percentiles for different aspects of GameWikiSum. Size is in number of words. ROUGE scores are computed with a summary given its reviews.",
+      "score": 0.2636618912220001,
+      "dense_score": 0.2636618912220001,
+      "bm25_score": 2.872166276145329,
+      "method": "dense"
+    },
+    "E4": {
+      "chunk_id": "2002.06851:c0013",
+      "paper_id": "2002.06851",
+      "paper_title": "GameWikiSum: a Novel Large Multi-Document Summarization Dataset",
+      "section": "GameWikiSum ::: Descriptive Statistics",
+      "paragraph_ids": [
+        "2002.06851:s5:p5"
+      ],
+      "paragraph_texts": {
+        "2002.06851:s5:p5": "We divide GameWikiSum into train, validation and testing sets with a rough ratio of 80/10/10, resulting in $11\\,744$, $1\\,454$ and $1\\,454$ examples respectively. If a game has been released on several platforms (represented by different samples), we group them in the same subset to avoid review overlap between training, validation, and testing. The distribution of samples per platform is shown in Table TABREF13. We compute in addition the mean number of input documents, ROUGE-1, and ROUGE-2 scores of the output given the input. We observe that most platforms have a mean ROUGE-1 score above 80 and 30 for ROUGE-2."
+      },
+      "page_number": null,
+      "token_count": 82,
+      "text": "we group them in the same subset to avoid review overlap between training, validation, and testing. The distribution of samples per platform is shown in Table TABREF13. We compute in addition the mean number of input documents, ROUGE-1, and ROUGE-2 scores of the output given the input. We observe that most platforms have a mean ROUGE-1 score above 80 and 30 for ROUGE-2.",
+      "score": 0.25458449125289917,
+      "dense_score": 0.25458449125289917,
+      "bm25_score": 3.001055144595308,
+      "method": "dense"
+    },
+    "E5": {
+      "chunk_id": "2002.06851:c0003",
+      "paper_id": "2002.06851",
+      "paper_title": "GameWikiSum: a Novel Large Multi-Document Summarization Dataset",
+      "section": "Introduction",
+      "paragraph_ids": [
+        "2002.06851:s1:p0",
+        "2002.06851:s1:p1"
+      ],
+      "paragraph_texts": {
+        "2002.06851:s1:p0": "With the growth of the internet in the last decades, users are faced with an increasing amount of information and have to find ways to summarize it. However, producing summaries in a multi-document setting is a challenging task; the language used to display the same information in a sentence can vary significantly, making it difficult for summarization models to capture. Thus large corpora are needed to develop efficient models. There exist two types of summarization: extractive and abstractive. Extractive summarization outputs summaries in two steps, namely via sentence ranking, where an importance score is assigned to each sentence, and via the subsequent sentence selection, where the most appropriate sentence is chosen. In abstractive summarization, summaries are generated word by word auto-regressively, using sequence-to-sequence or language models. Given the complexity of multi-document summarization and the lack of datasets, most researchers use extractive summarization and rely on hand-crafted features or additional annotated data, both needing human expertise.",
+        "2002.06851:s1:p1": "To our knowledge, wiki2018 is the only work that has proposed a large dataset for multi-document summarization. By considering Wikipedia entries as a collection of summaries on various topics given by their title (e.g., Machine Learning, Stephen King), they create a dataset of significant size, where the lead section of an article is defined as the reference summary and input documents are a mixture of pages obtained from the article's reference section and a search engine. While this approach benefits from the large number of Wikipedia articles, in many cases, articles contain only a few references that tend to be of the desired high quality, and most input documents end up being obtained via a search engine, which results in noisy data. Moreover, at testing time no references are provided, as they have to be provided by human contributors. wiki2018 showed that in this case, generated summaries based on search engine results alone are of poor quality and cannot be used."
+      },
+      "page_number": null,
+      "token_count": 220,
+      "text": "document summarization and the lack of datasets, most researchers use extractive summarization and rely on hand-crafted features or additional annotated data, both needing human expertise.\n\nTo our knowledge, wiki2018 is the only work that has proposed a large dataset for multi-document summarization. By considering Wikipedia entries as a collection of summaries on various topics given by their title (e.g., Machine Learning, Stephen King), they create a dataset of significant size, where the lead section of an article is defined as the reference summary and input documents are a mixture of pages obtained from the article's reference section and a search engine. While this approach benefits from the large number of Wikipedia articles, in many cases, articles contain only a few references that tend to be of the desired high quality, and most input documents end up being obtained via a search engine, which results in noisy data. Moreover, at testing time no references are provided, as they have to be provided by human contributors. wiki2018 showed that in this case",
+      "score": 0.22095881402492523,
+      "dense_score": 0.22095881402492523,
+      "bm25_score": 4.91579687838972,
+      "method": "dense"
+    }
+  },
+  "abstained": true,
+  "citation_validation": {
+    "valid": true,
+    "cited_ids": [],
+    "invalid_ids": []
+  },
+  "fallback": false,
+  "plan": {
+    "task": "qa",
+    "question": "What is the size of this dataset?",
+    "jobs": [
+      {
+        "paper_id": "2002.06851",
+        "dimension": "question",
+        "query": "What is the size of this dataset?",
+        "section": null
+      }
+    ],
+    "steps": [
+      "plan",
+      "retrieve",
+      "verify",
+      "retry_if_missing",
+      "synthesize",
+      "validate_citations"
+    ],
+    "planner_type": "deterministic task router with evidence-dependent tool decisions"
+  },
+  "trace": [
+    {
+      "state": "plan",
+      "tool": "planner",
+      "input": "What is the size of this dataset?",
+      "output": {
+        "task": "qa",
+        "question": "What is the size of this dataset?",
+        "jobs": [
+          {
+            "paper_id": "2002.06851",
+            "dimension": "question",
+            "query": "What is the size of this dataset?",
+            "section": null
+          }
+        ],
+        "steps": [
+          "plan",
+          "retrieve",
+          "verify",
+          "retry_if_missing",
+          "synthesize",
+          "validate_citations"
+        ],
+        "planner_type": "deterministic task router with evidence-dependent tool decisions"
+      }
+    },
+    {
+      "state": "retrieve",
+      "tool": "research_retrieval",
+      "input": {
+        "paper_id": "2002.06851",
+        "dimension": "question",
+        "query": "What is the size of this dataset?",
+        "section": null,
+        "method": "dense"
+      },
+      "output": [
+        {
+          "chunk_id": "2002.06851:c0025",
+          "score": 0.3658421039581299
+        },
+        {
+          "chunk_id": "2002.06851:c0021",
+          "score": 0.2786587178707123
+        },
+        {
+          "chunk_id": "2002.06851:c0024",
+          "score": 0.2636618912220001
+        },
+        {
+          "chunk_id": "2002.06851:c0013",
+          "score": 0.25458449125289917
+        },
+        {
+          "chunk_id": "2002.06851:c0003",
+          "score": 0.22095881402492523
+        }
+      ]
+    },
+    {
+      "state": "verify",
+      "tool": "evidence_verification",
+      "input": {
+        "paper_id": "2002.06851",
+        "dimension": "question"
+      },
+      "output": {
+        "sufficient": true,
+        "rejected_ids": [],
+        "reason": "Relevant text and valid source metadata found.",
+        "threshold": 0.25,
+        "check_type": "lexical overlap OR embedding cosine; not entailment"
+      }
+    },
+    {
+      "state": "synthesize",
+      "tool": "answer_generation",
+      "input": {
+        "chunk_ids": [
+          "2002.06851:c0025",
+          "2002.06851:c0021",
+          "2002.06851:c0024",
+          "2002.06851:c0013",
+          "2002.06851:c0003"
+        ]
+      },
+      "output": {
+        "raw_answer": "Insufficient evidence.",
+        "fallback": false
+      }
+    },
+    {
+      "state": "validate_citations",
+      "tool": "citation_validator",
+      "output": {
+        "valid": true,
+        "cited_ids": [],
+        "invalid_ids": []
+      }
+    }
+  ],
+  "coverage": [
+    {
+      "paper_id": "2002.06851",
+      "dimension": "question",
+      "found": true
+    }
+  ],
+  "retry_count": 0,
+  "elapsed_seconds": 6.749,
+  "verification_enabled": true,
+  "trace_id": "7c31f24681de",
+  "timestamp_utc": "2026-12-18T13:39:01.009345+00:00"
+}

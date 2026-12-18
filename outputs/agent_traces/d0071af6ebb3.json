@@ -1,0 +1,263 @@
+{
+  "answer": "Retrieved evidence excerpts (the model answer did not pass citation checks):\n\n> We additionally explore two tasks that are facilitated by speaker role annotations in Interview: 1) generating appropriate responses for a specific role given a conversation history (speaker role modeling); and 2) predicting whether a new speaker will interject on the next sentence of a conversation. These tasks are crucial components to building fluent and role-specific dialog systems, for settings such as healthcare and customer service. [E1]\n\n> Large repositories of textual communications (e.g. forum and microblog posts) have gained recent popularity as proxies for dialog BIBREF0, BIBREF1, BIBREF2. However, conversations in these settings differ from natural dialog: turns may be sparsely scattered over a large temporal span, contain distinct syntax and vocabulary BIBREF3, and differ greatly in formality and focus BIBREF4. In this paper, we investigate how appropriate such data is for modeling natural dialog, and introduce Interview, a new high-quality large-scale open-domain conversational dataset grounded in interview settings with annotations for specific speaker roles.\n\nWe compar [E2]\n\n> Table 6: Sample generated response. Bold emphasizes specificity and topicality. [E3]",
+  "raw_answer": "Interview",
+  "sources": {
+    "E1": {
+      "chunk_id": "2004.03090:c0010",
+      "paper_id": "2004.03090",
+      "paper_title": "Interview: A Large-Scale Open-Source Corpus of Media Dialog",
+      "section": "Tasks and Experiments",
+      "paragraph_ids": [
+        "2004.03090:s5:p0"
+      ],
+      "paragraph_texts": {
+        "2004.03090:s5:p0": "We additionally explore two tasks that are facilitated by speaker role annotations in Interview: 1) generating appropriate responses for a specific role given a conversation history (speaker role modeling); and 2) predicting whether a new speaker will interject on the next sentence of a conversation. These tasks are crucial components to building fluent and role-specific dialog systems, for settings such as healthcare and customer service."
+      },
+      "page_number": null,
+      "token_count": 80,
+      "text": "We additionally explore two tasks that are facilitated by speaker role annotations in Interview: 1) generating appropriate responses for a specific role given a conversation history (speaker role modeling); and 2) predicting whether a new speaker will interject on the next sentence of a conversation. These tasks are crucial components to building fluent and role-specific dialog systems, for settings such as healthcare and customer service.",
+      "score": 0.29022079706192017,
+      "dense_score": 0.29022079706192017,
+      "bm25_score": 0.0,
+      "method": "dense"
+    },
+    "E2": {
+      "chunk_id": "2004.03090:c0001",
+      "paper_id": "2004.03090",
+      "paper_title": "Interview: A Large-Scale Open-Source Corpus of Media Dialog",
+      "section": "Introduction",
+      "paragraph_ids": [
+        "2004.03090:s1:p0",
+        "2004.03090:s1:p1"
+      ],
+      "paragraph_texts": {
+        "2004.03090:s1:p0": "Large repositories of textual communications (e.g. forum and microblog posts) have gained recent popularity as proxies for dialog BIBREF0, BIBREF1, BIBREF2. However, conversations in these settings differ from natural dialog: turns may be sparsely scattered over a large temporal span, contain distinct syntax and vocabulary BIBREF3, and differ greatly in formality and focus BIBREF4. In this paper, we investigate how appropriate such data is for modeling natural dialog, and introduce Interview, a new high-quality large-scale open-domain conversational dataset grounded in interview settings with annotations for specific speaker roles.",
+        "2004.03090:s1:p1": "We compare the performance of state-of-the-art language models fine-tuned on Interview and other popular conversational datasets, demonstrating that Interview contains more complex dialog and better models the characteristics of natural spoken conversations. Our dataset is an order of magnitude larger than existing high-quality natural dialog datasets and contains speaker role annotations for each turn, facilitating the development of conversational agents and assistive systems for settings involving specific speaker roles, such as doctor-patient interviews or hosted talk shows."
+      },
+      "page_number": null,
+      "token_count": 220,
+      "text": "Large repositories of textual communications (e.g. forum and microblog posts) have gained recent popularity as proxies for dialog BIBREF0, BIBREF1, BIBREF2. However, conversations in these settings differ from natural dialog: turns may be sparsely scattered over a large temporal span, contain distinct syntax and vocabulary BIBREF3, and differ greatly in formality and focus BIBREF4. In this paper, we investigate how appropriate such data is for modeling natural dialog, and introduce Interview, a new high-quality large-scale open-domain conversational dataset grounded in interview settings with annotations for specific speaker roles.\n\nWe compare the performance of state-of-the-art language models fine-tuned on Interview and other popular conversational datasets, demonstrating that Interview contains more complex dialog and better models the characteristics of natural spoken conversations. Our dataset is an order of magnitude larger than existing high-quality natural dialog datasets and contains speaker role annotations for each turn, facilitating the",
+      "score": 0.2870043218135834,
+      "dense_score": 0.2870043218135834,
+      "bm25_score": 1.6414141271668234,
+      "method": "dense"
+    },
+    "E3": {
+      "chunk_id": "2004.03090:c0028",
+      "paper_id": "2004.03090",
+      "paper_title": "Interview: A Large-Scale Open-Source Corpus of Media Dialog",
+      "section": "Figure/table caption",
+      "paragraph_ids": [
+        "2004.03090:caption5"
+      ],
+      "paragraph_texts": {
+        "2004.03090:caption5": "Table 6: Sample generated response. Bold emphasizes specificity and topicality."
+      },
+      "page_number": null,
+      "token_count": 15,
+      "text": "Table 6: Sample generated response. Bold emphasizes specificity and topicality.",
+      "score": 0.28433459997177124,
+      "dense_score": 0.28433459997177124,
+      "bm25_score": 0.0,
+      "method": "dense"
+    },
+    "E4": {
+      "chunk_id": "2004.03090:c0026",
+      "paper_id": "2004.03090",
+      "paper_title": "Interview: A Large-Scale Open-Source Corpus of Media Dialog",
+      "section": "Figure/table caption",
+      "paragraph_ids": [
+        "2004.03090:caption3"
+      ],
+      "paragraph_texts": {
+        "2004.03090:caption3": "Table 4: Sample generated responses. Bold emphasizes specificity and topicality."
+      },
+      "page_number": null,
+      "token_count": 15,
+      "text": "Table 4: Sample generated responses. Bold emphasizes specificity and topicality.",
+      "score": 0.2755785584449768,
+      "dense_score": 0.2755785584449768,
+      "bm25_score": 0.0,
+      "method": "dense"
+    },
+    "E5": {
+      "chunk_id": "2004.03090:c0003",
+      "paper_id": "2004.03090",
+      "paper_title": "Interview: A Large-Scale Open-Source Corpus of Media Dialog",
+      "section": "Related Works",
+      "paragraph_ids": [
+        "2004.03090:s2:p0",
+        "2004.03090:s2:p1"
+      ],
+      "paragraph_texts": {
+        "2004.03090:s2:p0": "Broadly speaking, dialog and conversation datasets can be classified as constrained (goal-oriented) or open-domain, written or spoken, and scripted or spontaneous BIBREF5. In the realm of written dialog, the closest proxy to natural dialog comes in the form of role-play-style BIBREF6 conversations, featuring two agents instructed to participate in a constrained conversation. This setup has seen recent usage to construct goal-oriented BIBREF7, BIBREF8 and grounded conversations BIBREF9, BIBREF10. These datasets are expensive to collect at scale and are heavily constrained/guided by the instructions given to participants. Several initiatives have recorded and manually transcribed natural conversations occurring in the course of normal life, resulting in small, high-quality natural dialog datasets BIBREF11, BIBREF12, BIBREF13, BIBREF14. We explore an alternative venue for collecting a large-scale dataset of natural dialog: conversations and interviews on public radio.",
+        "2004.03090:s2:p1": "The US Defense Advanced Research Projects Agency (DARPA) has undertaken efforts to collect broadcast and informal conversation from public and private sources including messaging boards, SMS BIBREF15, and broadcast newswire content BIBREF16, BIBREF17. However, it proves difficult to adopt these datasets as widely available benchmarks on dialog modeling tasks, as they come with a substantial cost ($100-$1000 per dataset/year, covering up to a hundred hours of transcribed conversation). In this vein, we contribute an open-access large-scale corpus of cleanly annotated broadcast media dialog."
+      },
+      "page_number": null,
+      "token_count": 220,
+      "text": "Broadly speaking, dialog and conversation datasets can be classified as constrained (goal-oriented) or open-domain, written or spoken, and scripted or spontaneous BIBREF5. In the realm of written dialog, the closest proxy to natural dialog comes in the form of role-play-style BIBREF6 conversations, featuring two agents instructed to participate in a constrained conversation. This setup has seen recent usage to construct goal-oriented BIBREF7, BIBREF8 and grounded conversations BIBREF9, BIBREF10. These datasets are expensive to collect at scale and are heavily constrained/guided by the instructions given to participants. Several initiatives have recorded and manually transcribed natural conversations occurring in the course of normal life, resulting in small, high-quality natural dialog datasets BIBREF11, BIBREF12, BIBREF13, BIBREF14. We explore an alternative venue for collecting a large-scale dataset of natural dialog: conversations and interviews on public radio.\n\nThe US Defense Advanced Research Projects Agency (DAR",
+      "score": 0.27487891912460327,
+      "dense_score": 0.27487891912460327,
+      "bm25_score": 0.0,
+      "method": "dense"
+    }
+  },
+  "abstained": false,
+  "citation_validation": {
+    "valid": true,
+    "cited_ids": [
+      "E1",
+      "E2",
+      "E3"
+    ],
+    "invalid_ids": [],
+    "check": "identifier membership, not semantic entailment"
+  },
+  "raw_citation_validation": {
+    "valid": false,
+    "cited_ids": [],
+    "invalid_ids": [],
+    "check": "identifier membership, not semantic entailment"
+  },
+  "fallback": true,
+  "plan": {
+    "task": "qa",
+    "question": "How was annotation done?",
+    "jobs": [
+      {
+        "paper_id": "2004.03090",
+        "dimension": "question",
+        "query": "How was annotation done?",
+        "section": null
+      }
+    ],
+    "steps": [
+      "plan",
+      "retrieve",
+      "verify",
+      "retry_if_missing",
+      "synthesize",
+      "validate_citations"
+    ],
+    "planner_type": "deterministic task router with evidence-dependent tool decisions"
+  },
+  "trace": [
+    {
+      "state": "plan",
+      "tool": "planner",
+      "input": "How was annotation done?",
+      "output": {
+        "task": "qa",
+        "question": "How was annotation done?",
+        "jobs": [
+          {
+            "paper_id": "2004.03090",
+            "dimension": "question",
+            "query": "How was annotation done?",
+            "section": null
+          }
+        ],
+        "steps": [
+          "plan",
+          "retrieve",
+          "verify",
+          "retry_if_missing",
+          "synthesize",
+          "validate_citations"
+        ],
+        "planner_type": "deterministic task router with evidence-dependent tool decisions"
+      }
+    },
+    {
+      "state": "retrieve",
+      "tool": "research_retrieval",
+      "input": {
+        "paper_id": "2004.03090",
+        "dimension": "question",
+        "query": "How was annotation done?",
+        "section": null,
+        "method": "dense"
+      },
+      "output": [
+        {
+          "chunk_id": "2004.03090:c0010",
+          "score": 0.29022079706192017
+        },
+        {
+          "chunk_id": "2004.03090:c0001",
+          "score": 0.2870043218135834
+        },
+        {
+          "chunk_id": "2004.03090:c0028",
+          "score": 0.28433459997177124
+        },
+        {
+          "chunk_id": "2004.03090:c0026",
+          "score": 0.2755785584449768
+        },
+        {
+          "chunk_id": "2004.03090:c0003",
+          "score": 0.27487891912460327
+        }
+      ]
+    },
+    {
+      "state": "verify",
+      "tool": "evidence_verification",
+      "input": {
+        "paper_id": "2004.03090",
+        "dimension": "question"
+      },
+      "output": {
+        "sufficient": true,
+        "rejected_ids": [],
+        "reason": "Relevant text and valid source metadata found.",
+        "threshold": 0.25,
+        "check_type": "lexical overlap OR embedding cosine; not entailment"
+      }
+    },
+    {
+      "state": "synthesize",
+      "tool": "answer_generation",
+      "input": {
+        "chunk_ids": [
+          "2004.03090:c0010",
+          "2004.03090:c0001",
+          "2004.03090:c0028",
+          "2004.03090:c0026",
+          "2004.03090:c0003"
+        ]
+      },
+      "output": {
+        "raw_answer": "Interview",
+        "fallback": true
+      }
+    },
+    {
+      "state": "validate_citations",
+      "tool": "citation_validator",
+      "output": {
+        "valid": true,
+        "cited_ids": [
+          "E1",
+          "E2",
+          "E3"
+        ],
+        "invalid_ids": [],
+        "check": "identifier membership, not semantic entailment"
+      }
+    }
+  ],
+  "coverage": [
+    {
+      "paper_id": "2004.03090",
+      "dimension": "question",
+      "found": true
+    }
+  ],
+  "retry_count": 0,
+  "elapsed_seconds": 7.353,
+  "verification_enabled": true,
+  "trace_id": "d0071af6ebb3",
+  "timestamp_utc": "2026-12-18T13:42:24.907141+00:00"
+}

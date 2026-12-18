@@ -1,0 +1,273 @@
+{
+  "answer": "Retrieved evidence excerpts (the model answer did not pass citation checks):\n\n> we feed the query as sentence A and the hotel name as sentence B into BERT, separated by a [SEP] token, then take the output corresponding to the [CLS] token into a final linear layer to predict the label. We initialize the weights with the pretrained checkpoint and fine-tune all layers for 3 epochs (Figure FIGREF19).\n\nThe models are trained on 9K search messages, with up to 10 results from ElasticSearch and annotations for which results are valid matches. Each training row is expanded into multiple message-result pairs, which are fed as instances to the network. For the BERT model, we use the uncased BERT-base, which requires significantly l [E1]\n\n> hotel name.\n\nDeep learning has been applied to short text ranking, for example, using LSTMs BIBREF13, or CNN-based architectures BIBREF14, BIBREF15. We experiment with several neural architectures, which take in the user query as one input and the hotel or city name as the second input. The model is trained to classify the match as relevant or irrelevant to the query. We compare the following models:\n\nAveraged GloVe + feedforward: We use 100-dimensional, trainable GloVe embeddings BIBREF16 trained on Common Crawl, and produce sentence embeddings for each of the two inputs by averaging across all tokens. The sentence embeddings are then given  [E2]\n\n> Fig. 5. BERT model for IR. The inputs are tokens for the user query (after NER) and the official hotel name, separated by a [SEP] token. The model learns to predict a relevance score between 0 and 1 (i.e., the pointwise approach to the learning-to-rank problem). Figure adapted from [13]. [E3]",
+  "raw_answer": "Yes",
+  "sources": {
+    "E1": {
+      "chunk_id": "1908.10001:c0016",
+      "paper_id": "1908.10001",
+      "paper_title": "Real-World Conversational AI for Hotel Bookings",
+      "section": "Models ::: Information retrieval",
+      "paragraph_ids": [
+        "1908.10001:s9:p4",
+        "1908.10001:s9:p5",
+        "1908.10001:s9:p6"
+      ],
+      "paragraph_texts": {
+        "1908.10001:s9:p4": "BERT + fine-tuning: We follow the procedure for BERT sentence pair classification. That is, we feed the query as sentence A and the hotel name as sentence B into BERT, separated by a [SEP] token, then take the output corresponding to the [CLS] token into a final linear layer to predict the label. We initialize the weights with the pretrained checkpoint and fine-tune all layers for 3 epochs (Figure FIGREF19).",
+        "1908.10001:s9:p5": "The models are trained on 9K search messages, with up to 10 results from ElasticSearch and annotations for which results are valid matches. Each training row is expanded into multiple message-result pairs, which are fed as instances to the network. For the BERT model, we use the uncased BERT-base, which requires significantly less memory than BERT-large. All models are trained end-to-end and implemented using AllenNLP BIBREF8.",
+        "1908.10001:s9:p6": "For evaluation, the model predicts a relevance score for each entry returned by ElasticSearch, which gives a ranking of the results. Then, we evaluate the top-1 and top-3 recall: the proportion of queries for which a correct result appears as the top-scoring match, or among the top three scoring matches, respectively. The majority of our dataset has exactly one correct match. We use these metrics because depending on the confidence score, the chatbot either sends the top match directly, or sends a set of three potential matches and asks the user to disambiguate."
+      },
+      "page_number": null,
+      "token_count": 220,
+      "text": "we feed the query as sentence A and the hotel name as sentence B into BERT, separated by a [SEP] token, then take the output corresponding to the [CLS] token into a final linear layer to predict the label. We initialize the weights with the pretrained checkpoint and fine-tune all layers for 3 epochs (Figure FIGREF19).\n\nThe models are trained on 9K search messages, with up to 10 results from ElasticSearch and annotations for which results are valid matches. Each training row is expanded into multiple message-result pairs, which are fed as instances to the network. For the BERT model, we use the uncased BERT-base, which requires significantly less memory than BERT-large. All models are trained end-to-end and implemented using AllenNLP BIBREF8.\n\nFor evaluation, the model predicts a relevance score for each entry returned by ElasticSearch, which gives a ranking of the results. Then, we evaluate the top-1 and top-3 recall: the proportion of queries for which a correct result appears as the",
+      "score": 0.5162277221679688,
+      "dense_score": 0.5162277221679688,
+      "bm25_score": 5.188606796409992,
+      "method": "dense"
+    },
+    "E2": {
+      "chunk_id": "1908.10001:c0015",
+      "paper_id": "1908.10001",
+      "paper_title": "Real-World Conversational AI for Hotel Bookings",
+      "section": "Models ::: Information retrieval",
+      "paragraph_ids": [
+        "1908.10001:s9:p1",
+        "1908.10001:s9:p2",
+        "1908.10001:s9:p3",
+        "1908.10001:s9:p4"
+      ],
+      "paragraph_texts": {
+        "1908.10001:s9:p1": "We first apply NER to extract the relevant parts of the query. Then, we use ElasticSearch to quickly retrieve a list of potentially relevant matches from our large database of cities and hotels, using tf-idf weighted n-gram matching. Finally, we train a neural network to rank the ElasticSearch results for relevancy, given the user query and the official hotel name.",
+        "1908.10001:s9:p2": "Deep learning has been applied to short text ranking, for example, using LSTMs BIBREF13, or CNN-based architectures BIBREF14, BIBREF15. We experiment with several neural architectures, which take in the user query as one input and the hotel or city name as the second input. The model is trained to classify the match as relevant or irrelevant to the query. We compare the following models:",
+        "1908.10001:s9:p3": "Averaged GloVe + feedforward: We use 100-dimensional, trainable GloVe embeddings BIBREF16 trained on Common Crawl, and produce sentence embeddings for each of the two inputs by averaging across all tokens. The sentence embeddings are then given to a feedforward neural network to predict the label.",
+        "1908.10001:s9:p4": "BERT + fine-tuning: We follow the procedure for BERT sentence pair classification. That is, we feed the query as sentence A and the hotel name as sentence B into BERT, separated by a [SEP] token, then take the output corresponding to the [CLS] token into a final linear layer to predict the label. We initialize the weights with the pretrained checkpoint and fine-tune all layers for 3 epochs (Figure FIGREF19)."
+      },
+      "page_number": null,
+      "token_count": 220,
+      "text": "hotel name.\n\nDeep learning has been applied to short text ranking, for example, using LSTMs BIBREF13, or CNN-based architectures BIBREF14, BIBREF15. We experiment with several neural architectures, which take in the user query as one input and the hotel or city name as the second input. The model is trained to classify the match as relevant or irrelevant to the query. We compare the following models:\n\nAveraged GloVe + feedforward: We use 100-dimensional, trainable GloVe embeddings BIBREF16 trained on Common Crawl, and produce sentence embeddings for each of the two inputs by averaging across all tokens. The sentence embeddings are then given to a feedforward neural network to predict the label.\n\nBERT + fine-tuning: We follow the procedure for BERT sentence pair classification. That is, we feed the query as sentence A and the hotel name as sentence B into BERT, separated by a [SEP] token, then take the output corresponding to the [CLS] token into a final linear layer to predict the",
+      "score": 0.47241246700286865,
+      "dense_score": 0.47241246700286865,
+      "bm25_score": 6.83775922460195,
+      "method": "dense"
+    },
+    "E3": {
+      "chunk_id": "1908.10001:c0028",
+      "paper_id": "1908.10001",
+      "paper_title": "Real-World Conversational AI for Hotel Bookings",
+      "section": "Figure/table caption",
+      "paragraph_ids": [
+        "1908.10001:caption7"
+      ],
+      "paragraph_texts": {
+        "1908.10001:caption7": "Fig. 5. BERT model for IR. The inputs are tokens for the user query (after NER) and the official hotel name, separated by a [SEP] token. The model learns to predict a relevance score between 0 and 1 (i.e., the pointwise approach to the learning-to-rank problem). Figure adapted from [13]."
+      },
+      "page_number": null,
+      "token_count": 74,
+      "text": "Fig. 5. BERT model for IR. The inputs are tokens for the user query (after NER) and the official hotel name, separated by a [SEP] token. The model learns to predict a relevance score between 0 and 1 (i.e., the pointwise approach to the learning-to-rank problem). Figure adapted from [13].",
+      "score": 0.4280359148979187,
+      "dense_score": 0.4280359148979187,
+      "bm25_score": 2.2453093878406816,
+      "method": "dense"
+    },
+    "E4": {
+      "chunk_id": "1908.10001:c0010",
+      "paper_id": "1908.10001",
+      "paper_title": "Real-World Conversational AI for Hotel Bookings",
+      "section": "Models ::: Intent model",
+      "paragraph_ids": [
+        "1908.10001:s7:p0",
+        "1908.10001:s7:p1"
+      ],
+      "paragraph_texts": {
+        "1908.10001:s7:p0": "The intent model processes each incoming user message and classifies it as one of several intents. The most common intents are thanks, cancel, stop, search, and unknown (described in Table TABREF12); these intents were chosen for automation based on volume, ease of classification, and business impact. The result of the intent model is used to determine the bot's response, what further processing is necessary (in the case of search intent), and whether to direct the conversation to a human agent (in the case of unknown intent).",
+        "1908.10001:s7:p1": "We use a two-stage model; the first stage is a set of keyword-matching rules that cover some unambiguous words. The second stage is a neural classification model. We use ELMo BIBREF7 to generate a sequence of 1024-dimensional embeddings from the text message; these embeddings are then processed with a bi-LSTM with 100-dimensional hidden layer. The hidden states produced by the bi-LSTM are then fed into a feedforward neural network, followed by a final softmax to generate a distribution over all possible output classes. If the confidence of the best prediction is below a threshold, then the message is classified as unknown. The preprocessing and training is implemented using AllenNLP BIBREF8."
+      },
+      "page_number": null,
+      "token_count": 220,
+      "text": "The intent model processes each incoming user message and classifies it as one of several intents. The most common intents are thanks, cancel, stop, search, and unknown (described in Table TABREF12); these intents were chosen for automation based on volume, ease of classification, and business impact. The result of the intent model is used to determine the bot's response, what further processing is necessary (in the case of search intent), and whether to direct the conversation to a human agent (in the case of unknown intent).\n\nWe use a two-stage model; the first stage is a set of keyword-matching rules that cover some unambiguous words. The second stage is a neural classification model. We use ELMo BIBREF7 to generate a sequence of 1024-dimensional embeddings from the text message; these embeddings are then processed with a bi-LSTM with 100-dimensional hidden layer. The hidden states produced by the bi-LSTM are then fed into a feedforward neural network",
+      "score": 0.35517001152038574,
+      "dense_score": 0.35517001152038574,
+      "bm25_score": 3.830748402976343,
+      "method": "dense"
+    },
+    "E5": {
+      "chunk_id": "1908.10001:c0019",
+      "paper_id": "1908.10001",
+      "paper_title": "Real-World Conversational AI for Hotel Bookings",
+      "section": "Conclusion",
+      "paragraph_ids": [
+        "1908.10001:s11:p0",
+        "1908.10001:s11:p1"
+      ],
+      "paragraph_texts": {
+        "1908.10001:s11:p0": "In this paper, we give an overview of our conversational AI and NLP system for hotel bookings, which is currently deployed in the real world. We describe the various machine learning models that we employ, and the unique opportunities of developing an e-commerce chatbot in the travel industry. Currently, we are building models to handle new types of queries (e.g., a hotel question-answering system), and using multi-task learning to combine our separate models. Another ongoing challenge is improving the efficiency of our models in production: since deep language models are memory-intensive, it is important to share memory across different models. We leave the detailed analysis of these systems to future work.",
+        "1908.10001:s11:p1": "Our success demonstrates that our chatbot is a viable alternative to traditional mobile and web applications for commerce. Indeed, we believe that innovations in task-oriented chatbot technology will have tremendous potential to improve consumer experience and drive business growth in new and unexplored channels."
+      },
+      "page_number": null,
+      "token_count": 196,
+      "text": "In this paper, we give an overview of our conversational AI and NLP system for hotel bookings, which is currently deployed in the real world. We describe the various machine learning models that we employ, and the unique opportunities of developing an e-commerce chatbot in the travel industry. Currently, we are building models to handle new types of queries (e.g., a hotel question-answering system), and using multi-task learning to combine our separate models. Another ongoing challenge is improving the efficiency of our models in production: since deep language models are memory-intensive, it is important to share memory across different models. We leave the detailed analysis of these systems to future work.\n\nOur success demonstrates that our chatbot is a viable alternative to traditional mobile and web applications for commerce. Indeed, we believe that innovations in task-oriented chatbot technology will have tremendous potential to improve consumer experience and drive business growth in new and unexplored channels.",
+      "score": 0.32313644886016846,
+      "dense_score": 0.32313644886016846,
+      "bm25_score": 0.0,
+      "method": "dense"
+    }
+  },
+  "abstained": false,
+  "citation_validation": {
+    "valid": true,
+    "cited_ids": [
+      "E1",
+      "E2",
+      "E3"
+    ],
+    "invalid_ids": [],
+    "check": "identifier membership, not semantic entailment"
+  },
+  "raw_citation_validation": {
+    "valid": false,
+    "cited_ids": [],
+    "invalid_ids": [],
+    "check": "identifier membership, not semantic entailment"
+  },
+  "fallback": true,
+  "plan": {
+    "task": "qa",
+    "question": "Do they use pretrained word embeddings such as BERT?",
+    "jobs": [
+      {
+        "paper_id": "1908.10001",
+        "dimension": "question",
+        "query": "Do they use pretrained word embeddings such as BERT?",
+        "section": null
+      }
+    ],
+    "steps": [
+      "plan",
+      "retrieve",
+      "verify",
+      "retry_if_missing",
+      "synthesize",
+      "validate_citations"
+    ],
+    "planner_type": "deterministic task router with evidence-dependent tool decisions"
+  },
+  "trace": [
+    {
+      "state": "plan",
+      "tool": "planner",
+      "input": "Do they use pretrained word embeddings such as BERT?",
+      "output": {
+        "task": "qa",
+        "question": "Do they use pretrained word embeddings such as BERT?",
+        "jobs": [
+          {
+            "paper_id": "1908.10001",
+            "dimension": "question",
+            "query": "Do they use pretrained word embeddings such as BERT?",
+            "section": null
+          }
+        ],
+        "steps": [
+          "plan",
+          "retrieve",
+          "verify",
+          "retry_if_missing",
+          "synthesize",
+          "validate_citations"
+        ],
+        "planner_type": "deterministic task router with evidence-dependent tool decisions"
+      }
+    },
+    {
+      "state": "retrieve",
+      "tool": "research_retrieval",
+      "input": {
+        "paper_id": "1908.10001",
+        "dimension": "question",
+        "query": "Do they use pretrained word embeddings such as BERT?",
+        "section": null,
+        "method": "dense"
+      },
+      "output": [
+        {
+          "chunk_id": "1908.10001:c0016",
+          "score": 0.5162277221679688
+        },
+        {
+          "chunk_id": "1908.10001:c0015",
+          "score": 0.47241246700286865
+        },
+        {
+          "chunk_id": "1908.10001:c0028",
+          "score": 0.4280359148979187
+        },
+        {
+          "chunk_id": "1908.10001:c0010",
+          "score": 0.35517001152038574
+        },
+        {
+          "chunk_id": "1908.10001:c0019",
+          "score": 0.32313644886016846
+        }
+      ]
+    },
+    {
+      "state": "verify",
+      "tool": "evidence_verification",
+      "input": {
+        "paper_id": "1908.10001",
+        "dimension": "question"
+      },
+      "output": {
+        "sufficient": true,
+        "rejected_ids": [],
+        "reason": "Relevant text and valid source metadata found.",
+        "threshold": 0.25,
+        "check_type": "lexical overlap OR embedding cosine; not entailment"
+      }
+    },
+    {
+      "state": "synthesize",
+      "tool": "answer_generation",
+      "input": {
+        "chunk_ids": [
+          "1908.10001:c0016",
+          "1908.10001:c0015",
+          "1908.10001:c0028",
+          "1908.10001:c0010",
+          "1908.10001:c0019"
+        ]
+      },
+      "output": {
+        "raw_answer": "Yes",
+        "fallback": true
+      }
+    },
+    {
+      "state": "validate_citations",
+      "tool": "citation_validator",
+      "output": {
+        "valid": true,
+        "cited_ids": [
+          "E1",
+          "E2",
+          "E3"
+        ],
+        "invalid_ids": [],
+        "check": "identifier membership, not semantic entailment"
+      }
+    }
+  ],
+  "coverage": [
+    {
+      "paper_id": "1908.10001",
+      "dimension": "question",
+      "found": true
+    }
+  ],
+  "retry_count": 0,
+  "elapsed_seconds": 9.481,
+  "verification_enabled": true,
+  "trace_id": "d14fd30bd70e",
+  "timestamp_utc": "2026-12-18T13:36:41.241042+00:00"
+}

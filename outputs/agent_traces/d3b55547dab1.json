@@ -1,0 +1,252 @@
+{
+  "answer": "Insufficient evidence in the selected paper(s) to answer this question.",
+  "raw_answer": "Insufficient evidence.",
+  "sources": {
+    "E1": {
+      "chunk_id": "1909.00786:c0035",
+      "paper_id": "1909.00786",
+      "paper_title": "Editing-Based SQL Query Generation for Cross-Domain Context-Dependent Questions",
+      "section": "Conclusions",
+      "paragraph_ids": [
+        "1909.00786:s16:p0"
+      ],
+      "paragraph_texts": {
+        "1909.00786:s16:p0": "In this paper, we propose an editing-based encoder-decoder model to address the problem of context-dependent cross-domain text-to-SQL generation. While being simple, empirical results demonstrate the benefits of our editing mechanism. The approach is more robust to error propagation than copying segments, and its performance increases when the basic text-to-SQL generation quality (without editing) is better."
+      },
+      "page_number": null,
+      "token_count": 82,
+      "text": "In this paper, we propose an editing-based encoder-decoder model to address the problem of context-dependent cross-domain text-to-SQL generation. While being simple, empirical results demonstrate the benefits of our editing mechanism. The approach is more robust to error propagation than copying segments, and its performance increases when the basic text-to-SQL generation quality (without editing) is better.",
+      "score": 0.5505878925323486,
+      "dense_score": 0.5505878925323486,
+      "bm25_score": 8.378238436429504,
+      "method": "dense"
+    },
+    "E2": {
+      "chunk_id": "1909.00786:c0000",
+      "paper_id": "1909.00786",
+      "paper_title": "Editing-Based SQL Query Generation for Cross-Domain Context-Dependent Questions",
+      "section": "Abstract",
+      "paragraph_ids": [
+        "1909.00786:s0:p0"
+      ],
+      "paragraph_texts": {
+        "1909.00786:s0:p0": "We focus on the cross-domain context-dependent text-to-SQL generation task. Based on the observation that adjacent natural language questions are often linguistically dependent and their corresponding SQL queries tend to overlap, we utilize the interaction history by editing the previous predicted query to improve the generation quality. Our editing mechanism views SQL as sequences and reuses generation results at the token level in a simple manner. It is flexible to change individual tokens and robust to error propagation. Furthermore, to deal with complex table structures in different domains, we employ an utterance-table encoder and a table-aware decoder to incorporate the context of the user utterance and the table schema. We evaluate our approach on the SParC dataset and demonstrate the benefit of editing compared with the state-of-the-art baselines which generate SQL from scratch. Our code is available at this https URL."
+      },
+      "page_number": null,
+      "token_count": 182,
+      "text": "We focus on the cross-domain context-dependent text-to-SQL generation task. Based on the observation that adjacent natural language questions are often linguistically dependent and their corresponding SQL queries tend to overlap, we utilize the interaction history by editing the previous predicted query to improve the generation quality. Our editing mechanism views SQL as sequences and reuses generation results at the token level in a simple manner. It is flexible to change individual tokens and robust to error propagation. Furthermore, to deal with complex table structures in different domains, we employ an utterance-table encoder and a table-aware decoder to incorporate the context of the user utterance and the table schema. We evaluate our approach on the SParC dataset and demonstrate the benefit of editing compared with the state-of-the-art baselines which generate SQL from scratch. Our code is available at this https URL.",
+      "score": 0.5483267903327942,
+      "dense_score": 0.5483267903327942,
+      "bm25_score": 15.84370819391793,
+      "method": "dense"
+    },
+    "E3": {
+      "chunk_id": "1909.00786:c0016",
+      "paper_id": "1909.00786",
+      "paper_title": "Editing-Based SQL Query Generation for Cross-Domain Context-Dependent Questions",
+      "section": "Methodology ::: Query Editing Mechanism",
+      "paragraph_ids": [
+        "1909.00786:s8:p0",
+        "1909.00786:s8:p1",
+        "1909.00786:s8:p2"
+      ],
+      "paragraph_texts": {
+        "1909.00786:s8:p0": "In an interaction with the system, the user often asks a sequence of closely related questions to complete the final query goal. Therefore, the query generated for the current turn often overlaps significantly with the previous ones.",
+        "1909.00786:s8:p1": "To empirically verify the usefulness of leveraging the previous query, we consider the process of generating the current query by applying copy and insert operations to the previous query. Figure FIGREF18 shows the SQL query length and the number of copy and insert operations at different turns. As the interaction proceeds, the user question becomes more complicated as it requires longer SQL query to answer. However, more query tokens overlap with the previous query, and thus the number of new tokens remains small at the third turn and beyond.",
+        "1909.00786:s8:p2": "Based on this observation, we extend our table-ware decoder with a query editing mechanism. We first encode the previous query using another bi-LSTM, and its hidden states are the query token embeddings $\\mathbf {h}^{Q}_{i,j^{\\prime }}$ (i.e., the $j^{\\prime }$-th token of the $i$-th query). We then extend the context vector with the attention to the previous query:"
+      },
+      "page_number": null,
+      "token_count": 220,
+      "text": "In an interaction with the system, the user often asks a sequence of closely related questions to complete the final query goal. Therefore, the query generated for the current turn often overlaps significantly with the previous ones.\n\nTo empirically verify the usefulness of leveraging the previous query, we consider the process of generating the current query by applying copy and insert operations to the previous query. Figure FIGREF18 shows the SQL query length and the number of copy and insert operations at different turns. As the interaction proceeds, the user question becomes more complicated as it requires longer SQL query to answer. However, more query tokens overlap with the previous query, and thus the number of new tokens remains small at the third turn and beyond.\n\nBased on this observation, we extend our table-ware decoder with a query editing mechanism. We first encode the previous query using another bi-LSTM, and its hidden states are the query token embeddings $\\mathbf {h}^{Q}_{i,j^{\\prime }}$ (i.e",
+      "score": 0.5315197706222534,
+      "dense_score": 0.5315197706222534,
+      "bm25_score": 5.928453000633391,
+      "method": "dense"
+    },
+    "E4": {
+      "chunk_id": "1909.00786:c0038",
+      "paper_id": "1909.00786",
+      "paper_title": "Editing-Based SQL Query Generation for Cross-Domain Context-Dependent Questions",
+      "section": "Figure/table caption",
+      "paragraph_ids": [
+        "1909.00786:caption1"
+      ],
+      "paragraph_texts": {
+        "1909.00786:caption1": "Figure 1: Model architecture of editing the previous query with attentions to the user utterances, the table schema, and the previously generated query."
+      },
+      "page_number": null,
+      "token_count": 30,
+      "text": "Figure 1: Model architecture of editing the previous query with attentions to the user utterances, the table schema, and the previously generated query.",
+      "score": 0.5267200469970703,
+      "dense_score": 0.5267200469970703,
+      "bm25_score": 2.921915540872522,
+      "method": "dense"
+    },
+    "E5": {
+      "chunk_id": "1909.00786:c0031",
+      "paper_id": "1909.00786",
+      "paper_title": "Editing-Based SQL Query Generation for Cross-Domain Context-Dependent Questions",
+      "section": "Experimental Results ::: Overall Results",
+      "paragraph_ids": [
+        "1909.00786:s14:p3",
+        "1909.00786:s14:p4",
+        "1909.00786:s14:p5"
+      ],
+      "paragraph_texts": {
+        "1909.00786:s14:p3": "Furthermore, we also investigate the effect of copying segment. We use the same segment copy procedure as suhr2018learning: first deterministically extract segments from the previous query and encode each segment using an LSTM, then generate a segment by computing its output probability based on its segment encoding. However, since the segment extraction from suhr2018learning is exclusively designed for the ATIS dataset, we implement our own segment extraction procedure by extracting SELECT, FROM, GROUP BY, ORDER BY clauses as well as different conditions in WHERE clauses. In this way, 3.9 segments can be extracted per SQL on average. We found that adding segment copying to CD-Seq2Seq gives a slightly lower performance on question matching and a small gain on interaction matching, while using segments extracted from the gold query can have much higher results. This demonstrates that segment copy is vulnerable to error propagation. In addition, it can only copy whole segments hence has difficulty capturing the changes of only one or a few tokens in the query.",
+        "1909.00786:s14:p4": "To better understand how models perform as the interaction proceeds, Figure FIGREF30 (Left) shows the performance split by turns on the dev set. The questions asked in later turns are more difficult to answer given longer context history. While the baselines have lower performance as the turn number increases, our model still maintains 38%-48% accuracy for turn 2 and 3, and 20% at turn 4 or beyond. Similarly, Figure FIGREF30 (Right) shows the performance split by hardness levels with the frequency of examples. This also demonstrates our model is more competitive in answering hard and extra hard questions.",
+        "1909.00786:s14:p5": "ATIS. We also report our model performance on ATIS in Table . Our model achieves 36.2% dev and 43.9% test string accuracy, comparable to suhr2018learning. On ATIS, we only apply our editing mechanism and reuse their utterance encoder instead of the BERT utterance-table encoder, because ATIS is single domain."
+      },
+      "page_number": null,
+      "token_count": 220,
+      "text": "only copy whole segments hence has difficulty capturing the changes of only one or a few tokens in the query.\n\nTo better understand how models perform as the interaction proceeds, Figure FIGREF30 (Left) shows the performance split by turns on the dev set. The questions asked in later turns are more difficult to answer given longer context history. While the baselines have lower performance as the turn number increases, our model still maintains 38%-48% accuracy for turn 2 and 3, and 20% at turn 4 or beyond. Similarly, Figure FIGREF30 (Right) shows the performance split by hardness levels with the frequency of examples. This also demonstrates our model is more competitive in answering hard and extra hard questions.\n\nATIS. We also report our model performance on ATIS in Table . Our model achieves 36.2% dev and 43.9% test string accuracy, comparable to suhr2018learning. On ATIS, we only apply our editing mechanism and reuse their utterance encoder instead of the BERT utterance-table encoder, because",
+      "score": 0.5256646871566772,
+      "dense_score": 0.5256646871566772,
+      "bm25_score": 6.814005907475215,
+      "method": "dense"
+    }
+  },
+  "abstained": true,
+  "citation_validation": {
+    "valid": true,
+    "cited_ids": [],
+    "invalid_ids": []
+  },
+  "fallback": false,
+  "plan": {
+    "task": "qa",
+    "question": "How big is benefit in experiments of this editing approach compared to generating entire SQL from scratch?",
+    "jobs": [
+      {
+        "paper_id": "1909.00786",
+        "dimension": "question",
+        "query": "How big is benefit in experiments of this editing approach compared to generating entire SQL from scratch?",
+        "section": null
+      }
+    ],
+    "steps": [
+      "plan",
+      "retrieve",
+      "verify",
+      "retry_if_missing",
+      "synthesize",
+      "validate_citations"
+    ],
+    "planner_type": "deterministic task router with evidence-dependent tool decisions"
+  },
+  "trace": [
+    {
+      "state": "plan",
+      "tool": "planner",
+      "input": "How big is benefit in experiments of this editing approach compared to generating entire SQL from scratch?",
+      "output": {
+        "task": "qa",
+        "question": "How big is benefit in experiments of this editing approach compared to generating entire SQL from scratch?",
+        "jobs": [
+          {
+            "paper_id": "1909.00786",
+            "dimension": "question",
+            "query": "How big is benefit in experiments of this editing approach compared to generating entire SQL from scratch?",
+            "section": null
+          }
+        ],
+        "steps": [
+          "plan",
+          "retrieve",
+          "verify",
+          "retry_if_missing",
+          "synthesize",
+          "validate_citations"
+        ],
+        "planner_type": "deterministic task router with evidence-dependent tool decisions"
+      }
+    },
+    {
+      "state": "retrieve",
+      "tool": "research_retrieval",
+      "input": {
+        "paper_id": "1909.00786",
+        "dimension": "question",
+        "query": "How big is benefit in experiments of this editing approach compared to generating entire SQL from scratch?",
+        "section": null,
+        "method": "dense"
+      },
+      "output": [
+        {
+          "chunk_id": "1909.00786:c0035",
+          "score": 0.5505878925323486
+        },
+        {
+          "chunk_id": "1909.00786:c0000",
+          "score": 0.5483267903327942
+        },
+        {
+          "chunk_id": "1909.00786:c0016",
+          "score": 0.5315197706222534
+        },
+        {
+          "chunk_id": "1909.00786:c0038",
+          "score": 0.5267200469970703
+        },
+        {
+          "chunk_id": "1909.00786:c0031",
+          "score": 0.5256646871566772
+        }
+      ]
+    },
+    {
+      "state": "verify",
+      "tool": "evidence_verification",
+      "input": {
+        "paper_id": "1909.00786",
+        "dimension": "question"
+      },
+      "output": {
+        "sufficient": true,
+        "rejected_ids": [],
+        "reason": "Relevant text and valid source metadata found.",
+        "threshold": 0.25,
+        "check_type": "lexical overlap OR embedding cosine; not entailment"
+      }
+    },
+    {
+      "state": "synthesize",
+      "tool": "answer_generation",
+      "input": {
+        "chunk_ids": [
+          "1909.00786:c0035",
+          "1909.00786:c0000",
+          "1909.00786:c0016",
+          "1909.00786:c0038",
+          "1909.00786:c0031"
+        ]
+      },
+      "output": {
+        "raw_answer": "Insufficient evidence.",
+        "fallback": false,
+        "citation_mode": "abstention"
+      }
+    },
+    {
+      "state": "validate_citations",
+      "tool": "citation_validator",
+      "output": {
+        "valid": true,
+        "cited_ids": [],
+        "invalid_ids": []
+      }
+    }
+  ],
+  "coverage": [
+    {
+      "paper_id": "1909.00786",
+      "dimension": "question",
+      "found": true
+    }
+  ],
+  "retry_count": 0,
+  "elapsed_seconds": 9.33,
+  "verification_enabled": true,
+  "trace_id": "d3b55547dab1",
+  "timestamp_utc": "2026-12-18T13:58:05.894021+00:00"
+}

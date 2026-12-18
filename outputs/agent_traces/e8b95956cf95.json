@@ -1,0 +1,289 @@
+{
+  "answer": "Retrieved evidence excerpts (the model answer did not pass citation checks):\n\n> our EM algorithm for parameter estimation without INLINEFORM1 transitions. It is referred to as “BMM + EM.”\n\nThe Open Minds Indoor Common Sense (OMICS) corpus was developed by the Honda Research Institute and is based upon the Open Mind Common Sense project BIBREF17 . It describes 175 common household tasks with each task having 14 to 122 narratives describing, in short sentences, the necessary steps to complete it. Each narrative consists of temporally ordered, simple sentences from a single author that describe a plan to accomplish a task. Examples from the “Answer the Doorbell” task can be found in Table 2. The OMICS corpus has 9044 indivi [E1]\n\n> We would like to thank Nate Chambers, Frank Ferraro, and Ben Van Durme for their helpful comments, criticism, and feedback. Also we would like to thank the SCALE 2013 workshop. This work was supported by the DARPA and AFRL under contract No. FA8750-13-2-0033. Any opinions, findings and conclusions or recommendations expressed in this material are those of the author(s) and do not necessarily reflect the views of the DARPA, the AFRL, or the US government. [E2]\n\n> Table 1: The average accuracy on the OMICS domains [E3]",
+  "raw_answer": "The datasets they evaluate on are the Open Minds Indoor Common Sense (OMICS) corpus.",
+  "sources": {
+    "E1": {
+      "chunk_id": "1809.03680:c0032",
+      "paper_id": "1809.03680",
+      "paper_title": "Learning Scripts as Hidden Markov Models",
+      "section": "Experiments and Results",
+      "paragraph_ids": [
+        "1809.03680:s8:p1",
+        "1809.03680:s8:p2",
+        "1809.03680:s8:p3"
+      ],
+      "paragraph_texts": {
+        "1809.03680:s8:p1": "We now present our experimental results on SEM-HMM and SEM-HMM-Approx. The evaluation task is to predict missing events from an observed sequence of events. For comparison, four baselines were also evaluated. The “Frequency” baseline predicts the most frequent event in the training set that is not found in the observed test sequence. The “Conditional” baseline predicts the next event based on what most frequently follows the prior event. A third baseline, referred to as “BMM,” is a version of our algorithm that does not use EM for parameter estimation and instead only incrementally updates the parameters starting from the raw document counts. Further, it learns a standard HMM, that is, with no INLINEFORM0 transitions. This is very similar to the Bayesian Model Merging approach for HMMs BIBREF9 . The fourth baseline is the same as above, but uses our EM algorithm for parameter estimation without INLINEFORM1 transitions. It is referred to as “BMM + EM.”",
+        "1809.03680:s8:p2": "The Open Minds Indoor Common Sense (OMICS) corpus was developed by the Honda Research Institute and is based upon the Open Mind Common Sense project BIBREF17 . It describes 175 common household tasks with each task having 14 to 122 narratives describing, in short sentences, the necessary steps to complete it. Each narrative consists of temporally ordered, simple sentences from a single author that describe a plan to accomplish a task. Examples from the “Answer the Doorbell” task can be found in Table 2. The OMICS corpus has 9044 individual narratives and its short and relatively consistent language lends itself to relatively easy event extraction.",
+        "1809.03680:s8:p3": "The 84 domains with at least 50 narratives and 3 event types were used for evaluation. For each domain, forty percent of the narratives were withheld for testing, each with one randomly-chosen event omitted. The model was evaluated on the proportion of correctly predicted events given the remaining sequence. On average each domain has 21.7 event types with a standard deviation of 4.6. Further, the average narrative length across domains is 3.8 with standard deviation of 1.7. This implies that only a frcation of the event types are present in any given narrative. There is a high degree of omission of events and many different ways of accomplishing each task. Hence, the prediction task is reasonably difficult, as evidenced by the simple baselines. Neither the frequency of events nor simple temporal structure is enough to accurately fill in the gaps which indicates that most sophisticated modeling such as SEM-HMM is needed."
+      },
+      "page_number": null,
+      "token_count": 220,
+      "text": "our EM algorithm for parameter estimation without INLINEFORM1 transitions. It is referred to as “BMM + EM.”\n\nThe Open Minds Indoor Common Sense (OMICS) corpus was developed by the Honda Research Institute and is based upon the Open Mind Common Sense project BIBREF17 . It describes 175 common household tasks with each task having 14 to 122 narratives describing, in short sentences, the necessary steps to complete it. Each narrative consists of temporally ordered, simple sentences from a single author that describe a plan to accomplish a task. Examples from the “Answer the Doorbell” task can be found in Table 2. The OMICS corpus has 9044 individual narratives and its short and relatively consistent language lends itself to relatively easy event extraction.\n\nThe 84 domains with at least 50 narratives and 3 event types were used for evaluation. For each domain, forty percent of the narratives were withheld for testing, each with one randomly-chosen event omitted. The model was evaluated on the proportion of correctly predicted events given the remaining sequence. On average each domain has 21.7 event types with a standard deviation of",
+      "score": 0.33171743154525757,
+      "dense_score": 0.33171743154525757,
+      "bm25_score": 7.886778887743118,
+      "method": "dense"
+    },
+    "E2": {
+      "chunk_id": "1809.03680:c0036",
+      "paper_id": "1809.03680",
+      "paper_title": "Learning Scripts as Hidden Markov Models",
+      "section": "Acknowledgments",
+      "paragraph_ids": [
+        "1809.03680:s10:p0"
+      ],
+      "paragraph_texts": {
+        "1809.03680:s10:p0": "We would like to thank Nate Chambers, Frank Ferraro, and Ben Van Durme for their helpful comments, criticism, and feedback. Also we would like to thank the SCALE 2013 workshop. This work was supported by the DARPA and AFRL under contract No. FA8750-13-2-0033. Any opinions, findings and conclusions or recommendations expressed in this material are those of the author(s) and do not necessarily reflect the views of the DARPA, the AFRL, or the US government."
+      },
+      "page_number": null,
+      "token_count": 108,
+      "text": "We would like to thank Nate Chambers, Frank Ferraro, and Ben Van Durme for their helpful comments, criticism, and feedback. Also we would like to thank the SCALE 2013 workshop. This work was supported by the DARPA and AFRL under contract No. FA8750-13-2-0033. Any opinions, findings and conclusions or recommendations expressed in this material are those of the author(s) and do not necessarily reflect the views of the DARPA, the AFRL, or the US government.",
+      "score": 0.35900065302848816,
+      "dense_score": 0.35900065302848816,
+      "bm25_score": 5.94578778785814,
+      "method": "dense"
+    },
+    "E3": {
+      "chunk_id": "1809.03680:c0038",
+      "paper_id": "1809.03680",
+      "paper_title": "Learning Scripts as Hidden Markov Models",
+      "section": "Figure/table caption",
+      "paragraph_ids": [
+        "1809.03680:caption1"
+      ],
+      "paragraph_texts": {
+        "1809.03680:caption1": "Table 1: The average accuracy on the OMICS domains"
+      },
+      "page_number": null,
+      "token_count": 11,
+      "text": "Table 1: The average accuracy on the OMICS domains",
+      "score": 0.29910942912101746,
+      "dense_score": 0.29910942912101746,
+      "bm25_score": 3.5989864146893433,
+      "method": "dense"
+    }
+  },
+  "abstained": false,
+  "citation_validation": {
+    "valid": true,
+    "cited_ids": [
+      "E1",
+      "E2",
+      "E3"
+    ],
+    "invalid_ids": [],
+    "check": "identifier membership, not semantic entailment"
+  },
+  "raw_citation_validation": {
+    "valid": false,
+    "cited_ids": [],
+    "invalid_ids": [],
+    "check": "identifier membership, not semantic entailment"
+  },
+  "fallback": true,
+  "plan": {
+    "task": "qa",
+    "question": "Which datasets do they evaluate on?",
+    "jobs": [
+      {
+        "paper_id": "1809.03680",
+        "dimension": "dataset",
+        "query": "Which datasets do they evaluate on? Focus on: Which datasets and corpora are used in the experiments?",
+        "section": null
+      },
+      {
+        "paper_id": "1809.03680",
+        "dimension": "metrics",
+        "query": "Which datasets do they evaluate on? Focus on: Which evaluation metrics are used to evaluate the model?",
+        "section": null
+      }
+    ],
+    "steps": [
+      "plan",
+      "retrieve",
+      "verify",
+      "retry_if_missing",
+      "synthesize",
+      "validate_citations"
+    ],
+    "planner_type": "deterministic task router with evidence-dependent tool decisions"
+  },
+  "trace": [
+    {
+      "state": "plan",
+      "tool": "planner",
+      "input": "Which datasets do they evaluate on?",
+      "output": {
+        "task": "qa",
+        "question": "Which datasets do they evaluate on?",
+        "jobs": [
+          {
+            "paper_id": "1809.03680",
+            "dimension": "dataset",
+            "query": "Which datasets do they evaluate on? Focus on: Which datasets and corpora are used in the experiments?",
+            "section": null
+          },
+          {
+            "paper_id": "1809.03680",
+            "dimension": "metrics",
+            "query": "Which datasets do they evaluate on? Focus on: Which evaluation metrics are used to evaluate the model?",
+            "section": null
+          }
+        ],
+        "steps": [
+          "plan",
+          "retrieve",
+          "verify",
+          "retry_if_missing",
+          "synthesize",
+          "validate_citations"
+        ],
+        "planner_type": "deterministic task router with evidence-dependent tool decisions"
+      }
+    },
+    {
+      "state": "retrieve",
+      "tool": "research_retrieval",
+      "input": {
+        "paper_id": "1809.03680",
+        "dimension": "dataset",
+        "query": "Which datasets do they evaluate on? Focus on: Which datasets and corpora are used in the experiments?",
+        "section": null,
+        "method": "dense"
+      },
+      "output": [
+        {
+          "chunk_id": "1809.03680:c0032",
+          "score": 0.33171743154525757
+        },
+        {
+          "chunk_id": "1809.03680:c0036",
+          "score": 0.30728137493133545
+        },
+        {
+          "chunk_id": "1809.03680:c0034",
+          "score": 0.2710059881210327
+        },
+        {
+          "chunk_id": "1809.03680:c0013",
+          "score": 0.26175880432128906
+        },
+        {
+          "chunk_id": "1809.03680:c0031",
+          "score": 0.25496870279312134
+        }
+      ]
+    },
+    {
+      "state": "verify",
+      "tool": "evidence_verification",
+      "input": {
+        "paper_id": "1809.03680",
+        "dimension": "dataset"
+      },
+      "output": {
+        "sufficient": true,
+        "rejected_ids": [],
+        "reason": "Relevant text and valid source metadata found.",
+        "threshold": 0.25,
+        "check_type": "lexical overlap OR embedding cosine; not entailment"
+      }
+    },
+    {
+      "state": "retrieve",
+      "tool": "research_retrieval",
+      "input": {
+        "paper_id": "1809.03680",
+        "dimension": "metrics",
+        "query": "Which datasets do they evaluate on? Focus on: Which evaluation metrics are used to evaluate the model?",
+        "section": null,
+        "method": "dense"
+      },
+      "output": [
+        {
+          "chunk_id": "1809.03680:c0036",
+          "score": 0.35900065302848816
+        },
+        {
+          "chunk_id": "1809.03680:c0038",
+          "score": 0.29910942912101746
+        },
+        {
+          "chunk_id": "1809.03680:c0034",
+          "score": 0.27797800302505493
+        },
+        {
+          "chunk_id": "1809.03680:c0032",
+          "score": 0.2676606774330139
+        },
+        {
+          "chunk_id": "1809.03680:c0029",
+          "score": 0.2563767433166504
+        }
+      ]
+    },
+    {
+      "state": "verify",
+      "tool": "evidence_verification",
+      "input": {
+        "paper_id": "1809.03680",
+        "dimension": "metrics"
+      },
+      "output": {
+        "sufficient": true,
+        "rejected_ids": [],
+        "reason": "Relevant text and valid source metadata found.",
+        "threshold": 0.25,
+        "check_type": "lexical overlap OR embedding cosine; not entailment"
+      }
+    },
+    {
+      "state": "synthesize",
+      "tool": "answer_generation",
+      "input": {
+        "chunk_ids": [
+          "1809.03680:c0032",
+          "1809.03680:c0036",
+          "1809.03680:c0036",
+          "1809.03680:c0038"
+        ]
+      },
+      "output": {
+        "raw_answer": "The datasets they evaluate on are the Open Minds Indoor Common Sense (OMICS) corpus.",
+        "fallback": true
+      }
+    },
+    {
+      "state": "validate_citations",
+      "tool": "citation_validator",
+      "output": {
+        "valid": true,
+        "cited_ids": [
+          "E1",
+          "E2",
+          "E3"
+        ],
+        "invalid_ids": [],
+        "check": "identifier membership, not semantic entailment"
+      }
+    }
+  ],
+  "coverage": [
+    {
+      "paper_id": "1809.03680",
+      "dimension": "dataset",
+      "found": true
+    },
+    {
+      "paper_id": "1809.03680",
+      "dimension": "metrics",
+      "found": true
+    }
+  ],
+  "retry_count": 0,
+  "elapsed_seconds": 11.927,
+  "verification_enabled": true,
+  "trace_id": "e8b95956cf95",
+  "timestamp_utc": "2026-12-18T13:42:43.473303+00:00"
+}

@@ -1,0 +1,244 @@
+{
+  "answer": "Insufficient evidence in the selected paper(s) to answer this question.",
+  "raw_answer": "Insufficient evidence.",
+  "sources": {
+    "E1": {
+      "chunk_id": "1910.03177:c0040",
+      "paper_id": "1910.03177",
+      "paper_title": "Read, Highlight and Summarize: A Hierarchical Neural Semantic Encoder-based Approach",
+      "section": "Experiments and Results ::: Evaluation",
+      "paragraph_ids": [
+        "1910.03177:s11:p0"
+      ],
+      "paragraph_texts": {
+        "1910.03177:s11:p0": "All the models are evaluated using the standard metric ROUGE; we report the F1 scores for ROUGE-1, ROUGE-2, and ROUGE-L, which quantitively represent word-overlap, bigram-overlap, and longest common subsequence between reference summary and the summary that is to be evaluated. The results are obtained using pyrouge package. The performance of various models and our improvements are summarized in Table TABREF37. A direct implementation of NSE performed very poorly due to the simple dot-product attention mechanism. In NMT, a transformation from word-vectors in one language to another one (say English to French) using a mere matrix multiplication is enough because of the one-to-one correspondence between words and the underlying linear structure imposed in learning the word vectors BIBREF23. However, in text summarization a word (sentence) could be a condensation of a group of words (sentences). Therefore, using a complex neural network-based attention mechanism proposed improved the performance. Both dot-product and additive BIBREF11 mechanisms perform similarly for the NMT task, but the difference is more pronounced for the text summarization task simply because of the nature of the problem as described earlier. Replacing Multi-Layered Perceptron (MLP) in the NSE with an LSTM further improved the performance because it remembers what was previously composed and facilitates the composition of novel words. This also eliminates the need for additional mechanisms to penalize repetitions such as coverage BIBREF2 and intra-attention BIBREF18. Finally, using memories for each sentence enriches the corresponding word representation, and the document memory enriches the sentence representation that help the decoder. Please refer to the appendix for a few example outputs. Table TABREF34 shows the results in comparison to the previous methods. Our hierarchical model outperforms BIBREF7 (HIER) by 5 ROUGE points. Our factored model achieves the new state-of-the-art (SoTA) result, outperforming BIBREF4 by almost 4 ROUGE points."
+      },
+      "page_number": null,
+      "token_count": 74,
+      "text": "a few example outputs. Table TABREF34 shows the results in comparison to the previous methods. Our hierarchical model outperforms BIBREF7 (HIER) by 5 ROUGE points. Our factored model achieves the new state-of-the-art (SoTA) result, outperforming BIBREF4 by almost 4 ROUGE points.",
+      "score": 0.45153898000717163,
+      "dense_score": 0.45153898000717163,
+      "bm25_score": 5.235683726756635,
+      "method": "dense"
+    },
+    "E2": {
+      "chunk_id": "1910.03177:c0053",
+      "paper_id": "1910.03177",
+      "paper_title": "Read, Highlight and Summarize: A Hierarchical Neural Semantic Encoder-based Approach",
+      "section": "Figure/table caption",
+      "paragraph_ids": [
+        "1910.03177:caption10"
+      ],
+      "paragraph_texts": {
+        "1910.03177:caption10": "Table 8: Factored input and outputs for the same example used in Table 7."
+      },
+      "page_number": null,
+      "token_count": 17,
+      "text": "Table 8: Factored input and outputs for the same example used in Table 7.",
+      "score": 0.4123528003692627,
+      "dense_score": 0.4123528003692627,
+      "bm25_score": 3.3763429316654987,
+      "method": "dense"
+    },
+    "E3": {
+      "chunk_id": "1910.03177:c0051",
+      "paper_id": "1910.03177",
+      "paper_title": "Read, Highlight and Summarize: A Hierarchical Neural Semantic Encoder-based Approach",
+      "section": "Figure/table caption",
+      "paragraph_ids": [
+        "1910.03177:caption8"
+      ],
+      "paragraph_texts": {
+        "1910.03177:caption8": "Table 6: Factored input and outputs for the same example used in Table 5."
+      },
+      "page_number": null,
+      "token_count": 17,
+      "text": "Table 6: Factored input and outputs for the same example used in Table 5.",
+      "score": 0.4035492539405823,
+      "dense_score": 0.4035492539405823,
+      "bm25_score": 3.3763429316654987,
+      "method": "dense"
+    },
+    "E4": {
+      "chunk_id": "1910.03177:c0049",
+      "paper_id": "1910.03177",
+      "paper_title": "Read, Highlight and Summarize: A Hierarchical Neural Semantic Encoder-based Approach",
+      "section": "Figure/table caption",
+      "paragraph_ids": [
+        "1910.03177:caption6"
+      ],
+      "paragraph_texts": {
+        "1910.03177:caption6": "Table 4: Sample outputs for both non-factored and factored input articles. While factoring, each surface word is augmented with lemma and PoS tag separated by |."
+      },
+      "page_number": null,
+      "token_count": 37,
+      "text": "Table 4: Sample outputs for both non-factored and factored input articles. While factoring, each surface word is augmented with lemma and PoS tag separated by |.",
+      "score": 0.30347779393196106,
+      "dense_score": 0.30347779393196106,
+      "bm25_score": 2.0143913186482827,
+      "method": "dense"
+    },
+    "E5": {
+      "chunk_id": "1910.03177:c0048",
+      "paper_id": "1910.03177",
+      "paper_title": "Read, Highlight and Summarize: A Hierarchical Neural Semantic Encoder-based Approach",
+      "section": "Figure/table caption",
+      "paragraph_ids": [
+        "1910.03177:caption5"
+      ],
+      "paragraph_texts": {
+        "1910.03177:caption5": "Table 3: Sample outputs for both non-factored and factored input articles. While factoring, each surface word is augmented with lemma and PoS tag separated by |."
+      },
+      "page_number": null,
+      "token_count": 37,
+      "text": "Table 3: Sample outputs for both non-factored and factored input articles. While factoring, each surface word is augmented with lemma and PoS tag separated by |.",
+      "score": 0.29574665427207947,
+      "dense_score": 0.29574665427207947,
+      "bm25_score": 2.0143913186482827,
+      "method": "dense"
+    }
+  },
+  "abstained": true,
+  "citation_validation": {
+    "valid": true,
+    "cited_ids": [],
+    "invalid_ids": []
+  },
+  "fallback": false,
+  "plan": {
+    "task": "qa",
+    "question": "What was previous state of the art on factored dataset?",
+    "jobs": [
+      {
+        "paper_id": "1910.03177",
+        "dimension": "question",
+        "query": "What was previous state of the art on factored dataset?",
+        "section": null
+      }
+    ],
+    "steps": [
+      "plan",
+      "retrieve",
+      "verify",
+      "retry_if_missing",
+      "synthesize",
+      "validate_citations"
+    ],
+    "planner_type": "deterministic task router with evidence-dependent tool decisions"
+  },
+  "trace": [
+    {
+      "state": "plan",
+      "tool": "planner",
+      "input": "What was previous state of the art on factored dataset?",
+      "output": {
+        "task": "qa",
+        "question": "What was previous state of the art on factored dataset?",
+        "jobs": [
+          {
+            "paper_id": "1910.03177",
+            "dimension": "question",
+            "query": "What was previous state of the art on factored dataset?",
+            "section": null
+          }
+        ],
+        "steps": [
+          "plan",
+          "retrieve",
+          "verify",
+          "retry_if_missing",
+          "synthesize",
+          "validate_citations"
+        ],
+        "planner_type": "deterministic task router with evidence-dependent tool decisions"
+      }
+    },
+    {
+      "state": "retrieve",
+      "tool": "research_retrieval",
+      "input": {
+        "paper_id": "1910.03177",
+        "dimension": "question",
+        "query": "What was previous state of the art on factored dataset?",
+        "section": null,
+        "method": "dense"
+      },
+      "output": [
+        {
+          "chunk_id": "1910.03177:c0040",
+          "score": 0.45153898000717163
+        },
+        {
+          "chunk_id": "1910.03177:c0053",
+          "score": 0.4123528003692627
+        },
+        {
+          "chunk_id": "1910.03177:c0051",
+          "score": 0.4035492539405823
+        },
+        {
+          "chunk_id": "1910.03177:c0049",
+          "score": 0.30347779393196106
+        },
+        {
+          "chunk_id": "1910.03177:c0048",
+          "score": 0.29574665427207947
+        }
+      ]
+    },
+    {
+      "state": "verify",
+      "tool": "evidence_verification",
+      "input": {
+        "paper_id": "1910.03177",
+        "dimension": "question"
+      },
+      "output": {
+        "sufficient": true,
+        "rejected_ids": [],
+        "reason": "Relevant text and valid source metadata found.",
+        "threshold": 0.25,
+        "check_type": "lexical overlap OR embedding cosine; not entailment"
+      }
+    },
+    {
+      "state": "synthesize",
+      "tool": "answer_generation",
+      "input": {
+        "chunk_ids": [
+          "1910.03177:c0040",
+          "1910.03177:c0053",
+          "1910.03177:c0051",
+          "1910.03177:c0049",
+          "1910.03177:c0048"
+        ]
+      },
+      "output": {
+        "raw_answer": "Insufficient evidence.",
+        "fallback": false,
+        "citation_mode": "abstention"
+      }
+    },
+    {
+      "state": "validate_citations",
+      "tool": "citation_validator",
+      "output": {
+        "valid": true,
+        "cited_ids": [],
+        "invalid_ids": []
+      }
+    }
+  ],
+  "coverage": [
+    {
+      "paper_id": "1910.03177",
+      "dimension": "question",
+      "found": true
+    }
+  ],
+  "retry_count": 0,
+  "elapsed_seconds": 4.486,
+  "verification_enabled": true,
+  "trace_id": "fc25d13d2009",
+  "timestamp_utc": "2026-12-18T13:56:34.190128+00:00"
+}

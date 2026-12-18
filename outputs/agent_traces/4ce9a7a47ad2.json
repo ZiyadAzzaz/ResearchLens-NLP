@@ -1,0 +1,180 @@
+{
+  "answer": "Retrieved evidence excerpts (the model answer did not pass citation checks):\n\n> Table 1: Details of Weibo NER corpus. [E1]",
+  "raw_answer": "Weibo NER corpus",
+  "sources": {
+    "E1": {
+      "chunk_id": "1611.04234:c0019",
+      "paper_id": "1611.04234",
+      "paper_title": "F-Score Driven Max Margin Neural Network for Named Entity Recognition in Chinese Social Media",
+      "section": "Figure/table caption",
+      "paragraph_ids": [
+        "1611.04234:caption0"
+      ],
+      "paragraph_texts": {
+        "1611.04234:caption0": "Table 1: Details of Weibo NER corpus."
+      },
+      "page_number": null,
+      "token_count": 11,
+      "text": "Table 1: Details of Weibo NER corpus.",
+      "score": 0.25151118636131287,
+      "dense_score": 0.25151118636131287,
+      "bm25_score": 0.0,
+      "method": "dense"
+    }
+  },
+  "abstained": false,
+  "citation_validation": {
+    "valid": true,
+    "cited_ids": [
+      "E1"
+    ],
+    "invalid_ids": [],
+    "check": "identifier membership, not semantic entailment"
+  },
+  "raw_citation_validation": {
+    "valid": false,
+    "cited_ids": [],
+    "invalid_ids": [],
+    "check": "identifier membership, not semantic entailment"
+  },
+  "fallback": true,
+  "plan": {
+    "task": "qa",
+    "question": "What dataset did they use?",
+    "jobs": [
+      {
+        "paper_id": "1611.04234",
+        "dimension": "question",
+        "query": "What dataset did they use?",
+        "section": null
+      }
+    ],
+    "steps": [
+      "plan",
+      "retrieve",
+      "verify",
+      "retry_if_missing",
+      "synthesize",
+      "validate_citations"
+    ],
+    "planner_type": "deterministic task router with evidence-dependent tool decisions"
+  },
+  "trace": [
+    {
+      "state": "plan",
+      "tool": "planner",
+      "input": "What dataset did they use?",
+      "output": {
+        "task": "qa",
+        "question": "What dataset did they use?",
+        "jobs": [
+          {
+            "paper_id": "1611.04234",
+            "dimension": "question",
+            "query": "What dataset did they use?",
+            "section": null
+          }
+        ],
+        "steps": [
+          "plan",
+          "retrieve",
+          "verify",
+          "retry_if_missing",
+          "synthesize",
+          "validate_citations"
+        ],
+        "planner_type": "deterministic task router with evidence-dependent tool decisions"
+      }
+    },
+    {
+      "state": "retrieve",
+      "tool": "research_retrieval",
+      "input": {
+        "paper_id": "1611.04234",
+        "dimension": "question",
+        "query": "What dataset did they use?",
+        "section": null,
+        "method": "dense"
+      },
+      "output": [
+        {
+          "chunk_id": "1611.04234:c0019",
+          "score": 0.25151118636131287
+        },
+        {
+          "chunk_id": "1611.04234:c0015",
+          "score": 0.22671526670455933
+        },
+        {
+          "chunk_id": "1611.04234:c0021",
+          "score": 0.20623928308486938
+        },
+        {
+          "chunk_id": "1611.04234:c0020",
+          "score": 0.20000581443309784
+        },
+        {
+          "chunk_id": "1611.04234:c0016",
+          "score": 0.19707323610782623
+        }
+      ]
+    },
+    {
+      "state": "verify",
+      "tool": "evidence_verification",
+      "input": {
+        "paper_id": "1611.04234",
+        "dimension": "question"
+      },
+      "output": {
+        "sufficient": true,
+        "rejected_ids": [
+          "1611.04234:c0015",
+          "1611.04234:c0021",
+          "1611.04234:c0020",
+          "1611.04234:c0016"
+        ],
+        "reason": "Relevant text and valid source metadata found.",
+        "threshold": 0.25,
+        "check_type": "lexical overlap OR embedding cosine; not entailment"
+      }
+    },
+    {
+      "state": "synthesize",
+      "tool": "answer_generation",
+      "input": {
+        "chunk_ids": [
+          "1611.04234:c0019"
+        ]
+      },
+      "output": {
+        "raw_answer": "Weibo NER corpus",
+        "fallback": true
+      }
+    },
+    {
+      "state": "validate_citations",
+      "tool": "citation_validator",
+      "output": {
+        "valid": true,
+        "cited_ids": [
+          "E1"
+        ],
+        "invalid_ids": [],
+        "check": "identifier membership, not semantic entailment"
+      }
+    }
+  ],
+  "coverage": [
+    {
+      "paper_id": "1611.04234",
+      "dimension": "question",
+      "found": true
+    }
+  ],
+  "retry_count": 0,
+  "elapsed_seconds": 1.985,
+  "verification_enabled": true,
+  "trace_id": "4ce9a7a47ad2",
+  "timestamp_utc": "2026-12-18T13:43:34.430175+00:00"
+}

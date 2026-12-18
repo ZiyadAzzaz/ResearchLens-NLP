@@ -1,0 +1,58 @@
+{
+  "files": {
+    "README.md": true,
+    "requirements.txt": true,
+    "requirements-lock.txt": true,
+    "launch.ps1": true,
+    "ResearchLens_Final.ipynb": true,
+    "docs/VIVA_PREPARATION.md": true,
+    "docs/LIVE_CODING_PRACTICE.md": true,
+    "docs/REQUIREMENTS_AND_DESIGN.md": true,
+    "docs/TEAM_AND_SUBMISSION.md": true,
+    "demo/DEMO_SCRIPT.md": true,
+    "reports/RESULTS.md": true,
+    "outputs/metrics/retrieval_summary.csv": true,
+    "outputs/metrics/qa_summary.json": true,
+    "outputs/metrics/agent_ablation_summary.csv": true,
+    "outputs/metrics/comparison_results.json": true,
+    "outputs/metrics/experiment_manifest.json": true,
+    "outputs/metrics/environment.json": true,
+    "outputs/metrics/web_checks.json": true,
+    "models/manifest.json": true,
+    "data/raw/qasper/qasper-test-v0.3.json": true
+  },
+  "notebook": {
+    "exists": true,
+    "code_cells": 9,
+    "executed_cells": 9,
+    "errors": []
+  },
+  "all_model_files_present_and_size_verified": true,
+  "all_model_sha256_verified": true,
+  "notebook_source_snapshot_matches_files": true,
+  "source_files_in_notebook": 19,
+  "experiment_integrity": {
+    "checked": true,
+    "sample_has_unique_ids": true,
+    "disjoint_from_inspected_first_test_sample": true,
+    "qa_count_matches_manifest": true,
+    "qa_ids_belong_to_sample": true,
+    "retrieval_row_count_matches": true,
+    "all_prediction_traces_exist": true
+  },
+  "browser_checks_passed": 7,
+  "tests_summary": "............................                                             [100%]\r\n28 passed in 79.57s (0:01:19)\r\n",
+  "software_ready": true,
+  "demo_videos": [
+    "demo\\ResearchLens_Demo.webm"
+  ],
+  "demo_decode_verified": true,
+  "demo_duration": "00:05:00.00",
+  "submission_complete": false,
+  "student_actions": [
+    "Review the three supplied names/IDs and record actual student contributions.",
+    "Confirm idea-form registration, rehearse discussion and submit before the deadline.",
+    "Review the actual demonstration video and add student narration if needed."
+  ],
+  "note": "Human contribution, registration and university upload cannot be certified by this automated audit."
+}

@@ -1,0 +1,269 @@
+{
+  "answer": "Retrieved evidence excerpts (the model answer did not pass citation checks):\n\n> \\right\\Vert ^2$ . The learning objective for order embeddings becomes the following, where $m$ is a margin parameter, $x$ and $y$ are the hierarchically supervised pairs, and $x^{\\prime }$ and $y^{\\prime }$ are negatively sampled concepts: $ L_{\\text{Order}} = \\sum _{x,y}\\max (0, m+d(x,y)-d(x^{\\prime }, y^{\\prime })) $ [E1]\n\n> Order Embeddings are a model for automatically enforcing partial-ordering (or lattice) constraints among predictions directly in embedding space. The vector embeddings satisfy the following property with respect to the partial order: $ x \\preceq y \\text{ if and only if } \\bigwedge _{i=1}^{N}x_{i}\\ge y_i $\n\nwhere $x$ is the subcategory and $y$ is the supercategory. This means the general concept embedding should be smaller than the specific concept embedding in every coordinate of the embeddings. An illustration of this geometry can be found in Figure 1. We can define a surrogate energy for this ordering function as $d(x, y) = \\left\\Vert \\max  [E2]\n\n> is a dog, we would like the model to also predict that a pit bull is a mammal. These transitive entailment relations describe ontologies of hierarchical data, a key component of commonsense knowledge which we focus on in this work.\n\nRecently, a thread of research on representation learning has aimed to create embedding spaces that automatically enforce consistency in these predictions using the intrinsic geometry of the embedding space BIBREF9 , BIBREF0 , BIBREF10 . In these models, the inferred embedding space creates a globally consistent structured prediction of the ontology, rather than the local relation predictions of previous models.\n\n [E3]",
+  "raw_answer": "Intrinsic geometry of spaces of learned representations refers to the intrinsic structure of the embedding space that allows for the automatic enforcement of complex structural constraints, such as ordering relations and compositional knowledge, in the prediction of hierarchical data.",
+  "sources": {
+    "E1": {
+      "chunk_id": "1708.00549:c0009",
+      "paper_id": "1708.00549",
+      "paper_title": "Improved Representation Learning for Predicting Commonsense Ontologies",
+      "section": "Order Embeddings",
+      "paragraph_ids": [
+        "1708.00549:s4:p1"
+      ],
+      "paragraph_texts": {
+        "1708.00549:s4:p1": "where $x$ is the subcategory and $y$ is the supercategory. This means the general concept embedding should be smaller than the specific concept embedding in every coordinate of the embeddings. An illustration of this geometry can be found in Figure 1. We can define a surrogate energy for this ordering function as $d(x, y) = \\left\\Vert \\max (0,y-x) \\right\\Vert ^2$ . The learning objective for order embeddings becomes the following, where $m$ is a margin parameter, $x$ and $y$ are the hierarchically supervised pairs, and $x^{\\prime }$ and $y^{\\prime }$ are negatively sampled concepts: $ L_{\\text{Order}} = \\sum _{x,y}\\max (0, m+d(x,y)-d(x^{\\prime }, y^{\\prime })) $"
+      },
+      "page_number": null,
+      "token_count": 119,
+      "text": "\\right\\Vert ^2$ . The learning objective for order embeddings becomes the following, where $m$ is a margin parameter, $x$ and $y$ are the hierarchically supervised pairs, and $x^{\\prime }$ and $y^{\\prime }$ are negatively sampled concepts: $ L_{\\text{Order}} = \\sum _{x,y}\\max (0, m+d(x,y)-d(x^{\\prime }, y^{\\prime })) $",
+      "score": 0.3162287473678589,
+      "dense_score": 0.3162287473678589,
+      "bm25_score": 0.0,
+      "method": "dense"
+    },
+    "E2": {
+      "chunk_id": "1708.00549:c0008",
+      "paper_id": "1708.00549",
+      "paper_title": "Improved Representation Learning for Predicting Commonsense Ontologies",
+      "section": "Order Embeddings",
+      "paragraph_ids": [
+        "1708.00549:s4:p0",
+        "1708.00549:s4:p1"
+      ],
+      "paragraph_texts": {
+        "1708.00549:s4:p0": "Order Embeddings are a model for automatically enforcing partial-ordering (or lattice) constraints among predictions directly in embedding space. The vector embeddings satisfy the following property with respect to the partial order: $ x \\preceq y \\text{ if and only if } \\bigwedge _{i=1}^{N}x_{i}\\ge y_i $",
+        "1708.00549:s4:p1": "where $x$ is the subcategory and $y$ is the supercategory. This means the general concept embedding should be smaller than the specific concept embedding in every coordinate of the embeddings. An illustration of this geometry can be found in Figure 1. We can define a surrogate energy for this ordering function as $d(x, y) = \\left\\Vert \\max (0,y-x) \\right\\Vert ^2$ . The learning objective for order embeddings becomes the following, where $m$ is a margin parameter, $x$ and $y$ are the hierarchically supervised pairs, and $x^{\\prime }$ and $y^{\\prime }$ are negatively sampled concepts: $ L_{\\text{Order}} = \\sum _{x,y}\\max (0, m+d(x,y)-d(x^{\\prime }, y^{\\prime })) $"
+      },
+      "page_number": null,
+      "token_count": 220,
+      "text": "Order Embeddings are a model for automatically enforcing partial-ordering (or lattice) constraints among predictions directly in embedding space. The vector embeddings satisfy the following property with respect to the partial order: $ x \\preceq y \\text{ if and only if } \\bigwedge _{i=1}^{N}x_{i}\\ge y_i $\n\nwhere $x$ is the subcategory and $y$ is the supercategory. This means the general concept embedding should be smaller than the specific concept embedding in every coordinate of the embeddings. An illustration of this geometry can be found in Figure 1. We can define a surrogate energy for this ordering function as $d(x, y) = \\left\\Vert \\max (0,y-x) \\right\\Vert ^2$ . The learning objective for order embeddings becomes the following, where $m$ is a margin parameter, $x$ and $y$ are the",
+      "score": 0.305107057094574,
+      "dense_score": 0.305107057094574,
+      "bm25_score": 2.9282790486183905,
+      "method": "dense"
+    },
+    "E3": {
+      "chunk_id": "1708.00549:c0003",
+      "paper_id": "1708.00549",
+      "paper_title": "Improved Representation Learning for Predicting Commonsense Ontologies",
+      "section": "Introduction",
+      "paragraph_ids": [
+        "1708.00549:s1:p3",
+        "1708.00549:s1:p4",
+        "1708.00549:s1:p5"
+      ],
+      "paragraph_texts": {
+        "1708.00549:s1:p3": "While a knowledge graph completion model can represent relations such as Is-A and entailment, there is no mechanism to ensure that its predictions are internally consistent. For example, if we know that a dog is a mammal, and a pit bull is a dog, we would like the model to also predict that a pit bull is a mammal. These transitive entailment relations describe ontologies of hierarchical data, a key component of commonsense knowledge which we focus on in this work.",
+        "1708.00549:s1:p4": "Recently, a thread of research on representation learning has aimed to create embedding spaces that automatically enforce consistency in these predictions using the intrinsic geometry of the embedding space BIBREF9 , BIBREF0 , BIBREF10 . In these models, the inferred embedding space creates a globally consistent structured prediction of the ontology, rather than the local relation predictions of previous models.",
+        "1708.00549:s1:p5": "We focus on the order-embedding model BIBREF0 which was proposed for general hierarchical prediction including multimodal problems such as image captioning. While the original work included results on ontology prediction on WordNet, we focus exclusively on the model's application to commonsense knowledge, with its unique characteristics including complex ordering structure, compositional, multi-word entities, and the wealth of commonsense knowledge to be found in large-scale unstructured text data."
+      },
+      "page_number": null,
+      "token_count": 220,
+      "text": "is a dog, we would like the model to also predict that a pit bull is a mammal. These transitive entailment relations describe ontologies of hierarchical data, a key component of commonsense knowledge which we focus on in this work.\n\nRecently, a thread of research on representation learning has aimed to create embedding spaces that automatically enforce consistency in these predictions using the intrinsic geometry of the embedding space BIBREF9 , BIBREF0 , BIBREF10 . In these models, the inferred embedding space creates a globally consistent structured prediction of the ontology, rather than the local relation predictions of previous models.\n\nWe focus on the order-embedding model BIBREF0 which was proposed for general hierarchical prediction including multimodal problems such as image captioning. While the original work included results on ontology prediction on WordNet, we focus exclusively on the model's application to commonsense knowledge, with its unique characteristics including complex ordering structure, compositional, multi-word entities, and the wealth of commonsense knowledge to be found in",
+      "score": 0.26975348591804504,
+      "dense_score": 0.26975348591804504,
+      "bm25_score": 6.742044298353842,
+      "method": "dense"
+    },
+    "E4": {
+      "chunk_id": "1708.00549:c0000",
+      "paper_id": "1708.00549",
+      "paper_title": "Improved Representation Learning for Predicting Commonsense Ontologies",
+      "section": "Abstract",
+      "paragraph_ids": [
+        "1708.00549:s0:p0"
+      ],
+      "paragraph_texts": {
+        "1708.00549:s0:p0": "Recent work in learning ontologies (hierarchical and partially-ordered structures) has leveraged the intrinsic geometry of spaces of learned representations to make predictions that automatically obey complex structural constraints. We explore two extensions of one such model, the order-embedding model for hierarchical relation learning, with an aim towards improved performance on text data for commonsense knowledge representation. Our first model jointly learns ordering relations and non-hierarchical knowledge in the form of raw text. Our second extension exploits the partial order structure of the training data to find long-distance triplet constraints among embeddings which are poorly enforced by the pairwise training procedure. We find that both incorporating free text and augmented training constraints improve over the original order-embedding model and other strong baselines."
+      },
+      "page_number": null,
+      "token_count": 153,
+      "text": "Recent work in learning ontologies (hierarchical and partially-ordered structures) has leveraged the intrinsic geometry of spaces of learned representations to make predictions that automatically obey complex structural constraints. We explore two extensions of one such model, the order-embedding model for hierarchical relation learning, with an aim towards improved performance on text data for commonsense knowledge representation. Our first model jointly learns ordering relations and non-hierarchical knowledge in the form of raw text. Our second extension exploits the partial order structure of the training data to find long-distance triplet constraints among embeddings which are poorly enforced by the pairwise training procedure. We find that both incorporating free text and augmented training constraints improve over the original order-embedding model and other strong baselines.",
+      "score": 0.2603902816772461,
+      "dense_score": 0.2603902816772461,
+      "bm25_score": 11.781699842644326,
+      "method": "dense"
+    },
+    "E5": {
+      "chunk_id": "1708.00549:c0014",
+      "paper_id": "1708.00549",
+      "paper_title": "Improved Representation Learning for Predicting Commonsense Ontologies",
+      "section": "Long-Range Join and Meet Constraints",
+      "paragraph_ids": [
+        "1708.00549:s6:p0",
+        "1708.00549:s6:p1",
+        "1708.00549:s6:p2"
+      ],
+      "paragraph_texts": {
+        "1708.00549:s6:p0": "Order embeddings map words to a partially-ordered space, which we can think of as a directed acyclic graph (DAG). A simple way to add more training examples is to take the transitive closure of this graph. For example, if we have $<$ dog IsA mammal $>$ , $<$ mammal IsA animal $>$ , we can produce the training example $<$ dog IsA animal $>$ .",
+        "1708.00549:s6:p1": "We observe that even more training examples can be created by treating our partial-order structure as a lattice. A lattice is a partial order equipped with two additional operations, join and meet. The join and meet of a pair P are respectively the supremum (least upper bound) of P, denoted $\\vee $ , and the infimum (greatest lower bound), denoted $\\wedge $ . In our case, the vector join and meet would be the pointwise max and min of two embeddings.",
+        "1708.00549:s6:p2": "We can add many additional training examples to our data by enforcing that the vector join and meet operations satisfy the joins and meets found in the training lattice/DAG. If $w_c$ and $w_p$ are the nearest common child and parent for a pair $w_1, w_2$ , the loss for join and meet learning can be written as the following: $ & d_c(w_1,w_2,w_c) = \\left\\Vert \\max (0,w_1 \\vee w_2-w_c) \\right\\Vert ^2 \\\\ & d_p(w_1,w_2,w_p) = \\left\\Vert \\max (0,w_p - w_1 \\wedge w_2) \\right\\Vert ^2 \\\\ & {\\small L_\\text{join} = \\sum _{w_1,w_2,w_c}\\max (0, m+d_c(w_1,w_2,w_c))}\\\\ & {\\small L_\\text{meet} = \\sum _{w_1,w_2,w_p}\\max (0, m+d_p(w_1,w_2,w_p))}\\\\ & L = L_\\text{join} + L_\\text{meet} $"
+      },
+      "page_number": null,
+      "token_count": 220,
+      "text": "Order embeddings map words to a partially-ordered space, which we can think of as a directed acyclic graph (DAG). A simple way to add more training examples is to take the transitive closure of this graph. For example, if we have $<$ dog IsA mammal $>$ , $<$ mammal IsA animal $>$ , we can produce the training example $<$ dog IsA animal $>$ .\n\nWe observe that even more training examples can be created by treating our partial-order structure as a lattice. A lattice is a partial order equipped with two additional operations, join and meet. The join and meet of a pair P are respectively the supremum (least upper bound) of P, denoted $\\vee $ , and the infimum (greatest lower bound), denoted $\\wedge $ . In our case, the vector join and meet would be the pointwise max and min of two embeddings.\n\nWe can add many additional training examples to our data by enforcing that the vector join and meet operations satisfy",
+      "score": 0.25336018204689026,
+      "dense_score": 0.25336018204689026,
+      "bm25_score": 2.2973562889600476,
+      "method": "dense"
+    }
+  },
+  "abstained": false,
+  "citation_validation": {
+    "valid": true,
+    "cited_ids": [
+      "E1",
+      "E2",
+      "E3"
+    ],
+    "invalid_ids": [],
+    "check": "identifier membership, not semantic entailment"
+  },
+  "raw_citation_validation": {
+    "valid": false,
+    "cited_ids": [],
+    "invalid_ids": [],
+    "check": "identifier membership, not semantic entailment"
+  },
+  "fallback": true,
+  "plan": {
+    "task": "qa",
+    "question": "What do they mean by intrinsic geometry of spaces of learned representations?",
+    "jobs": [
+      {
+        "paper_id": "1708.00549",
+        "dimension": "question",
+        "query": "What do they mean by intrinsic geometry of spaces of learned representations?",
+        "section": null
+      }
+    ],
+    "steps": [
+      "plan",
+      "retrieve",
+      "verify",
+      "retry_if_missing",
+      "synthesize",
+      "validate_citations"
+    ],
+    "planner_type": "deterministic task router with evidence-dependent tool decisions"
+  },
+  "trace": [
+    {
+      "state": "plan",
+      "tool": "planner",
+      "input": "What do they mean by intrinsic geometry of spaces of learned representations?",
+      "output": {
+        "task": "qa",
+        "question": "What do they mean by intrinsic geometry of spaces of learned representations?",
+        "jobs": [
+          {
+            "paper_id": "1708.00549",
+            "dimension": "question",
+            "query": "What do they mean by intrinsic geometry of spaces of learned representations?",
+            "section": null
+          }
+        ],
+        "steps": [
+          "plan",
+          "retrieve",
+          "verify",
+          "retry_if_missing",
+          "synthesize",
+          "validate_citations"
+        ],
+        "planner_type": "deterministic task router with evidence-dependent tool decisions"
+      }
+    },
+    {
+      "state": "retrieve",
+      "tool": "research_retrieval",
+      "input": {
+        "paper_id": "1708.00549",
+        "dimension": "question",
+        "query": "What do they mean by intrinsic geometry of spaces of learned representations?",
+        "section": null,
+        "method": "dense"
+      },
+      "output": [
+        {
+          "chunk_id": "1708.00549:c0009",
+          "score": 0.3162287473678589
+        },
+        {
+          "chunk_id": "1708.00549:c0008",
+          "score": 0.305107057094574
+        },
+        {
+          "chunk_id": "1708.00549:c0003",
+          "score": 0.26975348591804504
+        },
+        {
+          "chunk_id": "1708.00549:c0000",
+          "score": 0.2603902816772461
+        },
+        {
+          "chunk_id": "1708.00549:c0014",
+          "score": 0.25336018204689026
+        }
+      ]
+    },
+    {
+      "state": "verify",
+      "tool": "evidence_verification",
+      "input": {
+        "paper_id": "1708.00549",
+        "dimension": "question"
+      },
+      "output": {
+        "sufficient": true,
+        "rejected_ids": [],
+        "reason": "Relevant text and valid source metadata found.",
+        "threshold": 0.25,
+        "check_type": "lexical overlap OR embedding cosine; not entailment"
+      }
+    },
+    {
+      "state": "synthesize",
+      "tool": "answer_generation",
+      "input": {
+        "chunk_ids": [
+          "1708.00549:c0009",
+          "1708.00549:c0008",
+          "1708.00549:c0003",
+          "1708.00549:c0000",
+          "1708.00549:c0014"
+        ]
+      },
+      "output": {
+        "raw_answer": "Intrinsic geometry of spaces of learned representations refers to the intrinsic structure of the embedding space that allows for the automatic enforcement of complex structural constraints, such as ordering relations and compositional knowledge, in the prediction of hierarchical data.",
+        "fallback": true
+      }
+    },
+    {
+      "state": "validate_citations",
+      "tool": "citation_validator",
+      "output": {
+        "valid": true,
+        "cited_ids": [
+          "E1",
+          "E2",
+          "E3"
+        ],
+        "invalid_ids": [],
+        "check": "identifier membership, not semantic entailment"
+      }
+    }
+  ],
+  "coverage": [
+    {
+      "paper_id": "1708.00549",
+      "dimension": "question",
+      "found": true
+    }
+  ],
+  "retry_count": 0,
+  "elapsed_seconds": 18.836,
+  "verification_enabled": true,
+  "trace_id": "ade34a2e2f01",
+  "timestamp_utc": "2026-12-18T13:38:15.825831+00:00"
+}

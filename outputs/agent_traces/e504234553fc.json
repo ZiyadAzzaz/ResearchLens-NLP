@@ -1,0 +1,254 @@
+{
+  "answer": "Insufficient evidence in the selected paper(s) to answer this question.",
+  "raw_answer": "Insufficient evidence.",
+  "sources": {
+    "E1": {
+      "chunk_id": "1809.08899:c0001",
+      "paper_id": "1809.08899",
+      "paper_title": "Neural network approach to classifying alarming student responses to online assessment",
+      "section": "Introduction",
+      "paragraph_ids": [
+        "1809.08899:s1:p0"
+      ],
+      "paragraph_texts": {
+        "1809.08899:s1:p0": "Automated Essay Scoring (AES) and Automated Short Answer Scoring (ASAS) has become more prevalent among testing agencies BIBREF0 , BIBREF1 , BIBREF2 , BIBREF3 . These systems are often designed to address one task and one task alone; to determine whether a written piece of text addresses a question or not. These engines were originally based on either hand-crafted features or term frequency–inverse document frequency (TF-IDF) approaches BIBREF4 . More recently, these techniques have been superseded by the combination of word-embeddings and neural networks BIBREF5 , BIBREF6 , BIBREF7 . For semantically simple responses, the accuracy of these approaches can often be greater than accuracy of human raters, however, these systems are not trained to appropriately deal with the anomalous cases in which a student writes something that elicits concern for the writer or those around them, which we simply call an `alert'. Typically essay scoring systems do not handle alerts, but rather, separate systems must be designed to process these types of responses before they are sent to the essay scoring system. Our goal is not to produce a classification, but rather to use the same methods developed in AES, ASAS and sentiment analysis BIBREF8 , BIBREF9 to identify some percentage of responses that fit patterns seen in known alerts and send them to be assessed by a team of reviewers."
+      },
+      "page_number": null,
+      "token_count": 220,
+      "text": "Automated Essay Scoring (AES) and Automated Short Answer Scoring (ASAS) has become more prevalent among testing agencies BIBREF0 , BIBREF1 , BIBREF2 , BIBREF3 . These systems are often designed to address one task and one task alone; to determine whether a written piece of text addresses a question or not. These engines were originally based on either hand-crafted features or term frequency–inverse document frequency (TF-IDF) approaches BIBREF4 . More recently, these techniques have been superseded by the combination of word-embeddings and neural networks BIBREF5 , BIBREF6 , BIBREF7 . For semantically simple responses, the accuracy of these approaches can often be greater than accuracy of human raters, however, these systems are not trained to appropriately deal with the anomalous cases in which a student writes something that elicits concern for the writer or those around them, which we simply call an `alert'. Typically essay scoring systems do not handle alerts, but rather, separate systems must be",
+      "score": 0.31987395882606506,
+      "dense_score": 0.31987395882606506,
+      "bm25_score": 2.508131836540362,
+      "method": "dense"
+    },
+    "E2": {
+      "chunk_id": "1809.08899:c0024",
+      "paper_id": "1809.08899",
+      "paper_title": "Neural network approach to classifying alarming student responses to online assessment",
+      "section": "Methodology and Results",
+      "paragraph_ids": [
+        "1809.08899:s4:p0",
+        "1809.08899:s4:p1",
+        "1809.08899:s4:p2",
+        "1809.08899:s4:p3"
+      ],
+      "paragraph_texts": {
+        "1809.08899:s4:p0": "Unlike many tasks in NLP, our goal is not to explicitly maximize accuracy. The framework is that we may only review a certain percentage of documents, given this, we want to maximize the probability than an alert will be caught. I.e., the cost of a false-positive is negligible, while we consider false negatives to be more serious. Conversely, this same information could be used to set a percentage of documents required to be read in order to have have some degree of certainty that an alert is flagged. If we encode all alerts with the value 1 and all normal documents with a value of 0, any neural network model will serve as a statistical mechanism in which an alert that was not used in training will, a priori, be given a score by the engine from a distribution of numbers between 0 and 1 which is skewed towards 1 while normal documents will also have scores from another distribution skewed towards 0. The thresholds values where we set are values in which all scores given by the engine above the cut-off are considered possible alerts while all below are considered normal. We can adjust the number of documents read, or the percentage of alerts caught by increasing or decreasing this cut-off value.",
+        "1809.08899:s4:p1": "To examine the efficacy of each model, our methodology consisted of constructing three sets of data:",
+        "1809.08899:s4:p2": "The idea is that we use the generic test responses to determine how each model would score the types of responses the engine would typically see. While the number of alerts in any set can vary wildly, it is assumed that the set includes both normal and alert responses in the proportions we expect in production. Our baseline model is logistic regression applied to a TF-IDF model with latent semantic analysis used to reduce the representations of words to three hundred dimensions. This baseline model performs poorly at lower thresholds and fairly well at higher thresholds.",
+        "1809.08899:s4:p3": "To evaluate our models, we did a 5-fold validation on a withheld set of 1000 alerts. That is to say we split our set into 5 partitions of 200 alerts, each of which was used as a validation sample for a neural network trained on all remaining data. This produced five very similar models whose performance is given by the percentage of 1000 alerts that were flagged. The percentage of 1000 alerts flagged was computed for each level of sensitivity considered, as measured by the percentage of the total population flagged for potentially being an alert."
+      },
+      "page_number": null,
+      "token_count": 220,
+      "text": "documents will also have scores from another distribution skewed towards 0. The thresholds values where we set are values in which all scores given by the engine above the cut-off are considered possible alerts while all below are considered normal. We can adjust the number of documents read, or the percentage of alerts caught by increasing or decreasing this cut-off value.\n\nTo examine the efficacy of each model, our methodology consisted of constructing three sets of data:\n\nThe idea is that we use the generic test responses to determine how each model would score the types of responses the engine would typically see. While the number of alerts in any set can vary wildly, it is assumed that the set includes both normal and alert responses in the proportions we expect in production. Our baseline model is logistic regression applied to a TF-IDF model with latent semantic analysis used to reduce the representations of words to three hundred dimensions. This baseline model performs poorly at lower thresholds and fairly well at higher thresholds.\n\nTo evaluate our models, we did a 5-fold validation on a withheld set of 1000",
+      "score": 0.2910609245300293,
+      "dense_score": 0.2910609245300293,
+      "bm25_score": 1.4406172808771536,
+      "method": "dense"
+    },
+    "E3": {
+      "chunk_id": "1809.08899:c0008",
+      "paper_id": "1809.08899",
+      "paper_title": "Neural network approach to classifying alarming student responses to online assessment",
+      "section": "Defining the Data",
+      "paragraph_ids": [
+        "1809.08899:s2:p0",
+        "1809.08899:s2:p1"
+      ],
+      "paragraph_texts": {
+        "1809.08899:s2:p0": "The American Institutes for Research tests up to 1.8 million students a day during peak testing periods. Over the 2016–2017 period AIR delivered 48 million online tests across America. Each test could involve a number of comments, notes and long answer free-form text responses that are considered to be a possible alerts as well as equations or other interactive items that are not considered to be possible alerts. In a single year we evaluate approximately 90 million free-form text responses which range anywhere from a single word or number to ten thousand word essays. These responses are recorded in html and embedded within an xml file along with additional information that allows our clients to identify which student wrote the response. The first step in processing such a response is to remove tags, html code and any non-text using regular expressions.",
+        "1809.08899:s2:p1": "To account for spelling mistakes, rather than attempt to correct to a vocabulary of correctly spelled words, we constructed an embedding with a vocabulary that contains both correct and incorrectly spelled words. We do this by using standard algorithms BIBREF25 on a large corpus of student responses (approximately 160 million responses). The embedding we created reflects the imperfect manner in which students use words BIBREF26 . For example, while the words 'happems' and 'ocures' are both incorrectly spelled versions of 'happens' and 'occurs' respectively, our embedding exhibits a high cosine similarity between the word vectors of the correct and incorrect versions. The embedding we created was an embedding into 200 dimensional space with a vocabulary consisting of 1.12 million words. Using spelling dictionaries we approximate that the percentage of correctly spelled words in the vocabulary of this embedding is approximately 7%, or roughly 80,000 words, while the remaining 93% are either misspellings, made up words or words from other languages. Lastly, due to the prevalence of words that are concatenated (due to a missing space), we split up any word with a Levenstein distance that is greater than two from our vocabulary into smaller words that are in the vocabulary. This ensures that any sentence is tokenized into a list of elements, almost all of which have valid embeddings."
+      },
+      "page_number": null,
+      "token_count": 220,
+      "text": "The American Institutes for Research tests up to 1.8 million students a day during peak testing periods. Over the 2016–2017 period AIR delivered 48 million online tests across America. Each test could involve a number of comments, notes and long answer free-form text responses that are considered to be a possible alerts as well as equations or other interactive items that are not considered to be possible alerts. In a single year we evaluate approximately 90 million free-form text responses which range anywhere from a single word or number to ten thousand word essays. These responses are recorded in html and embedded within an xml file along with additional information that allows our clients to identify which student wrote the response. The first step in processing such a response is to remove tags, html code and any non-text using regular expressions.\n\nTo account for spelling mistakes, rather than attempt to correct to a vocabulary of correctly spelled words, we constructed an embedding with a vocabulary that contains both correct and incorrectly spelled words. We do this by using standard algorithms BIBREF25 on a large corpus of student responses (approximately 160 million",
+      "score": 0.2871393859386444,
+      "dense_score": 0.2871393859386444,
+      "bm25_score": 2.2090470548545373,
+      "method": "dense"
+    },
+    "E4": {
+      "chunk_id": "1809.08899:c0030",
+      "paper_id": "1809.08899",
+      "paper_title": "Neural network approach to classifying alarming student responses to online assessment",
+      "section": "Figure/table caption",
+      "paragraph_ids": [
+        "1809.08899:caption1"
+      ],
+      "paragraph_texts": {
+        "1809.08899:caption1": "Table 2. Student response contains watch words or phrases (these may be required to undergo review further)."
+      },
+      "page_number": null,
+      "token_count": 21,
+      "text": "Table 2. Student response contains watch words or phrases (these may be required to undergo review further).",
+      "score": 0.2815464735031128,
+      "dense_score": 0.2815464735031128,
+      "bm25_score": 0.0,
+      "method": "dense"
+    },
+    "E5": {
+      "chunk_id": "1809.08899:c0003",
+      "paper_id": "1809.08899",
+      "paper_title": "Neural network approach to classifying alarming student responses to online assessment",
+      "section": "Introduction",
+      "paragraph_ids": [
+        "1809.08899:s1:p1",
+        "1809.08899:s1:p2"
+      ],
+      "paragraph_texts": {
+        "1809.08899:s1:p1": "Assessment organizations typically perform some sort of alert detection as part of doing business. In among hundreds of millions of long and short responses we find cases of alerts in which students have outlined cases of physical abuse, drug abuse, depression, anxiety, threats to others or plans to harm themselves BIBREF10 . Such cases are interesting from a linguistic, educational, statistical and psychological viewpoint BIBREF11 . While some of these responses require urgent attention, given the volume of responses many testing agencies deal with, it is not feasible to systematically review every single student response within a reasonable time-frame. The benefits of an automated system for alert detection is that we can prioritize a small percentage which can be reviewed quickly so that clients can receive alerts within some fixed time period, which is typically 24 hours. Given the prevalence of school shootings and similarly urgent situations, reducing the number of false positives can effectively speed up the review process and hence optimize our clients ability to intervene when necessary.",
+        "1809.08899:s1:p2": "As a classification problem in data science, our problem has all the hallmarks of the most difficult problems in natural language processing (NLP) BIBREF12 ; alerts are anomalous in nature making training difficult, the data is messy in that it contains misspellings (both misused real words and incorrectly spelled words) BIBREF13 , students often use student specific language or multi-word colloquialisms BIBREF14 and the semantics of alerts can be quite complex and subtle, especially when the disturbing content is implicit rather than explicit. The responses themselves are drawn from a wide range of free-form text responses to questions and student comments from a semantically diverse range of topics, including many that are emotive in nature. For example, the semantic differences between an essay on gun-control and a student talking about getting a gun can be very subtle. Sometimes our systems include essays on emotive topics because the difference in language between such essays and alerts can be very small. Students often use phrases like “kill me now\" as hyperbole out of frustration rather than a genuine desire to end ones life, e.g., \"this test is so boring, kill me now\". To minimize false positives, the engine should attempt to evaluate context, not just operate on key words or phrases."
+      },
+      "page_number": null,
+      "token_count": 220,
+      "text": "cases are interesting from a linguistic, educational, statistical and psychological viewpoint BIBREF11 . While some of these responses require urgent attention, given the volume of responses many testing agencies deal with, it is not feasible to systematically review every single student response within a reasonable time-frame. The benefits of an automated system for alert detection is that we can prioritize a small percentage which can be reviewed quickly so that clients can receive alerts within some fixed time period, which is typically 24 hours. Given the prevalence of school shootings and similarly urgent situations, reducing the number of false positives can effectively speed up the review process and hence optimize our clients ability to intervene when necessary.\n\nAs a classification problem in data science, our problem has all the hallmarks of the most difficult problems in natural language processing (NLP) BIBREF12 ; alerts are anomalous in nature making training difficult, the data is messy in that it contains misspellings (both misused real words and incorrectly spelled words) BIBREF13 , students often use student specific language or multi-word",
+      "score": 0.27103355526924133,
+      "dense_score": 0.27103355526924133,
+      "bm25_score": 1.0292974947051599,
+      "method": "dense"
+    }
+  },
+  "abstained": true,
+  "citation_validation": {
+    "valid": true,
+    "cited_ids": [],
+    "invalid_ids": []
+  },
+  "fallback": false,
+  "plan": {
+    "task": "qa",
+    "question": "Do they report results only on English data?",
+    "jobs": [
+      {
+        "paper_id": "1809.08899",
+        "dimension": "question",
+        "query": "Do they report results only on English data?",
+        "section": null
+      }
+    ],
+    "steps": [
+      "plan",
+      "retrieve",
+      "verify",
+      "retry_if_missing",
+      "synthesize",
+      "validate_citations"
+    ],
+    "planner_type": "deterministic task router with evidence-dependent tool decisions"
+  },
+  "trace": [
+    {
+      "state": "plan",
+      "tool": "planner",
+      "input": "Do they report results only on English data?",
+      "output": {
+        "task": "qa",
+        "question": "Do they report results only on English data?",
+        "jobs": [
+          {
+            "paper_id": "1809.08899",
+            "dimension": "question",
+            "query": "Do they report results only on English data?",
+            "section": null
+          }
+        ],
+        "steps": [
+          "plan",
+          "retrieve",
+          "verify",
+          "retry_if_missing",
+          "synthesize",
+          "validate_citations"
+        ],
+        "planner_type": "deterministic task router with evidence-dependent tool decisions"
+      }
+    },
+    {
+      "state": "retrieve",
+      "tool": "research_retrieval",
+      "input": {
+        "paper_id": "1809.08899",
+        "dimension": "question",
+        "query": "Do they report results only on English data?",
+        "section": null,
+        "method": "dense"
+      },
+      "output": [
+        {
+          "chunk_id": "1809.08899:c0001",
+          "score": 0.31987395882606506
+        },
+        {
+          "chunk_id": "1809.08899:c0024",
+          "score": 0.2910609245300293
+        },
+        {
+          "chunk_id": "1809.08899:c0008",
+          "score": 0.2871393859386444
+        },
+        {
+          "chunk_id": "1809.08899:c0030",
+          "score": 0.2815464735031128
+        },
+        {
+          "chunk_id": "1809.08899:c0003",
+          "score": 0.27103355526924133
+        }
+      ]
+    },
+    {
+      "state": "verify",
+      "tool": "evidence_verification",
+      "input": {
+        "paper_id": "1809.08899",
+        "dimension": "question"
+      },
+      "output": {
+        "sufficient": true,
+        "rejected_ids": [],
+        "reason": "Relevant text and valid source metadata found.",
+        "threshold": 0.25,
+        "check_type": "lexical overlap OR embedding cosine; not entailment"
+      }
+    },
+    {
+      "state": "synthesize",
+      "tool": "answer_generation",
+      "input": {
+        "chunk_ids": [
+          "1809.08899:c0001",
+          "1809.08899:c0024",
+          "1809.08899:c0008",
+          "1809.08899:c0030",
+          "1809.08899:c0003"
+        ]
+      },
+      "output": {
+        "raw_answer": "Insufficient evidence.",
+        "fallback": false,
+        "citation_mode": "abstention"
+      }
+    },
+    {
+      "state": "validate_citations",
+      "tool": "citation_validator",
+      "output": {
+        "valid": true,
+        "cited_ids": [],
+        "invalid_ids": []
+      }
+    }
+  ],
+  "coverage": [
+    {
+      "paper_id": "1809.08899",
+      "dimension": "question",
+      "found": true
+    }
+  ],
+  "retry_count": 0,
+  "elapsed_seconds": 11.06,
+  "verification_enabled": true,
+  "trace_id": "e504234553fc",
+  "timestamp_utc": "2026-12-18T13:54:40.096568+00:00"
+}

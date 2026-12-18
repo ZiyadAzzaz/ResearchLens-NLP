@@ -1,0 +1,270 @@
+{
+  "answer": "The downstream tasks used for evaluation in this paper are NER (Named Entity Recognition), SST (Summarization), parsing, and SNLI (Synthetic Natural Language Inference).\n\nRetrieved context: [E1] [E2] [E3] [E4] [E5]",
+  "answer_body": "The downstream tasks used for evaluation in this paper are NER (Named Entity Recognition), SST (Summarization), parsing, and SNLI (Synthetic Natural Language Inference).",
+  "raw_answer": "The downstream tasks used for evaluation in this paper are NER (Named Entity Recognition), SST (Summarization), parsing, and SNLI (Synthetic Natural Language Inference).",
+  "sources": {
+    "E1": {
+      "chunk_id": "1904.02954:c0017",
+      "paper_id": "1904.02954",
+      "paper_title": "Alternative Weighting Schemes for ELMo Embeddings",
+      "section": "Results",
+      "paragraph_ids": [
+        "1904.02954:s5:p5",
+        "1904.02954:s5:p6"
+      ],
+      "paragraph_texts": {
+        "1904.02954:s5:p5": "In contrast to our first experiment, we notice much smaller differences between different weighting schemes. In most cases, the differences are not statistically significant. When a network solely depends on ELMo embeddings as input, all relevant information to solve the task must be included. However, if ELMo is combined with other input representations, like GloVe embeddings, the dependency on the ELMo embeddings decreases. If ELMo does not capture critical word properties, the network can still fall back on one of the other input representations.",
+        "1904.02954:s5:p6": "We notice that computing a weighted average of the first two layers yields the highest performance in 4 out of 5 datasets. It appears that computing the third layer of the biLM does not necessarily add value for downstream tasks. Removing it increases training as well as inference speed, as computing the bidirectional LSTM of the third layer is rather slow. By not computing the third layer of the biLM, we observe a training speed-up of 38% for the NER model, 44% for the SST model, 19% for the parsing model, and 27% for the SNLI model. The training of the SNLI model requires on a Tesla P100 GPU about one day."
+      },
+      "page_number": null,
+      "token_count": 208,
+      "text": "solve the task must be included. However, if ELMo is combined with other input representations, like GloVe embeddings, the dependency on the ELMo embeddings decreases. If ELMo does not capture critical word properties, the network can still fall back on one of the other input representations.\n\nWe notice that computing a weighted average of the first two layers yields the highest performance in 4 out of 5 datasets. It appears that computing the third layer of the biLM does not necessarily add value for downstream tasks. Removing it increases training as well as inference speed, as computing the bidirectional LSTM of the third layer is rather slow. By not computing the third layer of the biLM, we observe a training speed-up of 38% for the NER model, 44% for the SST model, 19% for the parsing model, and 27% for the SNLI model. The training of the SNLI model requires on a Tesla P100 GPU about one day.",
+      "score": 0.4106648564338684,
+      "dense_score": 0.4106648564338684,
+      "bm25_score": 1.8767980383743592,
+      "method": "dense"
+    },
+    "E2": {
+      "chunk_id": "1904.02954:c0001",
+      "paper_id": "1904.02954",
+      "paper_title": "Alternative Weighting Schemes for ELMo Embeddings",
+      "section": "Abstract",
+      "paragraph_ids": [
+        "1904.02954:s0:p0"
+      ],
+      "paragraph_texts": {
+        "1904.02954:s0:p0": "ELMo embeddings (Peters et. al, 2018) had a huge impact on the NLP community and may recent publications use these embeddings to boost the performance for downstream NLP tasks. However, integration of ELMo embeddings in existent NLP architectures is not straightforward. In contrast to traditional word embeddings, like GloVe or word2vec embeddings, the bi-directional language model of ELMo produces three 1024 dimensional vectors per token in a sentence. Peters et al. proposed to learn a task-specific weighting of these three vectors for downstream tasks. However, this proposed weighting scheme is not feasible for certain tasks, and, as we will show, it does not necessarily yield optimal performance. We evaluate different methods that combine the three vectors from the language model in order to achieve the best possible performance in downstream NLP tasks. We notice that the third layer of the published language model often decreases the performance. By learning a weighted average of only the first two layers, we are able to improve the performance for many datasets. Due to the reduced complexity of the language model, we have a training speed-up of 19-44% for the downstream task."
+      },
+      "page_number": null,
+      "token_count": 71,
+      "text": "P tasks. We notice that the third layer of the published language model often decreases the performance. By learning a weighted average of only the first two layers, we are able to improve the performance for many datasets. Due to the reduced complexity of the language model, we have a training speed-up of 19-44% for the downstream task.",
+      "score": 0.3753810226917267,
+      "dense_score": 0.3753810226917267,
+      "bm25_score": 2.2470810338755793,
+      "method": "dense"
+    },
+    "E3": {
+      "chunk_id": "1904.02954:c0018",
+      "paper_id": "1904.02954",
+      "paper_title": "Alternative Weighting Schemes for ELMo Embeddings",
+      "section": "Conclusion",
+      "paragraph_ids": [
+        "1904.02954:s6:p0",
+        "1904.02954:s6:p1"
+      ],
+      "paragraph_texts": {
+        "1904.02954:s6:p0": "As noted by Peter2018b, the lower layers of the biLM specialize in local syntactic relationships, allowing the higher layers to model longer range relationships. Knowing beforehand which of these properties are relevant for an NLP task is difficult. In our experiments, we observed significant performance differences in downstream tasks for the three biLM layers. The last, most abstract layer, often yielded mediocre results when it was used as the only input representation. For most datasets, the output of the second layer appears to be the most relevant representation. It offers the best trade-off between local syntactic features and more abstract, long-range relationships.",
+        "1904.02954:s6:p1": "As it is not known in advance which layer produces the best input representation, learning a task-specific weighted average of the three layers appears advisable. However, for several datasets, it appears that the output of the third layer does not add value as it is a too abstract representation for the NLP tasks. The learned weighted average method presented by Peters et al. regularizes the three (softmax-normalized) weights $s_j$ . As a consequence, a zero or small $s_j$ value is not possible, and all three vectors are used even if one vector (e.g. the third layer output) decreases the performance. This explains why removing the (sometimes harmful) third layer can improve the model performance. Further, by removing the last layer, we observe a significant training speed-up. For the models included in AllenNLP, we observed a training speed-up of 19-44%, while improving the test performance in 3 out of 5 datasets. This speed-up can be crucial for cases that require fast training of inference speeds."
+      },
+      "page_number": null,
+      "token_count": 220,
+      "text": "As noted by Peter2018b, the lower layers of the biLM specialize in local syntactic relationships, allowing the higher layers to model longer range relationships. Knowing beforehand which of these properties are relevant for an NLP task is difficult. In our experiments, we observed significant performance differences in downstream tasks for the three biLM layers. The last, most abstract layer, often yielded mediocre results when it was used as the only input representation. For most datasets, the output of the second layer appears to be the most relevant representation. It offers the best trade-off between local syntactic features and more abstract, long-range relationships.\n\nAs it is not known in advance which layer produces the best input representation, learning a task-specific weighted average of the three layers appears advisable. However, for several datasets, it appears that the output of the third layer does not add value as it is a too abstract representation for the NLP tasks. The learned weighted average method presented by Peters et al. regularizes the three (softmax-normalized",
+      "score": 0.35155466198921204,
+      "dense_score": 0.35155466198921204,
+      "bm25_score": 4.723209621926509,
+      "method": "dense"
+    },
+    "E4": {
+      "chunk_id": "1904.02954:c0022",
+      "paper_id": "1904.02954",
+      "paper_title": "Alternative Weighting Schemes for ELMo Embeddings",
+      "section": "Figure/table caption",
+      "paragraph_ids": [
+        "1904.02954:caption0"
+      ],
+      "paragraph_texts": {
+        "1904.02954:caption0": "Table 1: Upper half: Average scores of 10 training runs with different random seeds using the BiLSTM-CRF architecture of Reimers and Gurevych (2017). ELMo is used as the only input representation. Lower half: Average scores of 10 training runs using AllenNLP. ELMo is used in combination with other input representations. Bold entries mark the best performance per row. Red entries indicate statistically significantly worse entries with p < 0.01. F.-Avg.: unweighted average of all three layers, W.-Avg.: Learned weighted average of the three layers, as proposed by Peters et al., W.-Avg. 1 & 2: Learned weighted average of the first and second layer of the biLM."
+      },
+      "page_number": null,
+      "token_count": 159,
+      "text": "Table 1: Upper half: Average scores of 10 training runs with different random seeds using the BiLSTM-CRF architecture of Reimers and Gurevych (2017). ELMo is used as the only input representation. Lower half: Average scores of 10 training runs using AllenNLP. ELMo is used in combination with other input representations. Bold entries mark the best performance per row. Red entries indicate statistically significantly worse entries with p < 0.01. F.-Avg.: unweighted average of all three layers, W.-Avg.: Learned weighted average of the three layers, as proposed by Peters et al., W.-Avg. 1 & 2: Learned weighted average of the first and second layer of the biLM.",
+      "score": 0.342216819524765,
+      "dense_score": 0.342216819524765,
+      "bm25_score": 0.6822957136843772,
+      "method": "dense"
+    },
+    "E5": {
+      "chunk_id": "1904.02954:c0006",
+      "paper_id": "1904.02954",
+      "paper_title": "Alternative Weighting Schemes for ELMo Embeddings",
+      "section": "Introduction",
+      "paragraph_ids": [
+        "1904.02954:s1:p8",
+        "1904.02954:s1:p9"
+      ],
+      "paragraph_texts": {
+        "1904.02954:s1:p8": "In this paper we show that 1) the weighting scheme can have a significant impact on downstream NLP tasks, 2) that the learned weighted average proposed by Peters et al. does not yield the optimal performance for all datasets, and 3) that the second layer of the biLM yields in many cases a better performance than the third (last) layer.",
+        "1904.02954:s1:p9": "Surprisingly, using the output of the second layer of the biLM model yields a better performance than using the third (last) layer in many downstream NLP tasks. Using this insight, we present a weighting scheme that learns a weighted average of the first two layers of the biLM. This scheme outperforms the originally proposed weighting scheme by Peters et al. for several datasets. Further, it is computationally faster than the original method. For downstream tasks, we saw a training speed-up of 19-44%."
+      },
+      "page_number": null,
+      "token_count": 121,
+      "text": "cases a better performance than the third (last) layer.\n\nSurprisingly, using the output of the second layer of the biLM model yields a better performance than using the third (last) layer in many downstream NLP tasks. Using this insight, we present a weighting scheme that learns a weighted average of the first two layers of the biLM. This scheme outperforms the originally proposed weighting scheme by Peters et al. for several datasets. Further, it is computationally faster than the original method. For downstream tasks, we saw a training speed-up of 19-44%.",
+      "score": 0.33923181891441345,
+      "dense_score": 0.33923181891441345,
+      "bm25_score": 3.0118822893715893,
+      "method": "dense"
+    }
+  },
+  "abstained": false,
+  "citation_mode": "context_provenance",
+  "claim_support_verified": false,
+  "citation_validation": {
+    "valid": true,
+    "cited_ids": [
+      "E1",
+      "E2",
+      "E3",
+      "E4",
+      "E5"
+    ],
+    "invalid_ids": [],
+    "check": "identifier membership, not semantic entailment"
+  },
+  "raw_citation_validation": {
+    "valid": false,
+    "cited_ids": [],
+    "invalid_ids": [],
+    "check": "identifier membership, not semantic entailment"
+  },
+  "fallback": false,
+  "plan": {
+    "task": "qa",
+    "question": "Which downstream tasks are used for evaluation in this paper?",
+    "jobs": [
+      {
+        "paper_id": "1904.02954",
+        "dimension": "question",
+        "query": "Which downstream tasks are used for evaluation in this paper?",
+        "section": null
+      }
+    ],
+    "steps": [
+      "plan",
+      "retrieve",
+      "verify",
+      "retry_if_missing",
+      "synthesize",
+      "validate_citations"
+    ],
+    "planner_type": "deterministic task router with evidence-dependent tool decisions"
+  },
+  "trace": [
+    {
+      "state": "plan",
+      "tool": "planner",
+      "input": "Which downstream tasks are used for evaluation in this paper?",
+      "output": {
+        "task": "qa",
+        "question": "Which downstream tasks are used for evaluation in this paper?",
+        "jobs": [
+          {
+            "paper_id": "1904.02954",
+            "dimension": "question",
+            "query": "Which downstream tasks are used for evaluation in this paper?",
+            "section": null
+          }
+        ],
+        "steps": [
+          "plan",
+          "retrieve",
+          "verify",
+          "retry_if_missing",
+          "synthesize",
+          "validate_citations"
+        ],
+        "planner_type": "deterministic task router with evidence-dependent tool decisions"
+      }
+    },
+    {
+      "state": "retrieve",
+      "tool": "research_retrieval",
+      "input": {
+        "paper_id": "1904.02954",
+        "dimension": "question",
+        "query": "Which downstream tasks are used for evaluation in this paper?",
+        "section": null,
+        "method": "dense"
+      },
+      "output": [
+        {
+          "chunk_id": "1904.02954:c0017",
+          "score": 0.4106648564338684
+        },
+        {
+          "chunk_id": "1904.02954:c0001",
+          "score": 0.3753810226917267
+        },
+        {
+          "chunk_id": "1904.02954:c0018",
+          "score": 0.35155466198921204
+        },
+        {
+          "chunk_id": "1904.02954:c0022",
+          "score": 0.342216819524765
+        },
+        {
+          "chunk_id": "1904.02954:c0006",
+          "score": 0.33923181891441345
+        }
+      ]
+    },
+    {
+      "state": "verify",
+      "tool": "evidence_verification",
+      "input": {
+        "paper_id": "1904.02954",
+        "dimension": "question"
+      },
+      "output": {
+        "sufficient": true,
+        "reason": "Verification disabled for ablation."
+      }
+    },
+    {
+      "state": "synthesize",
+      "tool": "answer_generation",
+      "input": {
+        "chunk_ids": [
+          "1904.02954:c0017",
+          "1904.02954:c0001",
+          "1904.02954:c0018",
+          "1904.02954:c0022",
+          "1904.02954:c0006"
+        ]
+      },
+      "output": {
+        "raw_answer": "The downstream tasks used for evaluation in this paper are NER (Named Entity Recognition), SST (Summarization), parsing, and SNLI (Synthetic Natural Language Inference).",
+        "fallback": false,
+        "citation_mode": "context_provenance"
+      }
+    },
+    {
+      "state": "validate_citations",
+      "tool": "citation_validator",
+      "output": {
+        "valid": true,
+        "cited_ids": [
+          "E1",
+          "E2",
+          "E3",
+          "E4",
+          "E5"
+        ],
+        "invalid_ids": [],
+        "check": "identifier membership, not semantic entailment"
+      }
+    }
+  ],
+  "coverage": [
+    {
+      "paper_id": "1904.02954",
+      "dimension": "question",
+      "found": true
+    }
+  ],
+  "retry_count": 0,
+  "elapsed_seconds": 16.129,
+  "verification_enabled": false,
+  "trace_id": "28393d303f88",
+  "timestamp_utc": "2026-12-18T13:51:06.150127+00:00"
+}

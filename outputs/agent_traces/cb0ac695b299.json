@@ -1,0 +1,238 @@
+{
+  "answer": "Retrieved evidence excerpts (the model answer did not pass citation checks):\n\n> train the network, for an instance with the correct sense and the given context as inputs, INLINEFORM0 is set to be 1.0, and for incorrect senses they are set to be 0.0. During testing, however, among all the senses, the output of the network for a sense that gives the highest value of INLINEFORM1 will be considered as the true sense of the ambiguous term, in other words, the correct sense would be: DISPLAYFORM0\n\nBy applying softmax to the result of estimated classification values, INLINEFORM0 , we can show them as probabilities; this facilitates interpretation of the results.\n\nFurther, the hidden layer INLINEFORM0 is computed as DISPLAYFORM0 [E1]\n\n> of INLINEFORM4 zeros and a single one which index indicates the word in the context. The INLINEFORM5 size is equal to the number of words in the language (or the domain of interest). Eq. ( EQREF7 ) will choose the column (i.e. word embeddings) from INLINEFORM6 corresponding to that word. The INLINEFORM7 (stored in the word embeddings lookup table) can be initialized using pre-trained word embeddings; in this work, GloVe vectors are used.\n\nOn the other hand, the output of the network that is examining sense INLINEFORM0 is DISPLAYFORM0\n\nwhere INLINEFORM0 and INLINEFORM1 are the weights and the bias of the classification layer (sigmoid), and INL [E2]\n\n> Given a document and the position of a target word, our model computes a probability distribution over possible senses related to that word. The architecture of our model, depicted in Fig. FIGREF4 , consist of 6 layers which are a sigmoid layer (at the top), a fully-connected layer, a concatenation layer, a BLSTM layer, a cosine layer, and a sense and word embeddings layer (on the bottom).\n\nIn contrast to other supervised neural WSD networks in which generally a softmax layer - with a cross entropy or hinge loss - is parameterized by the context words and selects the corresponding weight matrix and bias vector for each ambiguous word's senses [E3]",
+  "raw_answer": "1",
+  "sources": {
+    "E1": {
+      "chunk_id": "1802.09059:c0014",
+      "paper_id": "1802.09059",
+      "paper_title": "One Single Deep Bidirectional LSTM Network for Word Sense Disambiguation of Text Data",
+      "section": "Model Definition",
+      "paragraph_ids": [
+        "1802.09059:s6:p6",
+        "1802.09059:s6:p7",
+        "1802.09059:s6:p8",
+        "1802.09059:s6:p9"
+      ],
+      "paragraph_texts": {
+        "1802.09059:s6:p6": "When we train the network, for an instance with the correct sense and the given context as inputs, INLINEFORM0 is set to be 1.0, and for incorrect senses they are set to be 0.0. During testing, however, among all the senses, the output of the network for a sense that gives the highest value of INLINEFORM1 will be considered as the true sense of the ambiguous term, in other words, the correct sense would be: DISPLAYFORM0",
+        "1802.09059:s6:p7": "By applying softmax to the result of estimated classification values, INLINEFORM0 , we can show them as probabilities; this facilitates interpretation of the results.",
+        "1802.09059:s6:p8": "Further, the hidden layer INLINEFORM0 is computed as DISPLAYFORM0",
+        "1802.09059:s6:p9": "where INLINEFORM0 means rectified linear unit; INLINEFORM1 is the concatenated outputs of the right and left traversing LSTMs of the BLSTM when the last context components are met. INLINEFORM2 and INLINEFORM3 are the weights and bias for the hidden layer."
+      },
+      "page_number": null,
+      "token_count": 200,
+      "text": "train the network, for an instance with the correct sense and the given context as inputs, INLINEFORM0 is set to be 1.0, and for incorrect senses they are set to be 0.0. During testing, however, among all the senses, the output of the network for a sense that gives the highest value of INLINEFORM1 will be considered as the true sense of the ambiguous term, in other words, the correct sense would be: DISPLAYFORM0\n\nBy applying softmax to the result of estimated classification values, INLINEFORM0 , we can show them as probabilities; this facilitates interpretation of the results.\n\nFurther, the hidden layer INLINEFORM0 is computed as DISPLAYFORM0\n\nwhere INLINEFORM0 means rectified linear unit; INLINEFORM1 is the concatenated outputs of the right and left traversing LSTMs of the BLSTM when the last context components are met. INLINEFORM2 and INLINEFORM3 are the weights and bias for the hidden layer.",
+      "score": 0.2916393578052521,
+      "dense_score": 0.2916393578052521,
+      "bm25_score": 0.0,
+      "method": "dense"
+    },
+    "E2": {
+      "chunk_id": "1802.09059:c0013",
+      "paper_id": "1802.09059",
+      "paper_title": "One Single Deep Bidirectional LSTM Network for Word Sense Disambiguation of Text Data",
+      "section": "Model Definition",
+      "paragraph_ids": [
+        "1802.09059:s6:p3",
+        "1802.09059:s6:p4",
+        "1802.09059:s6:p5",
+        "1802.09059:s6:p6"
+      ],
+      "paragraph_texts": {
+        "1802.09059:s6:p3": "Here, INLINEFORM0 is the one-hot representation of the word corresponding to INLINEFORM1 . Similar to a sense one-hot representation ( INLINEFORM2 ), this one-hot representation is a vector with dimension INLINEFORM3 consisting of INLINEFORM4 zeros and a single one which index indicates the word in the context. The INLINEFORM5 size is equal to the number of words in the language (or the domain of interest). Eq. ( EQREF7 ) will choose the column (i.e. word embeddings) from INLINEFORM6 corresponding to that word. The INLINEFORM7 (stored in the word embeddings lookup table) can be initialized using pre-trained word embeddings; in this work, GloVe vectors are used.",
+        "1802.09059:s6:p4": "On the other hand, the output of the network that is examining sense INLINEFORM0 is DISPLAYFORM0",
+        "1802.09059:s6:p5": "where INLINEFORM0 and INLINEFORM1 are the weights and the bias of the classification layer (sigmoid), and INLINEFORM2 is the result of the merge layer (concatenation).",
+        "1802.09059:s6:p6": "When we train the network, for an instance with the correct sense and the given context as inputs, INLINEFORM0 is set to be 1.0, and for incorrect senses they are set to be 0.0. During testing, however, among all the senses, the output of the network for a sense that gives the highest value of INLINEFORM1 will be considered as the true sense of the ambiguous term, in other words, the correct sense would be: DISPLAYFORM0"
+      },
+      "page_number": null,
+      "token_count": 220,
+      "text": "of INLINEFORM4 zeros and a single one which index indicates the word in the context. The INLINEFORM5 size is equal to the number of words in the language (or the domain of interest). Eq. ( EQREF7 ) will choose the column (i.e. word embeddings) from INLINEFORM6 corresponding to that word. The INLINEFORM7 (stored in the word embeddings lookup table) can be initialized using pre-trained word embeddings; in this work, GloVe vectors are used.\n\nOn the other hand, the output of the network that is examining sense INLINEFORM0 is DISPLAYFORM0\n\nwhere INLINEFORM0 and INLINEFORM1 are the weights and the bias of the classification layer (sigmoid), and INLINEFORM2 is the result of the merge layer (concatenation).\n\nWhen we train the network, for an instance with the correct sense and the given context as inputs, INLINEFORM0 is set to be 1.0, and for incorrect senses they are set to be 0.",
+      "score": 0.2722369432449341,
+      "dense_score": 0.2722369432449341,
+      "bm25_score": 0.0,
+      "method": "dense"
+    },
+    "E3": {
+      "chunk_id": "1802.09059:c0008",
+      "paper_id": "1802.09059",
+      "paper_title": "One Single Deep Bidirectional LSTM Network for Word Sense Disambiguation of Text Data",
+      "section": "One Single BLSTM network for WSD",
+      "paragraph_ids": [
+        "1802.09059:s5:p0",
+        "1802.09059:s5:p1",
+        "1802.09059:s5:p2"
+      ],
+      "paragraph_texts": {
+        "1802.09059:s5:p0": "Given a document and the position of a target word, our model computes a probability distribution over possible senses related to that word. The architecture of our model, depicted in Fig. FIGREF4 , consist of 6 layers which are a sigmoid layer (at the top), a fully-connected layer, a concatenation layer, a BLSTM layer, a cosine layer, and a sense and word embeddings layer (on the bottom).",
+        "1802.09059:s5:p1": "In contrast to other supervised neural WSD networks in which generally a softmax layer - with a cross entropy or hinge loss - is parameterized by the context words and selects the corresponding weight matrix and bias vector for each ambiguous word's senses BIBREF15 BIBREF16 , our network shares parameters over all words' senses. While remaining computationally efficient, this structure aims to encode statistical information across different words enabling the network to select the true sense (or even a proper word) in a blank space within a context.",
+        "1802.09059:s5:p2": "Due to the replacement of their softmax layers with a sigmoid layer in our network, we need to impose a modification in the input of the model. For this purpose, not only the contextual features are going to make the input of the network, but also, the sense for which we are interested to find out whether that given context makes sense or not (no pun intended) would be provided to the network. Next, the context words would be transferred to a sequence of word embeddings while the sense would be represented as a sense embedding (the shaded embeddings in Fig. FIGREF4 ). For a set of candidate senses (i.e. INLINEFORM0 ) for an ambiguous term, after computing cosine similarities of each sense embedding with the word embeddings of the context words, we expect the sequence result of similarities between the true sense and the surrounding context communicate a pattern-like information that can be encoded through our BLSTM network; for the incorrect senses this premise does not hold. Several WSD studies already incorporated the idea of sense-context cosine similarities in their models BIBREF17 BIBREF18 ."
+      },
+      "page_number": null,
+      "token_count": 220,
+      "text": "Given a document and the position of a target word, our model computes a probability distribution over possible senses related to that word. The architecture of our model, depicted in Fig. FIGREF4 , consist of 6 layers which are a sigmoid layer (at the top), a fully-connected layer, a concatenation layer, a BLSTM layer, a cosine layer, and a sense and word embeddings layer (on the bottom).\n\nIn contrast to other supervised neural WSD networks in which generally a softmax layer - with a cross entropy or hinge loss - is parameterized by the context words and selects the corresponding weight matrix and bias vector for each ambiguous word's senses BIBREF15 BIBREF16 , our network shares parameters over all words' senses. While remaining computationally efficient, this structure aims to encode statistical information across different words enabling the network to select the true sense (or even a proper word) in a blank space within a context.\n\nDue to the replacement of their softmax layers with a sigmoid",
+      "score": 0.24463099241256714,
+      "dense_score": 0.24463099241256714,
+      "bm25_score": 3.983402526135337,
+      "method": "dense"
+    }
+  },
+  "abstained": false,
+  "citation_validation": {
+    "valid": true,
+    "cited_ids": [
+      "E1",
+      "E2",
+      "E3"
+    ],
+    "invalid_ids": [],
+    "check": "identifier membership, not semantic entailment"
+  },
+  "raw_citation_validation": {
+    "valid": false,
+    "cited_ids": [],
+    "invalid_ids": [],
+    "check": "identifier membership, not semantic entailment"
+  },
+  "fallback": true,
+  "plan": {
+    "task": "qa",
+    "question": "How many layers does their model have?",
+    "jobs": [
+      {
+        "paper_id": "1802.09059",
+        "dimension": "question",
+        "query": "How many layers does their model have?",
+        "section": null
+      }
+    ],
+    "steps": [
+      "plan",
+      "retrieve",
+      "verify",
+      "retry_if_missing",
+      "synthesize",
+      "validate_citations"
+    ],
+    "planner_type": "deterministic task router with evidence-dependent tool decisions"
+  },
+  "trace": [
+    {
+      "state": "plan",
+      "tool": "planner",
+      "input": "How many layers does their model have?",
+      "output": {
+        "task": "qa",
+        "question": "How many layers does their model have?",
+        "jobs": [
+          {
+            "paper_id": "1802.09059",
+            "dimension": "question",
+            "query": "How many layers does their model have?",
+            "section": null
+          }
+        ],
+        "steps": [
+          "plan",
+          "retrieve",
+          "verify",
+          "retry_if_missing",
+          "synthesize",
+          "validate_citations"
+        ],
+        "planner_type": "deterministic task router with evidence-dependent tool decisions"
+      }
+    },
+    {
+      "state": "retrieve",
+      "tool": "research_retrieval",
+      "input": {
+        "paper_id": "1802.09059",
+        "dimension": "question",
+        "query": "How many layers does their model have?",
+        "section": null,
+        "method": "dense"
+      },
+      "output": [
+        {
+          "chunk_id": "1802.09059:c0014",
+          "score": 0.2916393578052521
+        },
+        {
+          "chunk_id": "1802.09059:c0013",
+          "score": 0.2722369432449341
+        },
+        {
+          "chunk_id": "1802.09059:c0008",
+          "score": 0.24463099241256714
+        },
+        {
+          "chunk_id": "1802.09059:c0011",
+          "score": 0.20094892382621765
+        },
+        {
+          "chunk_id": "1802.09059:c0024",
+          "score": 0.17524582147598267
+        }
+      ]
+    },
+    {
+      "state": "verify",
+      "tool": "evidence_verification",
+      "input": {
+        "paper_id": "1802.09059",
+        "dimension": "question"
+      },
+      "output": {
+        "sufficient": true,
+        "rejected_ids": [
+          "1802.09059:c0011",
+          "1802.09059:c0024"
+        ],
+        "reason": "Relevant text and valid source metadata found.",
+        "threshold": 0.25,
+        "check_type": "lexical overlap OR embedding cosine; not entailment"
+      }
+    },
+    {
+      "state": "synthesize",
+      "tool": "answer_generation",
+      "input": {
+        "chunk_ids": [
+          "1802.09059:c0014",
+          "1802.09059:c0013",
+          "1802.09059:c0008"
+        ]
+      },
+      "output": {
+        "raw_answer": "1",
+        "fallback": true
+      }
+    },
+    {
+      "state": "validate_citations",
+      "tool": "citation_validator",
+      "output": {
+        "valid": true,
+        "cited_ids": [
+          "E1",
+          "E2",
+          "E3"
+        ],
+        "invalid_ids": [],
+        "check": "identifier membership, not semantic entailment"
+      }
+    }
+  ],
+  "coverage": [
+    {
+      "paper_id": "1802.09059",
+      "dimension": "question",
+      "found": true
+    }
+  ],
+  "retry_count": 0,
+  "elapsed_seconds": 8.216,
+  "verification_enabled": true,
+  "trace_id": "cb0ac695b299",
+  "timestamp_utc": "2026-12-18T13:43:53.120928+00:00"
+}

@@ -1,0 +1,265 @@
+{
+  "answer": "Retrieved evidence excerpts (the model answer did not pass citation checks):\n\n> Table 6: Results of bias mitigation methods on st dataset. ‘O’ indicates that the corresponding method is applied. See Section 5.3 for more analysis. [E1]\n\n> this may be related to the influence of “attending” model architectures on biases as discussed in Section SECREF13 . On the other hand, using the three methods together improved both generated unbiased set performance and equality differences, but had the largest decrease in the original performance.\n\nAll methods involved some performance loss when gender biases were reduced. Especially, fine-tuning had the largest decrease in original test set performance. This could be attributed to the difference in the source and target tasks (abusive & sexist). However, the decrease was marginal (less than 4%), while the drop in bias was significant. We  [E2]\n\n> We experiment and discuss various methods to reduce gender biases identified in Section SECREF13 . [E3]",
+  "raw_answer": "Reducing gender biases in abusive language detection scenarios.",
+  "sources": {
+    "E1": {
+      "chunk_id": "1808.07231:c0028",
+      "paper_id": "1808.07231",
+      "paper_title": "Reducing Gender Bias in Abusive Language Detection",
+      "section": "Figure/table caption",
+      "paragraph_ids": [
+        "1808.07231:caption5"
+      ],
+      "paragraph_texts": {
+        "1808.07231:caption5": "Table 6: Results of bias mitigation methods on st dataset. ‘O’ indicates that the corresponding method is applied. See Section 5.3 for more analysis."
+      },
+      "page_number": null,
+      "token_count": 35,
+      "text": "Table 6: Results of bias mitigation methods on st dataset. ‘O’ indicates that the corresponding method is applied. See Section 5.3 for more analysis.",
+      "score": 0.6200372576713562,
+      "dense_score": 0.6200372576713562,
+      "bm25_score": 9.2796488869153,
+      "method": "dense"
+    },
+    "E2": {
+      "chunk_id": "1808.07231:c0019",
+      "paper_id": "1808.07231",
+      "paper_title": "Reducing Gender Bias in Abusive Language Detection",
+      "section": "Results & Discussion",
+      "paragraph_ids": [
+        "1808.07231:s9:p1",
+        "1808.07231:s9:p2"
+      ],
+      "paragraph_texts": {
+        "1808.07231:s9:p1": "To our surprise, the most effective method was applying both debiased embedding and gender swap to GRU, which reduced the equality differences by 98% & 89% while losing only 1.5% of the original performance. We assume that this may be related to the influence of “attending” model architectures on biases as discussed in Section SECREF13 . On the other hand, using the three methods together improved both generated unbiased set performance and equality differences, but had the largest decrease in the original performance.",
+        "1808.07231:s9:p2": "All methods involved some performance loss when gender biases were reduced. Especially, fine-tuning had the largest decrease in original test set performance. This could be attributed to the difference in the source and target tasks (abusive & sexist). However, the decrease was marginal (less than 4%), while the drop in bias was significant. We assume the performance loss happens because mitigation methods modify the data or the model in a way that sometimes deters the models from discriminating important “unbiased” features."
+      },
+      "page_number": null,
+      "token_count": 165,
+      "text": "this may be related to the influence of “attending” model architectures on biases as discussed in Section SECREF13 . On the other hand, using the three methods together improved both generated unbiased set performance and equality differences, but had the largest decrease in the original performance.\n\nAll methods involved some performance loss when gender biases were reduced. Especially, fine-tuning had the largest decrease in original test set performance. This could be attributed to the difference in the source and target tasks (abusive & sexist). However, the decrease was marginal (less than 4%), while the drop in bias was significant. We assume the performance loss happens because mitigation methods modify the data or the model in a way that sometimes deters the models from discriminating important “unbiased” features.",
+      "score": 0.5669565200805664,
+      "dense_score": 0.5669565200805664,
+      "bm25_score": 6.6947032408127,
+      "method": "dense"
+    },
+    "E3": {
+      "chunk_id": "1808.07231:c0017",
+      "paper_id": "1808.07231",
+      "paper_title": "Reducing Gender Bias in Abusive Language Detection",
+      "section": "Reducing Gender Biases",
+      "paragraph_ids": [
+        "1808.07231:s8:p0"
+      ],
+      "paragraph_texts": {
+        "1808.07231:s8:p0": "We experiment and discuss various methods to reduce gender biases identified in Section SECREF13 ."
+      },
+      "page_number": null,
+      "token_count": 19,
+      "text": "We experiment and discuss various methods to reduce gender biases identified in Section SECREF13 .",
+      "score": 0.4800720810890198,
+      "dense_score": 0.4800720810890198,
+      "bm25_score": 2.2286681589602693,
+      "method": "dense"
+    },
+    "E4": {
+      "chunk_id": "1808.07231:c0000",
+      "paper_id": "1808.07231",
+      "paper_title": "Reducing Gender Bias in Abusive Language Detection",
+      "section": "Abstract",
+      "paragraph_ids": [
+        "1808.07231:s0:p0"
+      ],
+      "paragraph_texts": {
+        "1808.07231:s0:p0": "Abusive language detection models tend to have a problem of being biased toward identity words of a certain group of people because of imbalanced training datasets. For example,\"You are a good woman\"was considered\"sexist\"when trained on an existing dataset. Such model bias is an obstacle for models to be robust enough for practical use. In this work, we measure gender biases on models trained with different abusive language datasets, while analyzing the effect of different pre-trained word embeddings and model architectures. We also experiment with three bias mitigation methods: (1) debiased word embeddings, (2) gender swap data augmentation, and (3) fine-tuning with a larger corpus. These methods can effectively reduce gender bias by 90-98% and can be extended to correct model bias in other scenarios."
+      },
+      "page_number": null,
+      "token_count": 179,
+      "text": "Abusive language detection models tend to have a problem of being biased toward identity words of a certain group of people because of imbalanced training datasets. For example,\"You are a good woman\"was considered\"sexist\"when trained on an existing dataset. Such model bias is an obstacle for models to be robust enough for practical use. In this work, we measure gender biases on models trained with different abusive language datasets, while analyzing the effect of different pre-trained word embeddings and model architectures. We also experiment with three bias mitigation methods: (1) debiased word embeddings, (2) gender swap data augmentation, and (3) fine-tuning with a larger corpus. These methods can effectively reduce gender bias by 90-98% and can be extended to correct model bias in other scenarios.",
+      "score": 0.38298630714416504,
+      "dense_score": 0.38298630714416504,
+      "bm25_score": 9.950371868019536,
+      "method": "dense"
+    },
+    "E5": {
+      "chunk_id": "1808.07231:c0020",
+      "paper_id": "1808.07231",
+      "paper_title": "Reducing Gender Bias in Abusive Language Detection",
+      "section": "Conclusion & Future Work",
+      "paragraph_ids": [
+        "1808.07231:s10:p0",
+        "1808.07231:s10:p1",
+        "1808.07231:s10:p2"
+      ],
+      "paragraph_texts": {
+        "1808.07231:s10:p0": "We discussed model biases, especially toward gender identity terms, in abusive language detection. We found out that pre-trained word embeddings, model architecture, and different datasets all can have influence. Also, we found our proposed methods can reduce gender biases up to 90-98%, improving the robustness of the models.",
+        "1808.07231:s10:p1": "As shown in Section SECREF13 , some classification performance drop happens when mitigation methods. We believe that a meaningful extension of our work can be developing bias mitigation methods that maintain (or even increase) the classification performance and reduce the bias at the same time. Some previous works BIBREF17 , BIBREF18 employ adversarial training methods to make the classifiers unbiased toward certain variables. However, those works do not deal with natural language where features like gender and race are latent variables inside the language. Although those approaches are not directly comparable to our methods, it would be interesting to explore adversarial training to tackle this problem in the future.",
+        "1808.07231:s10:p2": "Although our work is preliminary, we hope that our work can further develop the discussion of evaluating NLP systems in different directions, not merely focusing on performance metrics like accuracy or AUC. The idea of improving models by measuring and correcting gender bias is still unfamiliar but we argue that they can be crucial in building systems that are not only ethical but also practical. Although this work focuses on gender terms, the methods we proposed can easily be extended to other identity problems like racial and to different tasks like sentiment analysis by following similar steps, and we hope to work on this in the future."
+      },
+      "page_number": null,
+      "token_count": 220,
+      "text": "We discussed model biases, especially toward gender identity terms, in abusive language detection. We found out that pre-trained word embeddings, model architecture, and different datasets all can have influence. Also, we found our proposed methods can reduce gender biases up to 90-98%, improving the robustness of the models.\n\nAs shown in Section SECREF13 , some classification performance drop happens when mitigation methods. We believe that a meaningful extension of our work can be developing bias mitigation methods that maintain (or even increase) the classification performance and reduce the bias at the same time. Some previous works BIBREF17 , BIBREF18 employ adversarial training methods to make the classifiers unbiased toward certain variables. However, those works do not deal with natural language where features like gender and race are latent variables inside the language. Although those approaches are not directly comparable to our methods, it would be interesting to explore adversarial training to tackle this problem in the future.\n\nAlthough our work is preliminary, we hope that",
+      "score": 0.3807733356952667,
+      "dense_score": 0.3807733356952667,
+      "bm25_score": 7.680710787565305,
+      "method": "dense"
+    }
+  },
+  "abstained": false,
+  "citation_validation": {
+    "valid": true,
+    "cited_ids": [
+      "E1",
+      "E2",
+      "E3"
+    ],
+    "invalid_ids": [],
+    "check": "identifier membership, not semantic entailment"
+  },
+  "raw_citation_validation": {
+    "valid": false,
+    "cited_ids": [],
+    "invalid_ids": [],
+    "check": "identifier membership, not semantic entailment"
+  },
+  "fallback": true,
+  "plan": {
+    "task": "qa",
+    "question": "What other scenarios can the bias mitigation methods be applied to?",
+    "jobs": [
+      {
+        "paper_id": "1808.07231",
+        "dimension": "question",
+        "query": "What other scenarios can the bias mitigation methods be applied to?",
+        "section": null
+      }
+    ],
+    "steps": [
+      "plan",
+      "retrieve",
+      "verify",
+      "retry_if_missing",
+      "synthesize",
+      "validate_citations"
+    ],
+    "planner_type": "deterministic task router with evidence-dependent tool decisions"
+  },
+  "trace": [
+    {
+      "state": "plan",
+      "tool": "planner",
+      "input": "What other scenarios can the bias mitigation methods be applied to?",
+      "output": {
+        "task": "qa",
+        "question": "What other scenarios can the bias mitigation methods be applied to?",
+        "jobs": [
+          {
+            "paper_id": "1808.07231",
+            "dimension": "question",
+            "query": "What other scenarios can the bias mitigation methods be applied to?",
+            "section": null
+          }
+        ],
+        "steps": [
+          "plan",
+          "retrieve",
+          "verify",
+          "retry_if_missing",
+          "synthesize",
+          "validate_citations"
+        ],
+        "planner_type": "deterministic task router with evidence-dependent tool decisions"
+      }
+    },
+    {
+      "state": "retrieve",
+      "tool": "research_retrieval",
+      "input": {
+        "paper_id": "1808.07231",
+        "dimension": "question",
+        "query": "What other scenarios can the bias mitigation methods be applied to?",
+        "section": null,
+        "method": "dense"
+      },
+      "output": [
+        {
+          "chunk_id": "1808.07231:c0028",
+          "score": 0.6200372576713562
+        },
+        {
+          "chunk_id": "1808.07231:c0019",
+          "score": 0.5669565200805664
+        },
+        {
+          "chunk_id": "1808.07231:c0017",
+          "score": 0.4800720810890198
+        },
+        {
+          "chunk_id": "1808.07231:c0000",
+          "score": 0.38298630714416504
+        },
+        {
+          "chunk_id": "1808.07231:c0020",
+          "score": 0.3807733356952667
+        }
+      ]
+    },
+    {
+      "state": "verify",
+      "tool": "evidence_verification",
+      "input": {
+        "paper_id": "1808.07231",
+        "dimension": "question"
+      },
+      "output": {
+        "sufficient": true,
+        "rejected_ids": [],
+        "reason": "Relevant text and valid source metadata found.",
+        "threshold": 0.25,
+        "check_type": "lexical overlap OR embedding cosine; not entailment"
+      }
+    },
+    {
+      "state": "synthesize",
+      "tool": "answer_generation",
+      "input": {
+        "chunk_ids": [
+          "1808.07231:c0028",
+          "1808.07231:c0019",
+          "1808.07231:c0017",
+          "1808.07231:c0000",
+          "1808.07231:c0020"
+        ]
+      },
+      "output": {
+        "raw_answer": "Reducing gender biases in abusive language detection scenarios.",
+        "fallback": true
+      }
+    },
+    {
+      "state": "validate_citations",
+      "tool": "citation_validator",
+      "output": {
+        "valid": true,
+        "cited_ids": [
+          "E1",
+          "E2",
+          "E3"
+        ],
+        "invalid_ids": [],
+        "check": "identifier membership, not semantic entailment"
+      }
+    }
+  ],
+  "coverage": [
+    {
+      "paper_id": "1808.07231",
+      "dimension": "question",
+      "found": true
+    }
+  ],
+  "retry_count": 0,
+  "elapsed_seconds": 9.715,
+  "verification_enabled": true,
+  "trace_id": "e609de16d1de",
+  "timestamp_utc": "2026-12-18T13:33:15.347892+00:00"
+}

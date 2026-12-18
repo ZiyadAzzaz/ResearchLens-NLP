@@ -1,0 +1,265 @@
+{
+  "answer": "Retrieved evidence excerpts (the model answer did not pass citation checks):\n\n> Fig. 1. Dialog agent network architecture. [E1]\n\n> Fig. 3. System architecture for joint dialog agent and user simulator policy optimization with deep RL [E2]\n\n> attempts to estimate the user's goal and fulfill his request by conducting meaningful conversations. Both the two agents aim to learn to collaborate with each other to complete the task but without exploiting the game.\n\nOur contribution in this work is two-fold. Firstly, we propose an iterative dialog policy learning method that jointly optimizes the dialog agent and the user simulator in end-to-end trainable neural dialog systems. Secondly, we design a novel neural network based user simulator for task-oriented dialogs that can be trained in a data-driven manner without requiring the design of complex rules.\n\nThe remainder of the paper is or [E3]",
+  "raw_answer": "Iterative Policy Learning in End-to-End Trainable Task-Oriented Neural Dialog Models",
+  "sources": {
+    "E1": {
+      "chunk_id": "1709.06136:c0031",
+      "paper_id": "1709.06136",
+      "paper_title": "Iterative Policy Learning in End-to-End Trainable Task-Oriented Neural Dialog Models",
+      "section": "Figure/table caption",
+      "paragraph_ids": [
+        "1709.06136:caption0"
+      ],
+      "paragraph_texts": {
+        "1709.06136:caption0": "Fig. 1. Dialog agent network architecture."
+      },
+      "page_number": null,
+      "token_count": 10,
+      "text": "Fig. 1. Dialog agent network architecture.",
+      "score": 0.7349561452865601,
+      "dense_score": 0.7349561452865601,
+      "bm25_score": 6.662667905294339,
+      "method": "dense"
+    },
+    "E2": {
+      "chunk_id": "1709.06136:c0033",
+      "paper_id": "1709.06136",
+      "paper_title": "Iterative Policy Learning in End-to-End Trainable Task-Oriented Neural Dialog Models",
+      "section": "Figure/table caption",
+      "paragraph_ids": [
+        "1709.06136:caption2"
+      ],
+      "paragraph_texts": {
+        "1709.06136:caption2": "Fig. 3. System architecture for joint dialog agent and user simulator policy optimization with deep RL"
+      },
+      "page_number": null,
+      "token_count": 20,
+      "text": "Fig. 3. System architecture for joint dialog agent and user simulator policy optimization with deep RL",
+      "score": 0.7175494432449341,
+      "dense_score": 0.7175494432449341,
+      "bm25_score": 9.728188084101642,
+      "method": "dense"
+    },
+    "E3": {
+      "chunk_id": "1709.06136:c0006",
+      "paper_id": "1709.06136",
+      "paper_title": "Iterative Policy Learning in End-to-End Trainable Task-Oriented Neural Dialog Models",
+      "section": "Introduction",
+      "paragraph_ids": [
+        "1709.06136:s1:p3",
+        "1709.06136:s1:p4",
+        "1709.06136:s1:p5"
+      ],
+      "paragraph_texts": {
+        "1709.06136:s1:p3": "To address the challenge of lacking a reliable user simulator for dialog agent policy learning, we propose a method in jointly optimizing the dialog agent policy and the user simulator policy with deep RL. We first bootstrap a basic neural dialog agent and a basic neural user simulator by learning directly from dialog corpora with supervised training. We then improve them further by simulating task-oriented dialogs between the two agents and iteratively optimizing their dialog policies with deep RL. The intuition is that we model task-oriented dialog as a goal fulfilling task, in which we let the dialog agent and the user simulator to positively collaborate to achieve the goal. The user simulator is given a goal to complete, and it is expected to demonstrate coherent but diverse user behavior. The dialog agent attempts to estimate the user's goal and fulfill his request by conducting meaningful conversations. Both the two agents aim to learn to collaborate with each other to complete the task but without exploiting the game.",
+        "1709.06136:s1:p4": "Our contribution in this work is two-fold. Firstly, we propose an iterative dialog policy learning method that jointly optimizes the dialog agent and the user simulator in end-to-end trainable neural dialog systems. Secondly, we design a novel neural network based user simulator for task-oriented dialogs that can be trained in a data-driven manner without requiring the design of complex rules.",
+        "1709.06136:s1:p5": "The remainder of the paper is organized as follows. In section 2, we discuss related work on end-to-end trainable task-oriented dialog systems and RL policy learning methods. In section 3, we describe the proposed framework and learning methods in detail. In Section 4, we discuss the experiment setup and analyze the results. Section 5 gives the conclusions."
+      },
+      "page_number": null,
+      "token_count": 198,
+      "text": "attempts to estimate the user's goal and fulfill his request by conducting meaningful conversations. Both the two agents aim to learn to collaborate with each other to complete the task but without exploiting the game.\n\nOur contribution in this work is two-fold. Firstly, we propose an iterative dialog policy learning method that jointly optimizes the dialog agent and the user simulator in end-to-end trainable neural dialog systems. Secondly, we design a novel neural network based user simulator for task-oriented dialogs that can be trained in a data-driven manner without requiring the design of complex rules.\n\nThe remainder of the paper is organized as follows. In section 2, we discuss related work on end-to-end trainable task-oriented dialog systems and RL policy learning methods. In section 3, we describe the proposed framework and learning methods in detail. In Section 4, we discuss the experiment setup and analyze the results. Section 5 gives the conclusions.",
+      "score": 0.6704676151275635,
+      "dense_score": 0.6704676151275635,
+      "bm25_score": 8.418925948227105,
+      "method": "dense"
+    },
+    "E4": {
+      "chunk_id": "1709.06136:c0011",
+      "paper_id": "1709.06136",
+      "paper_title": "Iterative Policy Learning in End-to-End Trainable Task-Oriented Neural Dialog Models",
+      "section": "Proposed Framework",
+      "paragraph_ids": [
+        "1709.06136:s3:p0",
+        "1709.06136:s3:p1"
+      ],
+      "paragraph_texts": {
+        "1709.06136:s3:p0": "In this section, we first provide a high level description of our proposed framework. We then discuss each module component and the training methods in detail.",
+        "1709.06136:s3:p1": "In the supervised pre-training stage, we train the dialog agent and the user simulator separately using task-oriented dialog corpora. In the RL training stage, we simulate dialogs between the two agents. The user simulator starts the conversation based on a sampled user goal. The dialog agent attempts to estimate the user's goal and complete the task with the user simulator by conducting multi-turn conversation. At the end of each simulated dialog, a reward is generated based on the level of task completion. This reward is used to further optimize the dialog policies of the two agents with RL."
+      },
+      "page_number": null,
+      "token_count": 156,
+      "text": "In this section, we first provide a high level description of our proposed framework. We then discuss each module component and the training methods in detail.\n\nIn the supervised pre-training stage, we train the dialog agent and the user simulator separately using task-oriented dialog corpora. In the RL training stage, we simulate dialogs between the two agents. The user simulator starts the conversation based on a sampled user goal. The dialog agent attempts to estimate the user's goal and complete the task with the user simulator by conducting multi-turn conversation. At the end of each simulated dialog, a reward is generated based on the level of task completion. This reward is used to further optimize the dialog policies of the two agents with RL.",
+      "score": 0.6517713665962219,
+      "dense_score": 0.6517713665962219,
+      "bm25_score": 6.956941828411193,
+      "method": "dense"
+    },
+    "E5": {
+      "chunk_id": "1709.06136:c0030",
+      "paper_id": "1709.06136",
+      "paper_title": "Iterative Policy Learning in End-to-End Trainable Task-Oriented Neural Dialog Models",
+      "section": "Conclusions",
+      "paragraph_ids": [
+        "1709.06136:s10:p0"
+      ],
+      "paragraph_texts": {
+        "1709.06136:s10:p0": "In this work, we propose a reinforcement learning framework for dialog policy optimization in end-to-end task-oriented dialog systems. The proposed method addresses the challenge of lacking a reliable user simulator for policy learning in task-oriented dialog systems. We present an iterative policy learning method that jointly optimizes the dialog agent and the user simulator with deep RL by simulating dialogs between the two agents. Both the dialog agent and the user simulator are designed with neural network models that can be trained end-to-end. Experiment results show that our proposed method leads to promising improvements on task success rate and task reward over the supervised training and single-agent RL training baseline models."
+      },
+      "page_number": null,
+      "token_count": 144,
+      "text": "In this work, we propose a reinforcement learning framework for dialog policy optimization in end-to-end task-oriented dialog systems. The proposed method addresses the challenge of lacking a reliable user simulator for policy learning in task-oriented dialog systems. We present an iterative policy learning method that jointly optimizes the dialog agent and the user simulator with deep RL by simulating dialogs between the two agents. Both the dialog agent and the user simulator are designed with neural network models that can be trained end-to-end. Experiment results show that our proposed method leads to promising improvements on task success rate and task reward over the supervised training and single-agent RL training baseline models.",
+      "score": 0.6491064429283142,
+      "dense_score": 0.6491064429283142,
+      "bm25_score": 9.3992223784943,
+      "method": "dense"
+    }
+  },
+  "abstained": false,
+  "citation_validation": {
+    "valid": true,
+    "cited_ids": [
+      "E1",
+      "E2",
+      "E3"
+    ],
+    "invalid_ids": [],
+    "check": "identifier membership, not semantic entailment"
+  },
+  "raw_citation_validation": {
+    "valid": false,
+    "cited_ids": [],
+    "invalid_ids": [],
+    "check": "identifier membership, not semantic entailment"
+  },
+  "fallback": true,
+  "plan": {
+    "task": "qa",
+    "question": "Which neural network architecture do they use for the dialog agent and user simulator?",
+    "jobs": [
+      {
+        "paper_id": "1709.06136",
+        "dimension": "question",
+        "query": "Which neural network architecture do they use for the dialog agent and user simulator?",
+        "section": null
+      }
+    ],
+    "steps": [
+      "plan",
+      "retrieve",
+      "verify",
+      "retry_if_missing",
+      "synthesize",
+      "validate_citations"
+    ],
+    "planner_type": "deterministic task router with evidence-dependent tool decisions"
+  },
+  "trace": [
+    {
+      "state": "plan",
+      "tool": "planner",
+      "input": "Which neural network architecture do they use for the dialog agent and user simulator?",
+      "output": {
+        "task": "qa",
+        "question": "Which neural network architecture do they use for the dialog agent and user simulator?",
+        "jobs": [
+          {
+            "paper_id": "1709.06136",
+            "dimension": "question",
+            "query": "Which neural network architecture do they use for the dialog agent and user simulator?",
+            "section": null
+          }
+        ],
+        "steps": [
+          "plan",
+          "retrieve",
+          "verify",
+          "retry_if_missing",
+          "synthesize",
+          "validate_citations"
+        ],
+        "planner_type": "deterministic task router with evidence-dependent tool decisions"
+      }
+    },
+    {
+      "state": "retrieve",
+      "tool": "research_retrieval",
+      "input": {
+        "paper_id": "1709.06136",
+        "dimension": "question",
+        "query": "Which neural network architecture do they use for the dialog agent and user simulator?",
+        "section": null,
+        "method": "dense"
+      },
+      "output": [
+        {
+          "chunk_id": "1709.06136:c0031",
+          "score": 0.7349561452865601
+        },
+        {
+          "chunk_id": "1709.06136:c0033",
+          "score": 0.7175494432449341
+        },
+        {
+          "chunk_id": "1709.06136:c0006",
+          "score": 0.6704676151275635
+        },
+        {
+          "chunk_id": "1709.06136:c0011",
+          "score": 0.6517713665962219
+        },
+        {
+          "chunk_id": "1709.06136:c0030",
+          "score": 0.6491064429283142
+        }
+      ]
+    },
+    {
+      "state": "verify",
+      "tool": "evidence_verification",
+      "input": {
+        "paper_id": "1709.06136",
+        "dimension": "question"
+      },
+      "output": {
+        "sufficient": true,
+        "rejected_ids": [],
+        "reason": "Relevant text and valid source metadata found.",
+        "threshold": 0.25,
+        "check_type": "lexical overlap OR embedding cosine; not entailment"
+      }
+    },
+    {
+      "state": "synthesize",
+      "tool": "answer_generation",
+      "input": {
+        "chunk_ids": [
+          "1709.06136:c0031",
+          "1709.06136:c0033",
+          "1709.06136:c0006",
+          "1709.06136:c0011",
+          "1709.06136:c0030"
+        ]
+      },
+      "output": {
+        "raw_answer": "Iterative Policy Learning in End-to-End Trainable Task-Oriented Neural Dialog Models",
+        "fallback": true
+      }
+    },
+    {
+      "state": "validate_citations",
+      "tool": "citation_validator",
+      "output": {
+        "valid": true,
+        "cited_ids": [
+          "E1",
+          "E2",
+          "E3"
+        ],
+        "invalid_ids": [],
+        "check": "identifier membership, not semantic entailment"
+      }
+    }
+  ],
+  "coverage": [
+    {
+      "paper_id": "1709.06136",
+      "dimension": "question",
+      "found": true
+    }
+  ],
+  "retry_count": 0,
+  "elapsed_seconds": 11.485,
+  "verification_enabled": true,
+  "trace_id": "c50b1ef5cafc",
+  "timestamp_utc": "2026-12-18T13:40:20.782988+00:00"
+}

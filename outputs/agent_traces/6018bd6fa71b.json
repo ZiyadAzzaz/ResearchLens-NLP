@@ -1,0 +1,169 @@
+{
+  "answer": "Insufficient evidence in the selected paper(s) to answer this question.",
+  "raw_answer": "Insufficient evidence",
+  "sources": {
+    "E1": {
+      "chunk_id": "1802.06053:c0022",
+      "paper_id": "1802.06053",
+      "paper_title": "Bayesian Models for Unit Discovery on a Very Low Resource Language",
+      "section": "Figure/table caption",
+      "paragraph_ids": [
+        "1802.06053:caption2"
+      ],
+      "paragraph_texts": {
+        "1802.06053:caption2": "Table 3: Average duration of the (AUD) units (AUD) for the HMM and SVAE models trained with an uninformative prior. ”phones” refers to the forced aligned phone reference."
+      },
+      "page_number": null,
+      "token_count": 43,
+      "text": "Table 3: Average duration of the (AUD) units (AUD) for the HMM and SVAE models trained with an uninformative prior. ”phones” refers to the forced aligned phone reference.",
+      "score": 0.31014755368232727,
+      "dense_score": 0.31014755368232727,
+      "bm25_score": 1.1681906985586146,
+      "method": "dense"
+    }
+  },
+  "abstained": true,
+  "citation_validation": {
+    "valid": true,
+    "cited_ids": [],
+    "invalid_ids": []
+  },
+  "fallback": false,
+  "plan": {
+    "task": "qa",
+    "question": "How long are the datasets?",
+    "jobs": [
+      {
+        "paper_id": "1802.06053",
+        "dimension": "question",
+        "query": "How long are the datasets?",
+        "section": null
+      }
+    ],
+    "steps": [
+      "plan",
+      "retrieve",
+      "verify",
+      "retry_if_missing",
+      "synthesize",
+      "validate_citations"
+    ],
+    "planner_type": "deterministic task router with evidence-dependent tool decisions"
+  },
+  "trace": [
+    {
+      "state": "plan",
+      "tool": "planner",
+      "input": "How long are the datasets?",
+      "output": {
+        "task": "qa",
+        "question": "How long are the datasets?",
+        "jobs": [
+          {
+            "paper_id": "1802.06053",
+            "dimension": "question",
+            "query": "How long are the datasets?",
+            "section": null
+          }
+        ],
+        "steps": [
+          "plan",
+          "retrieve",
+          "verify",
+          "retry_if_missing",
+          "synthesize",
+          "validate_citations"
+        ],
+        "planner_type": "deterministic task router with evidence-dependent tool decisions"
+      }
+    },
+    {
+      "state": "retrieve",
+      "tool": "research_retrieval",
+      "input": {
+        "paper_id": "1802.06053",
+        "dimension": "question",
+        "query": "How long are the datasets?",
+        "section": null,
+        "method": "dense"
+      },
+      "output": [
+        {
+          "chunk_id": "1802.06053:c0022",
+          "score": 0.31014755368232727
+        },
+        {
+          "chunk_id": "1802.06053:c0013",
+          "score": 0.2180321365594864
+        },
+        {
+          "chunk_id": "1802.06053:c0015",
+          "score": 0.21684367954730988
+        },
+        {
+          "chunk_id": "1802.06053:c0010",
+          "score": 0.21582728624343872
+        },
+        {
+          "chunk_id": "1802.06053:c0011",
+          "score": 0.20995275676250458
+        }
+      ]
+    },
+    {
+      "state": "verify",
+      "tool": "evidence_verification",
+      "input": {
+        "paper_id": "1802.06053",
+        "dimension": "question"
+      },
+      "output": {
+        "sufficient": true,
+        "rejected_ids": [
+          "1802.06053:c0013",
+          "1802.06053:c0015",
+          "1802.06053:c0010",
+          "1802.06053:c0011"
+        ],
+        "reason": "Relevant text and valid source metadata found.",
+        "threshold": 0.25,
+        "check_type": "lexical overlap OR embedding cosine; not entailment"
+      }
+    },
+    {
+      "state": "synthesize",
+      "tool": "answer_generation",
+      "input": {
+        "chunk_ids": [
+          "1802.06053:c0022"
+        ]
+      },
+      "output": {
+        "raw_answer": "Insufficient evidence",
+        "fallback": false,
+        "citation_mode": "abstention"
+      }
+    },
+    {
+      "state": "validate_citations",
+      "tool": "citation_validator",
+      "output": {
+        "valid": true,
+        "cited_ids": [],
+        "invalid_ids": []
+      }
+    }
+  ],
+  "coverage": [
+    {
+      "paper_id": "1802.06053",
+      "dimension": "question",
+      "found": true
+    }
+  ],
+  "retry_count": 0,
+  "elapsed_seconds": 1.761,
+  "verification_enabled": true,
+  "trace_id": "6018bd6fa71b",
+  "timestamp_utc": "2026-12-18T13:57:21.011470+00:00"
+}

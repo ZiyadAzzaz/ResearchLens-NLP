@@ -1,0 +1,230 @@
+{
+  "answer": "downstream tasks\n\nRetrieved context: [E1] [E2] [E3]",
+  "answer_body": "downstream tasks",
+  "raw_answer": "downstream tasks",
+  "sources": {
+    "E1": {
+      "chunk_id": "1804.09692:c0000",
+      "paper_id": "1804.09692",
+      "paper_title": "Factors Influencing the Surprising Instability of Word Embeddings",
+      "section": "Abstract",
+      "paragraph_ids": [
+        "1804.09692:s0:p0"
+      ],
+      "paragraph_texts": {
+        "1804.09692:s0:p0": "Despite the recent popularity of word embedding methods, there is only a small body of work exploring the limitations of these representations. In this paper, we consider one aspect of embedding spaces, namely their stability. We show that even relatively high frequency words (100-200 occurrences) are often unstable. We provide empirical evidence for how various factors contribute to the stability of word embeddings, and we analyze the effects of stability on downstream tasks."
+      },
+      "page_number": null,
+      "token_count": 92,
+      "text": "Despite the recent popularity of word embedding methods, there is only a small body of work exploring the limitations of these representations. In this paper, we consider one aspect of embedding spaces, namely their stability. We show that even relatively high frequency words (100-200 occurrences) are often unstable. We provide empirical evidence for how various factors contribute to the stability of word embeddings, and we analyze the effects of stability on downstream tasks.",
+      "score": 0.19324180483818054,
+      "dense_score": 0.19324180483818054,
+      "bm25_score": 4.437827340382599,
+      "method": "dense"
+    },
+    "E2": {
+      "chunk_id": "1804.09692:c0017",
+      "paper_id": "1804.09692",
+      "paper_title": "Factors Influencing the Surprising Instability of Word Embeddings",
+      "section": "Data Properties",
+      "paragraph_ids": [
+        "1804.09692:s7:p2",
+        "1804.09692:s7:p3"
+      ],
+      "paragraph_texts": {
+        "1804.09692:s7:p2": "We also consider the vocabulary size of each corpus (again, symmetrically) and the percent overlap between corpora vocabulary, as well as the domain of each of the two corpora, represented as a bag-of-words of domains. Finally, we consider whether the two corpora are from the same domain.",
+        "1804.09692:s7:p3": "Our final data-level features explore the role of curriculum learning in stability. It has been posited that the order of the training data affects the performance of certain algorithms, and previous work has shown that for some neural network-based tasks, a good training data order (curriculum learning strategy) can improve performance BIBREF26 . Curriculum learning has been previously explored for word2vec, where it has been found that optimizing training data order can lead to small improvements on common NLP tasks BIBREF1 . Of the embedding algorithms we consider, curriculum learning only affects word2vec. Because GloVe and PPMI use the data to learn a complete matrix before building embeddings, the order of the training data will not affect their performance. To measure the effects of training data order, we include as features the first appearance of word INLINEFORM0 in the dataset for embedding space INLINEFORM1 and the first appearance of INLINEFORM2 in the dataset for embedding space INLINEFORM3 (represented as percentages of the total number of training sentences). We further include the absolute difference between these percentages."
+      },
+      "page_number": null,
+      "token_count": 220,
+      "text": "corpora vocabulary, as well as the domain of each of the two corpora, represented as a bag-of-words of domains. Finally, we consider whether the two corpora are from the same domain.\n\nOur final data-level features explore the role of curriculum learning in stability. It has been posited that the order of the training data affects the performance of certain algorithms, and previous work has shown that for some neural network-based tasks, a good training data order (curriculum learning strategy) can improve performance BIBREF26 . Curriculum learning has been previously explored for word2vec, where it has been found that optimizing training data order can lead to small improvements on common NLP tasks BIBREF1 . Of the embedding algorithms we consider, curriculum learning only affects word2vec. Because GloVe and PPMI use the data to learn a complete matrix before building embeddings, the order of the training data will not affect their performance. To measure the effects of training data order, we include as features the first appearance of word INLINEFORM0",
+      "score": 0.1550048291683197,
+      "dense_score": 0.1550048291683197,
+      "bm25_score": 4.803187740360183,
+      "method": "dense"
+    },
+    "E3": {
+      "chunk_id": "1804.09692:c0027",
+      "paper_id": "1804.09692",
+      "paper_title": "Factors Influencing the Surprising Instability of Word Embeddings",
+      "section": "Impact of Stability on Downstream Tasks",
+      "paragraph_ids": [
+        "1804.09692:s10:p0",
+        "1804.09692:s10:p1"
+      ],
+      "paragraph_texts": {
+        "1804.09692:s10:p0": "Word embeddings are used extensively as the first stage of neural networks throughout NLP. Typically, embeddings are initalized based on a vector trained with word2vec or GloVe and then further modified as part of training for the target task. We study two downstream tasks to see whether stability impacts performance.",
+        "1804.09692:s10:p1": "Since we are interested in seeing the impact of word vector stability, we choose tasks that have an intuitive evaluation at the word level: word similarity and POS tagging."
+      },
+      "page_number": null,
+      "token_count": 100,
+      "text": "Word embeddings are used extensively as the first stage of neural networks throughout NLP. Typically, embeddings are initalized based on a vector trained with word2vec or GloVe and then further modified as part of training for the target task. We study two downstream tasks to see whether stability impacts performance.\n\nSince we are interested in seeing the impact of word vector stability, we choose tasks that have an intuitive evaluation at the word level: word similarity and POS tagging.",
+      "score": 0.14709961414337158,
+      "dense_score": 0.14709961414337158,
+      "bm25_score": 5.315322276215378,
+      "method": "dense"
+    }
+  },
+  "abstained": false,
+  "citation_mode": "context_provenance",
+  "claim_support_verified": false,
+  "citation_validation": {
+    "valid": true,
+    "cited_ids": [
+      "E1",
+      "E2",
+      "E3"
+    ],
+    "invalid_ids": [],
+    "check": "identifier membership, not semantic entailment"
+  },
+  "raw_citation_validation": {
+    "valid": false,
+    "cited_ids": [],
+    "invalid_ids": [],
+    "check": "identifier membership, not semantic entailment"
+  },
+  "fallback": false,
+  "plan": {
+    "task": "qa",
+    "question": "What downstream tasks are explored?",
+    "jobs": [
+      {
+        "paper_id": "1804.09692",
+        "dimension": "question",
+        "query": "What downstream tasks are explored?",
+        "section": null
+      }
+    ],
+    "steps": [
+      "plan",
+      "retrieve",
+      "verify",
+      "retry_if_missing",
+      "synthesize",
+      "validate_citations"
+    ],
+    "planner_type": "deterministic task router with evidence-dependent tool decisions"
+  },
+  "trace": [
+    {
+      "state": "plan",
+      "tool": "planner",
+      "input": "What downstream tasks are explored?",
+      "output": {
+        "task": "qa",
+        "question": "What downstream tasks are explored?",
+        "jobs": [
+          {
+            "paper_id": "1804.09692",
+            "dimension": "question",
+            "query": "What downstream tasks are explored?",
+            "section": null
+          }
+        ],
+        "steps": [
+          "plan",
+          "retrieve",
+          "verify",
+          "retry_if_missing",
+          "synthesize",
+          "validate_citations"
+        ],
+        "planner_type": "deterministic task router with evidence-dependent tool decisions"
+      }
+    },
+    {
+      "state": "retrieve",
+      "tool": "research_retrieval",
+      "input": {
+        "paper_id": "1804.09692",
+        "dimension": "question",
+        "query": "What downstream tasks are explored?",
+        "section": null,
+        "method": "dense"
+      },
+      "output": [
+        {
+          "chunk_id": "1804.09692:c0000",
+          "score": 0.19324180483818054
+        },
+        {
+          "chunk_id": "1804.09692:c0033",
+          "score": 0.1820753812789917
+        },
+        {
+          "chunk_id": "1804.09692:c0017",
+          "score": 0.1550048291683197
+        },
+        {
+          "chunk_id": "1804.09692:c0015",
+          "score": 0.14765287935733795
+        },
+        {
+          "chunk_id": "1804.09692:c0027",
+          "score": 0.14709961414337158
+        }
+      ]
+    },
+    {
+      "state": "verify",
+      "tool": "evidence_verification",
+      "input": {
+        "paper_id": "1804.09692",
+        "dimension": "question"
+      },
+      "output": {
+        "sufficient": true,
+        "rejected_ids": [
+          "1804.09692:c0033",
+          "1804.09692:c0015"
+        ],
+        "reason": "Relevant text and valid source metadata found.",
+        "threshold": 0.25,
+        "check_type": "lexical overlap OR embedding cosine; not entailment"
+      }
+    },
+    {
+      "state": "synthesize",
+      "tool": "answer_generation",
+      "input": {
+        "chunk_ids": [
+          "1804.09692:c0000",
+          "1804.09692:c0017",
+          "1804.09692:c0027"
+        ]
+      },
+      "output": {
+        "raw_answer": "downstream tasks",
+        "fallback": false,
+        "citation_mode": "context_provenance"
+      }
+    },
+    {
+      "state": "validate_citations",
+      "tool": "citation_validator",
+      "output": {
+        "valid": true,
+        "cited_ids": [
+          "E1",
+          "E2",
+          "E3"
+        ],
+        "invalid_ids": [],
+        "check": "identifier membership, not semantic entailment"
+      }
+    }
+  ],
+  "coverage": [
+    {
+      "paper_id": "1804.09692",
+      "dimension": "question",
+      "found": true
+    }
+  ],
+  "retry_count": 0,
+  "elapsed_seconds": 6.627,
+  "verification_enabled": true,
+  "trace_id": "44af81fc3bf0",
+  "timestamp_utc": "2026-12-18T13:55:24.620684+00:00"
+}

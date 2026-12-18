@@ -1,0 +1,271 @@
+{
+  "answer": "BIBREF15\n\nRetrieved context: [E1] [E2] [E3] [E4] [E5]",
+  "answer_body": "BIBREF15",
+  "raw_answer": "BIBREF15",
+  "sources": {
+    "E1": {
+      "chunk_id": "1906.11085:c0010",
+      "paper_id": "1906.11085",
+      "paper_title": "Enhancing PIO Element Detection in Medical Text Using Contextualized Embedding",
+      "section": "Background",
+      "paragraph_ids": [
+        "1906.11085:s3:p1"
+      ],
+      "paragraph_texts": {
+        "1906.11085:s3:p1": "Since its release, BERT has been pre-trained on a multitude of corpora. In the following, we describe different BERT embedding versions used for our classification problem. The first version is based on the original BERT release BIBREF9 . This model is pre-trained on the BooksCorpus (800M words) BIBREF14 and English Wikipedia (2,500M words). For Wikipedia, text passages were extracted while lists were ignored. The second version is BioBERT BIBREF15 , which was trained on biomedical corpora: PubMed (4.5B words) and PMC (13.5B words)."
+      },
+      "page_number": null,
+      "token_count": 53,
+      "text": "). For Wikipedia, text passages were extracted while lists were ignored. The second version is BioBERT BIBREF15 , which was trained on biomedical corpora: PubMed (4.5B words) and PMC (13.5B words).",
+      "score": 0.3673137128353119,
+      "dense_score": 0.3673137128353119,
+      "bm25_score": 0.8237472712423903,
+      "method": "dense"
+    },
+    "E2": {
+      "chunk_id": "1906.11085:c0000",
+      "paper_id": "1906.11085",
+      "paper_title": "Enhancing PIO Element Detection in Medical Text Using Contextualized Embedding",
+      "section": "Abstract",
+      "paragraph_ids": [
+        "1906.11085:s0:p0"
+      ],
+      "paragraph_texts": {
+        "1906.11085:s0:p0": "In this paper, we investigate a new approach to Population, Intervention and Outcome (PIO) element detection, a common task in Evidence Based Medicine (EBM). The purpose of this study is two-fold: to build a training dataset for PIO element detection with minimum redundancy and ambiguity and to investigate possible options in utilizing state of the art embedding methods for the task of PIO element detection. For the former purpose, we build a new and improved dataset by investigating the shortcomings of previously released datasets. For the latter purpose, we leverage the state of the art text embedding, Bidirectional Encoder Representations from Transformers (BERT), and build a multi-label classifier. We show that choosing a domain specific pre-trained embedding further optimizes the performance of the classifier. Furthermore, we show that the model could be enhanced by using ensemble methods and boosting techniques provided that features are adequately chosen."
+      },
+      "page_number": null,
+      "token_count": 201,
+      "text": "In this paper, we investigate a new approach to Population, Intervention and Outcome (PIO) element detection, a common task in Evidence Based Medicine (EBM). The purpose of this study is two-fold: to build a training dataset for PIO element detection with minimum redundancy and ambiguity and to investigate possible options in utilizing state of the art embedding methods for the task of PIO element detection. For the former purpose, we build a new and improved dataset by investigating the shortcomings of previously released datasets. For the latter purpose, we leverage the state of the art text embedding, Bidirectional Encoder Representations from Transformers (BERT), and build a multi-label classifier. We show that choosing a domain specific pre-trained embedding further optimizes the performance of the classifier. Furthermore, we show that the model could be enhanced by using ensemble methods and boosting techniques provided that features are adequately chosen.",
+      "score": 0.344194620847702,
+      "dense_score": 0.344194620847702,
+      "bm25_score": 5.396650370630798,
+      "method": "dense"
+    },
+    "E3": {
+      "chunk_id": "1906.11085:c0019",
+      "paper_id": "1906.11085",
+      "paper_title": "Enhancing PIO Element Detection in Medical Text Using Contextualized Embedding",
+      "section": "Figure/table caption",
+      "paragraph_ids": [
+        "1906.11085:caption1"
+      ],
+      "paragraph_texts": {
+        "1906.11085:caption1": "Figure 1: Structure of the classifier."
+      },
+      "page_number": null,
+      "token_count": 9,
+      "text": "Figure 1: Structure of the classifier.",
+      "score": 0.3198825418949127,
+      "dense_score": 0.3198825418949127,
+      "bm25_score": 0.9634047300553316,
+      "method": "dense"
+    },
+    "E4": {
+      "chunk_id": "1906.11085:c0012",
+      "paper_id": "1906.11085",
+      "paper_title": "Enhancing PIO Element Detection in Medical Text Using Contextualized Embedding",
+      "section": "The Model",
+      "paragraph_ids": [
+        "1906.11085:s4:p2",
+        "1906.11085:s4:p3"
+      ],
+      "paragraph_texts": {
+        "1906.11085:s4:p2": "For the original BERT model, we have chosen the smallest uncased model, Bert-Base. The model has 12 attention layers and all texts are converted to lowercase by the tokenizer BIBREF9 . The architecture of the model is illustrated in Figure FIGREF7 .",
+        "1906.11085:s4:p3": "Using this framework, we trained the model using the two pretrained embedding models described in the previous section. It is worth to mention that the embedding is contextualized during the training phase. For both models, the pretrained embedding layer is frozen during the first epoch (the embedding vectors are not updated). After the first epoch, the embedding layer is unfrozen and the vectors are fine-tuned for the classification task during training. The advantage of this approach is that few parameters need to be learned from scratch BIBREF16 , BIBREF11 , BIBREF9 ."
+      },
+      "page_number": null,
+      "token_count": 138,
+      "text": "in Figure FIGREF7 .\n\nUsing this framework, we trained the model using the two pretrained embedding models described in the previous section. It is worth to mention that the embedding is contextualized during the training phase. For both models, the pretrained embedding layer is frozen during the first epoch (the embedding vectors are not updated). After the first epoch, the embedding layer is unfrozen and the vectors are fine-tuned for the classification task during training. The advantage of this approach is that few parameters need to be learned from scratch BIBREF16 , BIBREF11 , BIBREF9 .",
+      "score": 0.3139271140098572,
+      "dense_score": 0.3139271140098572,
+      "bm25_score": 1.2555379445616215,
+      "method": "dense"
+    },
+    "E5": {
+      "chunk_id": "1906.11085:c0004",
+      "paper_id": "1906.11085",
+      "paper_title": "Enhancing PIO Element Detection in Medical Text Using Contextualized Embedding",
+      "section": "Introduction",
+      "paragraph_ids": [
+        "1906.11085:s1:p5",
+        "1906.11085:s1:p6"
+      ],
+      "paragraph_texts": {
+        "1906.11085:s1:p5": "More recently, jin2018pico proposed a bidirectional long short term memory (LSTM) model to simultaneously extract PIO components from PubMed abstracts. To our knowledge, that study was the first in which a deep learning framework was used to extract PIO elements from PubMed abstracts.",
+        "1906.11085:s1:p6": "In the present paper, we build a dataset of PIO elements by improving the methodology found in BIBREF12 . Furthermore, we built a multi-label PIO classifier, along with a boosting framework, based on the state of the art text embedding, BERT. This embedding model has been proven to offer a better contextualization compared to a bidirectional LSTM model BIBREF9 ."
+      },
+      "page_number": null,
+      "token_count": 108,
+      "text": "in which a deep learning framework was used to extract PIO elements from PubMed abstracts.\n\nIn the present paper, we build a dataset of PIO elements by improving the methodology found in BIBREF12 . Furthermore, we built a multi-label PIO classifier, along with a boosting framework, based on the state of the art text embedding, BERT. This embedding model has been proven to offer a better contextualization compared to a bidirectional LSTM model BIBREF9 .",
+      "score": 0.2964780032634735,
+      "dense_score": 0.2964780032634735,
+      "bm25_score": 1.7755288167716075,
+      "method": "dense"
+    }
+  },
+  "abstained": false,
+  "citation_mode": "context_provenance",
+  "claim_support_verified": false,
+  "citation_validation": {
+    "valid": true,
+    "cited_ids": [
+      "E1",
+      "E2",
+      "E3",
+      "E4",
+      "E5"
+    ],
+    "invalid_ids": [],
+    "check": "identifier membership, not semantic entailment"
+  },
+  "raw_citation_validation": {
+    "valid": false,
+    "cited_ids": [],
+    "invalid_ids": [],
+    "check": "identifier membership, not semantic entailment"
+  },
+  "fallback": false,
+  "plan": {
+    "task": "qa",
+    "question": "who annotated the new dataset?",
+    "jobs": [
+      {
+        "paper_id": "1906.11085",
+        "dimension": "question",
+        "query": "who annotated the new dataset?",
+        "section": null
+      }
+    ],
+    "steps": [
+      "plan",
+      "retrieve",
+      "verify",
+      "retry_if_missing",
+      "synthesize",
+      "validate_citations"
+    ],
+    "planner_type": "deterministic task router with evidence-dependent tool decisions"
+  },
+  "trace": [
+    {
+      "state": "plan",
+      "tool": "planner",
+      "input": "who annotated the new dataset?",
+      "output": {
+        "task": "qa",
+        "question": "who annotated the new dataset?",
+        "jobs": [
+          {
+            "paper_id": "1906.11085",
+            "dimension": "question",
+            "query": "who annotated the new dataset?",
+            "section": null
+          }
+        ],
+        "steps": [
+          "plan",
+          "retrieve",
+          "verify",
+          "retry_if_missing",
+          "synthesize",
+          "validate_citations"
+        ],
+        "planner_type": "deterministic task router with evidence-dependent tool decisions"
+      }
+    },
+    {
+      "state": "retrieve",
+      "tool": "research_retrieval",
+      "input": {
+        "paper_id": "1906.11085",
+        "dimension": "question",
+        "query": "who annotated the new dataset?",
+        "section": null,
+        "method": "dense"
+      },
+      "output": [
+        {
+          "chunk_id": "1906.11085:c0010",
+          "score": 0.3673137128353119
+        },
+        {
+          "chunk_id": "1906.11085:c0000",
+          "score": 0.344194620847702
+        },
+        {
+          "chunk_id": "1906.11085:c0019",
+          "score": 0.3198825418949127
+        },
+        {
+          "chunk_id": "1906.11085:c0012",
+          "score": 0.3139271140098572
+        },
+        {
+          "chunk_id": "1906.11085:c0004",
+          "score": 0.2964780032634735
+        }
+      ]
+    },
+    {
+      "state": "verify",
+      "tool": "evidence_verification",
+      "input": {
+        "paper_id": "1906.11085",
+        "dimension": "question"
+      },
+      "output": {
+        "sufficient": true,
+        "rejected_ids": [],
+        "reason": "Relevant text and valid source metadata found.",
+        "threshold": 0.25,
+        "check_type": "lexical overlap OR embedding cosine; not entailment"
+      }
+    },
+    {
+      "state": "synthesize",
+      "tool": "answer_generation",
+      "input": {
+        "chunk_ids": [
+          "1906.11085:c0010",
+          "1906.11085:c0000",
+          "1906.11085:c0019",
+          "1906.11085:c0012",
+          "1906.11085:c0004"
+        ]
+      },
+      "output": {
+        "raw_answer": "BIBREF15",
+        "fallback": false,
+        "citation_mode": "context_provenance"
+      }
+    },
+    {
+      "state": "validate_citations",
+      "tool": "citation_validator",
+      "output": {
+        "valid": true,
+        "cited_ids": [
+          "E1",
+          "E2",
+          "E3",
+          "E4",
+          "E5"
+        ],
+        "invalid_ids": [],
+        "check": "identifier membership, not semantic entailment"
+      }
+    }
+  ],
+  "coverage": [
+    {
+      "paper_id": "1906.11085",
+      "dimension": "question",
+      "found": true
+    }
+  ],
+  "retry_count": 0,
+  "elapsed_seconds": 4.241,
+  "verification_enabled": true,
+  "trace_id": "453617db433a",
+  "timestamp_utc": "2026-12-18T13:56:47.691634+00:00"
+}

@@ -1,0 +1,252 @@
+{
+  "answer": "Insufficient evidence in the selected paper(s) to answer this question.",
+  "raw_answer": "Insufficient evidence",
+  "sources": {
+    "E1": {
+      "chunk_id": "1908.09892:c0017",
+      "paper_id": "1908.09892",
+      "paper_title": "Does BERT agree? Evaluating knowledge of structure dependence through agreement relations",
+      "section": "Results",
+      "paragraph_ids": [
+        "1908.09892:s7:p0",
+        "1908.09892:s7:p1",
+        "1908.09892:s7:p2"
+      ],
+      "paragraph_texts": {
+        "1908.09892:s7:p0": "Overall, BERT performs well on our experimental task, suggesting that it is able to model syntactic structure. BERT was correct in 94.3% of all cloze examples. This high performance is found across all four types of agreement relations. Figure FIGREF13 shows that BERT performed above 90% accuracy in each type. Performance is best on determiner and attributive agreement relations, while worst on subject-verb and predicate adjective.",
+        "1908.09892:s7:p1": "In figure FIGREF14, we see BERT's performance for each language. BERT performs well for the majority of languages, although some fare much worse than others. It is important to note that it is an unfair comparison because even though the datasets were curated using the same methodology, each language's dataset is different. It is possible, for example, that the examples we have for Basque are simply harder than they are for Portuguese.",
+        "1908.09892:s7:p2": "Finally, we ask how BERT's performance is affected by distance between the controller and the target, as well as the number of distractors. Figure FIGREF15 shows BERT's performance, aggregated over all languages and types, as a function of the distance involved in the agreement, while figure FIGREF16 shows the same for number of distractors. There is a slight but consistent decrease in performance as the distance and the number of distractors increase. The decline in performance begins later in figure FIGREF16 but drops more rapidly once it does."
+      },
+      "page_number": null,
+      "token_count": 220,
+      "text": "Overall, BERT performs well on our experimental task, suggesting that it is able to model syntactic structure. BERT was correct in 94.3% of all cloze examples. This high performance is found across all four types of agreement relations. Figure FIGREF13 shows that BERT performed above 90% accuracy in each type. Performance is best on determiner and attributive agreement relations, while worst on subject-verb and predicate adjective.\n\nIn figure FIGREF14, we see BERT's performance for each language. BERT performs well for the majority of languages, although some fare much worse than others. It is important to note that it is an unfair comparison because even though the datasets were curated using the same methodology, each language's dataset is different. It is possible, for example, that the examples we have for Basque are simply harder than they are for Portuguese.\n\nFinally, we ask how BERT's performance is affected by distance between the controller and the target, as well as the number of distractors. Figure FIGREF15 shows BERT'",
+      "score": 0.7193568348884583,
+      "dense_score": 0.7193568348884583,
+      "bm25_score": 2.261533206790298,
+      "method": "dense"
+    },
+    "E2": {
+      "chunk_id": "1908.09892:c0027",
+      "paper_id": "1908.09892",
+      "paper_title": "Does BERT agree? Evaluating knowledge of structure dependence through agreement relations",
+      "section": "Figure/table caption",
+      "paragraph_ids": [
+        "1908.09892:caption4"
+      ],
+      "paragraph_texts": {
+        "1908.09892:caption4": "Figure 2: Accuracy per language aggregated across all four agreement types. In all 26 languages, BERT performs above 60% accuracy. In most languages BERT performs above 90% accuracy, although performance is significantly lower for a handful of languages. Error bars are bootstrapped 95% confidence intervals."
+      },
+      "page_number": null,
+      "token_count": 58,
+      "text": "Figure 2: Accuracy per language aggregated across all four agreement types. In all 26 languages, BERT performs above 60% accuracy. In most languages BERT performs above 90% accuracy, although performance is significantly lower for a handful of languages. Error bars are bootstrapped 95% confidence intervals.",
+      "score": 0.6721718311309814,
+      "dense_score": 0.6721718311309814,
+      "bm25_score": 2.069218569263898,
+      "method": "dense"
+    },
+    "E3": {
+      "chunk_id": "1908.09892:c0025",
+      "paper_id": "1908.09892",
+      "paper_title": "Does BERT agree? Evaluating knowledge of structure dependence through agreement relations",
+      "section": "Figure/table caption",
+      "paragraph_ids": [
+        "1908.09892:caption2"
+      ],
+      "paragraph_texts": {
+        "1908.09892:caption2": "Figure 1: Accuracy per agreement type aggregated across all languages. In all four types, BERT performed above 90% accuracy. Accuracy is slightly lower for predicate adjectives and subject-verb agreement relations, which typically have longer distance dependencies. Error bars are bootstrapped 95% confidence intervals."
+      },
+      "page_number": null,
+      "token_count": 60,
+      "text": "Figure 1: Accuracy per agreement type aggregated across all languages. In all four types, BERT performed above 90% accuracy. Accuracy is slightly lower for predicate adjectives and subject-verb agreement relations, which typically have longer distance dependencies. Error bars are bootstrapped 95% confidence intervals.",
+      "score": 0.6130441427230835,
+      "dense_score": 0.6130441427230835,
+      "bm25_score": 1.623744278393199,
+      "method": "dense"
+    },
+    "E4": {
+      "chunk_id": "1908.09892:c0026",
+      "paper_id": "1908.09892",
+      "paper_title": "Does BERT agree? Evaluating knowledge of structure dependence through agreement relations",
+      "section": "Figure/table caption",
+      "paragraph_ids": [
+        "1908.09892:caption3"
+      ],
+      "paragraph_texts": {
+        "1908.09892:caption3": "Figure 3: Accuracy as a function of distance between controller and target of agreement, aggregated across all languages and agreement types. BERT is relatively robust to longer-distance dependencies but does show a small decrease as the dependency length increases. Error bars are bootstrapped 95% confidence intervals."
+      },
+      "page_number": null,
+      "token_count": 58,
+      "text": "Figure 3: Accuracy as a function of distance between controller and target of agreement, aggregated across all languages and agreement types. BERT is relatively robust to longer-distance dependencies but does show a small decrease as the dependency length increases. Error bars are bootstrapped 95% confidence intervals.",
+      "score": 0.5822473764419556,
+      "dense_score": 0.5822473764419556,
+      "bm25_score": 1.5978956269480342,
+      "method": "dense"
+    },
+    "E5": {
+      "chunk_id": "1908.09892:c0003",
+      "paper_id": "1908.09892",
+      "paper_title": "Does BERT agree? Evaluating knowledge of structure dependence through agreement relations",
+      "section": "Introduction",
+      "paragraph_ids": [
+        "1908.09892:s1:p2",
+        "1908.09892:s1:p3",
+        "1908.09892:s1:p4"
+      ],
+      "paragraph_texts": {
+        "1908.09892:s1:p2": "BIBREF17 adapted the experimental setup of BIBREF13, BIBREF11 and BIBREF18 to use the cloze test to assess BERT's sensitivity to number agreement in English subject-verb agreement relations. The results showed that the single-language BERT model performed surprisingly well at this task (above 80% accuracy in all experiments), even when there were multiple “distractors” in the sentence (other nouns that differed from the subject in number). This suggests that BERT is actually learning to approximate structure-dependent computation, and not simply relying on flawed heuristics.",
+        "1908.09892:s1:p3": "However, English subject-verb agreement is a rather restricted phenomenon, with the majority of verbs having only two inflected forms and only one morphosyntactic feature (number) involved. To what extent does Goldberg's BIBREF17 result hold for subject-verb agreement in other languages, including more morphologically rich ones, as well as for other types of agreement relations? Building on Goldberg's BIBREF17 work, we expand the experiment to 26 languages and four types of agreement relations, which include more challenging examples.",
+        "1908.09892:s1:p4": "In Section 2, we define what is meant by agreement relations and outline the particular agreement relations under study. Section 3 introduces our newly curated cross-linguistic dataset of agreement relations, while section 4 discusses our experimental setup. We report the results of our experiments in section 5. All data and code are available at https://github.com/geoffbacon/does-bert-agree."
+      },
+      "page_number": null,
+      "token_count": 220,
+      "text": ". The results showed that the single-language BERT model performed surprisingly well at this task (above 80% accuracy in all experiments), even when there were multiple “distractors” in the sentence (other nouns that differed from the subject in number). This suggests that BERT is actually learning to approximate structure-dependent computation, and not simply relying on flawed heuristics.\n\nHowever, English subject-verb agreement is a rather restricted phenomenon, with the majority of verbs having only two inflected forms and only one morphosyntactic feature (number) involved. To what extent does Goldberg's BIBREF17 result hold for subject-verb agreement in other languages, including more morphologically rich ones, as well as for other types of agreement relations? Building on Goldberg's BIBREF17 work, we expand the experiment to 26 languages and four types of agreement relations, which include more challenging examples.\n\nIn Section 2, we define what is meant by agreement relations and outline the particular agreement relations under study. Section 3 introduces our newly curated cross-linguistic dataset of agreement",
+      "score": 0.5768464803695679,
+      "dense_score": 0.5768464803695679,
+      "bm25_score": 2.73133822963137,
+      "method": "dense"
+    }
+  },
+  "abstained": true,
+  "citation_validation": {
+    "valid": true,
+    "cited_ids": [],
+    "invalid_ids": []
+  },
+  "fallback": false,
+  "plan": {
+    "task": "qa",
+    "question": "Do single-language BERT outperforms multilingual BERT?",
+    "jobs": [
+      {
+        "paper_id": "1908.09892",
+        "dimension": "question",
+        "query": "Do single-language BERT outperforms multilingual BERT?",
+        "section": null
+      }
+    ],
+    "steps": [
+      "plan",
+      "retrieve",
+      "verify",
+      "retry_if_missing",
+      "synthesize",
+      "validate_citations"
+    ],
+    "planner_type": "deterministic task router with evidence-dependent tool decisions"
+  },
+  "trace": [
+    {
+      "state": "plan",
+      "tool": "planner",
+      "input": "Do single-language BERT outperforms multilingual BERT?",
+      "output": {
+        "task": "qa",
+        "question": "Do single-language BERT outperforms multilingual BERT?",
+        "jobs": [
+          {
+            "paper_id": "1908.09892",
+            "dimension": "question",
+            "query": "Do single-language BERT outperforms multilingual BERT?",
+            "section": null
+          }
+        ],
+        "steps": [
+          "plan",
+          "retrieve",
+          "verify",
+          "retry_if_missing",
+          "synthesize",
+          "validate_citations"
+        ],
+        "planner_type": "deterministic task router with evidence-dependent tool decisions"
+      }
+    },
+    {
+      "state": "retrieve",
+      "tool": "research_retrieval",
+      "input": {
+        "paper_id": "1908.09892",
+        "dimension": "question",
+        "query": "Do single-language BERT outperforms multilingual BERT?",
+        "section": null,
+        "method": "dense"
+      },
+      "output": [
+        {
+          "chunk_id": "1908.09892:c0017",
+          "score": 0.7193568348884583
+        },
+        {
+          "chunk_id": "1908.09892:c0027",
+          "score": 0.6721718311309814
+        },
+        {
+          "chunk_id": "1908.09892:c0025",
+          "score": 0.6130441427230835
+        },
+        {
+          "chunk_id": "1908.09892:c0026",
+          "score": 0.5822473764419556
+        },
+        {
+          "chunk_id": "1908.09892:c0003",
+          "score": 0.5768464803695679
+        }
+      ]
+    },
+    {
+      "state": "verify",
+      "tool": "evidence_verification",
+      "input": {
+        "paper_id": "1908.09892",
+        "dimension": "question"
+      },
+      "output": {
+        "sufficient": true,
+        "rejected_ids": [],
+        "reason": "Relevant text and valid source metadata found.",
+        "threshold": 0.25,
+        "check_type": "lexical overlap OR embedding cosine; not entailment"
+      }
+    },
+    {
+      "state": "synthesize",
+      "tool": "answer_generation",
+      "input": {
+        "chunk_ids": [
+          "1908.09892:c0017",
+          "1908.09892:c0027",
+          "1908.09892:c0025",
+          "1908.09892:c0026",
+          "1908.09892:c0003"
+        ]
+      },
+      "output": {
+        "raw_answer": "Insufficient evidence",
+        "fallback": false,
+        "citation_mode": "abstention"
+      }
+    },
+    {
+      "state": "validate_citations",
+      "tool": "citation_validator",
+      "output": {
+        "valid": true,
+        "cited_ids": [],
+        "invalid_ids": []
+      }
+    }
+  ],
+  "coverage": [
+    {
+      "paper_id": "1908.09892",
+      "dimension": "question",
+      "found": true
+    }
+  ],
+  "retry_count": 0,
+  "elapsed_seconds": 7.861,
+  "verification_enabled": true,
+  "trace_id": "2d1b05521200",
+  "timestamp_utc": "2026-12-18T13:52:28.799916+00:00"
+}

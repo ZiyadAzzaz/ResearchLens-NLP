@@ -1,0 +1,275 @@
+{
+  "answer": "Unsupervised Domain Clusters in Pretrained Language Models\n\nRetrieved context: [E1] [E2] [E3] [E4] [E5]",
+  "answer_body": "Unsupervised Domain Clusters in Pretrained Language Models",
+  "raw_answer": "Unsupervised Domain Clusters in Pretrained Language Models",
+  "sources": {
+    "E1": {
+      "chunk_id": "2004.02105:c0013",
+      "paper_id": "2004.02105",
+      "paper_title": "Unsupervised Domain Clusters in Pretrained Language Models",
+      "section": "Emerging Domain Clusters in Pretrained Language Models ::: Results and Discussion",
+      "paragraph_ids": [
+        "2004.02105:s6:p0",
+        "2004.02105:s6:p1"
+      ],
+      "paragraph_texts": {
+        "2004.02105:s6:p0": "As can be seen in Table TABREF7, pre-trained language models are indeed highly capable of generating sentence representations that cluster by domains, resulting in up to 87.66%, 89.04% and 89.94% accuracy when using k=5, k=10 and k=15 clusters, respectively, across 10,000 sentences in 5 domains. We find these scores remarkably high given our straight-forward average-pooling strategy and that no domain-supervision was involved in the process of learning the pre-trained representations. Figure FIGREF15 also demonstrates the quality of the obtained clusters in 2D using the BERT-base model, where the ellipses describe the mean and variance parameters learned for each cluster by the GMM with $k=5$.",
+        "2004.02105:s6:p1": "We note that some classes of models did better than others: while all vector-based models did far better than the random and LDA baselines, the MLM-based models dominated in all cases over word2vec and the auto-regressive models. This may be explained by the fact that the MLM-based models use the entire sentence context when generating the representations for each token, while the auto-regressive models only use the past context, and word2vec uses a limited window context. Using PCA improved performance in most cases and especially for the auto-regressive models, although the results for the MLMs remain high in both cases – suggesting that these models encode the information very differently."
+      },
+      "page_number": null,
+      "token_count": 220,
+      "text": "As can be seen in Table TABREF7, pre-trained language models are indeed highly capable of generating sentence representations that cluster by domains, resulting in up to 87.66%, 89.04% and 89.94% accuracy when using k=5, k=10 and k=15 clusters, respectively, across 10,000 sentences in 5 domains. We find these scores remarkably high given our straight-forward average-pooling strategy and that no domain-supervision was involved in the process of learning the pre-trained representations. Figure FIGREF15 also demonstrates the quality of the obtained clusters in 2D using the BERT-base model, where the ellipses describe the mean and variance parameters learned for each cluster by the GMM with $k=5$.\n\nWe note that some classes of models did better than others: while all vector-based models did far better than the random and LDA baselines, the MLM-based models dominated in all cases over word2vec and the auto-regressive models. This may be explained by the fact that the",
+      "score": 0.5946973562240601,
+      "dense_score": 0.5946973562240601,
+      "bm25_score": 2.9320693556063677,
+      "method": "dense"
+    },
+    "E2": {
+      "chunk_id": "2004.02105:c0028",
+      "paper_id": "2004.02105",
+      "paper_title": "Unsupervised Domain Clusters in Pretrained Language Models",
+      "section": "Domain Data Selection with Pretrained Language Models",
+      "paragraph_ids": [
+        "2004.02105:s11:p0",
+        "2004.02105:s11:p1"
+      ],
+      "paragraph_texts": {
+        "2004.02105:s11:p0": "As shown in the previous section, using the right data is critical for achieving good performance on an in-domain test set, and more data is not necessarily better. However, in real-world scenarios, the availability of data labeled by domain is limited, e.g. when working with large scale, web-crawled data. In this section we focus on a data-selection scenario where only a very small number of in-domain sentences are used to select data from a larger unlabeled parallel corpus. An established method for data selection was proposed by BIBREF4, which was also used in training the winning systems in WMT 2019 BIBREF39, BIBREF40. This method compares the cross-entropy, according to domain-specific and non-domain-specific language models, for each candidate sentence for selection. The sentences are then ranked by the cross-entropy difference, and only the top sentences are selected for training.",
+        "2004.02105:s11:p1": "While the method by BIBREF4 is tried-and-true, it is based on simple n-gram language models which cannot generalize beyond the n-grams that are seen in the in-domain set. In addition, it is restricted to the in-domain and general-domain datasets it is trained on, which are usually small. On the contrary, pre-trained language models are trained on massive amounts of text, and, as we showed through unsupervised clustering, learn representations with domain-relevant information. In the following sections, we investigate whether this property of pretrained language models makes them useful for domain data selection."
+      },
+      "page_number": null,
+      "token_count": 146,
+      "text": ", and only the top sentences are selected for training.\n\nWhile the method by BIBREF4 is tried-and-true, it is based on simple n-gram language models which cannot generalize beyond the n-grams that are seen in the in-domain set. In addition, it is restricted to the in-domain and general-domain datasets it is trained on, which are usually small. On the contrary, pre-trained language models are trained on massive amounts of text, and, as we showed through unsupervised clustering, learn representations with domain-relevant information. In the following sections, we investigate whether this property of pretrained language models makes them useful for domain data selection.",
+      "score": 0.546223521232605,
+      "dense_score": 0.546223521232605,
+      "bm25_score": 4.769078990594529,
+      "method": "dense"
+    },
+    "E3": {
+      "chunk_id": "2004.02105:c0038",
+      "paper_id": "2004.02105",
+      "paper_title": "Unsupervised Domain Clusters in Pretrained Language Models",
+      "section": "Related Work",
+      "paragraph_ids": [
+        "2004.02105:s16:p6"
+      ],
+      "paragraph_texts": {
+        "2004.02105:s16:p6": "While previous work made important contributions to domain data selection, our work is the first to explore massive pretrained language models for both unsupervised domain clustering and for data selection in NMT."
+      },
+      "page_number": null,
+      "token_count": 42,
+      "text": "While previous work made important contributions to domain data selection, our work is the first to explore massive pretrained language models for both unsupervised domain clustering and for data selection in NMT.",
+      "score": 0.5402776598930359,
+      "dense_score": 0.5402776598930359,
+      "bm25_score": 1.2735756653323171,
+      "method": "dense"
+    },
+    "E4": {
+      "chunk_id": "2004.02105:c0008",
+      "paper_id": "2004.02105",
+      "paper_title": "Unsupervised Domain Clusters in Pretrained Language Models",
+      "section": "Emerging Domain Clusters in Pretrained Language Models ::: Motivation",
+      "paragraph_ids": [
+        "2004.02105:s2:p2"
+      ],
+      "paragraph_texts": {
+        "2004.02105:s2:p2": "We hypothesize that massive pretrained LMs can learn representations that cluster to domains, as texts from similar domains will appear in similar contexts. We test this hypothesis across several large, publicly-available pretrained LMs; we explore both masked-language-models (MLMs) and auto-regressive LMs."
+      },
+      "page_number": null,
+      "token_count": 48,
+      "text": "texts from similar domains will appear in similar contexts. We test this hypothesis across several large, publicly-available pretrained LMs; we explore both masked-language-models (MLMs) and auto-regressive LMs.",
+      "score": 0.5287551283836365,
+      "dense_score": 0.5287551283836365,
+      "bm25_score": 0.0,
+      "method": "dense"
+    },
+    "E5": {
+      "chunk_id": "2004.02105:c0029",
+      "paper_id": "2004.02105",
+      "paper_title": "Unsupervised Domain Clusters in Pretrained Language Models",
+      "section": "Domain Data Selection with Pretrained Language Models ::: Methods",
+      "paragraph_ids": [
+        "2004.02105:s12:p0",
+        "2004.02105:s12:p1",
+        "2004.02105:s12:p2"
+      ],
+      "paragraph_texts": {
+        "2004.02105:s12:p0": "We propose two methods for domain data selection with pretrained language models.",
+        "2004.02105:s12:p1": "Domain-Cosine In this method we first compute a query vector, which is the element-wise average over the vector representations of the sentences in the small in-domain set. We use the same sentence-level average-pooling approach as described in Section SECREF2 to obtain sentence representations. We then retrieve the most relevant sentences in the training set by computing the cosine similarity of each sentence with this query vector and ranking the sentences accordingly.",
+        "2004.02105:s12:p2": "Domain-Finetune It is now common knowledge that pretrained language models are especially useful when fine-tuned for the task of interest in an end-to-end manner BIBREF41. In this method we fine-tune the pretrained LM for binary classification, where we use the in-domain sentences as positive examples, and randomly sampled general-domain sentences as negative examples. We then apply this classifier on the general-domain data and pick the sentences that are classified as positive as in-domain, or choose the top-k sentences as ranked by the classifier output distribution. This can be seen as an instance of positive-unlabeled learning for document-set expansion; see BIBREF42 for a recent discussion and methodology for this task."
+      },
+      "page_number": null,
+      "token_count": 220,
+      "text": "We propose two methods for domain data selection with pretrained language models.\n\nDomain-Cosine In this method we first compute a query vector, which is the element-wise average over the vector representations of the sentences in the small in-domain set. We use the same sentence-level average-pooling approach as described in Section SECREF2 to obtain sentence representations. We then retrieve the most relevant sentences in the training set by computing the cosine similarity of each sentence with this query vector and ranking the sentences accordingly.\n\nDomain-Finetune It is now common knowledge that pretrained language models are especially useful when fine-tuned for the task of interest in an end-to-end manner BIBREF41. In this method we fine-tune the pretrained LM for binary classification, where we use the in-domain sentences as positive examples, and randomly sampled general-domain sentences as negative examples. We then apply this classifier on the general-domain data and pick the sentences that are classified as positive as in-domain, or choose the top-",
+      "score": 0.5060058832168579,
+      "dense_score": 0.5060058832168579,
+      "bm25_score": 2.021798437308744,
+      "method": "dense"
+    }
+  },
+  "abstained": false,
+  "citation_mode": "context_provenance",
+  "claim_support_verified": false,
+  "citation_validation": {
+    "valid": true,
+    "cited_ids": [
+      "E1",
+      "E2",
+      "E3",
+      "E4",
+      "E5"
+    ],
+    "invalid_ids": [],
+    "check": "identifier membership, not semantic entailment"
+  },
+  "raw_citation_validation": {
+    "valid": false,
+    "cited_ids": [],
+    "invalid_ids": [],
+    "check": "identifier membership, not semantic entailment"
+  },
+  "fallback": false,
+  "plan": {
+    "task": "qa",
+    "question": "Which pre-trained language models are used?",
+    "jobs": [
+      {
+        "paper_id": "2004.02105",
+        "dimension": "question",
+        "query": "Which pre-trained language models are used?",
+        "section": null
+      }
+    ],
+    "steps": [
+      "plan",
+      "retrieve",
+      "verify",
+      "retry_if_missing",
+      "synthesize",
+      "validate_citations"
+    ],
+    "planner_type": "deterministic task router with evidence-dependent tool decisions"
+  },
+  "trace": [
+    {
+      "state": "plan",
+      "tool": "planner",
+      "input": "Which pre-trained language models are used?",
+      "output": {
+        "task": "qa",
+        "question": "Which pre-trained language models are used?",
+        "jobs": [
+          {
+            "paper_id": "2004.02105",
+            "dimension": "question",
+            "query": "Which pre-trained language models are used?",
+            "section": null
+          }
+        ],
+        "steps": [
+          "plan",
+          "retrieve",
+          "verify",
+          "retry_if_missing",
+          "synthesize",
+          "validate_citations"
+        ],
+        "planner_type": "deterministic task router with evidence-dependent tool decisions"
+      }
+    },
+    {
+      "state": "retrieve",
+      "tool": "research_retrieval",
+      "input": {
+        "paper_id": "2004.02105",
+        "dimension": "question",
+        "query": "Which pre-trained language models are used?",
+        "section": null,
+        "method": "dense"
+      },
+      "output": [
+        {
+          "chunk_id": "2004.02105:c0013",
+          "score": 0.5946973562240601
+        },
+        {
+          "chunk_id": "2004.02105:c0028",
+          "score": 0.546223521232605
+        },
+        {
+          "chunk_id": "2004.02105:c0038",
+          "score": 0.5402776598930359
+        },
+        {
+          "chunk_id": "2004.02105:c0008",
+          "score": 0.5287551283836365
+        },
+        {
+          "chunk_id": "2004.02105:c0029",
+          "score": 0.5060058832168579
+        }
+      ]
+    },
+    {
+      "state": "verify",
+      "tool": "evidence_verification",
+      "input": {
+        "paper_id": "2004.02105",
+        "dimension": "question"
+      },
+      "output": {
+        "sufficient": true,
+        "rejected_ids": [],
+        "reason": "Relevant text and valid source metadata found.",
+        "threshold": 0.25,
+        "check_type": "lexical overlap OR embedding cosine; not entailment"
+      }
+    },
+    {
+      "state": "synthesize",
+      "tool": "answer_generation",
+      "input": {
+        "chunk_ids": [
+          "2004.02105:c0013",
+          "2004.02105:c0028",
+          "2004.02105:c0038",
+          "2004.02105:c0008",
+          "2004.02105:c0029"
+        ]
+      },
+      "output": {
+        "raw_answer": "Unsupervised Domain Clusters in Pretrained Language Models",
+        "fallback": false,
+        "citation_mode": "context_provenance"
+      }
+    },
+    {
+      "state": "validate_citations",
+      "tool": "citation_validator",
+      "output": {
+        "valid": true,
+        "cited_ids": [
+          "E1",
+          "E2",
+          "E3",
+          "E4",
+          "E5"
+        ],
+        "invalid_ids": [],
+        "check": "identifier membership, not semantic entailment"
+      }
+    }
+  ],
+  "coverage": [
+    {
+      "paper_id": "2004.02105",
+      "dimension": "question",
+      "found": true
+    }
+  ],
+  "retry_count": 0,
+  "elapsed_seconds": 9.521,
+  "verification_enabled": true,
+  "trace_id": "b5c49a5862c8",
+  "timestamp_utc": "2026-12-18T13:59:53.022086+00:00"
+}

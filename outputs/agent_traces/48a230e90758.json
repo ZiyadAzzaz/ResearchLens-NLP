@@ -1,0 +1,262 @@
+{
+  "answer": "Retrieved evidence excerpts (the model answer did not pass citation checks):\n\n> with the label P, but such abstract sections were not purely about the population and contained information about the interventions and study design making them poor candidates for a P label. Thus, we were able to extract portions of abstracts pertaining to P, I, and O categories while minimizing ambiguity and redundancy. Moreover, in the dataset from BIBREF12 , a section labeled as P that contained more than one sentence would be split into multiple P sentences to be included in the dataset. We avoided this approach and kept the full abstract sections. The full abstracts were kept in conjunction with our belief that keeping the full section  [E1]\n\n> from sections with headings such as aim. Furthermore, we cleaned the remaining data with various approaches including, but not limited to, language identification, removal of missing values, cleaning unicode characters, and filtering for sequences between 5 and 200 words, inclusive. [E2]\n\n> In this paper, we investigate a new approach to Population, Intervention and Outcome (PIO) element detection, a common task in Evidence Based Medicine (EBM). The purpose of this study is two-fold: to build a training dataset for PIO element detection with minimum redundancy and ambiguity and to investigate possible options in utilizing state of the art embedding methods for the task of PIO element detection. For the former purpose, we build a new and improved dataset by investigating the shortcomings of previously released datasets. For the latter purpose, we leverage the state of the art text embedding, Bidirectional Encoder Representations  [E3]",
+  "raw_answer": "Short answer: The shortcomings of previous datasets mentioned are:\n\n1. Sections labeled as population and intervention\n2. Sections labeled as aim\n3. Sections labeled as aim\n4. Sections labeled as aim\n5. Sections labeled as aim\n6. Sections labeled as aim\n7. Sections labeled as aim\n8. Sections labeled as aim\n9. Sections labeled as aim\n10. Sections labeled as aim\n11. Sections labeled as aim\n12. Sections labeled as aim\n13. Sections labeled as aim\n14. Sections labeled as aim\n15. Sections labeled as aim\n16. Sections labeled as aim\n17. Sections labeled as aim\n18. Sections labeled as aim\n19. Sections labeled as aim\n20. Sections labeled as aim\n21. Sections labeled as aim\n22. Sections labeled as aim\n23. Sections labeled as aim\n24. Sections labeled as aim\n25. Sections labeled as aim\n26. Sections labeled as aim\n27. Sections labeled as aim",
+  "sources": {
+    "E1": {
+      "chunk_id": "1906.11085:c0007",
+      "paper_id": "1906.11085",
+      "paper_title": "Enhancing PIO Element Detection in Medical Text Using Contextualized Embedding",
+      "section": "Datasets",
+      "paragraph_ids": [
+        "1906.11085:s2:p2",
+        "1906.11085:s2:p3"
+      ],
+      "paragraph_texts": {
+        "1906.11085:s2:p2": "Since our goal was to collect sequences that are uniquely representative of a description of Population, Intervention, and Outcome, we avoided a keyword-based approach such as in BIBREF12 . For example, using a keyword-based approach would yield a sequence labeled population and methods with the label P, but such abstract sections were not purely about the population and contained information about the interventions and study design making them poor candidates for a P label. Thus, we were able to extract portions of abstracts pertaining to P, I, and O categories while minimizing ambiguity and redundancy. Moreover, in the dataset from BIBREF12 , a section labeled as P that contained more than one sentence would be split into multiple P sentences to be included in the dataset. We avoided this approach and kept the full abstract sections. The full abstracts were kept in conjunction with our belief that keeping the full section retains more feature-rich sequences for each sequence, and that individual sentences from long abstract sections can be poor candidates for the corresponding label.",
+        "1906.11085:s2:p3": "For sections with labels such as population and intervention, we created a mutli-label. We also included negative examples by taking sentences from sections with headings such as aim. Furthermore, we cleaned the remaining data with various approaches including, but not limited to, language identification, removal of missing values, cleaning unicode characters, and filtering for sequences between 5 and 200 words, inclusive."
+      },
+      "page_number": null,
+      "token_count": 220,
+      "text": "with the label P, but such abstract sections were not purely about the population and contained information about the interventions and study design making them poor candidates for a P label. Thus, we were able to extract portions of abstracts pertaining to P, I, and O categories while minimizing ambiguity and redundancy. Moreover, in the dataset from BIBREF12 , a section labeled as P that contained more than one sentence would be split into multiple P sentences to be included in the dataset. We avoided this approach and kept the full abstract sections. The full abstracts were kept in conjunction with our belief that keeping the full section retains more feature-rich sequences for each sequence, and that individual sentences from long abstract sections can be poor candidates for the corresponding label.\n\nFor sections with labels such as population and intervention, we created a mutli-label. We also included negative examples by taking sentences from sections with headings such as aim. Furthermore, we cleaned the remaining data with various approaches including, but not limited to, language identification, removal of missing values, cleaning unicode characters, and filtering",
+      "score": 0.33533382415771484,
+      "dense_score": 0.33533382415771484,
+      "bm25_score": 0.6423079410124244,
+      "method": "dense"
+    },
+    "E2": {
+      "chunk_id": "1906.11085:c0008",
+      "paper_id": "1906.11085",
+      "paper_title": "Enhancing PIO Element Detection in Medical Text Using Contextualized Embedding",
+      "section": "Datasets",
+      "paragraph_ids": [
+        "1906.11085:s2:p3"
+      ],
+      "paragraph_texts": {
+        "1906.11085:s2:p3": "For sections with labels such as population and intervention, we created a mutli-label. We also included negative examples by taking sentences from sections with headings such as aim. Furthermore, we cleaned the remaining data with various approaches including, but not limited to, language identification, removal of missing values, cleaning unicode characters, and filtering for sequences between 5 and 200 words, inclusive."
+      },
+      "page_number": null,
+      "token_count": 50,
+      "text": "from sections with headings such as aim. Furthermore, we cleaned the remaining data with various approaches including, but not limited to, language identification, removal of missing values, cleaning unicode characters, and filtering for sequences between 5 and 200 words, inclusive.",
+      "score": 0.3291606903076172,
+      "dense_score": 0.3291606903076172,
+      "bm25_score": 0.7703397388785257,
+      "method": "dense"
+    },
+    "E3": {
+      "chunk_id": "1906.11085:c0000",
+      "paper_id": "1906.11085",
+      "paper_title": "Enhancing PIO Element Detection in Medical Text Using Contextualized Embedding",
+      "section": "Abstract",
+      "paragraph_ids": [
+        "1906.11085:s0:p0"
+      ],
+      "paragraph_texts": {
+        "1906.11085:s0:p0": "In this paper, we investigate a new approach to Population, Intervention and Outcome (PIO) element detection, a common task in Evidence Based Medicine (EBM). The purpose of this study is two-fold: to build a training dataset for PIO element detection with minimum redundancy and ambiguity and to investigate possible options in utilizing state of the art embedding methods for the task of PIO element detection. For the former purpose, we build a new and improved dataset by investigating the shortcomings of previously released datasets. For the latter purpose, we leverage the state of the art text embedding, Bidirectional Encoder Representations from Transformers (BERT), and build a multi-label classifier. We show that choosing a domain specific pre-trained embedding further optimizes the performance of the classifier. Furthermore, we show that the model could be enhanced by using ensemble methods and boosting techniques provided that features are adequately chosen."
+      },
+      "page_number": null,
+      "token_count": 201,
+      "text": "In this paper, we investigate a new approach to Population, Intervention and Outcome (PIO) element detection, a common task in Evidence Based Medicine (EBM). The purpose of this study is two-fold: to build a training dataset for PIO element detection with minimum redundancy and ambiguity and to investigate possible options in utilizing state of the art embedding methods for the task of PIO element detection. For the former purpose, we build a new and improved dataset by investigating the shortcomings of previously released datasets. For the latter purpose, we leverage the state of the art text embedding, Bidirectional Encoder Representations from Transformers (BERT), and build a multi-label classifier. We show that choosing a domain specific pre-trained embedding further optimizes the performance of the classifier. Furthermore, we show that the model could be enhanced by using ensemble methods and boosting techniques provided that features are adequately chosen.",
+      "score": 0.26938676834106445,
+      "dense_score": 0.26938676834106445,
+      "bm25_score": 5.752765836639472,
+      "method": "dense"
+    },
+    "E4": {
+      "chunk_id": "1906.11085:c0012",
+      "paper_id": "1906.11085",
+      "paper_title": "Enhancing PIO Element Detection in Medical Text Using Contextualized Embedding",
+      "section": "The Model",
+      "paragraph_ids": [
+        "1906.11085:s4:p2",
+        "1906.11085:s4:p3"
+      ],
+      "paragraph_texts": {
+        "1906.11085:s4:p2": "For the original BERT model, we have chosen the smallest uncased model, Bert-Base. The model has 12 attention layers and all texts are converted to lowercase by the tokenizer BIBREF9 . The architecture of the model is illustrated in Figure FIGREF7 .",
+        "1906.11085:s4:p3": "Using this framework, we trained the model using the two pretrained embedding models described in the previous section. It is worth to mention that the embedding is contextualized during the training phase. For both models, the pretrained embedding layer is frozen during the first epoch (the embedding vectors are not updated). After the first epoch, the embedding layer is unfrozen and the vectors are fine-tuned for the classification task during training. The advantage of this approach is that few parameters need to be learned from scratch BIBREF16 , BIBREF11 , BIBREF9 ."
+      },
+      "page_number": null,
+      "token_count": 138,
+      "text": "in Figure FIGREF7 .\n\nUsing this framework, we trained the model using the two pretrained embedding models described in the previous section. It is worth to mention that the embedding is contextualized during the training phase. For both models, the pretrained embedding layer is frozen during the first epoch (the embedding vectors are not updated). After the first epoch, the embedding layer is unfrozen and the vectors are fine-tuned for the classification task during training. The advantage of this approach is that few parameters need to be learned from scratch BIBREF16 , BIBREF11 , BIBREF9 .",
+      "score": 0.2675953507423401,
+      "dense_score": 0.2675953507423401,
+      "bm25_score": 2.594051451030983,
+      "method": "dense"
+    },
+    "E5": {
+      "chunk_id": "1906.11085:c0006",
+      "paper_id": "1906.11085",
+      "paper_title": "Enhancing PIO Element Detection in Medical Text Using Contextualized Embedding",
+      "section": "Datasets",
+      "paragraph_ids": [
+        "1906.11085:s2:p1",
+        "1906.11085:s2:p2"
+      ],
+      "paragraph_texts": {
+        "1906.11085:s2:p1": "Our aim was to perform automatic labeling while removing as much ambiguity as possible. We performed a search on April 11, 2019 on PubMed for 363,078 structured abstracts with the following filters: Article Types (Clinical Trial), Species (Humans), and Languages (English). Structured abstract sections from PubMed have labels such as introduction, goals, study design, findings, or discussion; however, the majority of these labels are not useful for P, I, and O extraction since most are general (e.g. methods) and do not isolate a specific P, I, O sequence. Therefore, in order to narrow down abstract sections that correspond to the P label, for example, we needed to find a subset of labels such as, but not limited to population, patients, and subjects. We performed a lemmatization of the abstract section labels in order to cluster similar categories such as subject and subjects. Using this approach, we carefully chose candidate labels for each P, I, and O, and manually looked at a small number of samples for each label to determine if text was representative.",
+        "1906.11085:s2:p2": "Since our goal was to collect sequences that are uniquely representative of a description of Population, Intervention, and Outcome, we avoided a keyword-based approach such as in BIBREF12 . For example, using a keyword-based approach would yield a sequence labeled population and methods with the label P, but such abstract sections were not purely about the population and contained information about the interventions and study design making them poor candidates for a P label. Thus, we were able to extract portions of abstracts pertaining to P, I, and O categories while minimizing ambiguity and redundancy. Moreover, in the dataset from BIBREF12 , a section labeled as P that contained more than one sentence would be split into multiple P sentences to be included in the dataset. We avoided this approach and kept the full abstract sections. The full abstracts were kept in conjunction with our belief that keeping the full section retains more feature-rich sequences for each sequence, and that individual sentences from long abstract sections can be poor candidates for the corresponding label."
+      },
+      "page_number": null,
+      "token_count": 220,
+      "text": "are general (e.g. methods) and do not isolate a specific P, I, O sequence. Therefore, in order to narrow down abstract sections that correspond to the P label, for example, we needed to find a subset of labels such as, but not limited to population, patients, and subjects. We performed a lemmatization of the abstract section labels in order to cluster similar categories such as subject and subjects. Using this approach, we carefully chose candidate labels for each P, I, and O, and manually looked at a small number of samples for each label to determine if text was representative.\n\nSince our goal was to collect sequences that are uniquely representative of a description of Population, Intervention, and Outcome, we avoided a keyword-based approach such as in BIBREF12 . For example, using a keyword-based approach would yield a sequence labeled population and methods with the label P, but such abstract sections were not purely about the population and contained information about the interventions and study design making them poor candidates for a P label. Thus, we were able to extract",
+      "score": 0.25602957606315613,
+      "dense_score": 0.25602957606315613,
+      "bm25_score": 1.050361746705803,
+      "method": "dense"
+    }
+  },
+  "abstained": false,
+  "citation_validation": {
+    "valid": true,
+    "cited_ids": [
+      "E1",
+      "E2",
+      "E3"
+    ],
+    "invalid_ids": [],
+    "check": "identifier membership, not semantic entailment"
+  },
+  "raw_citation_validation": {
+    "valid": false,
+    "cited_ids": [],
+    "invalid_ids": [],
+    "check": "identifier membership, not semantic entailment"
+  },
+  "fallback": true,
+  "plan": {
+    "task": "qa",
+    "question": "what shortcomings of previous datasets are mentioned?",
+    "jobs": [
+      {
+        "paper_id": "1906.11085",
+        "dimension": "question",
+        "query": "what shortcomings of previous datasets are mentioned?",
+        "section": null
+      }
+    ],
+    "steps": [
+      "plan",
+      "retrieve",
+      "verify",
+      "retry_if_missing",
+      "synthesize",
+      "validate_citations"
+    ],
+    "planner_type": "deterministic task router with evidence-dependent tool decisions"
+  },
+  "trace": [
+    {
+      "state": "plan",
+      "tool": "planner",
+      "input": "what shortcomings of previous datasets are mentioned?",
+      "output": {
+        "task": "qa",
+        "question": "what shortcomings of previous datasets are mentioned?",
+        "jobs": [
+          {
+            "paper_id": "1906.11085",
+            "dimension": "question",
+            "query": "what shortcomings of previous datasets are mentioned?",
+            "section": null
+          }
+        ],
+        "steps": [
+          "plan",
+          "retrieve",
+          "verify",
+          "retry_if_missing",
+          "synthesize",
+          "validate_citations"
+        ],
+        "planner_type": "deterministic task router with evidence-dependent tool decisions"
+      }
+    },
+    {
+      "state": "retrieve",
+      "tool": "research_retrieval",
+      "input": {
+        "paper_id": "1906.11085",
+        "dimension": "question",
+        "query": "what shortcomings of previous datasets are mentioned?",
+        "section": null,
+        "method": "dense"
+      },
+      "output": [
+        {
+          "chunk_id": "1906.11085:c0007",
+          "score": 0.33533382415771484
+        },
+        {
+          "chunk_id": "1906.11085:c0008",
+          "score": 0.3291606903076172
+        },
+        {
+          "chunk_id": "1906.11085:c0000",
+          "score": 0.26938676834106445
+        },
+        {
+          "chunk_id": "1906.11085:c0012",
+          "score": 0.2675953507423401
+        },
+        {
+          "chunk_id": "1906.11085:c0006",
+          "score": 0.25602957606315613
+        }
+      ]
+    },
+    {
+      "state": "verify",
+      "tool": "evidence_verification",
+      "input": {
+        "paper_id": "1906.11085",
+        "dimension": "question"
+      },
+      "output": {
+        "sufficient": true,
+        "reason": "Verification disabled for ablation."
+      }
+    },
+    {
+      "state": "synthesize",
+      "tool": "answer_generation",
+      "input": {
+        "chunk_ids": [
+          "1906.11085:c0007",
+          "1906.11085:c0008",
+          "1906.11085:c0000",
+          "1906.11085:c0012",
+          "1906.11085:c0006"
+        ]
+      },
+      "output": {
+        "raw_answer": "Short answer: The shortcomings of previous datasets mentioned are:\n\n1. Sections labeled as population and intervention\n2. Sections labeled as aim\n3. Sections labeled as aim\n4. Sections labeled as aim\n5. Sections labeled as aim\n6. Sections labeled as aim\n7. Sections labeled as aim\n8. Sections labeled as aim\n9. Sections labeled as aim\n10. Sections labeled as aim\n11. Sections labeled as aim\n12. Sections labeled as aim\n13. Sections labeled as aim\n14. Sections labeled as aim\n15. Sections labeled as aim\n16. Sections labeled as aim\n17. Sections labeled as aim\n18. Sections labeled as aim\n19. Sections labeled as aim\n20. Sections labeled as aim\n21. Sections labeled as aim\n22. Sections labeled as aim\n23. Sections labeled as aim\n24. Sections labeled as aim\n25. Sections labeled as aim\n26. Sections labeled as aim\n27. Sections labeled as aim",
+        "fallback": true
+      }
+    },
+    {
+      "state": "validate_citations",
+      "tool": "citation_validator",
+      "output": {
+        "valid": true,
+        "cited_ids": [
+          "E1",
+          "E2",
+          "E3"
+        ],
+        "invalid_ids": [],
+        "check": "identifier membership, not semantic entailment"
+      }
+    }
+  ],
+  "coverage": [
+    {
+      "paper_id": "1906.11085",
+      "dimension": "question",
+      "found": true
+    }
+  ],
+  "retry_count": 0,
+  "elapsed_seconds": 62.99,
+  "verification_enabled": false,
+  "trace_id": "48a230e90758",
+  "timestamp_utc": "2026-12-18T13:36:27.709852+00:00"
+}

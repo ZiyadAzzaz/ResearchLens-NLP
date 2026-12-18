@@ -1,0 +1,263 @@
+{
+  "answer": "Retrieved evidence excerpts (the model answer did not pass citation checks):\n\n> soft alignment between the hidden representation and the targets. Training directly maximizes the probability of observing desired outputs conditioned on the inputs. This discriminative training mode is fundamentally different from the generative \"noisy channel\" formulation used to build classical state-of-the art speech recognition systems. As such, it has benefits and limitations that are different from classical ASR systems.\n\nUnderstanding and preventing limitations specific to seq2seq models is crucial for their successful development. Discriminative training allows seq2seq models to focus on the most informative features. However, it als [E1]\n\n> Deep learning BIBREF0 has led to many breakthroughs including speech and image recognition BIBREF1 , BIBREF2 , BIBREF3 , BIBREF4 , BIBREF5 , BIBREF6 . A subfamily of deep models, the Sequence-to-Sequence (seq2seq) neural networks have proved to be very successful on complex transduction tasks, such as machine translation BIBREF7 , BIBREF8 , BIBREF9 , speech recognition BIBREF10 , BIBREF11 , BIBREF12 , and lip-reading BIBREF13 . Seq2seq networks can typically be decomposed into modules that implement stages of a data processing pipeline: an encoding module that transforms its inputs into a hidden representation, a decoding (spelling) module wh [E2]\n\n> Our speech recognition system, builds on the recently proposed Listen, Attend and Spell network BIBREF12 . It is an attention-based seq2seq model that is able to directly transcribe an audio recording INLINEFORM0 into a space-delimited sequence of characters INLINEFORM1 . Similarly to other seq2seq neural networks, it uses an encoder-decoder architecture composed of three parts: a listener module tasked with acoustic modeling, a speller module tasked with emitting characters and an attention module serving as the intermediary between the speller and the listener: DISPLAYFORM0 [E3]",
+  "raw_answer": "Improvements in decoding and language model integration are proposed for seq2seq models.",
+  "sources": {
+    "E1": {
+      "chunk_id": "1612.02695:c0002",
+      "paper_id": "1612.02695",
+      "paper_title": "Towards better decoding and language model integration in sequence to sequence models",
+      "section": "Introduction",
+      "paragraph_ids": [
+        "1612.02695:s1:p0",
+        "1612.02695:s1:p1",
+        "1612.02695:s1:p2"
+      ],
+      "paragraph_texts": {
+        "1612.02695:s1:p0": "Deep learning BIBREF0 has led to many breakthroughs including speech and image recognition BIBREF1 , BIBREF2 , BIBREF3 , BIBREF4 , BIBREF5 , BIBREF6 . A subfamily of deep models, the Sequence-to-Sequence (seq2seq) neural networks have proved to be very successful on complex transduction tasks, such as machine translation BIBREF7 , BIBREF8 , BIBREF9 , speech recognition BIBREF10 , BIBREF11 , BIBREF12 , and lip-reading BIBREF13 . Seq2seq networks can typically be decomposed into modules that implement stages of a data processing pipeline: an encoding module that transforms its inputs into a hidden representation, a decoding (spelling) module which emits target sequences and an attention module that computes a soft alignment between the hidden representation and the targets. Training directly maximizes the probability of observing desired outputs conditioned on the inputs. This discriminative training mode is fundamentally different from the generative \"noisy channel\" formulation used to build classical state-of-the art speech recognition systems. As such, it has benefits and limitations that are different from classical ASR systems.",
+        "1612.02695:s1:p1": "Understanding and preventing limitations specific to seq2seq models is crucial for their successful development. Discriminative training allows seq2seq models to focus on the most informative features. However, it also increases the risk of overfitting to those few distinguishing characteristics. We have observed that seq2seq models often yield very sharp predictions, and only a few hypotheses need to be considered to find the most likely transcription of a given utterance. However, high confidence reduces the diversity of transcripts obtained using beam search.",
+        "1612.02695:s1:p2": "During typical training the models are conditioned on ground truth transcripts and are scored on one-step ahead predictions. By itself, this training criterion does not ensure that all relevant fragments of the input utterance are transcribed. Subsequently, mistakes that are introduced during decoding may cause the model to skip some words and jump to another place in the recording. The problem of incomplete transcripts is especially apparent when external language models are used."
+      },
+      "page_number": null,
+      "token_count": 220,
+      "text": "soft alignment between the hidden representation and the targets. Training directly maximizes the probability of observing desired outputs conditioned on the inputs. This discriminative training mode is fundamentally different from the generative \"noisy channel\" formulation used to build classical state-of-the art speech recognition systems. As such, it has benefits and limitations that are different from classical ASR systems.\n\nUnderstanding and preventing limitations specific to seq2seq models is crucial for their successful development. Discriminative training allows seq2seq models to focus on the most informative features. However, it also increases the risk of overfitting to those few distinguishing characteristics. We have observed that seq2seq models often yield very sharp predictions, and only a few hypotheses need to be considered to find the most likely transcription of a given utterance. However, high confidence reduces the diversity of transcripts obtained using beam search.\n\nDuring typical training the models are conditioned on ground truth transcripts and are scored on one-step ahead predictions. By itself, this training criterion does not ensure that all",
+      "score": 0.34243449568748474,
+      "dense_score": 0.34243449568748474,
+      "bm25_score": 6.824532544474781,
+      "method": "dense"
+    },
+    "E2": {
+      "chunk_id": "1612.02695:c0001",
+      "paper_id": "1612.02695",
+      "paper_title": "Towards better decoding and language model integration in sequence to sequence models",
+      "section": "Introduction",
+      "paragraph_ids": [
+        "1612.02695:s1:p0"
+      ],
+      "paragraph_texts": {
+        "1612.02695:s1:p0": "Deep learning BIBREF0 has led to many breakthroughs including speech and image recognition BIBREF1 , BIBREF2 , BIBREF3 , BIBREF4 , BIBREF5 , BIBREF6 . A subfamily of deep models, the Sequence-to-Sequence (seq2seq) neural networks have proved to be very successful on complex transduction tasks, such as machine translation BIBREF7 , BIBREF8 , BIBREF9 , speech recognition BIBREF10 , BIBREF11 , BIBREF12 , and lip-reading BIBREF13 . Seq2seq networks can typically be decomposed into modules that implement stages of a data processing pipeline: an encoding module that transforms its inputs into a hidden representation, a decoding (spelling) module which emits target sequences and an attention module that computes a soft alignment between the hidden representation and the targets. Training directly maximizes the probability of observing desired outputs conditioned on the inputs. This discriminative training mode is fundamentally different from the generative \"noisy channel\" formulation used to build classical state-of-the art speech recognition systems. As such, it has benefits and limitations that are different from classical ASR systems."
+      },
+      "page_number": null,
+      "token_count": 220,
+      "text": "Deep learning BIBREF0 has led to many breakthroughs including speech and image recognition BIBREF1 , BIBREF2 , BIBREF3 , BIBREF4 , BIBREF5 , BIBREF6 . A subfamily of deep models, the Sequence-to-Sequence (seq2seq) neural networks have proved to be very successful on complex transduction tasks, such as machine translation BIBREF7 , BIBREF8 , BIBREF9 , speech recognition BIBREF10 , BIBREF11 , BIBREF12 , and lip-reading BIBREF13 . Seq2seq networks can typically be decomposed into modules that implement stages of a data processing pipeline: an encoding module that transforms its inputs into a hidden representation, a decoding (spelling) module which emits target sequences and an attention module that computes a soft alignment between the hidden representation and the targets. Training directly maximizes the probability of observing desired outputs conditioned on the inputs. This discriminative training mode is fundamentally different from the generative \"",
+      "score": 0.32830822467803955,
+      "dense_score": 0.32830822467803955,
+      "bm25_score": 4.38671489391522,
+      "method": "dense"
+    },
+    "E3": {
+      "chunk_id": "1612.02695:c0004",
+      "paper_id": "1612.02695",
+      "paper_title": "Towards better decoding and language model integration in sequence to sequence models",
+      "section": "Model Description",
+      "paragraph_ids": [
+        "1612.02695:s2:p0"
+      ],
+      "paragraph_texts": {
+        "1612.02695:s2:p0": "Our speech recognition system, builds on the recently proposed Listen, Attend and Spell network BIBREF12 . It is an attention-based seq2seq model that is able to directly transcribe an audio recording INLINEFORM0 into a space-delimited sequence of characters INLINEFORM1 . Similarly to other seq2seq neural networks, it uses an encoder-decoder architecture composed of three parts: a listener module tasked with acoustic modeling, a speller module tasked with emitting characters and an attention module serving as the intermediary between the speller and the listener: DISPLAYFORM0"
+      },
+      "page_number": null,
+      "token_count": 125,
+      "text": "Our speech recognition system, builds on the recently proposed Listen, Attend and Spell network BIBREF12 . It is an attention-based seq2seq model that is able to directly transcribe an audio recording INLINEFORM0 into a space-delimited sequence of characters INLINEFORM1 . Similarly to other seq2seq neural networks, it uses an encoder-decoder architecture composed of three parts: a listener module tasked with acoustic modeling, a speller module tasked with emitting characters and an attention module serving as the intermediary between the speller and the listener: DISPLAYFORM0",
+      "score": 0.3266015946865082,
+      "dense_score": 0.3266015946865082,
+      "bm25_score": 6.031768102443373,
+      "method": "dense"
+    },
+    "E4": {
+      "chunk_id": "1612.02695:c0000",
+      "paper_id": "1612.02695",
+      "paper_title": "Towards better decoding and language model integration in sequence to sequence models",
+      "section": "Abstract",
+      "paragraph_ids": [
+        "1612.02695:s0:p0"
+      ],
+      "paragraph_texts": {
+        "1612.02695:s0:p0": "The recently proposed Sequence-to-Sequence (seq2seq) framework advocates replacing complex data processing pipelines, such as an entire automatic speech recognition system, with a single neural network trained in an end-to-end fashion. In this contribution, we analyse an attention-based seq2seq speech recognition system that directly transcribes recordings into characters. We observe two shortcomings: overconfidence in its predictions and a tendency to produce incomplete transcriptions when language models are used. We propose practical solutions to both problems achieving competitive speaker independent word error rates on the Wall Street Journal dataset: without separate language models we reach 10.6% WER, while together with a trigram language model, we reach 6.7% WER."
+      },
+      "page_number": null,
+      "token_count": 158,
+      "text": "The recently proposed Sequence-to-Sequence (seq2seq) framework advocates replacing complex data processing pipelines, such as an entire automatic speech recognition system, with a single neural network trained in an end-to-end fashion. In this contribution, we analyse an attention-based seq2seq speech recognition system that directly transcribes recordings into characters. We observe two shortcomings: overconfidence in its predictions and a tendency to produce incomplete transcriptions when language models are used. We propose practical solutions to both problems achieving competitive speaker independent word error rates on the Wall Street Journal dataset: without separate language models we reach 10.6% WER, while together with a trigram language model, we reach 6.7% WER.",
+      "score": 0.31846314668655396,
+      "dense_score": 0.31846314668655396,
+      "bm25_score": 10.874558034515712,
+      "method": "dense"
+    },
+    "E5": {
+      "chunk_id": "1612.02695:c0029",
+      "paper_id": "1612.02695",
+      "paper_title": "Towards better decoding and language model integration in sequence to sequence models",
+      "section": "Figure/table caption",
+      "paragraph_ids": [
+        "1612.02695:caption1"
+      ],
+      "paragraph_texts": {
+        "1612.02695:caption1": "Figure 2: Impact of using techniques that prevent incomplete transcripts when a trigram language models is used on the dev93 WSJ subset. Results are averaged across two networks"
+      },
+      "page_number": null,
+      "token_count": 36,
+      "text": "Figure 2: Impact of using techniques that prevent incomplete transcripts when a trigram language models is used on the dev93 WSJ subset. Results are averaged across two networks",
+      "score": 0.28965842723846436,
+      "dense_score": 0.28965842723846436,
+      "bm25_score": 3.540021226214643,
+      "method": "dense"
+    }
+  },
+  "abstained": false,
+  "citation_validation": {
+    "valid": true,
+    "cited_ids": [
+      "E1",
+      "E2",
+      "E3"
+    ],
+    "invalid_ids": [],
+    "check": "identifier membership, not semantic entailment"
+  },
+  "raw_citation_validation": {
+    "valid": false,
+    "cited_ids": [],
+    "invalid_ids": [],
+    "check": "identifier membership, not semantic entailment"
+  },
+  "fallback": true,
+  "plan": {
+    "task": "qa",
+    "question": "What are the solutions proposed for the seq2seq shortcomings?",
+    "jobs": [
+      {
+        "paper_id": "1612.02695",
+        "dimension": "question",
+        "query": "What are the solutions proposed for the seq2seq shortcomings?",
+        "section": null
+      }
+    ],
+    "steps": [
+      "plan",
+      "retrieve",
+      "verify",
+      "retry_if_missing",
+      "synthesize",
+      "validate_citations"
+    ],
+    "planner_type": "deterministic task router with evidence-dependent tool decisions"
+  },
+  "trace": [
+    {
+      "state": "plan",
+      "tool": "planner",
+      "input": "What are the solutions proposed for the seq2seq shortcomings?",
+      "output": {
+        "task": "qa",
+        "question": "What are the solutions proposed for the seq2seq shortcomings?",
+        "jobs": [
+          {
+            "paper_id": "1612.02695",
+            "dimension": "question",
+            "query": "What are the solutions proposed for the seq2seq shortcomings?",
+            "section": null
+          }
+        ],
+        "steps": [
+          "plan",
+          "retrieve",
+          "verify",
+          "retry_if_missing",
+          "synthesize",
+          "validate_citations"
+        ],
+        "planner_type": "deterministic task router with evidence-dependent tool decisions"
+      }
+    },
+    {
+      "state": "retrieve",
+      "tool": "research_retrieval",
+      "input": {
+        "paper_id": "1612.02695",
+        "dimension": "question",
+        "query": "What are the solutions proposed for the seq2seq shortcomings?",
+        "section": null,
+        "method": "dense"
+      },
+      "output": [
+        {
+          "chunk_id": "1612.02695:c0002",
+          "score": 0.34243449568748474
+        },
+        {
+          "chunk_id": "1612.02695:c0001",
+          "score": 0.32830822467803955
+        },
+        {
+          "chunk_id": "1612.02695:c0004",
+          "score": 0.3266015946865082
+        },
+        {
+          "chunk_id": "1612.02695:c0000",
+          "score": 0.31846314668655396
+        },
+        {
+          "chunk_id": "1612.02695:c0029",
+          "score": 0.28965842723846436
+        }
+      ]
+    },
+    {
+      "state": "verify",
+      "tool": "evidence_verification",
+      "input": {
+        "paper_id": "1612.02695",
+        "dimension": "question"
+      },
+      "output": {
+        "sufficient": true,
+        "rejected_ids": [],
+        "reason": "Relevant text and valid source metadata found.",
+        "threshold": 0.25,
+        "check_type": "lexical overlap OR embedding cosine; not entailment"
+      }
+    },
+    {
+      "state": "synthesize",
+      "tool": "answer_generation",
+      "input": {
+        "chunk_ids": [
+          "1612.02695:c0002",
+          "1612.02695:c0001",
+          "1612.02695:c0004",
+          "1612.02695:c0000",
+          "1612.02695:c0029"
+        ]
+      },
+      "output": {
+        "raw_answer": "Improvements in decoding and language model integration are proposed for seq2seq models.",
+        "fallback": true
+      }
+    },
+    {
+      "state": "validate_citations",
+      "tool": "citation_validator",
+      "output": {
+        "valid": true,
+        "cited_ids": [
+          "E1",
+          "E2",
+          "E3"
+        ],
+        "invalid_ids": [],
+        "check": "identifier membership, not semantic entailment"
+      }
+    }
+  ],
+  "coverage": [
+    {
+      "paper_id": "1612.02695",
+      "dimension": "question",
+      "found": true
+    }
+  ],
+  "retry_count": 0,
+  "elapsed_seconds": 11.46,
+  "verification_enabled": true,
+  "trace_id": "2b63a9f2bd7d",
+  "timestamp_utc": "2026-12-18T13:40:07.586522+00:00"
+}

@@ -1,0 +1,180 @@
+{
+  "answer": "Retrieved evidence excerpts (the model answer did not pass citation checks):\n\n> Each context word is searched for in the corresponding PBSMT translation. From our observation, the meanings of the words in Czech are highly likely to be the same if only the last few characters are different. Therefore, we allow the last two characters to be different between the context words and the words they match. [E1]",
+  "raw_answer": "Byte-pair encoding works by encoding each word in a sentence as a pair of bytes.",
+  "sources": {
+    "E1": {
+      "chunk_id": "1908.05925:c0015",
+      "paper_id": "1908.05925",
+      "paper_title": "Incorporating Word and Subword Units in Unsupervised Machine Translation Using Language Model Rescoring",
+      "section": "Methodology ::: Unknown Word Replacement ::: Step 2",
+      "paragraph_ids": [
+        "1908.05925:s9:p0"
+      ],
+      "paragraph_texts": {
+        "1908.05925:s9:p0": "Each context word is searched for in the corresponding PBSMT translation. From our observation, the meanings of the words in Czech are highly likely to be the same if only the last few characters are different. Therefore, we allow the last two characters to be different between the context words and the words they match."
+      },
+      "page_number": null,
+      "token_count": 61,
+      "text": "Each context word is searched for in the corresponding PBSMT translation. From our observation, the meanings of the words in Czech are highly likely to be the same if only the last few characters are different. Therefore, we allow the last two characters to be different between the context words and the words they match.",
+      "score": 0.2576407492160797,
+      "dense_score": 0.2576407492160797,
+      "bm25_score": 0.0,
+      "method": "dense"
+    }
+  },
+  "abstained": false,
+  "citation_validation": {
+    "valid": true,
+    "cited_ids": [
+      "E1"
+    ],
+    "invalid_ids": [],
+    "check": "identifier membership, not semantic entailment"
+  },
+  "raw_citation_validation": {
+    "valid": false,
+    "cited_ids": [],
+    "invalid_ids": [],
+    "check": "identifier membership, not semantic entailment"
+  },
+  "fallback": true,
+  "plan": {
+    "task": "qa",
+    "question": "How does byte-pair encoding work?",
+    "jobs": [
+      {
+        "paper_id": "1908.05925",
+        "dimension": "question",
+        "query": "How does byte-pair encoding work?",
+        "section": null
+      }
+    ],
+    "steps": [
+      "plan",
+      "retrieve",
+      "verify",
+      "retry_if_missing",
+      "synthesize",
+      "validate_citations"
+    ],
+    "planner_type": "deterministic task router with evidence-dependent tool decisions"
+  },
+  "trace": [
+    {
+      "state": "plan",
+      "tool": "planner",
+      "input": "How does byte-pair encoding work?",
+      "output": {
+        "task": "qa",
+        "question": "How does byte-pair encoding work?",
+        "jobs": [
+          {
+            "paper_id": "1908.05925",
+            "dimension": "question",
+            "query": "How does byte-pair encoding work?",
+            "section": null
+          }
+        ],
+        "steps": [
+          "plan",
+          "retrieve",
+          "verify",
+          "retry_if_missing",
+          "synthesize",
+          "validate_citations"
+        ],
+        "planner_type": "deterministic task router with evidence-dependent tool decisions"
+      }
+    },
+    {
+      "state": "retrieve",
+      "tool": "research_retrieval",
+      "input": {
+        "paper_id": "1908.05925",
+        "dimension": "question",
+        "query": "How does byte-pair encoding work?",
+        "section": null,
+        "method": "dense"
+      },
+      "output": [
+        {
+          "chunk_id": "1908.05925:c0015",
+          "score": 0.2576407492160797
+        },
+        {
+          "chunk_id": "1908.05925:c0026",
+          "score": 0.23662817478179932
+        },
+        {
+          "chunk_id": "1908.05925:c0025",
+          "score": 0.21310406923294067
+        },
+        {
+          "chunk_id": "1908.05925:c0021",
+          "score": 0.20635683834552765
+        },
+        {
+          "chunk_id": "1908.05925:c0007",
+          "score": 0.19353294372558594
+        }
+      ]
+    },
+    {
+      "state": "verify",
+      "tool": "evidence_verification",
+      "input": {
+        "paper_id": "1908.05925",
+        "dimension": "question"
+      },
+      "output": {
+        "sufficient": true,
+        "rejected_ids": [
+          "1908.05925:c0026",
+          "1908.05925:c0025",
+          "1908.05925:c0021",
+          "1908.05925:c0007"
+        ],
+        "reason": "Relevant text and valid source metadata found.",
+        "threshold": 0.25,
+        "check_type": "lexical overlap OR embedding cosine; not entailment"
+      }
+    },
+    {
+      "state": "synthesize",
+      "tool": "answer_generation",
+      "input": {
+        "chunk_ids": [
+          "1908.05925:c0015"
+        ]
+      },
+      "output": {
+        "raw_answer": "Byte-pair encoding works by encoding each word in a sentence as a pair of bytes.",
+        "fallback": true
+      }
+    },
+    {
+      "state": "validate_citations",
+      "tool": "citation_validator",
+      "output": {
+        "valid": true,
+        "cited_ids": [
+          "E1"
+        ],
+        "invalid_ids": [],
+        "check": "identifier membership, not semantic entailment"
+      }
+    }
+  ],
+  "coverage": [
+    {
+      "paper_id": "1908.05925",
+      "dimension": "question",
+      "found": true
+    }
+  ],
+  "retry_count": 0,
+  "elapsed_seconds": 5.937,
+  "verification_enabled": true,
+  "trace_id": "8714e7397fd0",
+  "timestamp_utc": "2026-12-18T13:41:37.538312+00:00"
+}

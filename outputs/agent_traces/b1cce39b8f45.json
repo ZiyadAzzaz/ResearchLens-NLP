@@ -1,0 +1,248 @@
+{
+  "answer": "Insufficient evidence in the selected paper(s) to answer this question.",
+  "raw_answer": "Insufficient evidence.",
+  "sources": {
+    "E1": {
+      "chunk_id": "1909.02855:c0042",
+      "paper_id": "1909.02855",
+      "paper_title": "Don't Forget the Long Tail! A Comprehensive Analysis of Morphological Generalization in Bilingual Lexicon Induction",
+      "section": "Figure/table caption",
+      "paragraph_ids": [
+        "1909.02855:caption6"
+      ],
+      "paragraph_texts": {
+        "1909.02855:caption6": "Table 4: The results on the standard BLI task and BLI controlled for lexeme for the original Ruder et al. (2018)’s model (7) and the same model trained with a morphological constraint (3) (discussed in §4.6)."
+      },
+      "page_number": null,
+      "token_count": 56,
+      "text": "Table 4: The results on the standard BLI task and BLI controlled for lexeme for the original Ruder et al. (2018)’s model (7) and the same model trained with a morphological constraint (3) (discussed in §4.6).",
+      "score": 0.5586844086647034,
+      "dense_score": 0.5586844086647034,
+      "bm25_score": 5.312750878096661,
+      "method": "dense"
+    },
+    "E2": {
+      "chunk_id": "1909.02855:c0035",
+      "paper_id": "1909.02855",
+      "paper_title": "Don't Forget the Long Tail! A Comprehensive Analysis of Morphological Generalization in Bilingual Lexicon Induction",
+      "section": "Discussion and Conclusion",
+      "paragraph_ids": [
+        "1909.02855:s17:p1"
+      ],
+      "paragraph_texts": {
+        "1909.02855:s17:p1": "Our study is the first to examine morphological generalization in BLI and it reveals a nuanced picture of the interplay between performance, the word's frequency and morphology. We observe that the performance degrades when models are evaluated on less common words—even for the infrequent forms of common lexemes. Our results from the controlled for lexeme experiments suggest that models are able to generalize well for more frequent morphosyntactic categories and for part-of-speech with smaller paradigms. However, their ability to generalize decreases as the slots get less frequent and/or the paradigms get larger. Finally, we proposed a simple method to inject morphological knowledge and demonstrated that making models more morphologically aware can lead to general performance improvements."
+      },
+      "page_number": null,
+      "token_count": 41,
+      "text": "slots get less frequent and/or the paradigms get larger. Finally, we proposed a simple method to inject morphological knowledge and demonstrated that making models more morphologically aware can lead to general performance improvements.",
+      "score": 0.5115082263946533,
+      "dense_score": 0.5115082263946533,
+      "bm25_score": 1.7609930513902825,
+      "method": "dense"
+    },
+    "E3": {
+      "chunk_id": "1909.02855:c0027",
+      "paper_id": "1909.02855",
+      "paper_title": "Don't Forget the Long Tail! A Comprehensive Analysis of Morphological Generalization in Bilingual Lexicon Induction",
+      "section": "Morphological Generalization ::: Controlling for Lexeme",
+      "paragraph_ids": [
+        "1909.02855:s14:p0",
+        "1909.02855:s14:p1"
+      ],
+      "paragraph_texts": {
+        "1909.02855:s14:p0": "We are, in principle, interested in the ability of the models to generalize morphologically. In the preceding sections we focused on the standard BLI evaluation, which given our objective is somewhat unfair to the models—they are additionally punished for not capturing lexical semantics. To gain more direct insight into the models' generalization abilities we develop a novel experiment in which the lexeme is controlled for. At test time, the BLI model is given a set of candidate translations, all of which belong to the same paradigm, and is asked to select the most suitable form. Note that the model only requires morphological knowledge to successfully complete the task—no lexical semantics is required. When mapping between closely related languages this task is particularly straightforward, and especially so in the case of fastText where a single $n$-gram, e.g. the suffix -ing in English as in the noun running, can be highly indicative of the inflectional morphology of the word.",
+        "1909.02855:s14:p1": "We present results on 8 representative language pairs in Table TABREF35 (column Lexeme). We report the accuracy on the in-vocabulary pairs as well as all the pairs in the dictionary, including OOVs. As expected, compared to standard BLI this task is much easier for the models—the performance is generally high. For Slavic languages numbers remain high even in the open-vocabulary setup, which suggests that the models can generalize morphologically. On the other hand, for Romance languages we observe a visible drop in performance. We hypothesize that this difference is due to the large quantities of verbs in Romance dictionaries; in both Slavic and Romance languages verbs have substantial paradigms, often of more than 60 forms, which makes identifying the correct form more difficult. In contrast, most words in our Slavic dictionaries are nouns and adjectives with much smaller paradigms."
+      },
+      "page_number": null,
+      "token_count": 220,
+      "text": "We are, in principle, interested in the ability of the models to generalize morphologically. In the preceding sections we focused on the standard BLI evaluation, which given our objective is somewhat unfair to the models—they are additionally punished for not capturing lexical semantics. To gain more direct insight into the models' generalization abilities we develop a novel experiment in which the lexeme is controlled for. At test time, the BLI model is given a set of candidate translations, all of which belong to the same paradigm, and is asked to select the most suitable form. Note that the model only requires morphological knowledge to successfully complete the task—no lexical semantics is required. When mapping between closely related languages this task is particularly straightforward, and especially so in the case of fastText where a single $n$-gram, e.g. the suffix -ing in English as in the noun running, can be highly indicative of the inflectional morphology of the word.\n\nWe present results on 8 representative language pairs in Table TABREF35 (column Lexeme). We report the",
+      "score": 0.4623810648918152,
+      "dense_score": 0.4623810648918152,
+      "bm25_score": 3.1435834349685843,
+      "method": "dense"
+    },
+    "E4": {
+      "chunk_id": "1909.02855:c0033",
+      "paper_id": "1909.02855",
+      "paper_title": "Don't Forget the Long Tail! A Comprehensive Analysis of Morphological Generalization in Bilingual Lexicon Induction",
+      "section": "Morphological Generalization ::: Adding a Morphological Constraint",
+      "paragraph_ids": [
+        "1909.02855:s16:p0"
+      ],
+      "paragraph_texts": {
+        "1909.02855:s16:p0": "In our final experiment we demonstrate that improving morphological generalization has the potential to improve BLI results. We show that enforcing a simple, hard morphological constraint at training time can lead to performance improvements at test time—both on the standard BLI task and the controlled for lexeme BLI. We adapt the self-learning models of BIBREF4 and BIBREF5 so that at each iteration they can align two words only if they share the same morphosyntactic category. Note that this limits the training data only to word forms present in UniMorph, as those are the only ones for which we have a gold tag. The results, a subset of which we present in Table TABREF35, show that the constraint, despite its simplicity and being trained on less data, leads to performance improvements for every Romance language pair and many of the Slavic language pairs. We take this as evidence that properly modelling morphology will have a role to play in BLI."
+      },
+      "page_number": null,
+      "token_count": 198,
+      "text": "In our final experiment we demonstrate that improving morphological generalization has the potential to improve BLI results. We show that enforcing a simple, hard morphological constraint at training time can lead to performance improvements at test time—both on the standard BLI task and the controlled for lexeme BLI. We adapt the self-learning models of BIBREF4 and BIBREF5 so that at each iteration they can align two words only if they share the same morphosyntactic category. Note that this limits the training data only to word forms present in UniMorph, as those are the only ones for which we have a gold tag. The results, a subset of which we present in Table TABREF35, show that the constraint, despite its simplicity and being trained on less data, leads to performance improvements for every Romance language pair and many of the Slavic language pairs. We take this as evidence that properly modelling morphology will have a role to play in BLI.",
+      "score": 0.4548271596431732,
+      "dense_score": 0.4548271596431732,
+      "bm25_score": 4.802351872971249,
+      "method": "dense"
+    },
+    "E5": {
+      "chunk_id": "1909.02855:c0029",
+      "paper_id": "1909.02855",
+      "paper_title": "Don't Forget the Long Tail! A Comprehensive Analysis of Morphological Generalization in Bilingual Lexicon Induction",
+      "section": "Morphological Generalization ::: Controlling for Lexeme",
+      "paragraph_ids": [
+        "1909.02855:s14:p1",
+        "1909.02855:s14:p2"
+      ],
+      "paragraph_texts": {
+        "1909.02855:s14:p1": "We present results on 8 representative language pairs in Table TABREF35 (column Lexeme). We report the accuracy on the in-vocabulary pairs as well as all the pairs in the dictionary, including OOVs. As expected, compared to standard BLI this task is much easier for the models—the performance is generally high. For Slavic languages numbers remain high even in the open-vocabulary setup, which suggests that the models can generalize morphologically. On the other hand, for Romance languages we observe a visible drop in performance. We hypothesize that this difference is due to the large quantities of verbs in Romance dictionaries; in both Slavic and Romance languages verbs have substantial paradigms, often of more than 60 forms, which makes identifying the correct form more difficult. In contrast, most words in our Slavic dictionaries are nouns and adjectives with much smaller paradigms.",
+        "1909.02855:s14:p2": "Following our analysis in sec:parcontrol, we also examine how the performance on this new task differs for less and more frequent paradigms, as well as across different morphosyntactic categories. Here, we exhibit an unexpected result, which we present in the two right-hand side graphs of Figure FIGREF30: the state-of-the-art BLI models do generalize morphologically for frequent slots, but do not generalize for infrequent slots. For instance, for the Polish–Czech pair, the models achieve 100% accuracy on identifying the correct inflection when this inflection is , , or for frequent and, for the first two categories, also the infrequent lexemes; all of which are common morphosyntactic categories (see Table TABREF26). The results from Figure FIGREF30 also demonstrate that the worst performing forms for the French–Spanish language pair are indeed the infrequent verbal inflections."
+      },
+      "page_number": null,
+      "token_count": 220,
+      "text": "most words in our Slavic dictionaries are nouns and adjectives with much smaller paradigms.\n\nFollowing our analysis in sec:parcontrol, we also examine how the performance on this new task differs for less and more frequent paradigms, as well as across different morphosyntactic categories. Here, we exhibit an unexpected result, which we present in the two right-hand side graphs of Figure FIGREF30: the state-of-the-art BLI models do generalize morphologically for frequent slots, but do not generalize for infrequent slots. For instance, for the Polish–Czech pair, the models achieve 100% accuracy on identifying the correct inflection when this inflection is , , or for frequent and, for the first two categories, also the infrequent lexemes; all of which are common morphosyntactic categories (see Table TABREF26). The results from Figure FIGREF30 also demonstrate that the worst performing forms for the French–Spanish language pair are indeed the infre",
+      "score": 0.4060623049736023,
+      "dense_score": 0.4060623049736023,
+      "bm25_score": 2.0287664687997102,
+      "method": "dense"
+    }
+  },
+  "abstained": true,
+  "citation_validation": {
+    "valid": true,
+    "cited_ids": [],
+    "invalid_ids": []
+  },
+  "fallback": false,
+  "plan": {
+    "task": "qa",
+    "question": "What is the morphological constraint added?",
+    "jobs": [
+      {
+        "paper_id": "1909.02855",
+        "dimension": "question",
+        "query": "What is the morphological constraint added?",
+        "section": null
+      }
+    ],
+    "steps": [
+      "plan",
+      "retrieve",
+      "verify",
+      "retry_if_missing",
+      "synthesize",
+      "validate_citations"
+    ],
+    "planner_type": "deterministic task router with evidence-dependent tool decisions"
+  },
+  "trace": [
+    {
+      "state": "plan",
+      "tool": "planner",
+      "input": "What is the morphological constraint added?",
+      "output": {
+        "task": "qa",
+        "question": "What is the morphological constraint added?",
+        "jobs": [
+          {
+            "paper_id": "1909.02855",
+            "dimension": "question",
+            "query": "What is the morphological constraint added?",
+            "section": null
+          }
+        ],
+        "steps": [
+          "plan",
+          "retrieve",
+          "verify",
+          "retry_if_missing",
+          "synthesize",
+          "validate_citations"
+        ],
+        "planner_type": "deterministic task router with evidence-dependent tool decisions"
+      }
+    },
+    {
+      "state": "retrieve",
+      "tool": "research_retrieval",
+      "input": {
+        "paper_id": "1909.02855",
+        "dimension": "question",
+        "query": "What is the morphological constraint added?",
+        "section": null,
+        "method": "dense"
+      },
+      "output": [
+        {
+          "chunk_id": "1909.02855:c0042",
+          "score": 0.5586844086647034
+        },
+        {
+          "chunk_id": "1909.02855:c0035",
+          "score": 0.5115082263946533
+        },
+        {
+          "chunk_id": "1909.02855:c0027",
+          "score": 0.4623810648918152
+        },
+        {
+          "chunk_id": "1909.02855:c0033",
+          "score": 0.4548271596431732
+        },
+        {
+          "chunk_id": "1909.02855:c0029",
+          "score": 0.4060623049736023
+        }
+      ]
+    },
+    {
+      "state": "verify",
+      "tool": "evidence_verification",
+      "input": {
+        "paper_id": "1909.02855",
+        "dimension": "question"
+      },
+      "output": {
+        "sufficient": true,
+        "rejected_ids": [],
+        "reason": "Relevant text and valid source metadata found.",
+        "threshold": 0.25,
+        "check_type": "lexical overlap OR embedding cosine; not entailment"
+      }
+    },
+    {
+      "state": "synthesize",
+      "tool": "answer_generation",
+      "input": {
+        "chunk_ids": [
+          "1909.02855:c0042",
+          "1909.02855:c0035",
+          "1909.02855:c0027",
+          "1909.02855:c0033",
+          "1909.02855:c0029"
+        ]
+      },
+      "output": {
+        "raw_answer": "Insufficient evidence.",
+        "fallback": false,
+        "citation_mode": "abstention"
+      }
+    },
+    {
+      "state": "validate_citations",
+      "tool": "citation_validator",
+      "output": {
+        "valid": true,
+        "cited_ids": [],
+        "invalid_ids": []
+      }
+    }
+  ],
+  "coverage": [
+    {
+      "paper_id": "1909.02855",
+      "dimension": "question",
+      "found": true
+    }
+  ],
+  "retry_count": 0,
+  "elapsed_seconds": 8.626,
+  "verification_enabled": true,
+  "trace_id": "b1cce39b8f45",
+  "timestamp_utc": "2026-12-18T13:54:52.803695+00:00"
+}

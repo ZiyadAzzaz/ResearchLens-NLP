@@ -1,0 +1,248 @@
+{
+  "answer": "Insufficient evidence in the selected paper(s) to answer this question.",
+  "raw_answer": "Insufficient evidence.",
+  "sources": {
+    "E1": {
+      "chunk_id": "2002.03056:c0048",
+      "paper_id": "2002.03056",
+      "paper_title": "autoNLP: NLP Feature Recommendations for Text Analytics Applications",
+      "section": "Figure/table caption",
+      "paragraph_ids": [
+        "2002.03056:caption10"
+      ],
+      "paragraph_texts": {
+        "2002.03056:caption10": "Table 4: Illustration of similarity of features across related applications in different domains"
+      },
+      "page_number": null,
+      "token_count": 14,
+      "text": "Table 4: Illustration of similarity of features across related applications in different domains",
+      "score": 0.7522264719009399,
+      "dense_score": 0.7522264719009399,
+      "bm25_score": 16.322098947482992,
+      "method": "dense"
+    },
+    "E2": {
+      "chunk_id": "2002.03056:c0016",
+      "paper_id": "2002.03056",
+      "paper_title": "autoNLP: NLP Feature Recommendations for Text Analytics Applications",
+      "section": "NLP Feature Reuse across TA Applications ::: Illustrative Example",
+      "paragraph_ids": [
+        "2002.03056:s9:p4",
+        "2002.03056:s9:p5"
+      ],
+      "paragraph_texts": {
+        "2002.03056:s9:p4": "Objective of the study was to design an ML based system for extracting open domain calendar of significant events from Twitter-data. 38 different types of events were considered for designing the system. To train the ML model, an annotated corpus of 1000 tweets (containing 19,484 tokens) was used and trained model was tested on 100 million most recent tweets. Further details can be found at BIBREF24.",
+        "2002.03056:s9:p5": "Table TABREF21 below depicts classes of features selected by authors of these works (as described in the corresponding references above) to highlight the point that despite domain differences, these applications share similar sets of features. Since authors of these works did not cite each other, it is possible that that these features might have been identified independently. This, in turn, supports the hypothesis that if adequate details of any one or two of these applications are fed to a system described in this work, which is designed to estimate semantic similarities across applications, system can automatically suggest potential features for consideration for the remaining applications to start with without requiring manual knowledge of the semantically related applications."
+      },
+      "page_number": null,
+      "token_count": 137,
+      "text": "BIBREF24.\n\nTable TABREF21 below depicts classes of features selected by authors of these works (as described in the corresponding references above) to highlight the point that despite domain differences, these applications share similar sets of features. Since authors of these works did not cite each other, it is possible that that these features might have been identified independently. This, in turn, supports the hypothesis that if adequate details of any one or two of these applications are fed to a system described in this work, which is designed to estimate semantic similarities across applications, system can automatically suggest potential features for consideration for the remaining applications to start with without requiring manual knowledge of the semantically related applications.",
+      "score": 0.6366415023803711,
+      "dense_score": 0.6366415023803711,
+      "bm25_score": 11.68972425085215,
+      "method": "dense"
+    },
+    "E3": {
+      "chunk_id": "2002.03056:c0004",
+      "paper_id": "2002.03056",
+      "paper_title": "autoNLP: NLP Feature Recommendations for Text Analytics Applications",
+      "section": "Introduction",
+      "paragraph_ids": [
+        "2002.03056:s1:p3"
+      ],
+      "paragraph_texts": {
+        "2002.03056:s1:p3": "In this paper, we aim to present an approach towards automating NLP feature engineering. We start with an outline of a language for expressing NLP features abstracting over the feature extraction process, which often implicitly captures intent of the NLP data scientist to extract specific features from given input text. We next discuss a method to enable automated reuse of features across semantically related applications when a corpus of feature specifications for related applications is available. Proposed language and system would help achieving reduction in manual effort towards design and extraction of features, would ensure standardization in feature specification process, and could enable effective reuse of features across similar and/or related applications."
+      },
+      "page_number": null,
+      "token_count": 62,
+      "text": "use of features across semantically related applications when a corpus of feature specifications for related applications is available. Proposed language and system would help achieving reduction in manual effort towards design and extraction of features, would ensure standardization in feature specification process, and could enable effective reuse of features across similar and/or related applications.",
+      "score": 0.5867265462875366,
+      "dense_score": 0.5867265462875366,
+      "bm25_score": 9.67963934765837,
+      "method": "dense"
+    },
+    "E4": {
+      "chunk_id": "2002.03056:c0049",
+      "paper_id": "2002.03056",
+      "paper_title": "autoNLP: NLP Feature Recommendations for Text Analytics Applications",
+      "section": "Figure/table caption",
+      "paragraph_ids": [
+        "2002.03056:caption11"
+      ],
+      "paragraph_texts": {
+        "2002.03056:caption11": "Figure 9: High level process view for enabling automated transfer of features across semantically related applications"
+      },
+      "page_number": null,
+      "token_count": 18,
+      "text": "Figure 9: High level process view for enabling automated transfer of features across semantically related applications",
+      "score": 0.5580576658248901,
+      "dense_score": 0.5580576658248901,
+      "bm25_score": 6.602357640429024,
+      "method": "dense"
+    },
+    "E5": {
+      "chunk_id": "2002.03056:c0036",
+      "paper_id": "2002.03056",
+      "paper_title": "autoNLP: NLP Feature Recommendations for Text Analytics Applications",
+      "section": "Conclusion",
+      "paragraph_ids": [
+        "2002.03056:s17:p0",
+        "2002.03056:s17:p1"
+      ],
+      "paragraph_texts": {
+        "2002.03056:s17:p0": "In this paper, we have presented high level overview of a feature specification language for ML based TA applications and an approach to enable reuse of feature specifications across semantically related applications. Currently, there is no generic method or approach, which can be applied during TA applications' design process to define and extract features for any arbitrary application in an automated or semi-automated manner primarily because there is no standard way to specify wide range of features which can be extracted and used. We considered different classes of features including linguistic, semantic, and statistical for various levels of analysis including words, phrases, sentences, paragraphs, documents, and corpus. As a next step, we presented an approach for building a recommendation system for enabling automated reuse of features for new application scenarios which improves its underlying similarity model based upon user feedback.",
+        "2002.03056:s17:p1": "To take this work forward, it is essential to have it integrated to a ML platform, which is being used by large user base for building TA applications so that to be able to populate a repository of statistically significant number of TA applications with details as specified in Section SECREF5 and thereafter refine the proposed approach so that eventually it rightly enables reuse of features across related applications."
+      },
+      "page_number": null,
+      "token_count": 220,
+      "text": "In this paper, we have presented high level overview of a feature specification language for ML based TA applications and an approach to enable reuse of feature specifications across semantically related applications. Currently, there is no generic method or approach, which can be applied during TA applications' design process to define and extract features for any arbitrary application in an automated or semi-automated manner primarily because there is no standard way to specify wide range of features which can be extracted and used. We considered different classes of features including linguistic, semantic, and statistical for various levels of analysis including words, phrases, sentences, paragraphs, documents, and corpus. As a next step, we presented an approach for building a recommendation system for enabling automated reuse of features for new application scenarios which improves its underlying similarity model based upon user feedback.\n\nTo take this work forward, it is essential to have it integrated to a ML platform, which is being used by large user base for building TA applications so that to be able to populate a repository of statistically significant number of TA applications with details as specified in Section SECREF5",
+      "score": 0.5023113489151001,
+      "dense_score": 0.5023113489151001,
+      "bm25_score": 8.237615697438805,
+      "method": "dense"
+    }
+  },
+  "abstained": true,
+  "citation_validation": {
+    "valid": true,
+    "cited_ids": [],
+    "invalid_ids": []
+  },
+  "fallback": false,
+  "plan": {
+    "task": "qa",
+    "question": "What is the similarity of manually selected features across related applications in different domains?",
+    "jobs": [
+      {
+        "paper_id": "2002.03056",
+        "dimension": "question",
+        "query": "What is the similarity of manually selected features across related applications in different domains?",
+        "section": null
+      }
+    ],
+    "steps": [
+      "plan",
+      "retrieve",
+      "verify",
+      "retry_if_missing",
+      "synthesize",
+      "validate_citations"
+    ],
+    "planner_type": "deterministic task router with evidence-dependent tool decisions"
+  },
+  "trace": [
+    {
+      "state": "plan",
+      "tool": "planner",
+      "input": "What is the similarity of manually selected features across related applications in different domains?",
+      "output": {
+        "task": "qa",
+        "question": "What is the similarity of manually selected features across related applications in different domains?",
+        "jobs": [
+          {
+            "paper_id": "2002.03056",
+            "dimension": "question",
+            "query": "What is the similarity of manually selected features across related applications in different domains?",
+            "section": null
+          }
+        ],
+        "steps": [
+          "plan",
+          "retrieve",
+          "verify",
+          "retry_if_missing",
+          "synthesize",
+          "validate_citations"
+        ],
+        "planner_type": "deterministic task router with evidence-dependent tool decisions"
+      }
+    },
+    {
+      "state": "retrieve",
+      "tool": "research_retrieval",
+      "input": {
+        "paper_id": "2002.03056",
+        "dimension": "question",
+        "query": "What is the similarity of manually selected features across related applications in different domains?",
+        "section": null,
+        "method": "dense"
+      },
+      "output": [
+        {
+          "chunk_id": "2002.03056:c0048",
+          "score": 0.7522264719009399
+        },
+        {
+          "chunk_id": "2002.03056:c0016",
+          "score": 0.6366415023803711
+        },
+        {
+          "chunk_id": "2002.03056:c0004",
+          "score": 0.5867265462875366
+        },
+        {
+          "chunk_id": "2002.03056:c0049",
+          "score": 0.5580576658248901
+        },
+        {
+          "chunk_id": "2002.03056:c0036",
+          "score": 0.5023113489151001
+        }
+      ]
+    },
+    {
+      "state": "verify",
+      "tool": "evidence_verification",
+      "input": {
+        "paper_id": "2002.03056",
+        "dimension": "question"
+      },
+      "output": {
+        "sufficient": true,
+        "rejected_ids": [],
+        "reason": "Relevant text and valid source metadata found.",
+        "threshold": 0.25,
+        "check_type": "lexical overlap OR embedding cosine; not entailment"
+      }
+    },
+    {
+      "state": "synthesize",
+      "tool": "answer_generation",
+      "input": {
+        "chunk_ids": [
+          "2002.03056:c0048",
+          "2002.03056:c0016",
+          "2002.03056:c0004",
+          "2002.03056:c0049",
+          "2002.03056:c0036"
+        ]
+      },
+      "output": {
+        "raw_answer": "Insufficient evidence.",
+        "fallback": false,
+        "citation_mode": "abstention"
+      }
+    },
+    {
+      "state": "validate_citations",
+      "tool": "citation_validator",
+      "output": {
+        "valid": true,
+        "cited_ids": [],
+        "invalid_ids": []
+      }
+    }
+  ],
+  "coverage": [
+    {
+      "paper_id": "2002.03056",
+      "dimension": "question",
+      "found": true
+    }
+  ],
+  "retry_count": 0,
+  "elapsed_seconds": 7.064,
+  "verification_enabled": true,
+  "trace_id": "a724305eeff9",
+  "timestamp_utc": "2026-12-18T13:54:27.184489+00:00"
+}

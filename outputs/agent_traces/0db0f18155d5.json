@@ -1,0 +1,170 @@
+{
+  "answer": "Insufficient evidence in the selected paper(s) to answer this question.",
+  "raw_answer": "Insufficient evidence in the selected paper(s) to answer this question.",
+  "sources": {},
+  "abstained": true,
+  "citation_validation": {
+    "valid": true,
+    "cited_ids": [],
+    "invalid_ids": []
+  },
+  "fallback": false,
+  "plan": {
+    "task": "qa",
+    "question": "what previous work do they also look at?",
+    "jobs": [
+      {
+        "paper_id": "1904.02306",
+        "dimension": "question",
+        "query": "what previous work do they also look at?",
+        "section": null
+      }
+    ],
+    "steps": [
+      "plan",
+      "retrieve",
+      "verify",
+      "retry_if_missing",
+      "synthesize",
+      "validate_citations"
+    ],
+    "planner_type": "deterministic task router with evidence-dependent tool decisions"
+  },
+  "trace": [
+    {
+      "state": "plan",
+      "tool": "planner",
+      "input": "what previous work do they also look at?",
+      "output": {
+        "task": "qa",
+        "question": "what previous work do they also look at?",
+        "jobs": [
+          {
+            "paper_id": "1904.02306",
+            "dimension": "question",
+            "query": "what previous work do they also look at?",
+            "section": null
+          }
+        ],
+        "steps": [
+          "plan",
+          "retrieve",
+          "verify",
+          "retry_if_missing",
+          "synthesize",
+          "validate_citations"
+        ],
+        "planner_type": "deterministic task router with evidence-dependent tool decisions"
+      }
+    },
+    {
+      "state": "retrieve",
+      "tool": "research_retrieval",
+      "input": {
+        "paper_id": "1904.02306",
+        "dimension": "question",
+        "query": "what previous work do they also look at?",
+        "section": null,
+        "method": "dense"
+      },
+      "output": [
+        {
+          "chunk_id": "1904.02306:c0044",
+          "score": 0.22067058086395264
+        },
+        {
+          "chunk_id": "1904.02306:c0034",
+          "score": 0.20770862698554993
+        },
+        {
+          "chunk_id": "1904.02306:c0035",
+          "score": 0.1653009057044983
+        },
+        {
+          "chunk_id": "1904.02306:c0027",
+          "score": 0.1398032009601593
+        },
+        {
+          "chunk_id": "1904.02306:c0045",
+          "score": 0.13493749499320984
+        }
+      ]
+    },
+    {
+      "state": "verify",
+      "tool": "evidence_verification",
+      "input": {
+        "paper_id": "1904.02306",
+        "dimension": "question"
+      },
+      "output": {
+        "sufficient": false,
+        "rejected_ids": [
+          "1904.02306:c0044",
+          "1904.02306:c0034",
+          "1904.02306:c0035",
+          "1904.02306:c0027",
+          "1904.02306:c0045"
+        ],
+        "reason": "No sufficiently relevant textual evidence.",
+        "threshold": 0.25,
+        "check_type": "lexical overlap OR embedding cosine; not entailment"
+      }
+    },
+    {
+      "state": "retry",
+      "tool": "research_retrieval",
+      "input": {
+        "query": "what previous work do they also look at? question",
+        "paper_id": "1904.02306"
+      },
+      "output": {
+        "retrieved_ids": [
+          "1904.02306:c0044",
+          "1904.02306:c0034",
+          "1904.02306:c0035",
+          "1904.02306:c0045",
+          "1904.02306:c0027",
+          "1904.02306:c0012",
+          "1904.02306:c0043",
+          "1904.02306:c0011",
+          "1904.02306:c0040",
+          "1904.02306:c0009"
+        ],
+        "sufficient": false
+      }
+    },
+    {
+      "state": "synthesize",
+      "tool": "answer_generation",
+      "input": {
+        "chunk_ids": []
+      },
+      "output": {
+        "raw_answer": "Insufficient evidence in the selected paper(s) to answer this question.",
+        "fallback": false
+      }
+    },
+    {
+      "state": "validate_citations",
+      "tool": "citation_validator",
+      "output": {
+        "valid": true,
+        "cited_ids": [],
+        "invalid_ids": []
+      }
+    }
+  ],
+  "coverage": [
+    {
+      "paper_id": "1904.02306",
+      "dimension": "question",
+      "found": false
+    }
+  ],
+  "retry_count": 1,
+  "elapsed_seconds": 0.03,
+  "verification_enabled": true,
+  "trace_id": "0db0f18155d5",
+  "timestamp_utc": "2026-12-18T13:43:43.647261+00:00"
+}

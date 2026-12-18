@@ -1,0 +1,171 @@
+{
+  "answer": "Insufficient evidence in the selected paper(s) to answer this question.",
+  "raw_answer": "Insufficient evidence in the selected paper(s) to answer this question.",
+  "sources": {},
+  "abstained": true,
+  "citation_validation": {
+    "valid": true,
+    "cited_ids": [],
+    "invalid_ids": []
+  },
+  "fallback": false,
+  "plan": {
+    "task": "qa",
+    "question": "How much data do they manage to gather online?",
+    "jobs": [
+      {
+        "paper_id": "1806.09652",
+        "dimension": "question",
+        "query": "How much data do they manage to gather online?",
+        "section": null
+      }
+    ],
+    "steps": [
+      "plan",
+      "retrieve",
+      "verify",
+      "retry_if_missing",
+      "synthesize",
+      "validate_citations"
+    ],
+    "planner_type": "deterministic task router with evidence-dependent tool decisions"
+  },
+  "trace": [
+    {
+      "state": "plan",
+      "tool": "planner",
+      "input": "How much data do they manage to gather online?",
+      "output": {
+        "task": "qa",
+        "question": "How much data do they manage to gather online?",
+        "jobs": [
+          {
+            "paper_id": "1806.09652",
+            "dimension": "question",
+            "query": "How much data do they manage to gather online?",
+            "section": null
+          }
+        ],
+        "steps": [
+          "plan",
+          "retrieve",
+          "verify",
+          "retry_if_missing",
+          "synthesize",
+          "validate_citations"
+        ],
+        "planner_type": "deterministic task router with evidence-dependent tool decisions"
+      }
+    },
+    {
+      "state": "retrieve",
+      "tool": "research_retrieval",
+      "input": {
+        "paper_id": "1806.09652",
+        "dimension": "question",
+        "query": "How much data do they manage to gather online?",
+        "section": null,
+        "method": "dense"
+      },
+      "output": [
+        {
+          "chunk_id": "1806.09652:c0016",
+          "score": 0.19057148694992065
+        },
+        {
+          "chunk_id": "1806.09652:c0026",
+          "score": 0.18791650235652924
+        },
+        {
+          "chunk_id": "1806.09652:c0025",
+          "score": 0.18789729475975037
+        },
+        {
+          "chunk_id": "1806.09652:c0001",
+          "score": 0.17057806253433228
+        },
+        {
+          "chunk_id": "1806.09652:c0008",
+          "score": 0.13211853802204132
+        }
+      ]
+    },
+    {
+      "state": "verify",
+      "tool": "evidence_verification",
+      "input": {
+        "paper_id": "1806.09652",
+        "dimension": "question"
+      },
+      "output": {
+        "sufficient": false,
+        "rejected_ids": [
+          "1806.09652:c0016",
+          "1806.09652:c0026",
+          "1806.09652:c0025",
+          "1806.09652:c0001",
+          "1806.09652:c0008"
+        ],
+        "reason": "No sufficiently relevant textual evidence.",
+        "threshold": 0.25,
+        "check_type": "lexical overlap OR embedding cosine; not entailment"
+      }
+    },
+    {
+      "state": "retry",
+      "tool": "research_retrieval",
+      "input": {
+        "query": "How much data do they manage to gather online? question",
+        "paper_id": "1806.09652"
+      },
+      "output": {
+        "retrieved_ids": [
+          "1806.09652:c0025",
+          "1806.09652:c0026",
+          "1806.09652:c0016",
+          "1806.09652:c0001",
+          "1806.09652:c0021",
+          "1806.09652:c0008",
+          "1806.09652:c0027",
+          "1806.09652:c0002",
+          "1806.09652:c0000",
+          "1806.09652:c0013"
+        ],
+        "sufficient": false
+      }
+    },
+    {
+      "state": "synthesize",
+      "tool": "answer_generation",
+      "input": {
+        "chunk_ids": []
+      },
+      "output": {
+        "raw_answer": "Insufficient evidence in the selected paper(s) to answer this question.",
+        "fallback": false,
+        "citation_mode": "abstention"
+      }
+    },
+    {
+      "state": "validate_citations",
+      "tool": "citation_validator",
+      "output": {
+        "valid": true,
+        "cited_ids": [],
+        "invalid_ids": []
+      }
+    }
+  ],
+  "coverage": [
+    {
+      "paper_id": "1806.09652",
+      "dimension": "question",
+      "found": false
+    }
+  ],
+  "retry_count": 1,
+  "elapsed_seconds": 0.027,
+  "verification_enabled": true,
+  "trace_id": "25462125a79f",
+  "timestamp_utc": "2026-12-18T13:59:56.625319+00:00"
+}

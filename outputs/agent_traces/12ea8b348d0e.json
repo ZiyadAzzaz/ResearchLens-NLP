@@ -1,0 +1,184 @@
+{
+  "answer": "Baselines refer to the starting point or baseline for a comparison or evaluation.\n\nRetrieved context: [E1]",
+  "answer_body": "Baselines refer to the starting point or baseline for a comparison or evaluation.",
+  "raw_answer": "Baselines refer to the starting point or baseline for a comparison or evaluation.",
+  "sources": {
+    "E1": {
+      "chunk_id": "1908.02284:c0020",
+      "paper_id": "1908.02284",
+      "paper_title": "Two-stage Training for Chinese Dialect Recognition",
+      "section": "Figure/table caption",
+      "paragraph_ids": [
+        "1908.02284:caption1"
+      ],
+      "paragraph_texts": {
+        "1908.02284:caption1": "Table 1: Our ResNet14 structure, which has only 5.36 million parameters compared to the standard ResNet-18 (11.26 million)"
+      },
+      "page_number": null,
+      "token_count": 31,
+      "text": "Table 1: Our ResNet14 structure, which has only 5.36 million parameters compared to the standard ResNet-18 (11.26 million)",
+      "score": 0.2518988251686096,
+      "dense_score": 0.2518988251686096,
+      "bm25_score": 0.9279575890983309,
+      "method": "dense"
+    }
+  },
+  "abstained": false,
+  "citation_mode": "context_provenance",
+  "claim_support_verified": false,
+  "citation_validation": {
+    "valid": true,
+    "cited_ids": [
+      "E1"
+    ],
+    "invalid_ids": [],
+    "check": "identifier membership, not semantic entailment"
+  },
+  "raw_citation_validation": {
+    "valid": false,
+    "cited_ids": [],
+    "invalid_ids": [],
+    "check": "identifier membership, not semantic entailment"
+  },
+  "fallback": false,
+  "plan": {
+    "task": "qa",
+    "question": "what are the baselines?",
+    "jobs": [
+      {
+        "paper_id": "1908.02284",
+        "dimension": "question",
+        "query": "what are the baselines?",
+        "section": null
+      }
+    ],
+    "steps": [
+      "plan",
+      "retrieve",
+      "verify",
+      "retry_if_missing",
+      "synthesize",
+      "validate_citations"
+    ],
+    "planner_type": "deterministic task router with evidence-dependent tool decisions"
+  },
+  "trace": [
+    {
+      "state": "plan",
+      "tool": "planner",
+      "input": "what are the baselines?",
+      "output": {
+        "task": "qa",
+        "question": "what are the baselines?",
+        "jobs": [
+          {
+            "paper_id": "1908.02284",
+            "dimension": "question",
+            "query": "what are the baselines?",
+            "section": null
+          }
+        ],
+        "steps": [
+          "plan",
+          "retrieve",
+          "verify",
+          "retry_if_missing",
+          "synthesize",
+          "validate_citations"
+        ],
+        "planner_type": "deterministic task router with evidence-dependent tool decisions"
+      }
+    },
+    {
+      "state": "retrieve",
+      "tool": "research_retrieval",
+      "input": {
+        "paper_id": "1908.02284",
+        "dimension": "question",
+        "query": "what are the baselines?",
+        "section": null,
+        "method": "dense"
+      },
+      "output": [
+        {
+          "chunk_id": "1908.02284:c0020",
+          "score": 0.2518988251686096
+        },
+        {
+          "chunk_id": "1908.02284:c0012",
+          "score": 0.2112409472465515
+        },
+        {
+          "chunk_id": "1908.02284:c0022",
+          "score": 0.20469118654727936
+        },
+        {
+          "chunk_id": "1908.02284:c0019",
+          "score": 0.19752652943134308
+        },
+        {
+          "chunk_id": "1908.02284:c0027",
+          "score": 0.1944449543952942
+        }
+      ]
+    },
+    {
+      "state": "verify",
+      "tool": "evidence_verification",
+      "input": {
+        "paper_id": "1908.02284",
+        "dimension": "question"
+      },
+      "output": {
+        "sufficient": true,
+        "rejected_ids": [
+          "1908.02284:c0012",
+          "1908.02284:c0022",
+          "1908.02284:c0019",
+          "1908.02284:c0027"
+        ],
+        "reason": "Relevant text and valid source metadata found.",
+        "threshold": 0.25,
+        "check_type": "lexical overlap OR embedding cosine; not entailment"
+      }
+    },
+    {
+      "state": "synthesize",
+      "tool": "answer_generation",
+      "input": {
+        "chunk_ids": [
+          "1908.02284:c0020"
+        ]
+      },
+      "output": {
+        "raw_answer": "Baselines refer to the starting point or baseline for a comparison or evaluation.",
+        "fallback": false,
+        "citation_mode": "context_provenance"
+      }
+    },
+    {
+      "state": "validate_citations",
+      "tool": "citation_validator",
+      "output": {
+        "valid": true,
+        "cited_ids": [
+          "E1"
+        ],
+        "invalid_ids": [],
+        "check": "identifier membership, not semantic entailment"
+      }
+    }
+  ],
+  "coverage": [
+    {
+      "paper_id": "1908.02284",
+      "dimension": "question",
+      "found": true
+    }
+  ],
+  "retry_count": 0,
+  "elapsed_seconds": 6.128,
+  "verification_enabled": true,
+  "trace_id": "12ea8b348d0e",
+  "timestamp_utc": "2026-12-18T13:57:18.197840+00:00"
+}

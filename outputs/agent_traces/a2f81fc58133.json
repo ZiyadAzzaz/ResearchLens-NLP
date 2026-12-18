@@ -1,0 +1,251 @@
+{
+  "answer": "Insufficient evidence in the selected paper(s) to answer this question.",
+  "raw_answer": "Insufficient evidence.",
+  "sources": {
+    "E1": {
+      "chunk_id": "1906.04287:c0002",
+      "paper_id": "1906.04287",
+      "paper_title": "Chinese Embedding via Stroke and Glyph Information: A Dual-channel View",
+      "section": "Introduction",
+      "paragraph_ids": [
+        "1906.04287:s1:p1",
+        "1906.04287:s1:p2",
+        "1906.04287:s1:p3"
+      ],
+      "paragraph_texts": {
+        "1906.04287:s1:p1": "UTF8gbsn With the gradual exploration of the semantic features of Chinese, scholars have found that not only words and characters are important semantic carriers, but also stroke feature of Chinese characters is crucial for inferring semantics BIBREF3 . Actually, a Chinese word usually consists of several characters, and each character can be further decomposed into a stroke sequence which is certain and changeless, and this kind of stroke sequence is very similar to the construction of English words. In Chinese, a particular sequence of strokes can reflect the inherent semantics. As shown in the upper half of Figure FIGREF3 , the Chinese character “驾\" (drive) can be decomposed into a sequence of eight strokes, where the last three strokes together correspond to a root character “马\" (horse) similar to the root “clar\" of English word “declare\" and “clarify\".",
+        "1906.04287:s1:p2": "Moreover, Chinese is a language originated from Oracle Bone Inscriptions (a kind of hieroglyphics). Its character glyphs have a spatial structure similar to graphs which can convey abundant semantics BIBREF4 . Additionally, the critical reason why Chinese characters are so rich in morphological information is that they are composed of basic strokes in a 2-D spatial order. However, different spatial configurations of strokes may lead to different semantics. As shown in the lower half of Figure 1, three Chinese characters “入\" (enter), “八\" (eight) and “人\" (man) share exactly a common stroke sequence, but they have completely different semantics because of their different spatial configurations.",
+        "1906.04287:s1:p3": "In addition, some biological investigations have confirmed that there are actually two processing channels for Chinese language. Specifically, Chinese readers not only activate the left brain which is a dominant hemisphere in processing alphabetic languages BIBREF5 , BIBREF6 , BIBREF7 , but also activate the areas of the right brain that are responsible for image processing and spatial information at the same time BIBREF8 . Therefore, we argue that the morphological information of characters in Chinese consists of two parts, i.e., the sequential information hidden in root-like strokes order, and the spatial information hidden in graph-like character glyphs. Along this line, we propose a novel Dual-channel Word Embedding (DWE) model for Chinese to realize the joint learning of sequential and spatial information in characters. Finally, we evaluate DWE on two representative tasks, where the experimental results exactly validate the superiority of DWE in capturing the morphological information of Chinese."
+      },
+      "page_number": null,
+      "token_count": 220,
+      "text": "Chinese character “驾\" (drive) can be decomposed into a sequence of eight strokes, where the last three strokes together correspond to a root character “马\" (horse) similar to the root “clar\" of English word “declare\" and “clarify\".\n\nMoreover, Chinese is a language originated from Oracle Bone Inscriptions (a kind of hieroglyphics). Its character glyphs have a spatial structure similar to graphs which can convey abundant semantics BIBREF4 . Additionally, the critical reason why Chinese characters are so rich in morphological information is that they are composed of basic strokes in a 2-D spatial order. However, different spatial configurations of strokes may lead to different semantics. As shown in the lower half of Figure 1, three Chinese characters “入\" (enter), “八\" (eight) and “人\" (man) share exactly a common stroke sequence, but they have completely different semantics because of their different spatial configurations.\n\nIn addition, some biological investigations have confirmed that there are actually two processing channels for Chinese language. Specifically, Chinese readers not",
+      "score": 0.4811352491378784,
+      "dense_score": 0.4811352491378784,
+      "bm25_score": 2.7793223946226098,
+      "method": "dense"
+    },
+    "E2": {
+      "chunk_id": "1906.04287:c0017",
+      "paper_id": "1906.04287",
+      "paper_title": "Chinese Embedding via Stroke and Glyph Information: A Dual-channel View",
+      "section": "Conclusions",
+      "paragraph_ids": [
+        "1906.04287:s9:p0"
+      ],
+      "paragraph_texts": {
+        "1906.04287:s9:p0": "In this article, we first analyzed the similarities and differences in terms of morphology between alphabetical languages and Chinese. Then, we delved deeper into the particularity of Chinese morphology and proposed our DWE model by taking into account the sequential information of strokes order and the spatial information of glyphs. Through the evaluation on two representative tasks, our model shows its superiority in capturing the morphological information of Chinese."
+      },
+      "page_number": null,
+      "token_count": 81,
+      "text": "In this article, we first analyzed the similarities and differences in terms of morphology between alphabetical languages and Chinese. Then, we delved deeper into the particularity of Chinese morphology and proposed our DWE model by taking into account the sequential information of strokes order and the spatial information of glyphs. Through the evaluation on two representative tasks, our model shows its superiority in capturing the morphological information of Chinese.",
+      "score": 0.4298297166824341,
+      "dense_score": 0.4298297166824341,
+      "bm25_score": 2.05273148254389,
+      "method": "dense"
+    },
+    "E3": {
+      "chunk_id": "1906.04287:c0006",
+      "paper_id": "1906.04287",
+      "paper_title": "Chinese Embedding via Stroke and Glyph Information: A Dual-channel View",
+      "section": "DWE Model",
+      "paragraph_ids": [
+        "1906.04287:s4:p0",
+        "1906.04287:s4:p1"
+      ],
+      "paragraph_texts": {
+        "1906.04287:s4:p0": "As we mentioned earlier, it is reasonable and imperative to learn Chinese word embeddings from two channels, i.e., a sequential stroke n-gram channel and a spatial glyph channel. Inspired by the previous works BIBREF14 , BIBREF18 , BIBREF4 , BIBREF19 , we propose to combine the representation of Chinese words with the representation of characters to obtain finer-grained semantics, so that unknown words can be identified and their relationship with other known Chinese characters can be found by distinguishing the common stroke sequences or character glyph they share.",
+        "1906.04287:s4:p1": "UTF8gbsn Our DWE model is shown in Figure FIGREF9 . For an arbitrary Chinese word INLINEFORM0 , e.g., “驾车\", it will be firstly decomposed into several characters, e.g., “驾\" and “车\", and each of the characters will be further processed in a dual-channel character embedding sub-module to refine its morphological information. In sequential channel, each character can be decomposed into a stroke sequence according to the criteria of Chinese writing system as shown in Figure FIGREF3 . After retrieving the stroke sequence, we add special boundary symbols INLINEFORM1 and INLINEFORM2 at the beginning and end of it and adopt an efficient approach by utilizing the stroke n-gram method BIBREF3 to extract strokes order information for each character. More precisely, we firstly scan each character throughout the training corpus and obtain a stroke n-gram dictionary INLINEFORM3 . Then, we use INLINEFORM4 to denote the collection of stroke n-grams of each character INLINEFORM5 in INLINEFORM6 . While in spatial channel, to capture the semantics hidden in glyphs, we render the glyph INLINEFORM7 for each character INLINEFORM8 and apply a well-known CNN structure, LeNet BIBREF20 , to process each character glyph, which is also helpful to distinguish between those characters that are identical in strokes."
+      },
+      "page_number": null,
+      "token_count": 220,
+      "text": "As we mentioned earlier, it is reasonable and imperative to learn Chinese word embeddings from two channels, i.e., a sequential stroke n-gram channel and a spatial glyph channel. Inspired by the previous works BIBREF14 , BIBREF18 , BIBREF4 , BIBREF19 , we propose to combine the representation of Chinese words with the representation of characters to obtain finer-grained semantics, so that unknown words can be identified and their relationship with other known Chinese characters can be found by distinguishing the common stroke sequences or character glyph they share.\n\nUTF8gbsn Our DWE model is shown in Figure FIGREF9 . For an arbitrary Chinese word INLINEFORM0 , e.g., “驾车\", it will be firstly decomposed into several characters, e.g., “驾\" and “车\", and each of the characters will be further processed in a dual-channel character embedding sub-module to refine its morphological information. In sequential channel, each character can be deco",
+      "score": 0.40535688400268555,
+      "dense_score": 0.40535688400268555,
+      "bm25_score": 1.7159124846751084,
+      "method": "dense"
+    },
+    "E4": {
+      "chunk_id": "1906.04287:c0005",
+      "paper_id": "1906.04287",
+      "paper_title": "Chinese Embedding via Stroke and Glyph Information: A Dual-channel View",
+      "section": "Embedding for Chinese Language",
+      "paragraph_ids": [
+        "1906.04287:s3:p0"
+      ],
+      "paragraph_texts": {
+        "1906.04287:s3:p0": "The complexity of Chinese itself has given birth to a lot of research on Chinese embedding, including the utilization of character features BIBREF14 and radicals BIBREF15 , BIBREF16 , BIBREF17 . Considering the 2-D graphic structure of Chinese characters, Su and Lee su2017learning creatively proposed to enhance word representations by character glyphs. Lately, Cao et al. cao2018cw2vec proposed that a Chinese word can be decomposed into a sequence of strokes which correspond to subwords in English, and Wu et al. wu2019glyce designed a Tianzige-CNN to model the spatial structure of Chinese characters from the perspective of image processing. However, their methods are either somewhat loose for the stroke criteria or unable to capture the interactions between strokes and character glyphs."
+      },
+      "page_number": null,
+      "token_count": 174,
+      "text": "The complexity of Chinese itself has given birth to a lot of research on Chinese embedding, including the utilization of character features BIBREF14 and radicals BIBREF15 , BIBREF16 , BIBREF17 . Considering the 2-D graphic structure of Chinese characters, Su and Lee su2017learning creatively proposed to enhance word representations by character glyphs. Lately, Cao et al. cao2018cw2vec proposed that a Chinese word can be decomposed into a sequence of strokes which correspond to subwords in English, and Wu et al. wu2019glyce designed a Tianzige-CNN to model the spatial structure of Chinese characters from the perspective of image processing. However, their methods are either somewhat loose for the stroke criteria or unable to capture the interactions between strokes and character glyphs.",
+      "score": 0.40302538871765137,
+      "dense_score": 0.40302538871765137,
+      "bm25_score": 2.5816563194833,
+      "method": "dense"
+    },
+    "E5": {
+      "chunk_id": "1906.04287:c0001",
+      "paper_id": "1906.04287",
+      "paper_title": "Chinese Embedding via Stroke and Glyph Information: A Dual-channel View",
+      "section": "Introduction",
+      "paragraph_ids": [
+        "1906.04287:s1:p0",
+        "1906.04287:s1:p1"
+      ],
+      "paragraph_texts": {
+        "1906.04287:s1:p0": "Word embeddings are fixed-length vector representations for words BIBREF0 , BIBREF1 . In recent years, the morphology of words is drawing more and more attention BIBREF2 , especially for Chinese whose writing system is based on logograms.",
+        "1906.04287:s1:p1": "UTF8gbsn With the gradual exploration of the semantic features of Chinese, scholars have found that not only words and characters are important semantic carriers, but also stroke feature of Chinese characters is crucial for inferring semantics BIBREF3 . Actually, a Chinese word usually consists of several characters, and each character can be further decomposed into a stroke sequence which is certain and changeless, and this kind of stroke sequence is very similar to the construction of English words. In Chinese, a particular sequence of strokes can reflect the inherent semantics. As shown in the upper half of Figure FIGREF3 , the Chinese character “驾\" (drive) can be decomposed into a sequence of eight strokes, where the last three strokes together correspond to a root character “马\" (horse) similar to the root “clar\" of English word “declare\" and “clarify\"."
+      },
+      "page_number": null,
+      "token_count": 220,
+      "text": "Word embeddings are fixed-length vector representations for words BIBREF0 , BIBREF1 . In recent years, the morphology of words is drawing more and more attention BIBREF2 , especially for Chinese whose writing system is based on logograms.\n\nUTF8gbsn With the gradual exploration of the semantic features of Chinese, scholars have found that not only words and characters are important semantic carriers, but also stroke feature of Chinese characters is crucial for inferring semantics BIBREF3 . Actually, a Chinese word usually consists of several characters, and each character can be further decomposed into a stroke sequence which is certain and changeless, and this kind of stroke sequence is very similar to the construction of English words. In Chinese, a particular sequence of strokes can reflect the inherent semantics. As shown in the upper half of Figure FIGREF3 , the Chinese character “驾\" (drive) can be decomposed into a sequence of eight strokes, where the last three strokes together correspond to a root character “马\" (horse) similar to the",
+      "score": 0.3856504559516907,
+      "dense_score": 0.3856504559516907,
+      "bm25_score": 2.722222584339849,
+      "method": "dense"
+    }
+  },
+  "abstained": true,
+  "citation_validation": {
+    "valid": true,
+    "cited_ids": [],
+    "invalid_ids": []
+  },
+  "fallback": false,
+  "plan": {
+    "task": "qa",
+    "question": "What dialects of Chinese are explored?",
+    "jobs": [
+      {
+        "paper_id": "1906.04287",
+        "dimension": "question",
+        "query": "What dialects of Chinese are explored?",
+        "section": null
+      }
+    ],
+    "steps": [
+      "plan",
+      "retrieve",
+      "verify",
+      "retry_if_missing",
+      "synthesize",
+      "validate_citations"
+    ],
+    "planner_type": "deterministic task router with evidence-dependent tool decisions"
+  },
+  "trace": [
+    {
+      "state": "plan",
+      "tool": "planner",
+      "input": "What dialects of Chinese are explored?",
+      "output": {
+        "task": "qa",
+        "question": "What dialects of Chinese are explored?",
+        "jobs": [
+          {
+            "paper_id": "1906.04287",
+            "dimension": "question",
+            "query": "What dialects of Chinese are explored?",
+            "section": null
+          }
+        ],
+        "steps": [
+          "plan",
+          "retrieve",
+          "verify",
+          "retry_if_missing",
+          "synthesize",
+          "validate_citations"
+        ],
+        "planner_type": "deterministic task router with evidence-dependent tool decisions"
+      }
+    },
+    {
+      "state": "retrieve",
+      "tool": "research_retrieval",
+      "input": {
+        "paper_id": "1906.04287",
+        "dimension": "question",
+        "query": "What dialects of Chinese are explored?",
+        "section": null,
+        "method": "dense"
+      },
+      "output": [
+        {
+          "chunk_id": "1906.04287:c0002",
+          "score": 0.4811352491378784
+        },
+        {
+          "chunk_id": "1906.04287:c0017",
+          "score": 0.4298297166824341
+        },
+        {
+          "chunk_id": "1906.04287:c0006",
+          "score": 0.40535688400268555
+        },
+        {
+          "chunk_id": "1906.04287:c0005",
+          "score": 0.40302538871765137
+        },
+        {
+          "chunk_id": "1906.04287:c0001",
+          "score": 0.3856504559516907
+        }
+      ]
+    },
+    {
+      "state": "verify",
+      "tool": "evidence_verification",
+      "input": {
+        "paper_id": "1906.04287",
+        "dimension": "question"
+      },
+      "output": {
+        "sufficient": true,
+        "rejected_ids": [],
+        "reason": "Relevant text and valid source metadata found.",
+        "threshold": 0.25,
+        "check_type": "lexical overlap OR embedding cosine; not entailment"
+      }
+    },
+    {
+      "state": "synthesize",
+      "tool": "answer_generation",
+      "input": {
+        "chunk_ids": [
+          "1906.04287:c0002",
+          "1906.04287:c0017",
+          "1906.04287:c0006",
+          "1906.04287:c0005",
+          "1906.04287:c0001"
+        ]
+      },
+      "output": {
+        "raw_answer": "Insufficient evidence.",
+        "fallback": false
+      }
+    },
+    {
+      "state": "validate_citations",
+      "tool": "citation_validator",
+      "output": {
+        "valid": true,
+        "cited_ids": [],
+        "invalid_ids": []
+      }
+    }
+  ],
+  "coverage": [
+    {
+      "paper_id": "1906.04287",
+      "dimension": "question",
+      "found": true
+    }
+  ],
+  "retry_count": 0,
+  "elapsed_seconds": 8.965,
+  "verification_enabled": true,
+  "trace_id": "a2f81fc58133",
+  "timestamp_utc": "2026-12-18T13:38:27.545575+00:00"
+}

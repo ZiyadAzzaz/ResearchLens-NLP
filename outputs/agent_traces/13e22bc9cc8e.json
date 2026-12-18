@@ -1,0 +1,291 @@
+{
+  "answer": "General textual features\n\nRetrieved context: [E1] [E2] [E3] [E4] [E5]",
+  "answer_body": "General textual features",
+  "raw_answer": "General textual features",
+  "sources": {
+    "E1": {
+      "chunk_id": "1805.04558:c0017",
+      "paper_id": "1805.04558",
+      "paper_title": "NRC-Canada at SMM4H Shared Task: Classifying Tweets Mentioning Adverse Drug Reactions and Medication Intake",
+      "section": "Features",
+      "paragraph_ids": [
+        "1805.04558:s5:p16",
+        "1805.04558:s5:p18",
+        "1805.04558:s5:p19",
+        "1805.04558:s5:p20",
+        "1805.04558:s5:p22",
+        "1805.04558:s5:p24",
+        "1805.04558:s5:p26"
+      ],
+      "paragraph_texts": {
+        "1805.04558:s5:p16": "Twitter-specific features: the number of tokens with all characters in upper case, the number of hashtags, presence of positive and negative emoticons, whether the last token is a positive or negative emoticon, the number of elongated words (e.g., soooo);",
+        "1805.04558:s5:p18": "Punctuation: presence of exclamation and question marks, whether the last token contains an exclamation or question mark.",
+        "1805.04558:s5:p19": "Domain-Specific Features",
+        "1805.04558:s5:p20": "To generate domain-specific features, we used the following domain resources:",
+        "1805.04558:s5:p22": "Medication list: we compiled a medication list by selecting all one-word medication names from RxNorm (e.g, acetaminophen, nicorette, zoloft) since most of the medications mentioned in the training datasets were one-word strings.",
+        "1805.04558:s5:p24": "Pronoun Lexicon: we compiled a lexicon of first-person pronouns (e.g., I, ours, we'll), second-person pronouns (e.g., you, yourself), and third-person pronouns (e.g., them, mom's, parents').",
+        "1805.04558:s5:p26": "ADR Lexicon: a list of 13,699 ADR concepts compiled from COSTART, SIDER, CHV, and drug-related tweets by the DIEGO lab; BIBREF16"
+      },
+      "page_number": null,
+      "token_count": 220,
+      "text": "presence of positive and negative emoticons, whether the last token is a positive or negative emoticon, the number of elongated words (e.g., soooo);\n\nPunctuation: presence of exclamation and question marks, whether the last token contains an exclamation or question mark.\n\nDomain-Specific Features\n\nTo generate domain-specific features, we used the following domain resources:\n\nMedication list: we compiled a medication list by selecting all one-word medication names from RxNorm (e.g, acetaminophen, nicorette, zoloft) since most of the medications mentioned in the training datasets were one-word strings.\n\nPronoun Lexicon: we compiled a lexicon of first-person pronouns (e.g., I, ours, we'll), second-person pronouns (e.g., you, yourself), and third-person pronouns (e.g., them, mom's, parents').\n\nADR Lexicon: a list of 13,699",
+      "score": 0.38816383481025696,
+      "dense_score": 0.38816383481025696,
+      "bm25_score": 2.7519066100233984,
+      "method": "dense"
+    },
+    "E2": {
+      "chunk_id": "1805.04558:c0027",
+      "paper_id": "1805.04558",
+      "paper_title": "NRC-Canada at SMM4H Shared Task: Classifying Tweets Mentioning Adverse Drug Reactions and Medication Intake",
+      "section": "Results and Discussion",
+      "paragraph_ids": [
+        "1805.04558:s7:p3"
+      ],
+      "paragraph_texts": {
+        "1805.04558:s7:p3": "To investigate the impact of each feature group on the overall performance, we conduct ablation experiments where we repeat the same classification process but remove one feature group at a time. Table TABREF40 shows the results of these ablation experiments for our best system (submission 1). Comparing the two major groups of features, general textual features (row b) and domain-specific features (row c), we observe that they both have a substantial impact on the performance. Removing one of these groups leads to a two percentage points drop in INLINEFORM0 . The general textual features mostly affect recall of the ADR class (row b) while the domain-specific features impact precision (row c). Among the general textual features, the most influential feature is general-domain word embeddings (row b.2). Among the domain-specific features, INLINEFORM1 -grams generalized over domain terms (row c.1) and domain word embeddings (row c.3) provide noticeable contribution to the overall performance. In the Appendix, we provide a list of top 25 INLINEFORM2 -gram features (including INLINEFORM3 -grams generalized over domain terms) ranked by their importance in separating the two classes."
+      },
+      "page_number": null,
+      "token_count": 220,
+      "text": "impact of each feature group on the overall performance, we conduct ablation experiments where we repeat the same classification process but remove one feature group at a time. Table TABREF40 shows the results of these ablation experiments for our best system (submission 1). Comparing the two major groups of features, general textual features (row b) and domain-specific features (row c), we observe that they both have a substantial impact on the performance. Removing one of these groups leads to a two percentage points drop in INLINEFORM0 . The general textual features mostly affect recall of the ADR class (row b) while the domain-specific features impact precision (row c). Among the general textual features, the most influential feature is general-domain word embeddings (row b.2). Among the domain-specific features, INLINEFORM1 -grams generalized over domain terms (row c.1) and domain word embeddings (row c.3) provide noticeable contribution to the overall performance. In the Appendix, we provide a list of top 25 INLINEFORM2",
+      "score": 0.37607958912849426,
+      "dense_score": 0.37607958912849426,
+      "bm25_score": 5.884702748893118,
+      "method": "dense"
+    },
+    "E3": {
+      "chunk_id": "1805.04558:c0041",
+      "paper_id": "1805.04558",
+      "paper_title": "NRC-Canada at SMM4H Shared Task: Classifying Tweets Mentioning Adverse Drug Reactions and Medication Intake",
+      "section": "Figure/table caption",
+      "paragraph_ids": [
+        "1805.04558:caption2"
+      ],
+      "paragraph_texts": {
+        "1805.04558:caption2": "Table 3: Feature sets and parameters for the three official submissions for Task 1 and Task 2. Xspecifies the features included in the classification model; ’-’ specifies the features not included."
+      },
+      "page_number": null,
+      "token_count": 40,
+      "text": "Table 3: Feature sets and parameters for the three official submissions for Task 1 and Task 2. Xspecifies the features included in the classification model; ’-’ specifies the features not included.",
+      "score": 0.3409826457500458,
+      "dense_score": 0.3409826457500458,
+      "bm25_score": 1.2831991918266108,
+      "method": "dense"
+    },
+    "E4": {
+      "chunk_id": "1805.04558:c0015",
+      "paper_id": "1805.04558",
+      "paper_title": "NRC-Canada at SMM4H Shared Task: Classifying Tweets Mentioning Adverse Drug Reactions and Medication Intake",
+      "section": "Features",
+      "paragraph_ids": [
+        "1805.04558:s5:p0",
+        "1805.04558:s5:p1",
+        "1805.04558:s5:p2",
+        "1805.04558:s5:p4",
+        "1805.04558:s5:p6",
+        "1805.04558:s5:p8",
+        "1805.04558:s5:p10"
+      ],
+      "paragraph_texts": {
+        "1805.04558:s5:p0": "The classification model leverages a variety of general textual features as well as sentiment and domain-specific features described below. Many features were inspired by previous work on ADR BIBREF12 , BIBREF8 , BIBREF9 and our work on sentiment analysis (such as the winning system in the SemEval-2013 task on sentiment analysis in Twitter BIBREF13 and best performing stance detection system BIBREF14 ).",
+        "1805.04558:s5:p1": "General Textual Features",
+        "1805.04558:s5:p2": "The following surface-form features were used:",
+        "1805.04558:s5:p4": "INLINEFORM0 -grams: word INLINEFORM1 -grams (contiguous sequences of INLINEFORM2 tokens), non-contiguous word INLINEFORM3 -grams ( INLINEFORM4 -grams with one token replaced by *), character INLINEFORM5 -grams (contiguous sequences of INLINEFORM6 characters), unigram stems obtained with the Porter stemming algorithm;",
+        "1805.04558:s5:p6": "General-domain word embeddings:",
+        "1805.04558:s5:p8": "dense word representations generated with word2vec on ten million English-language tweets, summed over all tokens in the tweet,",
+        "1805.04558:s5:p10": "word embeddings distributed as part of ConceptNet 5.5 BIBREF15 , summed over all tokens in the tweet;"
+      },
+      "page_number": null,
+      "token_count": 220,
+      "text": "The classification model leverages a variety of general textual features as well as sentiment and domain-specific features described below. Many features were inspired by previous work on ADR BIBREF12 , BIBREF8 , BIBREF9 and our work on sentiment analysis (such as the winning system in the SemEval-2013 task on sentiment analysis in Twitter BIBREF13 and best performing stance detection system BIBREF14 ).\n\nGeneral Textual Features\n\nThe following surface-form features were used:\n\nINLINEFORM0 -grams: word INLINEFORM1 -grams (contiguous sequences of INLINEFORM2 tokens), non-contiguous word INLINEFORM3 -grams ( INLINEFORM4 -grams with one token replaced by *), character INLINEFORM5 -grams (contiguous sequences of INLINEFORM6 characters), unigram stems obtained with the Porter stemming algorithm;\n\nGeneral-domain word embeddings:\n\ndense word representations generated with word2vec on ten million English-language tweets, summed over all tokens in the tweet,\n\nword embeddings distributed as",
+      "score": 0.3354116678237915,
+      "dense_score": 0.3354116678237915,
+      "bm25_score": 3.6946668896935453,
+      "method": "dense"
+    },
+    "E5": {
+      "chunk_id": "1805.04558:c0010",
+      "paper_id": "1805.04558",
+      "paper_title": "NRC-Canada at SMM4H Shared Task: Classifying Tweets Mentioning Adverse Drug Reactions and Medication Intake",
+      "section": "System Description",
+      "paragraph_ids": [
+        "1805.04558:s3:p0"
+      ],
+      "paragraph_texts": {
+        "1805.04558:s3:p0": "Both our systems, for Task 1 and Task 2, share the same classification framework and feature pool. The specific configurations of features and parameters were chosen for each task separately through cross-validation experiments (see Section SECREF31 )."
+      },
+      "page_number": null,
+      "token_count": 47,
+      "text": "Both our systems, for Task 1 and Task 2, share the same classification framework and feature pool. The specific configurations of features and parameters were chosen for each task separately through cross-validation experiments (see Section SECREF31 ).",
+      "score": 0.32174980640411377,
+      "dense_score": 0.32174980640411377,
+      "bm25_score": 0.9932248637813665,
+      "method": "dense"
+    }
+  },
+  "abstained": false,
+  "citation_mode": "context_provenance",
+  "claim_support_verified": false,
+  "citation_validation": {
+    "valid": true,
+    "cited_ids": [
+      "E1",
+      "E2",
+      "E3",
+      "E4",
+      "E5"
+    ],
+    "invalid_ids": [],
+    "check": "identifier membership, not semantic entailment"
+  },
+  "raw_citation_validation": {
+    "valid": false,
+    "cited_ids": [],
+    "invalid_ids": [],
+    "check": "identifier membership, not semantic entailment"
+  },
+  "fallback": false,
+  "plan": {
+    "task": "qa",
+    "question": "what domain-specific features did they train on?",
+    "jobs": [
+      {
+        "paper_id": "1805.04558",
+        "dimension": "question",
+        "query": "what domain-specific features did they train on?",
+        "section": null
+      }
+    ],
+    "steps": [
+      "plan",
+      "retrieve",
+      "verify",
+      "retry_if_missing",
+      "synthesize",
+      "validate_citations"
+    ],
+    "planner_type": "deterministic task router with evidence-dependent tool decisions"
+  },
+  "trace": [
+    {
+      "state": "plan",
+      "tool": "planner",
+      "input": "what domain-specific features did they train on?",
+      "output": {
+        "task": "qa",
+        "question": "what domain-specific features did they train on?",
+        "jobs": [
+          {
+            "paper_id": "1805.04558",
+            "dimension": "question",
+            "query": "what domain-specific features did they train on?",
+            "section": null
+          }
+        ],
+        "steps": [
+          "plan",
+          "retrieve",
+          "verify",
+          "retry_if_missing",
+          "synthesize",
+          "validate_citations"
+        ],
+        "planner_type": "deterministic task router with evidence-dependent tool decisions"
+      }
+    },
+    {
+      "state": "retrieve",
+      "tool": "research_retrieval",
+      "input": {
+        "paper_id": "1805.04558",
+        "dimension": "question",
+        "query": "what domain-specific features did they train on?",
+        "section": null,
+        "method": "dense"
+      },
+      "output": [
+        {
+          "chunk_id": "1805.04558:c0017",
+          "score": 0.38816383481025696
+        },
+        {
+          "chunk_id": "1805.04558:c0027",
+          "score": 0.37607958912849426
+        },
+        {
+          "chunk_id": "1805.04558:c0041",
+          "score": 0.3409826457500458
+        },
+        {
+          "chunk_id": "1805.04558:c0015",
+          "score": 0.3354116678237915
+        },
+        {
+          "chunk_id": "1805.04558:c0010",
+          "score": 0.32174980640411377
+        }
+      ]
+    },
+    {
+      "state": "verify",
+      "tool": "evidence_verification",
+      "input": {
+        "paper_id": "1805.04558",
+        "dimension": "question"
+      },
+      "output": {
+        "sufficient": true,
+        "rejected_ids": [],
+        "reason": "Relevant text and valid source metadata found.",
+        "threshold": 0.25,
+        "check_type": "lexical overlap OR embedding cosine; not entailment"
+      }
+    },
+    {
+      "state": "synthesize",
+      "tool": "answer_generation",
+      "input": {
+        "chunk_ids": [
+          "1805.04558:c0017",
+          "1805.04558:c0027",
+          "1805.04558:c0041",
+          "1805.04558:c0015",
+          "1805.04558:c0010"
+        ]
+      },
+      "output": {
+        "raw_answer": "General textual features",
+        "fallback": false,
+        "citation_mode": "context_provenance"
+      }
+    },
+    {
+      "state": "validate_citations",
+      "tool": "citation_validator",
+      "output": {
+        "valid": true,
+        "cited_ids": [
+          "E1",
+          "E2",
+          "E3",
+          "E4",
+          "E5"
+        ],
+        "invalid_ids": [],
+        "check": "identifier membership, not semantic entailment"
+      }
+    }
+  ],
+  "coverage": [
+    {
+      "paper_id": "1805.04558",
+      "dimension": "question",
+      "found": true
+    }
+  ],
+  "retry_count": 0,
+  "elapsed_seconds": 6.812,
+  "verification_enabled": true,
+  "trace_id": "13e22bc9cc8e",
+  "timestamp_utc": "2026-12-18T13:55:01.860599+00:00"
+}

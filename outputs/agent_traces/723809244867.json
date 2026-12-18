@@ -1,0 +1,249 @@
+{
+  "answer": "Insufficient evidence in the selected paper(s) to answer this question.",
+  "raw_answer": "Insufficient evidence.",
+  "sources": {
+    "E1": {
+      "chunk_id": "2002.08902:c0015",
+      "paper_id": "2002.08902",
+      "paper_title": "Application of Pre-training Models in Named Entity Recognition",
+      "section": "Experiments and Results",
+      "paragraph_ids": [
+        "2002.08902:s10:p2"
+      ],
+      "paragraph_texts": {
+        "2002.08902:s10:p2": "The BiGRU+CRF model was used as the baseline model. Table I shows that the baseline model has already achieved an F1 value of 90.32. However, using the pre-training models can significantly increase F1 values by 1 to 2 percentage points except for ERNIE-tiny model. Among the pre-training models, the RoBERTa model achieves the highest F1 value of 94.17, while the value of ERNIE-tiny is relatively low, even 4 percentage points lower than the baseline model."
+      },
+      "page_number": null,
+      "token_count": 80,
+      "text": "model has already achieved an F1 value of 90.32. However, using the pre-training models can significantly increase F1 values by 1 to 2 percentage points except for ERNIE-tiny model. Among the pre-training models, the RoBERTa model achieves the highest F1 value of 94.17, while the value of ERNIE-tiny is relatively low, even 4 percentage points lower than the baseline model.",
+      "score": 0.397677481174469,
+      "dense_score": 0.397677481174469,
+      "bm25_score": 0.3039831700422344,
+      "method": "dense"
+    },
+    "E2": {
+      "chunk_id": "2002.08902:c0012",
+      "paper_id": "2002.08902",
+      "paper_title": "Application of Pre-training Models in Named Entity Recognition",
+      "section": "Methods ::: RoBERTa",
+      "paragraph_ids": [
+        "2002.08902:s8:p0",
+        "2002.08902:s8:p1",
+        "2002.08902:s8:p2"
+      ],
+      "paragraph_texts": {
+        "2002.08902:s8:p0": "RoBERTa is similar to BERT, except that it changes the masking strategy and removes the NSP taskBIBREF9.",
+        "2002.08902:s8:p1": "Like ERNIE, RoBERTa has the same model structure as BERT, with 12 Transformer layers, 768 hidden units, and 12 self-attention heads.",
+        "2002.08902:s8:p2": "RoBERTa removes the NSP task in BERT and changes the masking strategy from static to dynamicBIBREF9. BERT performs masking once during data processing, resulting in a single static mask. However, RoBoERTa changes masking position in every epoch. Therefore, the pre-training model will gradually adapt to different masking strategies and learn different language representations."
+      },
+      "page_number": null,
+      "token_count": 128,
+      "text": "RoBERTa is similar to BERT, except that it changes the masking strategy and removes the NSP taskBIBREF9.\n\nLike ERNIE, RoBERTa has the same model structure as BERT, with 12 Transformer layers, 768 hidden units, and 12 self-attention heads.\n\nRoBERTa removes the NSP task in BERT and changes the masking strategy from static to dynamicBIBREF9. BERT performs masking once during data processing, resulting in a single static mask. However, RoBoERTa changes masking position in every epoch. Therefore, the pre-training model will gradually adapt to different masking strategies and learn different language representations.",
+      "score": 0.3735957741737366,
+      "dense_score": 0.3735957741737366,
+      "bm25_score": 0.4260242319640063,
+      "method": "dense"
+    },
+    "E3": {
+      "chunk_id": "2002.08902:c0022",
+      "paper_id": "2002.08902",
+      "paper_title": "Application of Pre-training Models in Named Entity Recognition",
+      "section": "Figure/table caption",
+      "paragraph_ids": [
+        "2002.08902:caption1"
+      ],
+      "paragraph_texts": {
+        "2002.08902:caption1": "Table I shows that the baseline model has already achieved an F1 value of 90.32. However, using the pre-training models can significantly increase F1 values by 1 to 2 percentage points except for ERNIE-tiny model. Among the pre-training models, the RoBERTa model achieves the highest F1 value of 94.17, while the value of ERNIE-tiny is relatively low, even 4 percentage points lower than the baseline model."
+      },
+      "page_number": null,
+      "token_count": 86,
+      "text": "Table I shows that the baseline model has already achieved an F1 value of 90.32. However, using the pre-training models can significantly increase F1 values by 1 to 2 percentage points except for ERNIE-tiny model. Among the pre-training models, the RoBERTa model achieves the highest F1 value of 94.17, while the value of ERNIE-tiny is relatively low, even 4 percentage points lower than the baseline model.",
+      "score": 0.3643319010734558,
+      "dense_score": 0.3643319010734558,
+      "bm25_score": 0.29413736872808294,
+      "method": "dense"
+    },
+    "E4": {
+      "chunk_id": "2002.08902:c0007",
+      "paper_id": "2002.08902",
+      "paper_title": "Application of Pre-training Models in Named Entity Recognition",
+      "section": "Methods",
+      "paragraph_ids": [
+        "2002.08902:s4:p0"
+      ],
+      "paragraph_texts": {
+        "2002.08902:s4:p0": "In this section, we first introduce the four pre-trained models (BERT, ERNIE, ERNIE 2.0-tiny, RoBERTa), including their model structures and pre-training tasks. Then we introduce how to use them for the NER task through fine-tuning."
+      },
+      "page_number": null,
+      "token_count": 55,
+      "text": "In this section, we first introduce the four pre-trained models (BERT, ERNIE, ERNIE 2.0-tiny, RoBERTa), including their model structures and pre-training tasks. Then we introduce how to use them for the NER task through fine-tuning.",
+      "score": 0.2561172544956207,
+      "dense_score": 0.2561172544956207,
+      "bm25_score": 0.35325226412499816,
+      "method": "dense"
+    },
+    "E5": {
+      "chunk_id": "2002.08902:c0017",
+      "paper_id": "2002.08902",
+      "paper_title": "Application of Pre-training Models in Named Entity Recognition",
+      "section": "Discussion",
+      "paragraph_ids": [
+        "2002.08902:s11:p2",
+        "2002.08902:s11:p3"
+      ],
+      "paragraph_texts": {
+        "2002.08902:s11:p2": "Secondly, for pre-training models with the same model structure, RoBERTa obtained the result of SOTA. BERT and ERNIE retain the sentence pre-training tasks of NSP and DLM respectively, while RoBERTa removes the sentence-level pre-training task because Liu $et$ $al$. BIBREF9 hypothesizes the model can not learn long-range dependencies. The results confirm the above hypothesis. For the NER task, sentence-level pre-training tasks do not improve performance. In contrast, RoBERTa removes the NSP task and improves the performance of entity recognition. As described by Liu $et$ $al$. BIBREF9, the NSP and the MLP are designed to improve the performance on specific downstream tasks, such as the SQuAD 1.1, which requires reasoning about the relationships between pairs of sentences. However, the results show that the NER task does not rely on sentence-level knowledge, and using sentence-level pre-training tasks hurts performance because the pre-training models may not able to learn long-range dependencies.",
+        "2002.08902:s11:p3": "Moreover, as mentioned before, RoBERTa could adapt to different masking strategies and acquires richer semantic representations with the dynamic masking strategy. In contrast, BERT and ERNIE use the static masking strategy in every epoch. In addition, the results in this paper show that the F1 value of ERNIE is slightly lower than BERT. We infer that ERNIE may introduce segmentation errors when performing entity-level and phrase-level masking."
+      },
+      "page_number": null,
+      "token_count": 220,
+      "text": "$. BIBREF9 hypothesizes the model can not learn long-range dependencies. The results confirm the above hypothesis. For the NER task, sentence-level pre-training tasks do not improve performance. In contrast, RoBERTa removes the NSP task and improves the performance of entity recognition. As described by Liu $et$ $al$. BIBREF9, the NSP and the MLP are designed to improve the performance on specific downstream tasks, such as the SQuAD 1.1, which requires reasoning about the relationships between pairs of sentences. However, the results show that the NER task does not rely on sentence-level knowledge, and using sentence-level pre-training tasks hurts performance because the pre-training models may not able to learn long-range dependencies.\n\nMoreover, as mentioned before, RoBERTa could adapt to different masking strategies and acquires richer semantic representations with the dynamic masking strategy. In contrast, BERT and ERNIE use the static masking strategy in every epoch. In addition, the results in this paper show that the F1 value",
+      "score": 0.22168545424938202,
+      "dense_score": 0.22168545424938202,
+      "bm25_score": 1.740797260084684,
+      "method": "dense"
+    }
+  },
+  "abstained": true,
+  "citation_validation": {
+    "valid": true,
+    "cited_ids": [],
+    "invalid_ids": []
+  },
+  "fallback": false,
+  "plan": {
+    "task": "qa",
+    "question": "what were roberta's results?",
+    "jobs": [
+      {
+        "paper_id": "2002.08902",
+        "dimension": "question",
+        "query": "what were roberta's results?",
+        "section": null
+      }
+    ],
+    "steps": [
+      "plan",
+      "retrieve",
+      "verify",
+      "retry_if_missing",
+      "synthesize",
+      "validate_citations"
+    ],
+    "planner_type": "deterministic task router with evidence-dependent tool decisions"
+  },
+  "trace": [
+    {
+      "state": "plan",
+      "tool": "planner",
+      "input": "what were roberta's results?",
+      "output": {
+        "task": "qa",
+        "question": "what were roberta's results?",
+        "jobs": [
+          {
+            "paper_id": "2002.08902",
+            "dimension": "question",
+            "query": "what were roberta's results?",
+            "section": null
+          }
+        ],
+        "steps": [
+          "plan",
+          "retrieve",
+          "verify",
+          "retry_if_missing",
+          "synthesize",
+          "validate_citations"
+        ],
+        "planner_type": "deterministic task router with evidence-dependent tool decisions"
+      }
+    },
+    {
+      "state": "retrieve",
+      "tool": "research_retrieval",
+      "input": {
+        "paper_id": "2002.08902",
+        "dimension": "question",
+        "query": "what were roberta's results?",
+        "section": null,
+        "method": "dense"
+      },
+      "output": [
+        {
+          "chunk_id": "2002.08902:c0015",
+          "score": 0.397677481174469
+        },
+        {
+          "chunk_id": "2002.08902:c0012",
+          "score": 0.3735957741737366
+        },
+        {
+          "chunk_id": "2002.08902:c0022",
+          "score": 0.3643319010734558
+        },
+        {
+          "chunk_id": "2002.08902:c0007",
+          "score": 0.2561172544956207
+        },
+        {
+          "chunk_id": "2002.08902:c0017",
+          "score": 0.22168545424938202
+        }
+      ]
+    },
+    {
+      "state": "verify",
+      "tool": "evidence_verification",
+      "input": {
+        "paper_id": "2002.08902",
+        "dimension": "question"
+      },
+      "output": {
+        "sufficient": true,
+        "rejected_ids": [],
+        "reason": "Relevant text and valid source metadata found.",
+        "threshold": 0.25,
+        "check_type": "lexical overlap OR embedding cosine; not entailment"
+      }
+    },
+    {
+      "state": "synthesize",
+      "tool": "answer_generation",
+      "input": {
+        "chunk_ids": [
+          "2002.08902:c0015",
+          "2002.08902:c0012",
+          "2002.08902:c0022",
+          "2002.08902:c0007",
+          "2002.08902:c0017"
+        ]
+      },
+      "output": {
+        "raw_answer": "Insufficient evidence.",
+        "fallback": false
+      }
+    },
+    {
+      "state": "validate_citations",
+      "tool": "citation_validator",
+      "output": {
+        "valid": true,
+        "cited_ids": [],
+        "invalid_ids": []
+      }
+    }
+  ],
+  "coverage": [
+    {
+      "paper_id": "2002.08902",
+      "dimension": "question",
+      "found": true
+    }
+  ],
+  "retry_count": 0,
+  "elapsed_seconds": 6.353,
+  "verification_enabled": true,
+  "trace_id": "723809244867",
+  "timestamp_utc": "2026-12-18T13:41:43.965001+00:00"
+}

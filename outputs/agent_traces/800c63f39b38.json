@@ -1,0 +1,268 @@
+{
+  "answer": "weight embedding layer.\n\nRetrieved context: [E1] [E2] [E3] [E4] [E5]",
+  "answer_body": "weight embedding layer.",
+  "raw_answer": "weight embedding layer.",
+  "sources": {
+    "E1": {
+      "chunk_id": "1606.07947:c0029",
+      "paper_id": "1606.07947",
+      "paper_title": "Sequence-Level Knowledge Distillation",
+      "section": "Weight Pruning",
+      "paragraph_ids": [
+        "1606.07947:s11:p2"
+      ],
+      "paragraph_texts": {
+        "1606.07947:s11:p2": "Our findings suggest that compression benefits achieved through weight pruning and knowledge distillation are orthogonal. Pruning INLINEFORM0 of the weight in the INLINEFORM1 student model results in a model with INLINEFORM2 fewer parameters than the original teacher model with only a decrease of INLINEFORM3 BLEU. While pruning INLINEFORM4 of the weights results in a more appreciable decrease of INLINEFORM5 BLEU, the model is drastically smaller with 8m parameters, which is INLINEFORM6 fewer than the original teacher model."
+      },
+      "page_number": null,
+      "token_count": 49,
+      "text": "While pruning INLINEFORM4 of the weights results in a more appreciable decrease of INLINEFORM5 BLEU, the model is drastically smaller with 8m parameters, which is INLINEFORM6 fewer than the original teacher model.",
+      "score": 0.39313971996307373,
+      "dense_score": 0.39313971996307373,
+      "bm25_score": 2.9486229947375913,
+      "method": "dense"
+    },
+    "E2": {
+      "chunk_id": "1606.07947:c0028",
+      "paper_id": "1606.07947",
+      "paper_title": "Sequence-Level Knowledge Distillation",
+      "section": "Weight Pruning",
+      "paragraph_ids": [
+        "1606.07947:s11:p1",
+        "1606.07947:s11:p2"
+      ],
+      "paragraph_texts": {
+        "1606.07947:s11:p1": "We therefore focus next on reducing the memory footprint of the student models further through weight pruning. Weight pruning for NMT was recently investigated by See2016, who found that up to INLINEFORM0 of the parameters in a large NMT model can be pruned with little loss in performance. We take our best English INLINEFORM1 German student model ( INLINEFORM2 Seq-KD INLINEFORM3 Seq-Inter) and prune INLINEFORM4 of the parameters by removing the weights with the lowest absolute values. We then retrain the pruned model on Seq-KD data with a learning rate of INLINEFORM5 and fine-tune towards Seq-Inter data with a learning rate of INLINEFORM6 . As observed by See2016, retraining proved to be crucial. The results are shown in Table 3.",
+        "1606.07947:s11:p2": "Our findings suggest that compression benefits achieved through weight pruning and knowledge distillation are orthogonal. Pruning INLINEFORM0 of the weight in the INLINEFORM1 student model results in a model with INLINEFORM2 fewer parameters than the original teacher model with only a decrease of INLINEFORM3 BLEU. While pruning INLINEFORM4 of the weights results in a more appreciable decrease of INLINEFORM5 BLEU, the model is drastically smaller with 8m parameters, which is INLINEFORM6 fewer than the original teacher model."
+      },
+      "page_number": null,
+      "token_count": 220,
+      "text": "loss in performance. We take our best English INLINEFORM1 German student model ( INLINEFORM2 Seq-KD INLINEFORM3 Seq-Inter) and prune INLINEFORM4 of the parameters by removing the weights with the lowest absolute values. We then retrain the pruned model on Seq-KD data with a learning rate of INLINEFORM5 and fine-tune towards Seq-Inter data with a learning rate of INLINEFORM6 . As observed by See2016, retraining proved to be crucial. The results are shown in Table 3.\n\nOur findings suggest that compression benefits achieved through weight pruning and knowledge distillation are orthogonal. Pruning INLINEFORM0 of the weight in the INLINEFORM1 student model results in a model with INLINEFORM2 fewer parameters than the original teacher model with only a decrease of INLINEFORM3 BLEU. While pruning INLINEFORM4 of the weights results in a more appreciable decrease of INLINEFORM5 BLEU, the model is drastically smaller with 8m parameters, which is INLINE",
+      "score": 0.3486260771751404,
+      "dense_score": 0.3486260771751404,
+      "bm25_score": 5.068086647089482,
+      "method": "dense"
+    },
+    "E3": {
+      "chunk_id": "1606.07947:c0027",
+      "paper_id": "1606.07947",
+      "paper_title": "Sequence-Level Knowledge Distillation",
+      "section": "Weight Pruning",
+      "paragraph_ids": [
+        "1606.07947:s11:p0",
+        "1606.07947:s11:p1"
+      ],
+      "paragraph_texts": {
+        "1606.07947:s11:p0": "Although knowledge distillation enables training faster models, the number of parameters for the student models is still somewhat large (Table 1: Params), due to the word embeddings which dominate most of the parameters. For example, on the INLINEFORM0 English INLINEFORM1 German model the word embeddings account for approximately INLINEFORM2 (50m out of 84m) of the parameters. The size of word embeddings have little impact on run-time as the word embedding layer is a simple lookup table that only affects the first layer of the model.",
+        "1606.07947:s11:p1": "We therefore focus next on reducing the memory footprint of the student models further through weight pruning. Weight pruning for NMT was recently investigated by See2016, who found that up to INLINEFORM0 of the parameters in a large NMT model can be pruned with little loss in performance. We take our best English INLINEFORM1 German student model ( INLINEFORM2 Seq-KD INLINEFORM3 Seq-Inter) and prune INLINEFORM4 of the parameters by removing the weights with the lowest absolute values. We then retrain the pruned model on Seq-KD data with a learning rate of INLINEFORM5 and fine-tune towards Seq-Inter data with a learning rate of INLINEFORM6 . As observed by See2016, retraining proved to be crucial. The results are shown in Table 3."
+      },
+      "page_number": null,
+      "token_count": 220,
+      "text": "Although knowledge distillation enables training faster models, the number of parameters for the student models is still somewhat large (Table 1: Params), due to the word embeddings which dominate most of the parameters. For example, on the INLINEFORM0 English INLINEFORM1 German model the word embeddings account for approximately INLINEFORM2 (50m out of 84m) of the parameters. The size of word embeddings have little impact on run-time as the word embedding layer is a simple lookup table that only affects the first layer of the model.\n\nWe therefore focus next on reducing the memory footprint of the student models further through weight pruning. Weight pruning for NMT was recently investigated by See2016, who found that up to INLINEFORM0 of the parameters in a large NMT model can be pruned with little loss in performance. We take our best English INLINEFORM1 German student model ( INLINEFORM2 Seq-KD INLINEFORM3 Seq-Inter) and prune INLINEFORM4 of the",
+      "score": 0.32228291034698486,
+      "dense_score": 0.32228291034698486,
+      "bm25_score": 4.772004389673095,
+      "method": "dense"
+    },
+    "E4": {
+      "chunk_id": "1606.07947:c0001",
+      "paper_id": "1606.07947",
+      "paper_title": "Sequence-Level Knowledge Distillation",
+      "section": "Abstract",
+      "paragraph_ids": [
+        "1606.07947:s0:p0"
+      ],
+      "paragraph_texts": {
+        "1606.07947:s0:p0": "Neural machine translation (NMT) offers a novel alternative formulation of translation that is potentially simpler than statistical approaches. However to reach competitive performance, NMT models need to be exceedingly large. In this paper we consider applying knowledge distillation approaches (Bucila et al., 2006; Hinton et al., 2015) that have proven successful for reducing the size of neural models in other domains to the problem of NMT. We demonstrate that standard knowledge distillation applied to word-level prediction can be effective for NMT, and also introduce two novel sequence-level versions of knowledge distillation that further improve performance, and somewhat surprisingly, seem to eliminate the need for beam search (even when applied on the original teacher model). Our best student model runs 10 times faster than its state-of-the-art teacher with little loss in performance. It is also significantly better than a baseline model trained without knowledge distillation: by 4.2/1.7 BLEU with greedy decoding/beam search. Applying weight pruning on top of knowledge distillation results in a student model that has 13 times fewer parameters than the original teacher model, with a decrease of 0.4 BLEU."
+      },
+      "page_number": null,
+      "token_count": 70,
+      "text": "than a baseline model trained without knowledge distillation: by 4.2/1.7 BLEU with greedy decoding/beam search. Applying weight pruning on top of knowledge distillation results in a student model that has 13 times fewer parameters than the original teacher model, with a decrease of 0.4 BLEU.",
+      "score": 0.31515419483184814,
+      "dense_score": 0.31515419483184814,
+      "bm25_score": 4.741014032010972,
+      "method": "dense"
+    },
+    "E5": {
+      "chunk_id": "1606.07947:c0031",
+      "paper_id": "1606.07947",
+      "paper_title": "Sequence-Level Knowledge Distillation",
+      "section": "Related Work",
+      "paragraph_ids": [
+        "1606.07947:s13:p0"
+      ],
+      "paragraph_texts": {
+        "1606.07947:s13:p0": "Compressing deep learning models is an active area of current research. Pruning methods involve pruning weights or entire neurons/nodes based on some criterion. LeCun1990 prune weights based on an approximation of the Hessian, while Han2016 show that a simple magnitude-based pruning works well. Prior work on removing neurons/nodes include Srinivas2015 and Mariet2016. See2016 were the first to apply pruning to Neural Machine Translation, observing that that different parts of the architecture (input word embeddings, LSTM matrices, etc.) admit different levels of pruning. Knowledge distillation approaches train a smaller student model to mimic a larger teacher model, by minimizing the loss between the teacher/student predictions BIBREF0 , BIBREF10 , BIBREF11 , BIBREF1 . Romero2015 additionally regress on the intermediate hidden layers of the student/teacher network as a pretraining step, while Mou2015 obtain smaller word embeddings from a teacher model via regression. There has also been work on transferring knowledge across different network architectures: Chan2015b show that a deep non-recurrent neural network can learn from an RNN; Geras2016 train a CNN to mimic an LSTM for speech recognition. Kuncoro2016 recently investigated knowledge distillation for structured prediction by having a single parser learn from an ensemble of parsers."
+      },
+      "page_number": null,
+      "token_count": 220,
+      "text": "Compressing deep learning models is an active area of current research. Pruning methods involve pruning weights or entire neurons/nodes based on some criterion. LeCun1990 prune weights based on an approximation of the Hessian, while Han2016 show that a simple magnitude-based pruning works well. Prior work on removing neurons/nodes include Srinivas2015 and Mariet2016. See2016 were the first to apply pruning to Neural Machine Translation, observing that that different parts of the architecture (input word embeddings, LSTM matrices, etc.) admit different levels of pruning. Knowledge distillation approaches train a smaller student model to mimic a larger teacher model, by minimizing the loss between the teacher/student predictions BIBREF0 , BIBREF10 , BIBREF11 , BIBREF1 . Romero2015 additionally regress on the intermediate hidden layers of the student/teacher network as a pretraining step, while Mou2015 obtain smaller word embeddings from a",
+      "score": 0.3009929358959198,
+      "dense_score": 0.3009929358959198,
+      "bm25_score": 3.396850435659495,
+      "method": "dense"
+    }
+  },
+  "abstained": false,
+  "citation_mode": "context_provenance",
+  "claim_support_verified": false,
+  "citation_validation": {
+    "valid": true,
+    "cited_ids": [
+      "E1",
+      "E2",
+      "E3",
+      "E4",
+      "E5"
+    ],
+    "invalid_ids": [],
+    "check": "identifier membership, not semantic entailment"
+  },
+  "raw_citation_validation": {
+    "valid": false,
+    "cited_ids": [],
+    "invalid_ids": [],
+    "check": "identifier membership, not semantic entailment"
+  },
+  "fallback": false,
+  "plan": {
+    "task": "qa",
+    "question": "What type of weight pruning do they use?",
+    "jobs": [
+      {
+        "paper_id": "1606.07947",
+        "dimension": "question",
+        "query": "What type of weight pruning do they use?",
+        "section": null
+      }
+    ],
+    "steps": [
+      "plan",
+      "retrieve",
+      "verify",
+      "retry_if_missing",
+      "synthesize",
+      "validate_citations"
+    ],
+    "planner_type": "deterministic task router with evidence-dependent tool decisions"
+  },
+  "trace": [
+    {
+      "state": "plan",
+      "tool": "planner",
+      "input": "What type of weight pruning do they use?",
+      "output": {
+        "task": "qa",
+        "question": "What type of weight pruning do they use?",
+        "jobs": [
+          {
+            "paper_id": "1606.07947",
+            "dimension": "question",
+            "query": "What type of weight pruning do they use?",
+            "section": null
+          }
+        ],
+        "steps": [
+          "plan",
+          "retrieve",
+          "verify",
+          "retry_if_missing",
+          "synthesize",
+          "validate_citations"
+        ],
+        "planner_type": "deterministic task router with evidence-dependent tool decisions"
+      }
+    },
+    {
+      "state": "retrieve",
+      "tool": "research_retrieval",
+      "input": {
+        "paper_id": "1606.07947",
+        "dimension": "question",
+        "query": "What type of weight pruning do they use?",
+        "section": null,
+        "method": "dense"
+      },
+      "output": [
+        {
+          "chunk_id": "1606.07947:c0029",
+          "score": 0.39313971996307373
+        },
+        {
+          "chunk_id": "1606.07947:c0028",
+          "score": 0.3486260771751404
+        },
+        {
+          "chunk_id": "1606.07947:c0027",
+          "score": 0.32228291034698486
+        },
+        {
+          "chunk_id": "1606.07947:c0001",
+          "score": 0.31515419483184814
+        },
+        {
+          "chunk_id": "1606.07947:c0031",
+          "score": 0.3009929358959198
+        }
+      ]
+    },
+    {
+      "state": "verify",
+      "tool": "evidence_verification",
+      "input": {
+        "paper_id": "1606.07947",
+        "dimension": "question"
+      },
+      "output": {
+        "sufficient": true,
+        "reason": "Verification disabled for ablation."
+      }
+    },
+    {
+      "state": "synthesize",
+      "tool": "answer_generation",
+      "input": {
+        "chunk_ids": [
+          "1606.07947:c0029",
+          "1606.07947:c0028",
+          "1606.07947:c0027",
+          "1606.07947:c0001",
+          "1606.07947:c0031"
+        ]
+      },
+      "output": {
+        "raw_answer": "weight embedding layer.",
+        "fallback": false,
+        "citation_mode": "context_provenance"
+      }
+    },
+    {
+      "state": "validate_citations",
+      "tool": "citation_validator",
+      "output": {
+        "valid": true,
+        "cited_ids": [
+          "E1",
+          "E2",
+          "E3",
+          "E4",
+          "E5"
+        ],
+        "invalid_ids": [],
+        "check": "identifier membership, not semantic entailment"
+      }
+    }
+  ],
+  "coverage": [
+    {
+      "paper_id": "1606.07947",
+      "dimension": "question",
+      "found": true
+    }
+  ],
+  "retry_count": 0,
+  "elapsed_seconds": 8.015,
+  "verification_enabled": false,
+  "trace_id": "800c63f39b38",
+  "timestamp_utc": "2026-12-18T13:53:58.040092+00:00"
+}

@@ -1,0 +1,245 @@
+{
+  "answer": "Insufficient evidence in the selected paper(s) to answer this question.",
+  "raw_answer": "Insufficient evidence.",
+  "sources": {
+    "E1": {
+      "chunk_id": "1906.04287:c0020",
+      "paper_id": "1906.04287",
+      "paper_title": "Chinese Embedding via Stroke and Glyph Information: A Dual-channel View",
+      "section": "Figure/table caption",
+      "paragraph_ids": [
+        "1906.04287:caption2"
+      ],
+      "paragraph_texts": {
+        "1906.04287:caption2": "Table 1: Performance on word similarity and word analogy task. The dimension of embeddings is set as 300. The evaluation metric is ρ for word similarity and accuracy percentage for word analogy."
+      },
+      "page_number": null,
+      "token_count": 39,
+      "text": "Table 1: Performance on word similarity and word analogy task. The dimension of embeddings is set as 300. The evaluation metric is ρ for word similarity and accuracy percentage for word analogy.",
+      "score": 0.459570974111557,
+      "dense_score": 0.459570974111557,
+      "bm25_score": 2.240465872279904,
+      "method": "dense"
+    },
+    "E2": {
+      "chunk_id": "1906.04287:c0019",
+      "paper_id": "1906.04287",
+      "paper_title": "Chinese Embedding via Stroke and Glyph Information: A Dual-channel View",
+      "section": "Figure/table caption",
+      "paragraph_ids": [
+        "1906.04287:caption1"
+      ],
+      "paragraph_texts": {
+        "1906.04287:caption1": "Figure 2: An illustration of our Dual-channel Word Embedding (DWE) model."
+      },
+      "page_number": null,
+      "token_count": 20,
+      "text": "Figure 2: An illustration of our Dual-channel Word Embedding (DWE) model.",
+      "score": 0.41093987226486206,
+      "dense_score": 0.41093987226486206,
+      "bm25_score": 0.0,
+      "method": "dense"
+    },
+    "E3": {
+      "chunk_id": "1906.04287:c0004",
+      "paper_id": "1906.04287",
+      "paper_title": "Chinese Embedding via Stroke and Glyph Information: A Dual-channel View",
+      "section": "Morphological Word Representations",
+      "paragraph_ids": [
+        "1906.04287:s2:p0"
+      ],
+      "paragraph_texts": {
+        "1906.04287:s2:p0": "Traditional methods on getting word embeddings are mainly based on the distributional hypothesis BIBREF9 : words with similar contexts tend to have similar semantics. To explore more interpretable models, some scholars have gradually noticed the importance of the morphology of words in conveying semantics BIBREF10 , BIBREF11 , and some studies have proved that the morphology of words can indeed enrich the semantics of word embeddings BIBREF12 , BIBREF13 , BIBREF2 . More recently, Wieting et al. wieting2016charagram proposed to represent words using character n-gram count vectors. Further, Bojanowski et al. bojanowski2017enriching improved the classic skip-gram model BIBREF0 by taking subwords into account in the acquisition of word embeddings, which is instructive for us to regard certain stroke sequences as roots in English."
+      },
+      "page_number": null,
+      "token_count": 191,
+      "text": "Traditional methods on getting word embeddings are mainly based on the distributional hypothesis BIBREF9 : words with similar contexts tend to have similar semantics. To explore more interpretable models, some scholars have gradually noticed the importance of the morphology of words in conveying semantics BIBREF10 , BIBREF11 , and some studies have proved that the morphology of words can indeed enrich the semantics of word embeddings BIBREF12 , BIBREF13 , BIBREF2 . More recently, Wieting et al. wieting2016charagram proposed to represent words using character n-gram count vectors. Further, Bojanowski et al. bojanowski2017enriching improved the classic skip-gram model BIBREF0 by taking subwords into account in the acquisition of word embeddings, which is instructive for us to regard certain stroke sequences as roots in English.",
+      "score": 0.37891483306884766,
+      "dense_score": 0.37891483306884766,
+      "bm25_score": 3.4262884443538786,
+      "method": "dense"
+    },
+    "E4": {
+      "chunk_id": "1906.04287:c0011",
+      "paper_id": "1906.04287",
+      "paper_title": "Chinese Embedding via Stroke and Glyph Information: A Dual-channel View",
+      "section": "Experimental Setup",
+      "paragraph_ids": [
+        "1906.04287:s6:p0",
+        "1906.04287:s6:p1"
+      ],
+      "paragraph_texts": {
+        "1906.04287:s6:p0": "We choose adagrad BIBREF23 as our optimizing algorithm, and we set the batch size as 4,096 and learning rate as 0.05. In practice, the slide window size INLINEFORM0 of stroke INLINEFORM1 -grams is set as INLINEFORM2 . The dimension of all word embeddings of different models is consistently set as 300. We use two test tasks to evaluate the performance of different models: one is word similarity, and the other is word analogy. A word similarity test consists of multiple word pairs and similarity scores annotated by humans. Good word representations should make the calculated similarity have a high rank correlation with human annotated scores, which is usually measured by the Spearman's correlation INLINEFORM3 BIBREF24 .",
+        "1906.04287:s6:p1": "The form of an analogy problem is like “king\":“queen\" = “man\":“?\", and “woman\" is the most proper answer to “?\". That is, in this task, given three words INLINEFORM0 , INLINEFORM1 , and INLINEFORM2 , the goal is to infer the fourth word INLINEFORM3 which satisfies “ INLINEFORM4 is to INLINEFORM5 that is similar to INLINEFORM6 is to INLINEFORM7 \". We use INLINEFORM8 BIBREF0 and INLINEFORM9 function BIBREF25 to calculate the most appropriate word INLINEFORM10 . By using the same data used in BIBREF14 and BIBREF3 , we adopt two manually-annotated datasets for Chinese word similarity task, i.e., wordsim-240 and wordsim-296 BIBREF26 and a three-group dataset for Chinese word analogy task."
+      },
+      "page_number": null,
+      "token_count": 220,
+      "text": "We choose adagrad BIBREF23 as our optimizing algorithm, and we set the batch size as 4,096 and learning rate as 0.05. In practice, the slide window size INLINEFORM0 of stroke INLINEFORM1 -grams is set as INLINEFORM2 . The dimension of all word embeddings of different models is consistently set as 300. We use two test tasks to evaluate the performance of different models: one is word similarity, and the other is word analogy. A word similarity test consists of multiple word pairs and similarity scores annotated by humans. Good word representations should make the calculated similarity have a high rank correlation with human annotated scores, which is usually measured by the Spearman's correlation INLINEFORM3 BIBREF24 .\n\nThe form of an analogy problem is like “king\":“queen\" = “man\":“?\", and “woman\" is the most proper answer to “?\". That is, in this task, given three words INLINEFORM0 , INLINEFORM1 , and INLINEFORM2 , the",
+      "score": 0.3634198009967804,
+      "dense_score": 0.3634198009967804,
+      "bm25_score": 3.6564277233373677,
+      "method": "dense"
+    },
+    "E5": {
+      "chunk_id": "1906.04287:c0000",
+      "paper_id": "1906.04287",
+      "paper_title": "Chinese Embedding via Stroke and Glyph Information: A Dual-channel View",
+      "section": "Abstract",
+      "paragraph_ids": [
+        "1906.04287:s0:p0"
+      ],
+      "paragraph_texts": {
+        "1906.04287:s0:p0": "Recent studies have consistently given positive hints that morphology is helpful in enriching word embeddings. In this paper, we argue that Chinese word embeddings can be substantially enriched by the morphological information hidden in characters which is reflected not only in strokes order sequentially, but also in character glyphs spatially. Then, we propose a novel Dual-channel Word Embedding (DWE) model to realize the joint learning of sequential and spatial information of characters. Through the evaluation on both word similarity and word analogy tasks, our model shows its rationality and superiority in modelling the morphology of Chinese."
+      },
+      "page_number": null,
+      "token_count": 124,
+      "text": "Recent studies have consistently given positive hints that morphology is helpful in enriching word embeddings. In this paper, we argue that Chinese word embeddings can be substantially enriched by the morphological information hidden in characters which is reflected not only in strokes order sequentially, but also in character glyphs spatially. Then, we propose a novel Dual-channel Word Embedding (DWE) model to realize the joint learning of sequential and spatial information of characters. Through the evaluation on both word similarity and word analogy tasks, our model shows its rationality and superiority in modelling the morphology of Chinese.",
+      "score": 0.3513484597206116,
+      "dense_score": 0.3513484597206116,
+      "bm25_score": 2.8091886618600785,
+      "method": "dense"
+    }
+  },
+  "abstained": true,
+  "citation_validation": {
+    "valid": true,
+    "cited_ids": [],
+    "invalid_ids": []
+  },
+  "fallback": false,
+  "plan": {
+    "task": "qa",
+    "question": "How much data do they use to train the embeddings?",
+    "jobs": [
+      {
+        "paper_id": "1906.04287",
+        "dimension": "question",
+        "query": "How much data do they use to train the embeddings?",
+        "section": null
+      }
+    ],
+    "steps": [
+      "plan",
+      "retrieve",
+      "verify",
+      "retry_if_missing",
+      "synthesize",
+      "validate_citations"
+    ],
+    "planner_type": "deterministic task router with evidence-dependent tool decisions"
+  },
+  "trace": [
+    {
+      "state": "plan",
+      "tool": "planner",
+      "input": "How much data do they use to train the embeddings?",
+      "output": {
+        "task": "qa",
+        "question": "How much data do they use to train the embeddings?",
+        "jobs": [
+          {
+            "paper_id": "1906.04287",
+            "dimension": "question",
+            "query": "How much data do they use to train the embeddings?",
+            "section": null
+          }
+        ],
+        "steps": [
+          "plan",
+          "retrieve",
+          "verify",
+          "retry_if_missing",
+          "synthesize",
+          "validate_citations"
+        ],
+        "planner_type": "deterministic task router with evidence-dependent tool decisions"
+      }
+    },
+    {
+      "state": "retrieve",
+      "tool": "research_retrieval",
+      "input": {
+        "paper_id": "1906.04287",
+        "dimension": "question",
+        "query": "How much data do they use to train the embeddings?",
+        "section": null,
+        "method": "dense"
+      },
+      "output": [
+        {
+          "chunk_id": "1906.04287:c0020",
+          "score": 0.459570974111557
+        },
+        {
+          "chunk_id": "1906.04287:c0019",
+          "score": 0.41093987226486206
+        },
+        {
+          "chunk_id": "1906.04287:c0004",
+          "score": 0.37891483306884766
+        },
+        {
+          "chunk_id": "1906.04287:c0011",
+          "score": 0.3634198009967804
+        },
+        {
+          "chunk_id": "1906.04287:c0000",
+          "score": 0.3513484597206116
+        }
+      ]
+    },
+    {
+      "state": "verify",
+      "tool": "evidence_verification",
+      "input": {
+        "paper_id": "1906.04287",
+        "dimension": "question"
+      },
+      "output": {
+        "sufficient": true,
+        "rejected_ids": [],
+        "reason": "Relevant text and valid source metadata found.",
+        "threshold": 0.25,
+        "check_type": "lexical overlap OR embedding cosine; not entailment"
+      }
+    },
+    {
+      "state": "synthesize",
+      "tool": "answer_generation",
+      "input": {
+        "chunk_ids": [
+          "1906.04287:c0020",
+          "1906.04287:c0019",
+          "1906.04287:c0004",
+          "1906.04287:c0011",
+          "1906.04287:c0000"
+        ]
+      },
+      "output": {
+        "raw_answer": "Insufficient evidence.",
+        "fallback": false
+      }
+    },
+    {
+      "state": "validate_citations",
+      "tool": "citation_validator",
+      "output": {
+        "valid": true,
+        "cited_ids": [],
+        "invalid_ids": []
+      }
+    }
+  ],
+  "coverage": [
+    {
+      "paper_id": "1906.04287",
+      "dimension": "question",
+      "found": true
+    }
+  ],
+  "retry_count": 0,
+  "elapsed_seconds": 5.028,
+  "verification_enabled": true,
+  "trace_id": "a9e97871b427",
+  "timestamp_utc": "2026-12-18T13:42:30.072460+00:00"
+}

@@ -1,0 +1,261 @@
+{
+  "answer": "Retrieved evidence excerpts (the model answer did not pass citation checks):\n\n> the entity and its context: DISPLAYFORM0\n\nwhere INLINEFORM0 is the weight matrix. The dot-product attention differs from the self attention BIBREF8 which only considers the context.\n\nDocument-level Context Encoder: The encoder INLINEFORM0 for document-level context INLINEFORM1 is a multi-layer perceptron: DISPLAYFORM0\n\nwhere DM is a pretrained distributed memory model BIBREF12 which converts the document-level context into a distributed representation. INLINEFORM0 and INLINEFORM1 are weight matrices. [E1]\n\n> Table 4: Results on the BBN dataset. [E2]\n\n> As shown in fig:arch, featurizer INLINEFORM0 in our model contains three encoders which encode entity INLINEFORM1 and its context INLINEFORM2 into feature vectors, and we consider both sentence-level context INLINEFORM3 and document-level context INLINEFORM4 in contrast to prior work which only takes sentence-level context BIBREF6 , BIBREF8 .\n\nThe output of featurizer INLINEFORM0 is the concatenation of these feature vectors: DISPLAYFORM0\n\nWe define the computation of these feature vectors in the followings.\n\nEntity Encoder: The entity encoder INLINEFORM0 computes the average of all the embeddings of tokens in entity INLINEFORM1 .\n\nSentence-l [E3]",
+  "raw_answer": "The model architecture consists of three encoders: entity encoder, sentence-level context encoder, and document-level context encoder.",
+  "sources": {
+    "E1": {
+      "chunk_id": "1804.08000:c0008",
+      "paper_id": "1804.08000",
+      "paper_title": "Fine-grained Entity Typing through Increased Discourse Context and Adaptive Classification Thresholds",
+      "section": "Featurizer",
+      "paragraph_ids": [
+        "1804.08000:s4:p6",
+        "1804.08000:s4:p7",
+        "1804.08000:s4:p8",
+        "1804.08000:s4:p9"
+      ],
+      "paragraph_texts": {
+        "1804.08000:s4:p6": "Attention: The feature representation for INLINEFORM0 is a weighted sum of the hidden states: INLINEFORM1 , where INLINEFORM2 is the attention to hidden state INLINEFORM3 . We employ the dot-product attention BIBREF11 . It computes attention based on the alignment between the entity and its context: DISPLAYFORM0",
+        "1804.08000:s4:p7": "where INLINEFORM0 is the weight matrix. The dot-product attention differs from the self attention BIBREF8 which only considers the context.",
+        "1804.08000:s4:p8": "Document-level Context Encoder: The encoder INLINEFORM0 for document-level context INLINEFORM1 is a multi-layer perceptron: DISPLAYFORM0",
+        "1804.08000:s4:p9": "where DM is a pretrained distributed memory model BIBREF12 which converts the document-level context into a distributed representation. INLINEFORM0 and INLINEFORM1 are weight matrices."
+      },
+      "page_number": null,
+      "token_count": 112,
+      "text": "the entity and its context: DISPLAYFORM0\n\nwhere INLINEFORM0 is the weight matrix. The dot-product attention differs from the self attention BIBREF8 which only considers the context.\n\nDocument-level Context Encoder: The encoder INLINEFORM0 for document-level context INLINEFORM1 is a multi-layer perceptron: DISPLAYFORM0\n\nwhere DM is a pretrained distributed memory model BIBREF12 which converts the document-level context into a distributed representation. INLINEFORM0 and INLINEFORM1 are weight matrices.",
+      "score": 0.27510690689086914,
+      "dense_score": 0.27510690689086914,
+      "bm25_score": 5.046567213892714,
+      "method": "dense"
+    },
+    "E2": {
+      "chunk_id": "1804.08000:c0025",
+      "paper_id": "1804.08000",
+      "paper_title": "Fine-grained Entity Typing through Increased Discourse Context and Adaptive Classification Thresholds",
+      "section": "Figure/table caption",
+      "paragraph_ids": [
+        "1804.08000:caption5"
+      ],
+      "paragraph_texts": {
+        "1804.08000:caption5": "Table 4: Results on the BBN dataset."
+      },
+      "page_number": null,
+      "token_count": 11,
+      "text": "Table 4: Results on the BBN dataset.",
+      "score": 0.2584792673587799,
+      "dense_score": 0.2584792673587799,
+      "bm25_score": 2.0151918624302323,
+      "method": "dense"
+    },
+    "E3": {
+      "chunk_id": "1804.08000:c0006",
+      "paper_id": "1804.08000",
+      "paper_title": "Fine-grained Entity Typing through Increased Discourse Context and Adaptive Classification Thresholds",
+      "section": "Featurizer",
+      "paragraph_ids": [
+        "1804.08000:s4:p0",
+        "1804.08000:s4:p1",
+        "1804.08000:s4:p2",
+        "1804.08000:s4:p3",
+        "1804.08000:s4:p4"
+      ],
+      "paragraph_texts": {
+        "1804.08000:s4:p0": "As shown in fig:arch, featurizer INLINEFORM0 in our model contains three encoders which encode entity INLINEFORM1 and its context INLINEFORM2 into feature vectors, and we consider both sentence-level context INLINEFORM3 and document-level context INLINEFORM4 in contrast to prior work which only takes sentence-level context BIBREF6 , BIBREF8 .",
+        "1804.08000:s4:p1": "The output of featurizer INLINEFORM0 is the concatenation of these feature vectors: DISPLAYFORM0",
+        "1804.08000:s4:p2": "We define the computation of these feature vectors in the followings.",
+        "1804.08000:s4:p3": "Entity Encoder: The entity encoder INLINEFORM0 computes the average of all the embeddings of tokens in entity INLINEFORM1 .",
+        "1804.08000:s4:p4": "Sentence-level Context Encoder: The encoder INLINEFORM0 for sentence-level context INLINEFORM1 employs a single bi-directional RNN to encode INLINEFORM2 . Formally, let the tokens in INLINEFORM3 be INLINEFORM4 . The hidden state INLINEFORM5 for token INLINEFORM6 is a concatenation of a left-to-right hidden state INLINEFORM7 and a right-to-left hidden state INLINEFORM8 , DISPLAYFORM0"
+      },
+      "page_number": null,
+      "token_count": 220,
+      "text": "As shown in fig:arch, featurizer INLINEFORM0 in our model contains three encoders which encode entity INLINEFORM1 and its context INLINEFORM2 into feature vectors, and we consider both sentence-level context INLINEFORM3 and document-level context INLINEFORM4 in contrast to prior work which only takes sentence-level context BIBREF6 , BIBREF8 .\n\nThe output of featurizer INLINEFORM0 is the concatenation of these feature vectors: DISPLAYFORM0\n\nWe define the computation of these feature vectors in the followings.\n\nEntity Encoder: The entity encoder INLINEFORM0 computes the average of all the embeddings of tokens in entity INLINEFORM1 .\n\nSentence-level Context Encoder: The encoder INLINEFORM0 for sentence-level context INLINEFORM1 employs a single bi-directional RNN to encode INLINEFORM2 . Formally, let the tokens in INLINEFORM3 be INLINEFORM4 . The hidden state INLINEFORM5 for token INLINEFORM6 is a concatenation of a left-",
+      "score": 0.21284250915050507,
+      "dense_score": 0.21284250915050507,
+      "bm25_score": 5.294831250646112,
+      "method": "dense"
+    },
+    "E4": {
+      "chunk_id": "1804.08000:c0005",
+      "paper_id": "1804.08000",
+      "paper_title": "Fine-grained Entity Typing through Increased Discourse Context and Adaptive Classification Thresholds",
+      "section": "General Model",
+      "paragraph_ids": [
+        "1804.08000:s3:p0",
+        "1804.08000:s3:p1",
+        "1804.08000:s3:p2",
+        "1804.08000:s3:p3"
+      ],
+      "paragraph_texts": {
+        "1804.08000:s3:p0": "Given a type embedding vector INLINEFORM0 and a featurizer INLINEFORM1 that takes entity INLINEFORM2 and its context INLINEFORM3 , we employ the logistic regression (as shown in fig:arch) to model the probability of INLINEFORM4 assigned INLINEFORM5 (i.e., INLINEFORM6 ) DISPLAYFORM0",
+        "1804.08000:s3:p1": "and we seek to learn a type embedding matrix INLINEFORM0 and a featurizer INLINEFORM1 such that DISPLAYFORM0",
+        "1804.08000:s3:p2": "At inference, the predicted type set INLINEFORM0 assigned to entity INLINEFORM1 is carried out by DISPLAYFORM0",
+        "1804.08000:s3:p3": "with INLINEFORM0 the threshold for predicting INLINEFORM1 has type INLINEFORM2 ."
+      },
+      "page_number": null,
+      "token_count": 137,
+      "text": "Given a type embedding vector INLINEFORM0 and a featurizer INLINEFORM1 that takes entity INLINEFORM2 and its context INLINEFORM3 , we employ the logistic regression (as shown in fig:arch) to model the probability of INLINEFORM4 assigned INLINEFORM5 (i.e., INLINEFORM6 ) DISPLAYFORM0\n\nand we seek to learn a type embedding matrix INLINEFORM0 and a featurizer INLINEFORM1 such that DISPLAYFORM0\n\nAt inference, the predicted type set INLINEFORM0 assigned to entity INLINEFORM1 is carried out by DISPLAYFORM0\n\nwith INLINEFORM0 the threshold for predicting INLINEFORM1 has type INLINEFORM2 .",
+      "score": 0.19644872844219208,
+      "dense_score": 0.19644872844219208,
+      "bm25_score": 4.655671352055472,
+      "method": "dense"
+    }
+  },
+  "abstained": false,
+  "citation_validation": {
+    "valid": true,
+    "cited_ids": [
+      "E1",
+      "E2",
+      "E3"
+    ],
+    "invalid_ids": [],
+    "check": "identifier membership, not semantic entailment"
+  },
+  "raw_citation_validation": {
+    "valid": false,
+    "cited_ids": [],
+    "invalid_ids": [],
+    "check": "identifier membership, not semantic entailment"
+  },
+  "fallback": true,
+  "plan": {
+    "task": "qa",
+    "question": "What is the architecture of the model?",
+    "jobs": [
+      {
+        "paper_id": "1804.08000",
+        "dimension": "question",
+        "query": "What is the architecture of the model?",
+        "section": null
+      }
+    ],
+    "steps": [
+      "plan",
+      "retrieve",
+      "verify",
+      "retry_if_missing",
+      "synthesize",
+      "validate_citations"
+    ],
+    "planner_type": "deterministic task router with evidence-dependent tool decisions"
+  },
+  "trace": [
+    {
+      "state": "plan",
+      "tool": "planner",
+      "input": "What is the architecture of the model?",
+      "output": {
+        "task": "qa",
+        "question": "What is the architecture of the model?",
+        "jobs": [
+          {
+            "paper_id": "1804.08000",
+            "dimension": "question",
+            "query": "What is the architecture of the model?",
+            "section": null
+          }
+        ],
+        "steps": [
+          "plan",
+          "retrieve",
+          "verify",
+          "retry_if_missing",
+          "synthesize",
+          "validate_citations"
+        ],
+        "planner_type": "deterministic task router with evidence-dependent tool decisions"
+      }
+    },
+    {
+      "state": "retrieve",
+      "tool": "research_retrieval",
+      "input": {
+        "paper_id": "1804.08000",
+        "dimension": "question",
+        "query": "What is the architecture of the model?",
+        "section": null,
+        "method": "dense"
+      },
+      "output": [
+        {
+          "chunk_id": "1804.08000:c0008",
+          "score": 0.27510690689086914
+        },
+        {
+          "chunk_id": "1804.08000:c0025",
+          "score": 0.2584792673587799
+        },
+        {
+          "chunk_id": "1804.08000:c0006",
+          "score": 0.21284250915050507
+        },
+        {
+          "chunk_id": "1804.08000:c0024",
+          "score": 0.21009624004364014
+        },
+        {
+          "chunk_id": "1804.08000:c0005",
+          "score": 0.19644872844219208
+        }
+      ]
+    },
+    {
+      "state": "verify",
+      "tool": "evidence_verification",
+      "input": {
+        "paper_id": "1804.08000",
+        "dimension": "question"
+      },
+      "output": {
+        "sufficient": true,
+        "rejected_ids": [
+          "1804.08000:c0024"
+        ],
+        "reason": "Relevant text and valid source metadata found.",
+        "threshold": 0.25,
+        "check_type": "lexical overlap OR embedding cosine; not entailment"
+      }
+    },
+    {
+      "state": "synthesize",
+      "tool": "answer_generation",
+      "input": {
+        "chunk_ids": [
+          "1804.08000:c0008",
+          "1804.08000:c0025",
+          "1804.08000:c0006",
+          "1804.08000:c0005"
+        ]
+      },
+      "output": {
+        "raw_answer": "The model architecture consists of three encoders: entity encoder, sentence-level context encoder, and document-level context encoder.",
+        "fallback": true
+      }
+    },
+    {
+      "state": "validate_citations",
+      "tool": "citation_validator",
+      "output": {
+        "valid": true,
+        "cited_ids": [
+          "E1",
+          "E2",
+          "E3"
+        ],
+        "invalid_ids": [],
+        "check": "identifier membership, not semantic entailment"
+      }
+    }
+  ],
+  "coverage": [
+    {
+      "paper_id": "1804.08000",
+      "dimension": "question",
+      "found": true
+    }
+  ],
+  "retry_count": 0,
+  "elapsed_seconds": 15.488,
+  "verification_enabled": true,
+  "trace_id": "92a299dd7915",
+  "timestamp_utc": "2026-12-18T13:31:30.159268+00:00"
+}

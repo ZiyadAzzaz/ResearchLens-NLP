@@ -1,0 +1,250 @@
+{
+  "answer": "Insufficient evidence in the selected paper(s) to answer this question.",
+  "raw_answer": "Insufficient evidence.",
+  "sources": {
+    "E1": {
+      "chunk_id": "1805.11598:c0013",
+      "paper_id": "1805.11598",
+      "paper_title": "Polyglot Semantic Role Labeling",
+      "section": "Language Identification",
+      "paragraph_ids": [
+        "1805.11598:s6:p0"
+      ],
+      "paragraph_texts": {
+        "1805.11598:s6:p0": "In the second variant, we concatenate a language ID vector to each multilingual word embedding and predicate indicator feature in the input representation. This vector is randomly initialized and updated in training. These additional parameters provide a small degree of language-specificity in the model, while still sharing most parameters."
+      },
+      "page_number": null,
+      "token_count": 65,
+      "text": "In the second variant, we concatenate a language ID vector to each multilingual word embedding and predicate indicator feature in the input representation. This vector is randomly initialized and updated in training. These additional parameters provide a small degree of language-specificity in the model, while still sharing most parameters.",
+      "score": 0.505043089389801,
+      "dense_score": 0.505043089389801,
+      "bm25_score": 1.538762512900744,
+      "method": "dense"
+    },
+    "E2": {
+      "chunk_id": "1805.11598:c0015",
+      "paper_id": "1805.11598",
+      "paper_title": "Polyglot Semantic Role Labeling",
+      "section": "Experiments",
+      "paragraph_ids": [
+        "1805.11598:s8:p0",
+        "1805.11598:s8:p1",
+        "1805.11598:s8:p2"
+      ],
+      "paragraph_texts": {
+        "1805.11598:s8:p0": "We present our results in Table TABREF11 . We observe that simple polyglot training improves over monolingual training, with the exception of Czech, where we observe no change in performance. The languages with the fewest training examples (German, Japanese, Catalan) show the most improvement, while large-dataset languages such as Czech or Chinese see little or no improvement (Figure FIGREF10 ).",
+        "1805.11598:s8:p1": "The language ID model performs inconsistently; it is better than the simple polyglot model in some cases, including Czech, but not in all. The language-specific LSTMs model performs best on a few languages, such as Catalan and Chinese, but worst on others. While these results may reflect differences between languages in the optimal amount of crosslingual sharing, we focus on the simple polyglot results in our analysis, which sufficiently demonstrate that polyglot training can improve performance over monolingual training.",
+        "1805.11598:s8:p2": "We also report performance of state-of-the-art systems in each of these languages, all of which make explicit use of syntactic features, marcheggiani2017lstm excepted. While this results in better performance on many languages, our model has the advantage of not relying on a syntactic parser, and is hence more applicable to languages with lower resources. However, the results suggest that syntactic information is critical for strong performance on German, which has the fewest predicates and thus the least semantic annotation for a semantics-only model to learn from. Nevertheless, our baseline is on par with the best published scores for Chinese, and it shows strong performance on most languages."
+      },
+      "page_number": null,
+      "token_count": 220,
+      "text": "We present our results in Table TABREF11 . We observe that simple polyglot training improves over monolingual training, with the exception of Czech, where we observe no change in performance. The languages with the fewest training examples (German, Japanese, Catalan) show the most improvement, while large-dataset languages such as Czech or Chinese see little or no improvement (Figure FIGREF10 ).\n\nThe language ID model performs inconsistently; it is better than the simple polyglot model in some cases, including Czech, but not in all. The language-specific LSTMs model performs best on a few languages, such as Catalan and Chinese, but worst on others. While these results may reflect differences between languages in the optimal amount of crosslingual sharing, we focus on the simple polyglot results in our analysis, which sufficiently demonstrate that polyglot training can improve performance over monolingual training.\n\nWe also report performance of state-of-the-art systems in each of these languages, all of which make explicit use of syntactic features, marche",
+      "score": 0.4620422422885895,
+      "dense_score": 0.4620422422885895,
+      "bm25_score": 1.108955078127834,
+      "method": "dense"
+    },
+    "E3": {
+      "chunk_id": "1805.11598:c0024",
+      "paper_id": "1805.11598",
+      "paper_title": "Polyglot Semantic Role Labeling",
+      "section": "Figure/table caption",
+      "paragraph_ids": [
+        "1805.11598:caption3"
+      ],
+      "paragraph_texts": {
+        "1805.11598:caption3": "Table 2: Semantic F1 scores (including predicate sense disambiguation) on the CoNLL 2009 dataset. State of the art for Catalan and Japanese is from Zhao et al. (2009), for German and Spanish from Roth and Lapata (2016), for English and Chinese from Marcheggiani and Titov (2017). Italics indicate use of syntax."
+      },
+      "page_number": null,
+      "token_count": 77,
+      "text": "Table 2: Semantic F1 scores (including predicate sense disambiguation) on the CoNLL 2009 dataset. State of the art for Catalan and Japanese is from Zhao et al. (2009), for German and Spanish from Roth and Lapata (2016), for English and Chinese from Marcheggiani and Titov (2017). Italics indicate use of syntax.",
+      "score": 0.45734354853630066,
+      "dense_score": 0.45734354853630066,
+      "bm25_score": 0.0,
+      "method": "dense"
+    },
+    "E4": {
+      "chunk_id": "1805.11598:c0023",
+      "paper_id": "1805.11598",
+      "paper_title": "Polyglot Semantic Role Labeling",
+      "section": "Figure/table caption",
+      "paragraph_ids": [
+        "1805.11598:caption2"
+      ],
+      "paragraph_texts": {
+        "1805.11598:caption2": "Figure 2: Improvement in absolute F1 with polyglot training with addition of English. Languages are sorted in order of increasing number of predicates in the training set."
+      },
+      "page_number": null,
+      "token_count": 34,
+      "text": "Figure 2: Improvement in absolute F1 with polyglot training with addition of English. Languages are sorted in order of increasing number of predicates in the training set.",
+      "score": 0.43866071105003357,
+      "dense_score": 0.43866071105003357,
+      "bm25_score": 1.4045160928425298,
+      "method": "dense"
+    },
+    "E5": {
+      "chunk_id": "1805.11598:c0012",
+      "paper_id": "1805.11598",
+      "paper_title": "Polyglot Semantic Role Labeling",
+      "section": "Simple Polyglot Sharing",
+      "paragraph_ids": [
+        "1805.11598:s5:p1",
+        "1805.11598:s5:p2"
+      ],
+      "paragraph_texts": {
+        "1805.11598:s5:p1": "The basis of our polyglot training is the use of pretrained multilingual word vectors, which allow representing entirely distinct vocabularies (such as the tokens of different languages) in a shared representation space, allowing crosslingual learning BIBREF9 . We produced multilingual embeddings from the monolingual embeddings using the method of ammar2016massively: for each non-English language, a small crosslingual dictionary and canonical correlation analysis was used to find a transformation of the non-English vectors into the English vector space BIBREF10 .",
+        "1805.11598:s5:p2": "Unlike multilingual word representations, argument label sets are disjoint between language pairs, and correspondences are not clearly defined. Hence, we use separate label representations for each language's labels. Similarly, while (for example) eng:look and spa:mira may be semantically connected, the senses look.01 and mira.01 may not correspond. Hence, predicate sense representations are also language-specific."
+      },
+      "page_number": null,
+      "token_count": 116,
+      "text": "crosslingual dictionary and canonical correlation analysis was used to find a transformation of the non-English vectors into the English vector space BIBREF10 .\n\nUnlike multilingual word representations, argument label sets are disjoint between language pairs, and correspondences are not clearly defined. Hence, we use separate label representations for each language's labels. Similarly, while (for example) eng:look and spa:mira may be semantically connected, the senses look.01 and mira.01 may not correspond. Hence, predicate sense representations are also language-specific.",
+      "score": 0.4229358732700348,
+      "dense_score": 0.4229358732700348,
+      "bm25_score": 0.23535212759410504,
+      "method": "dense"
+    }
+  },
+  "abstained": true,
+  "citation_validation": {
+    "valid": true,
+    "cited_ids": [],
+    "invalid_ids": []
+  },
+  "fallback": false,
+  "plan": {
+    "task": "qa",
+    "question": "what languages are explored in this paper?",
+    "jobs": [
+      {
+        "paper_id": "1805.11598",
+        "dimension": "question",
+        "query": "what languages are explored in this paper?",
+        "section": null
+      }
+    ],
+    "steps": [
+      "plan",
+      "retrieve",
+      "verify",
+      "retry_if_missing",
+      "synthesize",
+      "validate_citations"
+    ],
+    "planner_type": "deterministic task router with evidence-dependent tool decisions"
+  },
+  "trace": [
+    {
+      "state": "plan",
+      "tool": "planner",
+      "input": "what languages are explored in this paper?",
+      "output": {
+        "task": "qa",
+        "question": "what languages are explored in this paper?",
+        "jobs": [
+          {
+            "paper_id": "1805.11598",
+            "dimension": "question",
+            "query": "what languages are explored in this paper?",
+            "section": null
+          }
+        ],
+        "steps": [
+          "plan",
+          "retrieve",
+          "verify",
+          "retry_if_missing",
+          "synthesize",
+          "validate_citations"
+        ],
+        "planner_type": "deterministic task router with evidence-dependent tool decisions"
+      }
+    },
+    {
+      "state": "retrieve",
+      "tool": "research_retrieval",
+      "input": {
+        "paper_id": "1805.11598",
+        "dimension": "question",
+        "query": "what languages are explored in this paper?",
+        "section": null,
+        "method": "dense"
+      },
+      "output": [
+        {
+          "chunk_id": "1805.11598:c0013",
+          "score": 0.505043089389801
+        },
+        {
+          "chunk_id": "1805.11598:c0015",
+          "score": 0.4620422422885895
+        },
+        {
+          "chunk_id": "1805.11598:c0024",
+          "score": 0.45734354853630066
+        },
+        {
+          "chunk_id": "1805.11598:c0023",
+          "score": 0.43866071105003357
+        },
+        {
+          "chunk_id": "1805.11598:c0012",
+          "score": 0.4229358732700348
+        }
+      ]
+    },
+    {
+      "state": "verify",
+      "tool": "evidence_verification",
+      "input": {
+        "paper_id": "1805.11598",
+        "dimension": "question"
+      },
+      "output": {
+        "sufficient": true,
+        "rejected_ids": [],
+        "reason": "Relevant text and valid source metadata found.",
+        "threshold": 0.25,
+        "check_type": "lexical overlap OR embedding cosine; not entailment"
+      }
+    },
+    {
+      "state": "synthesize",
+      "tool": "answer_generation",
+      "input": {
+        "chunk_ids": [
+          "1805.11598:c0013",
+          "1805.11598:c0015",
+          "1805.11598:c0024",
+          "1805.11598:c0023",
+          "1805.11598:c0012"
+        ]
+      },
+      "output": {
+        "raw_answer": "Insufficient evidence.",
+        "fallback": false,
+        "citation_mode": "abstention"
+      }
+    },
+    {
+      "state": "validate_citations",
+      "tool": "citation_validator",
+      "output": {
+        "valid": true,
+        "cited_ids": [],
+        "invalid_ids": []
+      }
+    }
+  ],
+  "coverage": [
+    {
+      "paper_id": "1805.11598",
+      "dimension": "question",
+      "found": true
+    }
+  ],
+  "retry_count": 0,
+  "elapsed_seconds": 7.158,
+  "verification_enabled": true,
+  "trace_id": "10b349851269",
+  "timestamp_utc": "2026-12-18T13:56:43.204361+00:00"
+}

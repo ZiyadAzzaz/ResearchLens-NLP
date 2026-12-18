@@ -1,0 +1,170 @@
+{
+  "answer": "Insufficient evidence in the selected paper(s) to answer this question.",
+  "raw_answer": "Insufficient evidence in the selected paper(s) to answer this question.",
+  "sources": {},
+  "abstained": true,
+  "citation_validation": {
+    "valid": true,
+    "cited_ids": [],
+    "invalid_ids": []
+  },
+  "fallback": false,
+  "plan": {
+    "task": "qa",
+    "question": "How is the gold standard defined?",
+    "jobs": [
+      {
+        "paper_id": "1605.05166",
+        "dimension": "question",
+        "query": "How is the gold standard defined?",
+        "section": null
+      }
+    ],
+    "steps": [
+      "plan",
+      "retrieve",
+      "verify",
+      "retry_if_missing",
+      "synthesize",
+      "validate_citations"
+    ],
+    "planner_type": "deterministic task router with evidence-dependent tool decisions"
+  },
+  "trace": [
+    {
+      "state": "plan",
+      "tool": "planner",
+      "input": "How is the gold standard defined?",
+      "output": {
+        "task": "qa",
+        "question": "How is the gold standard defined?",
+        "jobs": [
+          {
+            "paper_id": "1605.05166",
+            "dimension": "question",
+            "query": "How is the gold standard defined?",
+            "section": null
+          }
+        ],
+        "steps": [
+          "plan",
+          "retrieve",
+          "verify",
+          "retry_if_missing",
+          "synthesize",
+          "validate_citations"
+        ],
+        "planner_type": "deterministic task router with evidence-dependent tool decisions"
+      }
+    },
+    {
+      "state": "retrieve",
+      "tool": "research_retrieval",
+      "input": {
+        "paper_id": "1605.05166",
+        "dimension": "question",
+        "query": "How is the gold standard defined?",
+        "section": null,
+        "method": "dense"
+      },
+      "output": [
+        {
+          "chunk_id": "1605.05166:c0041",
+          "score": 0.15322938561439514
+        },
+        {
+          "chunk_id": "1605.05166:c0031",
+          "score": 0.151125967502594
+        },
+        {
+          "chunk_id": "1605.05166:c0020",
+          "score": 0.139396071434021
+        },
+        {
+          "chunk_id": "1605.05166:c0001",
+          "score": 0.1355474889278412
+        },
+        {
+          "chunk_id": "1605.05166:c0040",
+          "score": 0.1285560429096222
+        }
+      ]
+    },
+    {
+      "state": "verify",
+      "tool": "evidence_verification",
+      "input": {
+        "paper_id": "1605.05166",
+        "dimension": "question"
+      },
+      "output": {
+        "sufficient": false,
+        "rejected_ids": [
+          "1605.05166:c0041",
+          "1605.05166:c0031",
+          "1605.05166:c0020",
+          "1605.05166:c0001",
+          "1605.05166:c0040"
+        ],
+        "reason": "No sufficiently relevant textual evidence.",
+        "threshold": 0.25,
+        "check_type": "lexical overlap OR embedding cosine; not entailment"
+      }
+    },
+    {
+      "state": "retry",
+      "tool": "research_retrieval",
+      "input": {
+        "query": "How is the gold standard defined? question",
+        "paper_id": "1605.05166"
+      },
+      "output": {
+        "retrieved_ids": [
+          "1605.05166:c0031",
+          "1605.05166:c0041",
+          "1605.05166:c0020",
+          "1605.05166:c0001",
+          "1605.05166:c0040",
+          "1605.05166:c0023",
+          "1605.05166:c0043",
+          "1605.05166:c0033",
+          "1605.05166:c0024",
+          "1605.05166:c0014"
+        ],
+        "sufficient": false
+      }
+    },
+    {
+      "state": "synthesize",
+      "tool": "answer_generation",
+      "input": {
+        "chunk_ids": []
+      },
+      "output": {
+        "raw_answer": "Insufficient evidence in the selected paper(s) to answer this question.",
+        "fallback": false
+      }
+    },
+    {
+      "state": "validate_citations",
+      "tool": "citation_validator",
+      "output": {
+        "valid": true,
+        "cited_ids": [],
+        "invalid_ids": []
+      }
+    }
+  ],
+  "coverage": [
+    {
+      "paper_id": "1605.05166",
+      "dimension": "question",
+      "found": false
+    }
+  ],
+  "retry_count": 1,
+  "elapsed_seconds": 0.026,
+  "verification_enabled": true,
+  "trace_id": "fe9a6d73d07b",
+  "timestamp_utc": "2026-12-18T13:43:17.721052+00:00"
+}

@@ -1,0 +1,297 @@
+{
+  "answer": "Context-aware Translation Model for Simultaneous Interpreting\n\nRetrieved context: [E1] [E2] [E3]",
+  "answer_body": "Context-aware Translation Model for Simultaneous Interpreting",
+  "raw_answer": "Context-aware Translation Model for Simultaneous Interpreting",
+  "sources": {
+    "E1": {
+      "chunk_id": "1907.12984:c0022",
+      "paper_id": "1907.12984",
+      "paper_title": "DuTongChuan: Context-aware Translation Model for Simultaneous Interpreting",
+      "section": "Evaluation",
+      "paragraph_ids": [
+        "1907.12984:s7:p0"
+      ],
+      "paragraph_texts": {
+        "1907.12984:s7:p0": "We conduct multiple experiments to evaluate the effectiveness of our system in many ways."
+      },
+      "page_number": null,
+      "token_count": 15,
+      "text": "We conduct multiple experiments to evaluate the effectiveness of our system in many ways.",
+      "score": 0.3924736976623535,
+      "dense_score": 0.3924736976623535,
+      "bm25_score": 7.915292069475049,
+      "method": "dense"
+    },
+    "E2": {
+      "chunk_id": "1907.12984:c0072",
+      "paper_id": "1907.12984",
+      "paper_title": "DuTongChuan: Context-aware Translation Model for Simultaneous Interpreting",
+      "section": "Figure/table caption",
+      "paragraph_ids": [
+        "1907.12984:caption10"
+      ],
+      "paragraph_texts": {
+        "1907.12984:caption10": "Table 3: The comparison between our sequence detector and previous work. The latency represents the words requiring to make an explicit decision."
+      },
+      "page_number": null,
+      "token_count": 26,
+      "text": "Table 3: The comparison between our sequence detector and previous work. The latency represents the words requiring to make an explicit decision.",
+      "score": 0.32890889048576355,
+      "dense_score": 0.32890889048576355,
+      "bm25_score": 2.9945198071541834,
+      "method": "dense"
+    },
+    "E3": {
+      "chunk_id": "1907.12984:c0041",
+      "paper_id": "1907.12984",
+      "paper_title": "DuTongChuan: Context-aware Translation Model for Simultaneous Interpreting",
+      "section": "Experiments",
+      "paragraph_ids": [
+        "1907.12984:s11:p18",
+        "1907.12984:s11:p19",
+        "1907.12984:s11:p20",
+        "1907.12984:s11:p21",
+        "1907.12984:s11:p22"
+      ],
+      "paragraph_texts": {
+        "1907.12984:s11:p18": "We concatenate the translation of each talk into one big sentence, and then evaluate it by BLEU score. From Table TABREF69 , we find that machine translation beats the human interpreters significantly. Moreover, the length of interpretations are relatively short, and results in a high length penalty provided by the evaluation script. The result is unsurprising, because human interpreters often deliberately skip non-primary information to keep a reasonable ear-voice span, which may bring a loss of adequacy and yet a shorter lag time, whereas the machine translation model translates the content adequately. We also use human interpreting results as references. As Table TABREF69 indicates, our model achieves a higher BLEU score, 28.08.",
+        "1907.12984:s11:p19": "Furthermore, we ask human translators to evaluate the quality between interpreting and machine translation. To evaluate the performance of our final system, we select one Chinese talk as well as one English talk consisting of about 110 sentences, and have human translators to assess the translation from multiple aspects: adequacy, fluency and correctness. The detailed measurements are:",
+        "1907.12984:s11:p20": "Bad: Typically, the mark Bad indicates that the translation is incorrect and unacceptable.",
+        "1907.12984:s11:p21": "OK: If a translation is comprehensible and adequate, but with minor errors such as incorrect function words and less fluent phrases, then it will be marked as OK.",
+        "1907.12984:s11:p22": "Good: A translation will be marked as Good if it contains no obvious errors."
+      },
+      "page_number": null,
+      "token_count": 220,
+      "text": "length penalty provided by the evaluation script. The result is unsurprising, because human interpreters often deliberately skip non-primary information to keep a reasonable ear-voice span, which may bring a loss of adequacy and yet a shorter lag time, whereas the machine translation model translates the content adequately. We also use human interpreting results as references. As Table TABREF69 indicates, our model achieves a higher BLEU score, 28.08.\n\nFurthermore, we ask human translators to evaluate the quality between interpreting and machine translation. To evaluate the performance of our final system, we select one Chinese talk as well as one English talk consisting of about 110 sentences, and have human translators to assess the translation from multiple aspects: adequacy, fluency and correctness. The detailed measurements are:\n\nBad: Typically, the mark Bad indicates that the translation is incorrect and unacceptable.\n\nOK: If a translation is comprehensible and adequate, but with minor errors such as incorrect function words and less fluent phrases, then it will be marked as OK.\n\nGood:",
+      "score": 0.33397170901298523,
+      "dense_score": 0.33397170901298523,
+      "bm25_score": 11.912616518493955,
+      "method": "dense"
+    }
+  },
+  "abstained": false,
+  "citation_mode": "context_provenance",
+  "claim_support_verified": false,
+  "citation_validation": {
+    "valid": true,
+    "cited_ids": [
+      "E1",
+      "E2",
+      "E3"
+    ],
+    "invalid_ids": [],
+    "check": "identifier membership, not semantic entailment"
+  },
+  "raw_citation_validation": {
+    "valid": false,
+    "cited_ids": [],
+    "invalid_ids": [],
+    "check": "identifier membership, not semantic entailment"
+  },
+  "fallback": false,
+  "plan": {
+    "task": "qa",
+    "question": "Which datasets do they evaluate on?",
+    "jobs": [
+      {
+        "paper_id": "1907.12984",
+        "dimension": "dataset",
+        "query": "Which datasets do they evaluate on? Focus on: Which datasets and corpora are used in the experiments?",
+        "section": null
+      },
+      {
+        "paper_id": "1907.12984",
+        "dimension": "metrics",
+        "query": "Which datasets do they evaluate on? Focus on: Which evaluation metrics are used to evaluate the model?",
+        "section": null
+      }
+    ],
+    "steps": [
+      "plan",
+      "retrieve",
+      "verify",
+      "retry_if_missing",
+      "synthesize",
+      "validate_citations"
+    ],
+    "planner_type": "deterministic task router with evidence-dependent tool decisions"
+  },
+  "trace": [
+    {
+      "state": "plan",
+      "tool": "planner",
+      "input": "Which datasets do they evaluate on?",
+      "output": {
+        "task": "qa",
+        "question": "Which datasets do they evaluate on?",
+        "jobs": [
+          {
+            "paper_id": "1907.12984",
+            "dimension": "dataset",
+            "query": "Which datasets do they evaluate on? Focus on: Which datasets and corpora are used in the experiments?",
+            "section": null
+          },
+          {
+            "paper_id": "1907.12984",
+            "dimension": "metrics",
+            "query": "Which datasets do they evaluate on? Focus on: Which evaluation metrics are used to evaluate the model?",
+            "section": null
+          }
+        ],
+        "steps": [
+          "plan",
+          "retrieve",
+          "verify",
+          "retry_if_missing",
+          "synthesize",
+          "validate_citations"
+        ],
+        "planner_type": "deterministic task router with evidence-dependent tool decisions"
+      }
+    },
+    {
+      "state": "retrieve",
+      "tool": "research_retrieval",
+      "input": {
+        "paper_id": "1907.12984",
+        "dimension": "dataset",
+        "query": "Which datasets do they evaluate on? Focus on: Which datasets and corpora are used in the experiments?",
+        "section": null,
+        "method": "dense"
+      },
+      "output": [
+        {
+          "chunk_id": "1907.12984:c0022",
+          "score": 0.4722234606742859
+        },
+        {
+          "chunk_id": "1907.12984:c0072",
+          "score": 0.32890889048576355
+        },
+        {
+          "chunk_id": "1907.12984:c0074",
+          "score": 0.32239457964897156
+        },
+        {
+          "chunk_id": "1907.12984:c0025",
+          "score": 0.3085070550441742
+        },
+        {
+          "chunk_id": "1907.12984:c0040",
+          "score": 0.2938699722290039
+        }
+      ]
+    },
+    {
+      "state": "verify",
+      "tool": "evidence_verification",
+      "input": {
+        "paper_id": "1907.12984",
+        "dimension": "dataset"
+      },
+      "output": {
+        "sufficient": true,
+        "rejected_ids": [],
+        "reason": "Relevant text and valid source metadata found.",
+        "threshold": 0.25,
+        "check_type": "lexical overlap OR embedding cosine; not entailment"
+      }
+    },
+    {
+      "state": "retrieve",
+      "tool": "research_retrieval",
+      "input": {
+        "paper_id": "1907.12984",
+        "dimension": "metrics",
+        "query": "Which datasets do they evaluate on? Focus on: Which evaluation metrics are used to evaluate the model?",
+        "section": null,
+        "method": "dense"
+      },
+      "output": [
+        {
+          "chunk_id": "1907.12984:c0022",
+          "score": 0.3924736976623535
+        },
+        {
+          "chunk_id": "1907.12984:c0041",
+          "score": 0.33397170901298523
+        },
+        {
+          "chunk_id": "1907.12984:c0039",
+          "score": 0.3140833079814911
+        },
+        {
+          "chunk_id": "1907.12984:c0075",
+          "score": 0.30959251523017883
+        },
+        {
+          "chunk_id": "1907.12984:c0042",
+          "score": 0.29554957151412964
+        }
+      ]
+    },
+    {
+      "state": "verify",
+      "tool": "evidence_verification",
+      "input": {
+        "paper_id": "1907.12984",
+        "dimension": "metrics"
+      },
+      "output": {
+        "sufficient": true,
+        "rejected_ids": [],
+        "reason": "Relevant text and valid source metadata found.",
+        "threshold": 0.25,
+        "check_type": "lexical overlap OR embedding cosine; not entailment"
+      }
+    },
+    {
+      "state": "synthesize",
+      "tool": "answer_generation",
+      "input": {
+        "chunk_ids": [
+          "1907.12984:c0022",
+          "1907.12984:c0072",
+          "1907.12984:c0022",
+          "1907.12984:c0041"
+        ]
+      },
+      "output": {
+        "raw_answer": "Context-aware Translation Model for Simultaneous Interpreting",
+        "fallback": false,
+        "citation_mode": "context_provenance"
+      }
+    },
+    {
+      "state": "validate_citations",
+      "tool": "citation_validator",
+      "output": {
+        "valid": true,
+        "cited_ids": [
+          "E1",
+          "E2",
+          "E3"
+        ],
+        "invalid_ids": [],
+        "check": "identifier membership, not semantic entailment"
+      }
+    }
+  ],
+  "coverage": [
+    {
+      "paper_id": "1907.12984",
+      "dimension": "dataset",
+      "found": true
+    },
+    {
+      "paper_id": "1907.12984",
+      "dimension": "metrics",
+      "found": true
+    }
+  ],
+  "retry_count": 0,
+  "elapsed_seconds": 7.642,
+  "verification_enabled": true,
+  "trace_id": "dac002628f21",
+  "timestamp_utc": "2026-12-18T13:55:15.562812+00:00"
+}

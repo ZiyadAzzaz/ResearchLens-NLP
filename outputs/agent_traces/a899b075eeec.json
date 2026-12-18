@@ -1,0 +1,270 @@
+{
+  "answer": "20-hour\n\nRetrieved context: [E1] [E2] [E3] [E4] [E5]",
+  "answer_body": "20-hour",
+  "raw_answer": "20-hour",
+  "sources": {
+    "E1": {
+      "chunk_id": "1910.10762:c0031",
+      "paper_id": "1910.10762",
+      "paper_title": "Analyzing ASR pretraining for low-resource speech-to-text translation",
+      "section": "Figure/table caption",
+      "paragraph_ids": [
+        "1910.10762:caption1"
+      ],
+      "paragraph_texts": {
+        "1910.10762:caption1": "Table 1: Dataset statistics (left); dev set results from ASR pretraining and from the final AST system (right). AST results in all rows except the first are from pretraining using the dataset listed in that row, followed by fine-tuning using ast-20h. Numbers in brackets are the improvement over the baseline."
+      },
+      "page_number": null,
+      "token_count": 75,
+      "text": "Table 1: Dataset statistics (left); dev set results from ASR pretraining and from the final AST system (right). AST results in all rows except the first are from pretraining using the dataset listed in that row, followed by fine-tuning using ast-20h. Numbers in brackets are the improvement over the baseline.",
+      "score": 0.33624258637428284,
+      "dense_score": 0.33624258637428284,
+      "bm25_score": 0.0,
+      "method": "dense"
+    },
+    "E2": {
+      "chunk_id": "1910.10762:c0034",
+      "paper_id": "1910.10762",
+      "paper_title": "Analyzing ASR pretraining for low-resource speech-to-text translation",
+      "section": "Figure/table caption",
+      "paragraph_ids": [
+        "1910.10762:caption4"
+      ],
+      "paragraph_texts": {
+        "1910.10762:caption4": "Table 2: BLEU scores on dev and test sets for models trained with and without data augmentation. We used either 20h of AST training data (top block) or 160h (bottom block), with various pretraining."
+      },
+      "page_number": null,
+      "token_count": 51,
+      "text": "Table 2: BLEU scores on dev and test sets for models trained with and without data augmentation. We used either 20h of AST training data (top block) or 160h (bottom block), with various pretraining.",
+      "score": 0.29211297631263733,
+      "dense_score": 0.29211297631263733,
+      "bm25_score": 0.0,
+      "method": "dense"
+    },
+    "E3": {
+      "chunk_id": "1910.10762:c0013",
+      "paper_id": "1910.10762",
+      "paper_title": "Analyzing ASR pretraining for low-resource speech-to-text translation",
+      "section": "Experimental Setup ::: Preprocessing",
+      "paragraph_ids": [
+        "1910.10762:s5:p0",
+        "1910.10762:s5:p1"
+      ],
+      "paragraph_texts": {
+        "1910.10762:s5:p0": "We compute 13-dim MFCCs and cepstral mean and variance normalization along speakers using Kaldi BIBREF12 on our ASR and AST audio. To shorten the training time, we trimmed utterances from the AST data to 16 seconds (or 12 seconds for the 160h augmented dataset).",
+        "1910.10762:s5:p1": "To account for unseen words in the test data, we model the ASR and AST text outputs via sub-word units using byte-pair encoding (BPE) BIBREF18. We do this separately for each dataset as BPE works best as a language-specific tool (i.e. it depends on the frequency of different subword units, which varies with the language). We use 1k merge operations in all cases except Hanzi, where there are around 3000 symbols initially (vs around 60 in the other datasets). For Hanzi we ran experiments with both 1k and 15k merge operations. For Chinese Romanized transcriptions we removed tone diacritics."
+      },
+      "page_number": null,
+      "token_count": 210,
+      "text": "We compute 13-dim MFCCs and cepstral mean and variance normalization along speakers using Kaldi BIBREF12 on our ASR and AST audio. To shorten the training time, we trimmed utterances from the AST data to 16 seconds (or 12 seconds for the 160h augmented dataset).\n\nTo account for unseen words in the test data, we model the ASR and AST text outputs via sub-word units using byte-pair encoding (BPE) BIBREF18. We do this separately for each dataset as BPE works best as a language-specific tool (i.e. it depends on the frequency of different subword units, which varies with the language). We use 1k merge operations in all cases except Hanzi, where there are around 3000 symbols initially (vs around 60 in the other datasets). For Hanzi we ran experiments with both 1k and 15k merge operations. For Chinese Romanized transcriptions we removed tone diacritics.",
+      "score": 0.24274086952209473,
+      "dense_score": 0.24274086952209473,
+      "bm25_score": 0.9351280969922926,
+      "method": "dense"
+    },
+    "E4": {
+      "chunk_id": "1910.10762:c0016",
+      "paper_id": "1910.10762",
+      "paper_title": "Analyzing ASR pretraining for low-resource speech-to-text translation",
+      "section": "Results and Discussion ::: Baseline and ASR results",
+      "paragraph_ids": [
+        "1910.10762:s7:p0",
+        "1910.10762:s7:p1"
+      ],
+      "paragraph_texts": {
+        "1910.10762:s7:p0": "Our baseline 20-hour AST system obtains a BLEU score of 10.3 (Table TABREF7, first row), 0.5 BLEU point lower than that reported by BIBREF4. This discrepancy might be due to differences in subsampling from the 160-hour AST dataset to create the 20-hour subset, or from Kaldi parameters when computing the MFCCs.",
+        "1910.10762:s7:p1": "WERs for our pre-trained models (Table TABREF7) vary from 22.5 for the large AISHELL dataset with Romanized transcript to 80.5 for Portuguese GlobalPhone. These are considerably worse than state-of-the-art ASR systems (e.g., Kaldi recipes can achieve WER of 7.5 on AISHELL and 26.5 on Portuguese GlobalPhone), but we did not optimize our architecture or hyperparameters for the ASR task since our main goal is to analyze the relationship between pretraining and AST performance (and in order to use pretraining, we must use a seq2seq model with the architecture as for AST)."
+      },
+      "page_number": null,
+      "token_count": 220,
+      "text": "Our baseline 20-hour AST system obtains a BLEU score of 10.3 (Table TABREF7, first row), 0.5 BLEU point lower than that reported by BIBREF4. This discrepancy might be due to differences in subsampling from the 160-hour AST dataset to create the 20-hour subset, or from Kaldi parameters when computing the MFCCs.\n\nWERs for our pre-trained models (Table TABREF7) vary from 22.5 for the large AISHELL dataset with Romanized transcript to 80.5 for Portuguese GlobalPhone. These are considerably worse than state-of-the-art ASR systems (e.g., Kaldi recipes can achieve WER of 7.5 on AISHELL and 26.5 on Portuguese GlobalPhone), but we did not optimize our architecture or hyperparameters for the ASR task since our main goal is to analyze the relationship between pretraining and AST performance (and in order to use",
+      "score": 0.2219032645225525,
+      "dense_score": 0.2219032645225525,
+      "bm25_score": 0.0,
+      "method": "dense"
+    },
+    "E5": {
+      "chunk_id": "1910.10762:c0022",
+      "paper_id": "1910.10762",
+      "paper_title": "Analyzing ASR pretraining for low-resource speech-to-text translation",
+      "section": "Results and Discussion ::: Augmenting the parallel data",
+      "paragraph_ids": [
+        "1910.10762:s10:p0",
+        "1910.10762:s10:p1"
+      ],
+      "paragraph_texts": {
+        "1910.10762:s10:p0": "Table TABREF16 (top) shows how data augmentation affects the results of the baseline 20h AST system, as well as three of the best-performing pretrained models from Table TABREF7. For these experiments only, we changed the learning rates of the augmented-data systems so that all models took about the same amount of time to train (see Figure FIGREF17). Despite a more aggressive learning schedule, the performance of the augmented-data systems surpasses that of the baseline and pretrained models, even those trained on the largest ASR sets (150-hr Chinese and 300-hr English).",
+        "1910.10762:s10:p1": "For comparison to other work, Table TABREF16 (bottom) gives results for AST models trained on the full 160 hours of parallel data, including models with both pretraining and data augmentation. For the latter, we used the original learning schedule, but had to stop training early due to time constraints (after 15 days, compared to 8 days for complete training of the non-augmented 160h models). We find that both pretraining and augmentation still help, providing a combined gain of 3.8 (3.2) BLEU points over the baseline on the dev (test) set."
+      },
+      "page_number": null,
+      "token_count": 220,
+      "text": "Table TABREF16 (top) shows how data augmentation affects the results of the baseline 20h AST system, as well as three of the best-performing pretrained models from Table TABREF7. For these experiments only, we changed the learning rates of the augmented-data systems so that all models took about the same amount of time to train (see Figure FIGREF17). Despite a more aggressive learning schedule, the performance of the augmented-data systems surpasses that of the baseline and pretrained models, even those trained on the largest ASR sets (150-hr Chinese and 300-hr English).\n\nFor comparison to other work, Table TABREF16 (bottom) gives results for AST models trained on the full 160 hours of parallel data, including models with both pretraining and data augmentation. For the latter, we used the original learning schedule, but had to stop training early due to time constraints (after 15 days, compared to 8 days for complete training of the non-augmented 160h models). We",
+      "score": 0.21016761660575867,
+      "dense_score": 0.21016761660575867,
+      "bm25_score": 0.0,
+      "method": "dense"
+    }
+  },
+  "abstained": false,
+  "citation_mode": "context_provenance",
+  "claim_support_verified": false,
+  "citation_validation": {
+    "valid": true,
+    "cited_ids": [
+      "E1",
+      "E2",
+      "E3",
+      "E4",
+      "E5"
+    ],
+    "invalid_ids": [],
+    "check": "identifier membership, not semantic entailment"
+  },
+  "raw_citation_validation": {
+    "valid": false,
+    "cited_ids": [],
+    "invalid_ids": [],
+    "check": "identifier membership, not semantic entailment"
+  },
+  "fallback": false,
+  "plan": {
+    "task": "qa",
+    "question": "What sizes were their datasets?",
+    "jobs": [
+      {
+        "paper_id": "1910.10762",
+        "dimension": "question",
+        "query": "What sizes were their datasets?",
+        "section": null
+      }
+    ],
+    "steps": [
+      "plan",
+      "retrieve",
+      "verify",
+      "retry_if_missing",
+      "synthesize",
+      "validate_citations"
+    ],
+    "planner_type": "deterministic task router with evidence-dependent tool decisions"
+  },
+  "trace": [
+    {
+      "state": "plan",
+      "tool": "planner",
+      "input": "What sizes were their datasets?",
+      "output": {
+        "task": "qa",
+        "question": "What sizes were their datasets?",
+        "jobs": [
+          {
+            "paper_id": "1910.10762",
+            "dimension": "question",
+            "query": "What sizes were their datasets?",
+            "section": null
+          }
+        ],
+        "steps": [
+          "plan",
+          "retrieve",
+          "verify",
+          "retry_if_missing",
+          "synthesize",
+          "validate_citations"
+        ],
+        "planner_type": "deterministic task router with evidence-dependent tool decisions"
+      }
+    },
+    {
+      "state": "retrieve",
+      "tool": "research_retrieval",
+      "input": {
+        "paper_id": "1910.10762",
+        "dimension": "question",
+        "query": "What sizes were their datasets?",
+        "section": null,
+        "method": "dense"
+      },
+      "output": [
+        {
+          "chunk_id": "1910.10762:c0031",
+          "score": 0.33624258637428284
+        },
+        {
+          "chunk_id": "1910.10762:c0034",
+          "score": 0.29211297631263733
+        },
+        {
+          "chunk_id": "1910.10762:c0013",
+          "score": 0.24274086952209473
+        },
+        {
+          "chunk_id": "1910.10762:c0016",
+          "score": 0.2219032645225525
+        },
+        {
+          "chunk_id": "1910.10762:c0022",
+          "score": 0.21016761660575867
+        }
+      ]
+    },
+    {
+      "state": "verify",
+      "tool": "evidence_verification",
+      "input": {
+        "paper_id": "1910.10762",
+        "dimension": "question"
+      },
+      "output": {
+        "sufficient": true,
+        "reason": "Verification disabled for ablation."
+      }
+    },
+    {
+      "state": "synthesize",
+      "tool": "answer_generation",
+      "input": {
+        "chunk_ids": [
+          "1910.10762:c0031",
+          "1910.10762:c0034",
+          "1910.10762:c0013",
+          "1910.10762:c0016",
+          "1910.10762:c0022"
+        ]
+      },
+      "output": {
+        "raw_answer": "20-hour",
+        "fallback": false,
+        "citation_mode": "context_provenance"
+      }
+    },
+    {
+      "state": "validate_citations",
+      "tool": "citation_validator",
+      "output": {
+        "valid": true,
+        "cited_ids": [
+          "E1",
+          "E2",
+          "E3",
+          "E4",
+          "E5"
+        ],
+        "invalid_ids": [],
+        "check": "identifier membership, not semantic entailment"
+      }
+    }
+  ],
+  "coverage": [
+    {
+      "paper_id": "1910.10762",
+      "dimension": "question",
+      "found": true
+    }
+  ],
+  "retry_count": 0,
+  "elapsed_seconds": 7.638,
+  "verification_enabled": false,
+  "trace_id": "a899b075eeec",
+  "timestamp_utc": "2026-12-18T13:51:17.701973+00:00"
+}

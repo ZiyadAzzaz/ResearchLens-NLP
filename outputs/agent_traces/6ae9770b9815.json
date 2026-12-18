@@ -1,0 +1,254 @@
+{
+  "answer": "Insufficient evidence in the selected paper(s) to answer this question.",
+  "raw_answer": "Insufficient evidence.",
+  "sources": {
+    "E1": {
+      "chunk_id": "1601.03313:c0031",
+      "paper_id": "1601.03313",
+      "paper_title": "Political Speech Generation",
+      "section": "Results",
+      "paragraph_ids": [
+        "1601.03313:s15:p0",
+        "1601.03313:s15:p1"
+      ],
+      "paragraph_texts": {
+        "1601.03313:s15:p0": "In this section we present the results from our experiments. Table TABREF15 shows the results from the manual evaluation. Note that each criterion scores between 0 and 3 which leads to a maximum total score of 12. The achieved total score range from 5 to 10 with an average of 8.1. In particular, the grammatical correctness and the sentence transitions were very good. Each of them scored on average 2.3 out of 3. The speech content yielded the lowest scores. This indicates that the topic model may need some improvement.",
+        "1601.03313:s15:p1": "Table TABREF16 shows the results from the automatic evaluation. The automatic evaluation confirms pretty much the results from the manual evaluation. Most of the speeches which achieved a high score in the manual evaluation scored also high in the automatic evaluation. Furthermore, it also confirms that the overall the grammatical correctness of the speeches is very good while the content is a bit behind."
+      },
+      "page_number": null,
+      "token_count": 180,
+      "text": "In this section we present the results from our experiments. Table TABREF15 shows the results from the manual evaluation. Note that each criterion scores between 0 and 3 which leads to a maximum total score of 12. The achieved total score range from 5 to 10 with an average of 8.1. In particular, the grammatical correctness and the sentence transitions were very good. Each of them scored on average 2.3 out of 3. The speech content yielded the lowest scores. This indicates that the topic model may need some improvement.\n\nTable TABREF16 shows the results from the automatic evaluation. The automatic evaluation confirms pretty much the results from the manual evaluation. Most of the speeches which achieved a high score in the manual evaluation scored also high in the automatic evaluation. Furthermore, it also confirms that the overall the grammatical correctness of the speeches is very good while the content is a bit behind.",
+      "score": 0.5553270578384399,
+      "dense_score": 0.5553270578384399,
+      "bm25_score": 2.985915272336708,
+      "method": "dense"
+    },
+    "E2": {
+      "chunk_id": "1601.03313:c0024",
+      "paper_id": "1601.03313",
+      "paper_title": "Political Speech Generation",
+      "section": "Sentence-based approach",
+      "paragraph_ids": [
+        "1601.03313:s10:p0",
+        "1601.03313:s10:p1",
+        "1601.03313:s10:p2",
+        "1601.03313:s10:p3"
+      ],
+      "paragraph_texts": {
+        "1601.03313:s10:p0": "For the speech generation task we have also pursued a sentence-based approach in the beginning of this project. The idea of the sentence-based approach is to take whole sentences from the training data and concatenate them in a meaningful way. We start by picking a speech of the desired class at random and take the first sentence of it. This will be the start sentence of our speech. Then we pick 20 speeches at random from the same class. We compare our first sentence with each sentence in those 20 speeches by calculating a similarity measure. The next sentence is than determined by the successor of the sentence with the highest similarity. In case no sentence shows sufficient similarity (similarity score below threshold) we just take the successor of our last sentence. In the next step we pick again 20 speeches at random and compare each sentence with the last one in order to find the most similar sentence. This will be repeated until we come across the speech-termination token or the generated speech reaches a certain length.",
+        "1601.03313:s10:p1": "The crucial part of this method is the measure of similarity between two sentences. Our similarity is composed of structural and textual similarity. Both are normalized to a range between 0 and 1 and weighted through a factor INLINEFORM0 . We compute the similarity between two sentences INLINEFORM1 and INLINEFORM2 as follows: INLINEFORM3",
+        "1601.03313:s10:p2": "For the structural similarity we compare the POS tags of both sentences and determine the longest sequence of congruent POS tags. The length of this sequence, normalized by the length of the shorter sentence, gives us the structural similarity. The structural similarity measure aims to support smooth sentence transitions. That is, if we find sentences which have a very similar sentence structure, it is very likely that they connect well to either of their following sentences. The textual similarity is defined by the number of trigrams that occur in both sentences, normalized by the length of the longer sentence. This similarity aims to find sentences which use the same words.",
+        "1601.03313:s10:p3": "The obvious advantage of the sentence-based approach is that every sentence is grammatically correct since they originate directly from the training data. However, connecting sentences reasonable is a very challenging task. A further step to improve this approach would be to extend the similarity measure by a topical similarity and a semantic similarity. The topical similarity should measure the topical correspondence of the originating speeches, while the semantic similarity should help to find sentences which express the same meaning although using different words. However, the results from the word-based approach were more promising and therefore we have decided to discard the sentence-based approach."
+      },
+      "page_number": null,
+      "token_count": 220,
+      "text": "until we come across the speech-termination token or the generated speech reaches a certain length.\n\nThe crucial part of this method is the measure of similarity between two sentences. Our similarity is composed of structural and textual similarity. Both are normalized to a range between 0 and 1 and weighted through a factor INLINEFORM0 . We compute the similarity between two sentences INLINEFORM1 and INLINEFORM2 as follows: INLINEFORM3\n\nFor the structural similarity we compare the POS tags of both sentences and determine the longest sequence of congruent POS tags. The length of this sequence, normalized by the length of the shorter sentence, gives us the structural similarity. The structural similarity measure aims to support smooth sentence transitions. That is, if we find sentences which have a very similar sentence structure, it is very likely that they connect well to either of their following sentences. The textual similarity is defined by the number of trigrams that occur in both sentences, normalized by the length of the longer sentence. This similarity aims to find sentences which use the same words.\n\nThe obvious advantage of the sentence-based",
+      "score": 0.5064536333084106,
+      "dense_score": 0.5064536333084106,
+      "bm25_score": 4.250665548497588,
+      "method": "dense"
+    },
+    "E3": {
+      "chunk_id": "1601.03313:c0026",
+      "paper_id": "1601.03313",
+      "paper_title": "Political Speech Generation",
+      "section": "Experiments",
+      "paragraph_ids": [
+        "1601.03313:s11:p0"
+      ],
+      "paragraph_texts": {
+        "1601.03313:s11:p0": "This section describes the experimental setup we used to evaluate our system. Furthermore, we present here two different approach of evaluating the quality of generated speeches."
+      },
+      "page_number": null,
+      "token_count": 29,
+      "text": "This section describes the experimental setup we used to evaluate our system. Furthermore, we present here two different approach of evaluating the quality of generated speeches.",
+      "score": 0.46232008934020996,
+      "dense_score": 0.46232008934020996,
+      "bm25_score": 4.457423450538503,
+      "method": "dense"
+    },
+    "E4": {
+      "chunk_id": "1601.03313:c0027",
+      "paper_id": "1601.03313",
+      "paper_title": "Political Speech Generation",
+      "section": "Setup",
+      "paragraph_ids": [
+        "1601.03313:s12:p0"
+      ],
+      "paragraph_texts": {
+        "1601.03313:s12:p0": "In order to test our implemented methods we performed an experimental evaluation. In this experiment we generated ten speeches, five for class DN and five for class RY. We set the weighting factor INLINEFORM0 to 0.5 which means the topic and the language model have both equal impact on predicting the next word. The quality of the generated speeches was then evaluated. We used two different evaluation methods: a manual evaluation and an automatic evaluation. Both methods will be described in more detail in the following paragraphs of this section. The generated speeches can be found in the appendix of this report."
+      },
+      "page_number": null,
+      "token_count": 118,
+      "text": "In order to test our implemented methods we performed an experimental evaluation. In this experiment we generated ten speeches, five for class DN and five for class RY. We set the weighting factor INLINEFORM0 to 0.5 which means the topic and the language model have both equal impact on predicting the next word. The quality of the generated speeches was then evaluated. We used two different evaluation methods: a manual evaluation and an automatic evaluation. Both methods will be described in more detail in the following paragraphs of this section. The generated speeches can be found in the appendix of this report.",
+      "score": 0.44775038957595825,
+      "dense_score": 0.44775038957595825,
+      "bm25_score": 4.897402270569412,
+      "method": "dense"
+    },
+    "E5": {
+      "chunk_id": "1601.03313:c0029",
+      "paper_id": "1601.03313",
+      "paper_title": "Political Speech Generation",
+      "section": "Automatic Evaluation",
+      "paragraph_ids": [
+        "1601.03313:s14:p0",
+        "1601.03313:s14:p1"
+      ],
+      "paragraph_texts": {
+        "1601.03313:s14:p0": "The automatic evaluation aims to evaluate both the grammatical correctness and the consistency of the speech in terms of its content. For evaluating the grammatical correctness we identify for each sentence of the speech its POS tags. Then we check all sentences of the entire corpus whether one has the same sequence of POS tags. Having a sentence with the same POS tag structure does not necessarily mean that the grammar is correct. Neither does the lack of finding a matching sentence imply the existence of an error. But it points in a certain direction. Furthermore, we let the system output the sentence for which it could not find a matching sentence so that we can evaluate those sentences manually.",
+        "1601.03313:s14:p1": "In order to evaluate the content of the generated speech we determine the mixture of topics covered by the speech and order them by their topic coverage. That gives us information about the primary topic and secondary topics. Then we do the same for each speech in our dataset which is of the same class and compare the topic order with the one of the generated speech. We sum up the topic coverage values of each topic that occurs in both speeches at the same position. The highest achieved value is used as evaluation score. That is, finding a speech which covers the same topics with the same order of significance give us a score of 1."
+      },
+      "page_number": null,
+      "token_count": 220,
+      "text": "The automatic evaluation aims to evaluate both the grammatical correctness and the consistency of the speech in terms of its content. For evaluating the grammatical correctness we identify for each sentence of the speech its POS tags. Then we check all sentences of the entire corpus whether one has the same sequence of POS tags. Having a sentence with the same POS tag structure does not necessarily mean that the grammar is correct. Neither does the lack of finding a matching sentence imply the existence of an error. But it points in a certain direction. Furthermore, we let the system output the sentence for which it could not find a matching sentence so that we can evaluate those sentences manually.\n\nIn order to evaluate the content of the generated speech we determine the mixture of topics covered by the speech and order them by their topic coverage. That gives us information about the primary topic and secondary topics. Then we do the same for each speech in our dataset which is of the same class and compare the topic order with the one of the generated speech. We sum up the topic coverage values of each topic that occurs in both speeches at",
+      "score": 0.4420260787010193,
+      "dense_score": 0.4420260787010193,
+      "bm25_score": 4.361640934966078,
+      "method": "dense"
+    }
+  },
+  "abstained": true,
+  "citation_validation": {
+    "valid": true,
+    "cited_ids": [],
+    "invalid_ids": []
+  },
+  "fallback": false,
+  "plan": {
+    "task": "qa",
+    "question": "how was quality of sentence transition measured?",
+    "jobs": [
+      {
+        "paper_id": "1601.03313",
+        "dimension": "question",
+        "query": "how was quality of sentence transition measured?",
+        "section": null
+      }
+    ],
+    "steps": [
+      "plan",
+      "retrieve",
+      "verify",
+      "retry_if_missing",
+      "synthesize",
+      "validate_citations"
+    ],
+    "planner_type": "deterministic task router with evidence-dependent tool decisions"
+  },
+  "trace": [
+    {
+      "state": "plan",
+      "tool": "planner",
+      "input": "how was quality of sentence transition measured?",
+      "output": {
+        "task": "qa",
+        "question": "how was quality of sentence transition measured?",
+        "jobs": [
+          {
+            "paper_id": "1601.03313",
+            "dimension": "question",
+            "query": "how was quality of sentence transition measured?",
+            "section": null
+          }
+        ],
+        "steps": [
+          "plan",
+          "retrieve",
+          "verify",
+          "retry_if_missing",
+          "synthesize",
+          "validate_citations"
+        ],
+        "planner_type": "deterministic task router with evidence-dependent tool decisions"
+      }
+    },
+    {
+      "state": "retrieve",
+      "tool": "research_retrieval",
+      "input": {
+        "paper_id": "1601.03313",
+        "dimension": "question",
+        "query": "how was quality of sentence transition measured?",
+        "section": null,
+        "method": "dense"
+      },
+      "output": [
+        {
+          "chunk_id": "1601.03313:c0031",
+          "score": 0.5553270578384399
+        },
+        {
+          "chunk_id": "1601.03313:c0024",
+          "score": 0.5064536333084106
+        },
+        {
+          "chunk_id": "1601.03313:c0026",
+          "score": 0.46232008934020996
+        },
+        {
+          "chunk_id": "1601.03313:c0027",
+          "score": 0.44775038957595825
+        },
+        {
+          "chunk_id": "1601.03313:c0029",
+          "score": 0.4420260787010193
+        }
+      ]
+    },
+    {
+      "state": "verify",
+      "tool": "evidence_verification",
+      "input": {
+        "paper_id": "1601.03313",
+        "dimension": "question"
+      },
+      "output": {
+        "sufficient": true,
+        "rejected_ids": [],
+        "reason": "Relevant text and valid source metadata found.",
+        "threshold": 0.25,
+        "check_type": "lexical overlap OR embedding cosine; not entailment"
+      }
+    },
+    {
+      "state": "synthesize",
+      "tool": "answer_generation",
+      "input": {
+        "chunk_ids": [
+          "1601.03313:c0031",
+          "1601.03313:c0024",
+          "1601.03313:c0026",
+          "1601.03313:c0027",
+          "1601.03313:c0029"
+        ]
+      },
+      "output": {
+        "raw_answer": "Insufficient evidence.",
+        "fallback": false,
+        "citation_mode": "abstention"
+      }
+    },
+    {
+      "state": "validate_citations",
+      "tool": "citation_validator",
+      "output": {
+        "valid": true,
+        "cited_ids": [],
+        "invalid_ids": []
+      }
+    }
+  ],
+  "coverage": [
+    {
+      "paper_id": "1601.03313",
+      "dimension": "question",
+      "found": true
+    }
+  ],
+  "retry_count": 0,
+  "elapsed_seconds": 6.715,
+  "verification_enabled": true,
+  "trace_id": "6ae9770b9815",
+  "timestamp_utc": "2026-12-18T13:56:56.892264+00:00"
+}

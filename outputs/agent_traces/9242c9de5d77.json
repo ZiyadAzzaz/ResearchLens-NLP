@@ -1,0 +1,188 @@
+{
+  "answer": "Insufficient evidence in the selected paper(s) to answer this question.",
+  "raw_answer": "Insufficient evidence.",
+  "sources": {
+    "E1": {
+      "chunk_id": "1910.10762:c0031",
+      "paper_id": "1910.10762",
+      "paper_title": "Analyzing ASR pretraining for low-resource speech-to-text translation",
+      "section": "Figure/table caption",
+      "paragraph_ids": [
+        "1910.10762:caption1"
+      ],
+      "paragraph_texts": {
+        "1910.10762:caption1": "Table 1: Dataset statistics (left); dev set results from ASR pretraining and from the final AST system (right). AST results in all rows except the first are from pretraining using the dataset listed in that row, followed by fine-tuning using ast-20h. Numbers in brackets are the improvement over the baseline."
+      },
+      "page_number": null,
+      "token_count": 75,
+      "text": "Table 1: Dataset statistics (left); dev set results from ASR pretraining and from the final AST system (right). AST results in all rows except the first are from pretraining using the dataset listed in that row, followed by fine-tuning using ast-20h. Numbers in brackets are the improvement over the baseline.",
+      "score": 0.33624258637428284,
+      "dense_score": 0.33624258637428284,
+      "bm25_score": 0.0,
+      "method": "dense"
+    },
+    "E2": {
+      "chunk_id": "1910.10762:c0034",
+      "paper_id": "1910.10762",
+      "paper_title": "Analyzing ASR pretraining for low-resource speech-to-text translation",
+      "section": "Figure/table caption",
+      "paragraph_ids": [
+        "1910.10762:caption4"
+      ],
+      "paragraph_texts": {
+        "1910.10762:caption4": "Table 2: BLEU scores on dev and test sets for models trained with and without data augmentation. We used either 20h of AST training data (top block) or 160h (bottom block), with various pretraining."
+      },
+      "page_number": null,
+      "token_count": 51,
+      "text": "Table 2: BLEU scores on dev and test sets for models trained with and without data augmentation. We used either 20h of AST training data (top block) or 160h (bottom block), with various pretraining.",
+      "score": 0.29211297631263733,
+      "dense_score": 0.29211297631263733,
+      "bm25_score": 0.0,
+      "method": "dense"
+    }
+  },
+  "abstained": true,
+  "citation_validation": {
+    "valid": true,
+    "cited_ids": [],
+    "invalid_ids": []
+  },
+  "fallback": false,
+  "plan": {
+    "task": "qa",
+    "question": "What sizes were their datasets?",
+    "jobs": [
+      {
+        "paper_id": "1910.10762",
+        "dimension": "question",
+        "query": "What sizes were their datasets?",
+        "section": null
+      }
+    ],
+    "steps": [
+      "plan",
+      "retrieve",
+      "verify",
+      "retry_if_missing",
+      "synthesize",
+      "validate_citations"
+    ],
+    "planner_type": "deterministic task router with evidence-dependent tool decisions"
+  },
+  "trace": [
+    {
+      "state": "plan",
+      "tool": "planner",
+      "input": "What sizes were their datasets?",
+      "output": {
+        "task": "qa",
+        "question": "What sizes were their datasets?",
+        "jobs": [
+          {
+            "paper_id": "1910.10762",
+            "dimension": "question",
+            "query": "What sizes were their datasets?",
+            "section": null
+          }
+        ],
+        "steps": [
+          "plan",
+          "retrieve",
+          "verify",
+          "retry_if_missing",
+          "synthesize",
+          "validate_citations"
+        ],
+        "planner_type": "deterministic task router with evidence-dependent tool decisions"
+      }
+    },
+    {
+      "state": "retrieve",
+      "tool": "research_retrieval",
+      "input": {
+        "paper_id": "1910.10762",
+        "dimension": "question",
+        "query": "What sizes were their datasets?",
+        "section": null,
+        "method": "dense"
+      },
+      "output": [
+        {
+          "chunk_id": "1910.10762:c0031",
+          "score": 0.33624258637428284
+        },
+        {
+          "chunk_id": "1910.10762:c0034",
+          "score": 0.29211297631263733
+        },
+        {
+          "chunk_id": "1910.10762:c0013",
+          "score": 0.24274086952209473
+        },
+        {
+          "chunk_id": "1910.10762:c0016",
+          "score": 0.2219032645225525
+        },
+        {
+          "chunk_id": "1910.10762:c0022",
+          "score": 0.21016761660575867
+        }
+      ]
+    },
+    {
+      "state": "verify",
+      "tool": "evidence_verification",
+      "input": {
+        "paper_id": "1910.10762",
+        "dimension": "question"
+      },
+      "output": {
+        "sufficient": true,
+        "rejected_ids": [
+          "1910.10762:c0013",
+          "1910.10762:c0016",
+          "1910.10762:c0022"
+        ],
+        "reason": "Relevant text and valid source metadata found.",
+        "threshold": 0.25,
+        "check_type": "lexical overlap OR embedding cosine; not entailment"
+      }
+    },
+    {
+      "state": "synthesize",
+      "tool": "answer_generation",
+      "input": {
+        "chunk_ids": [
+          "1910.10762:c0031",
+          "1910.10762:c0034"
+        ]
+      },
+      "output": {
+        "raw_answer": "Insufficient evidence.",
+        "fallback": false,
+        "citation_mode": "abstention"
+      }
+    },
+    {
+      "state": "validate_citations",
+      "tool": "citation_validator",
+      "output": {
+        "valid": true,
+        "cited_ids": [],
+        "invalid_ids": []
+      }
+    }
+  ],
+  "coverage": [
+    {
+      "paper_id": "1910.10762",
+      "dimension": "question",
+      "found": true
+    }
+  ],
+  "retry_count": 0,
+  "elapsed_seconds": 1.745,
+  "verification_enabled": true,
+  "trace_id": "9242c9de5d77",
+  "timestamp_utc": "2026-12-18T13:51:10.062605+00:00"
+}

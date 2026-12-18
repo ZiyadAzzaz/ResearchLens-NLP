@@ -1,0 +1,235 @@
+{
+  "answer": "- Retrieval-Augmented Generation (RAG)\n- All teams must apply appropriate text preprocessing and representation techniques according to their project's requirements\n- Appropriate evaluation metrics must be used to assess the system's performance\n\nRetrieved context: [E1] [E2]",
+  "answer_body": "- Retrieval-Augmented Generation (RAG)\n- All teams must apply appropriate text preprocessing and representation techniques according to their project's requirements\n- Appropriate evaluation metrics must be used to assess the system's performance",
+  "raw_answer": "- Retrieval-Augmented Generation (RAG)\n- All teams must apply appropriate text preprocessing and representation techniques according to their project's requirements\n- Appropriate evaluation metrics must be used to assess the system's performance",
+  "sources": {
+    "E1": {
+      "chunk_id": "upload-e721036544943899:c0001",
+      "paper_id": "upload-e721036544943899",
+      "paper_title": "NLP - Final Project.pdf",
+      "section": "Page 1",
+      "paragraph_ids": [
+        "upload-e721036544943899:s0:p15",
+        "upload-e721036544943899:s0:p16",
+        "upload-e721036544943899:s0:p17",
+        "upload-e721036544943899:s0:p18",
+        "upload-e721036544943899:s0:p19",
+        "upload-e721036544943899:s0:p20"
+      ],
+      "paragraph_texts": {
+        "upload-e721036544943899:s0:p15": "o LLM Fine-Tuning.",
+        "upload-e721036544943899:s0:p16": "o Retrieval-Augmented Generation (RAG).",
+        "upload-e721036544943899:s0:p17": "• All teams must apply appropriate text preprocessing and representation techniques according to their project's requirements.",
+        "upload-e721036544943899:s0:p18": "• Appropriate evaluation metrics must be used to assess the system's performance.",
+        "upload-e721036544943899:s0:p19": "• Basic chatbots, simple NLP applications and projects relying solely on existing LLM APIs without meaningful technical implementation will not be accepted.",
+        "upload-e721036544943899:s0:p20": "• All team members must actively contribute to the project."
+      },
+      "page_number": 1,
+      "token_count": 87,
+      "text": ".\n\no Retrieval-Augmented Generation (RAG).\n\n• All teams must apply appropriate text preprocessing and representation techniques according to their project's requirements.\n\n• Appropriate evaluation metrics must be used to assess the system's performance.\n\n• Basic chatbots, simple NLP applications and projects relying solely on existing LLM APIs without meaningful technical implementation will not be accepted.\n\n• All team members must actively contribute to the project.",
+      "score": 0.17015302181243896,
+      "dense_score": 0.17015302181243896,
+      "bm25_score": 0.19269744984583212,
+      "method": "dense"
+    },
+    "E2": {
+      "chunk_id": "upload-e721036544943899:c0000",
+      "paper_id": "upload-e721036544943899",
+      "paper_title": "NLP - Final Project.pdf",
+      "section": "Page 1",
+      "paragraph_ids": [
+        "upload-e721036544943899:s0:p0",
+        "upload-e721036544943899:s0:p1",
+        "upload-e721036544943899:s0:p2",
+        "upload-e721036544943899:s0:p3",
+        "upload-e721036544943899:s0:p4",
+        "upload-e721036544943899:s0:p5",
+        "upload-e721036544943899:s0:p6",
+        "upload-e721036544943899:s0:p7",
+        "upload-e721036544943899:s0:p8",
+        "upload-e721036544943899:s0:p9",
+        "upload-e721036544943899:s0:p10",
+        "upload-e721036544943899:s0:p11",
+        "upload-e721036544943899:s0:p12",
+        "upload-e721036544943899:s0:p13",
+        "upload-e721036544943899:s0:p14",
+        "upload-e721036544943899:s0:p15",
+        "upload-e721036544943899:s0:p16",
+        "upload-e721036544943899:s0:p17",
+        "upload-e721036544943899:s0:p18"
+      ],
+      "paragraph_texts": {
+        "upload-e721036544943899:s0:p0": "Arab Academy for Science, Technology and Maritime Transport",
+        "upload-e721036544943899:s0:p1": "College of Artificial Intelligence",
+        "upload-e721036544943899:s0:p2": "Course Natural Language Processing Sep 2026 Lecturer Dr. Hany Hanafy Teaching Assistant Eng. Belal Sameh",
+        "upload-e721036544943899:s0:p3": "Natural Language Processing – Final Project",
+        "upload-e721036544943899:s0:p4": "Dear Students,",
+        "upload-e721036544943899:s0:p5": "For your final project, you are required to develop an advanced Natural Language Processing application that addresses a real-world problem and demonstrates your understanding of the concepts covered throughout the semester.",
+        "upload-e721036544943899:s0:p6": "Project Requirements",
+        "upload-e721036544943899:s0:p7": "• Each team must consist of exactly 3 students.",
+        "upload-e721036544943899:s0:p8": "• Each team must propose a unique and advanced project idea.",
+        "upload-e721036544943899:s0:p9": "• The project must incorporate one or more advanced NLP techniques, such as:",
+        "upload-e721036544943899:s0:p10": "o Convolutional Neural Networks (CNNs) for NLP.",
+        "upload-e721036544943899:s0:p11": "o Recurrent Neural Networks (RNNs).",
+        "upload-e721036544943899:s0:p12": "o Long Short-Term Memory Networks (LSTMs).",
+        "upload-e721036544943899:s0:p13": "o Transformer-Based Models.",
+        "upload-e721036544943899:s0:p14": "o Large Language Models (LLMs).",
+        "upload-e721036544943899:s0:p15": "o LLM Fine-Tuning.",
+        "upload-e721036544943899:s0:p16": "o Retrieval-Augmented Generation (RAG).",
+        "upload-e721036544943899:s0:p17": "• All teams must apply appropriate text preprocessing and representation techniques according to their project's requirements.",
+        "upload-e721036544943899:s0:p18": "• Appropriate evaluation metrics must be used to assess the system's performance."
+      },
+      "page_number": 1,
+      "token_count": 220,
+      "text": "Arab Academy for Science, Technology and Maritime Transport\n\nCollege of Artificial Intelligence\n\nCourse Natural Language Processing Sep 2026 Lecturer Dr. Hany Hanafy Teaching Assistant Eng. Belal Sameh\n\nNatural Language Processing – Final Project\n\nDear Students,\n\nFor your final project, you are required to develop an advanced Natural Language Processing application that addresses a real-world problem and demonstrates your understanding of the concepts covered throughout the semester.\n\nProject Requirements\n\n• Each team must consist of exactly 3 students.\n\n• Each team must propose a unique and advanced project idea.\n\n• The project must incorporate one or more advanced NLP techniques, such as:\n\no Convolutional Neural Networks (CNNs) for NLP.\n\no Recurrent Neural Networks (RNNs).\n\no Long Short-Term Memory Networks (LSTMs).\n\no Transformer-Based Models.\n\no Large Language Models (LLMs).\n\no LLM Fine-Tuning.\n\no Retrieval-Augmented Generation (RAG).\n\n• All teams must apply appropriate text preprocessing and representation techniques according to their project's requirements.\n\n• Appropriate evaluation metrics must be used",
+      "score": 0.08708032965660095,
+      "dense_score": 0.08708032965660095,
+      "bm25_score": 0.17820388660407496,
+      "method": "dense"
+    }
+  },
+  "abstained": false,
+  "citation_mode": "context_provenance",
+  "claim_support_verified": false,
+  "citation_validation": {
+    "valid": true,
+    "cited_ids": [
+      "E1",
+      "E2"
+    ],
+    "invalid_ids": [],
+    "check": "identifier membership, not semantic entailment"
+  },
+  "raw_citation_validation": {
+    "valid": false,
+    "cited_ids": [],
+    "invalid_ids": [],
+    "check": "identifier membership, not semantic entailment"
+  },
+  "fallback": false,
+  "plan": {
+    "task": "summary",
+    "question": "Summarize the selected page in three short points.",
+    "jobs": [
+      {
+        "paper_id": "upload-e721036544943899",
+        "dimension": "summary",
+        "query": "Summarize the selected page in three short points.",
+        "section": "Page 1"
+      }
+    ],
+    "steps": [
+      "plan",
+      "retrieve",
+      "verify",
+      "retry_if_missing",
+      "synthesize",
+      "validate_citations"
+    ],
+    "planner_type": "deterministic task router with evidence-dependent tool decisions"
+  },
+  "trace": [
+    {
+      "state": "plan",
+      "tool": "planner",
+      "input": "Summarize the selected page in three short points.",
+      "output": {
+        "task": "summary",
+        "question": "Summarize the selected page in three short points.",
+        "jobs": [
+          {
+            "paper_id": "upload-e721036544943899",
+            "dimension": "summary",
+            "query": "Summarize the selected page in three short points.",
+            "section": "Page 1"
+          }
+        ],
+        "steps": [
+          "plan",
+          "retrieve",
+          "verify",
+          "retry_if_missing",
+          "synthesize",
+          "validate_citations"
+        ],
+        "planner_type": "deterministic task router with evidence-dependent tool decisions"
+      }
+    },
+    {
+      "state": "retrieve",
+      "tool": "research_retrieval",
+      "input": {
+        "paper_id": "upload-e721036544943899",
+        "dimension": "summary",
+        "query": "Summarize the selected page in three short points.",
+        "section": "Page 1",
+        "method": "dense"
+      },
+      "output": [
+        {
+          "chunk_id": "upload-e721036544943899:c0001",
+          "score": 0.17015302181243896
+        },
+        {
+          "chunk_id": "upload-e721036544943899:c0000",
+          "score": 0.08708032965660095
+        }
+      ]
+    },
+    {
+      "state": "verify",
+      "tool": "evidence_verification",
+      "input": {
+        "paper_id": "upload-e721036544943899",
+        "dimension": "summary"
+      },
+      "output": {
+        "sufficient": true,
+        "rejected_ids": [],
+        "reason": "Relevant text and valid source metadata found.",
+        "threshold": 0.25,
+        "check_type": "lexical overlap OR embedding cosine; not entailment"
+      }
+    },
+    {
+      "state": "synthesize",
+      "tool": "answer_generation",
+      "input": {
+        "chunk_ids": [
+          "upload-e721036544943899:c0001",
+          "upload-e721036544943899:c0000"
+        ]
+      },
+      "output": {
+        "raw_answer": "- Retrieval-Augmented Generation (RAG)\n- All teams must apply appropriate text preprocessing and representation techniques according to their project's requirements\n- Appropriate evaluation metrics must be used to assess the system's performance",
+        "fallback": false,
+        "citation_mode": "context_provenance"
+      }
+    },
+    {
+      "state": "validate_citations",
+      "tool": "citation_validator",
+      "output": {
+        "valid": true,
+        "cited_ids": [
+          "E1",
+          "E2"
+        ],
+        "invalid_ids": [],
+        "check": "identifier membership, not semantic entailment"
+      }
+    }
+  ],
+  "coverage": [
+    {
+      "paper_id": "upload-e721036544943899",
+      "dimension": "summary",
+      "found": true
+    }
+  ],
+  "retry_count": 0,
+  "elapsed_seconds": 17.181,
+  "verification_enabled": true,
+  "trace_id": "1ee9c736a24b",
+  "timestamp_utc": "2026-12-18T17:31:17.365858+00:00"
+}

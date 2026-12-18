@@ -1,0 +1,265 @@
+{
+  "answer": "Retrieved evidence excerpts (the model answer did not pass citation checks):\n\n> TABLE III HIGH-RESOURCE LANGUAGES, DATASET SIZES IN HOURS. [E1]\n\n> TABLE I ZERO-RESOURCE LANGUAGES, DATASET SIZES IN HOURS. [E2]\n\n> In the previous experiments, we used data from GlobalPhone, which provides corpora collected and formatted similarly for a wide range of languages. However, GlobalPhone is not freely available and no previous zero-resource studies have used these corpora, so in this section we also provide results on the zrsc 2015 BIBREF0 data sets, which have been widely used in other work. The target languages are English (from the Buckeye corpus BIBREF38 ) and Xitsonga (NCHLT corpus BIBREF39 ). Table TABREF8 includes the corpus statistics. These corpora are not split into train/dev/test; since training is unsupervised, the system is simply trained directly [E3]",
+  "raw_answer": "GlobalPhone",
+  "sources": {
+    "E1": {
+      "chunk_id": "1811.04791:c0057",
+      "paper_id": "1811.04791",
+      "paper_title": "Multilingual and Unsupervised Subword Modeling for Zero-Resource Languages",
+      "section": "Figure/table caption",
+      "paragraph_ids": [
+        "1811.04791:caption2"
+      ],
+      "paragraph_texts": {
+        "1811.04791:caption2": "TABLE III HIGH-RESOURCE LANGUAGES, DATASET SIZES IN HOURS."
+      },
+      "page_number": null,
+      "token_count": 13,
+      "text": "TABLE III HIGH-RESOURCE LANGUAGES, DATASET SIZES IN HOURS.",
+      "score": 0.4624980688095093,
+      "dense_score": 0.4624980688095093,
+      "bm25_score": 4.559670401905506,
+      "method": "dense"
+    },
+    "E2": {
+      "chunk_id": "1811.04791:c0056",
+      "paper_id": "1811.04791",
+      "paper_title": "Multilingual and Unsupervised Subword Modeling for Zero-Resource Languages",
+      "section": "Figure/table caption",
+      "paragraph_ids": [
+        "1811.04791:caption1"
+      ],
+      "paragraph_texts": {
+        "1811.04791:caption1": "TABLE I ZERO-RESOURCE LANGUAGES, DATASET SIZES IN HOURS."
+      },
+      "page_number": null,
+      "token_count": 13,
+      "text": "TABLE I ZERO-RESOURCE LANGUAGES, DATASET SIZES IN HOURS.",
+      "score": 0.41970086097717285,
+      "dense_score": 0.41970086097717285,
+      "bm25_score": 4.559670401905506,
+      "method": "dense"
+    },
+    "E3": {
+      "chunk_id": "1811.04791:c0032",
+      "paper_id": "1811.04791",
+      "paper_title": "Multilingual and Unsupervised Subword Modeling for Zero-Resource Languages",
+      "section": "Evaluation using ZRSC Data and Measures",
+      "paragraph_ids": [
+        "1811.04791:s8:p0"
+      ],
+      "paragraph_texts": {
+        "1811.04791:s8:p0": "In the previous experiments, we used data from GlobalPhone, which provides corpora collected and formatted similarly for a wide range of languages. However, GlobalPhone is not freely available and no previous zero-resource studies have used these corpora, so in this section we also provide results on the zrsc 2015 BIBREF0 data sets, which have been widely used in other work. The target languages are English (from the Buckeye corpus BIBREF38 ) and Xitsonga (NCHLT corpus BIBREF39 ). Table TABREF8 includes the corpus statistics. These corpora are not split into train/dev/test; since training is unsupervised, the system is simply trained directly on the unlabeled test set (which could also be done in deployment). Importantly, no hyperparameter tuning is done on the Buckeye or Xitsonga data, so these results still provide a useful test of generalization. Notably, the Buckeye English corpus contains conversational speech and is therefore different in style from the rest of our data."
+      },
+      "page_number": null,
+      "token_count": 220,
+      "text": "In the previous experiments, we used data from GlobalPhone, which provides corpora collected and formatted similarly for a wide range of languages. However, GlobalPhone is not freely available and no previous zero-resource studies have used these corpora, so in this section we also provide results on the zrsc 2015 BIBREF0 data sets, which have been widely used in other work. The target languages are English (from the Buckeye corpus BIBREF38 ) and Xitsonga (NCHLT corpus BIBREF39 ). Table TABREF8 includes the corpus statistics. These corpora are not split into train/dev/test; since training is unsupervised, the system is simply trained directly on the unlabeled test set (which could also be done in deployment). Importantly, no hyperparameter tuning is done on the Buckeye or Xitsonga data, so these results still provide a useful test of generalization. Notably, the Buckeye English corpus contains conversational speech and is therefore different in style from the rest of our data",
+      "score": 0.3582967519760132,
+      "dense_score": 0.3582967519760132,
+      "bm25_score": 1.1944638415988669,
+      "method": "dense"
+    },
+    "E4": {
+      "chunk_id": "1811.04791:c0031",
+      "paper_id": "1811.04791",
+      "paper_title": "Multilingual and Unsupervised Subword Modeling for Zero-Resource Languages",
+      "section": "Supervision from High-Resource Languages",
+      "paragraph_ids": [
+        "1811.04791:s7:p0"
+      ],
+      "paragraph_texts": {
+        "1811.04791:s7:p0": "Next we investigate how labeled data from high-resource languages can be used to obtain improved features on a target zero-resource language for which no labeled data is available."
+      },
+      "page_number": null,
+      "token_count": 33,
+      "text": "Next we investigate how labeled data from high-resource languages can be used to obtain improved features on a target zero-resource language for which no labeled data is available.",
+      "score": 0.2918366491794586,
+      "dense_score": 0.2918366491794586,
+      "bm25_score": 1.1744694455140072,
+      "method": "dense"
+    },
+    "E5": {
+      "chunk_id": "1811.04791:c0020",
+      "paper_id": "1811.04791",
+      "paper_title": "Multilingual and Unsupervised Subword Modeling for Zero-Resource Languages",
+      "section": "Experimental Setup",
+      "paragraph_ids": [
+        "1811.04791:s4:p3",
+        "1811.04791:s4:p4",
+        "1811.04791:s4:p5",
+        "1811.04791:s4:p6"
+      ],
+      "paragraph_texts": {
+        "1811.04791:s4:p3": "To provide an upper bound on cae performance, we also report results using gold standard same-word pairs for cae training. As in BIBREF2 , BIBREF24 , BIBREF25 , we force-align the target language data and extract all the same-word pairs that are at least 5 characters and 0.5 seconds long (between 89k and 102k pairs for each language).",
+        "1811.04791:s4:p4": "We picked another 10 languages (different from the target languages described in Section SECREF7 ) with a combined 198.3 hours of speech from the GlobalPhone corpus. We consider these as high-resource languages, for which transcriptions are available to train a supervised asr system. The languages and dataset sizes are listed in Table TABREF16 . We also use the English wsj corpus BIBREF35 which is comparable to the GlobalPhone corpus. It contains a total of 81 hours of speech, which we either use in its entirety or from which we use a 15 hour subset; this allows us to compare the effect of increasing the amount of data for one language with training on similar amounts of data but from different languages.",
+        "1811.04791:s4:p5": "Supervised models trained on these high-resource languages are evaluated on the same set of zero-resource languages as in Section SECREF2 . Transcriptions of the latter are still never used during training.",
+        "1811.04791:s4:p6": "For initial monolingual training of asr systems for the high-resource languages, we follow the Kaldi recipes for the GlobalPhone and WSJ corpora and train a sgmm system for each language to get initial context-dependent state alignments; these states serve as targets for dnn training."
+      },
+      "page_number": null,
+      "token_count": 220,
+      "text": "pairs that are at least 5 characters and 0.5 seconds long (between 89k and 102k pairs for each language).\n\nWe picked another 10 languages (different from the target languages described in Section SECREF7 ) with a combined 198.3 hours of speech from the GlobalPhone corpus. We consider these as high-resource languages, for which transcriptions are available to train a supervised asr system. The languages and dataset sizes are listed in Table TABREF16 . We also use the English wsj corpus BIBREF35 which is comparable to the GlobalPhone corpus. It contains a total of 81 hours of speech, which we either use in its entirety or from which we use a 15 hour subset; this allows us to compare the effect of increasing the amount of data for one language with training on similar amounts of data but from different languages.\n\nSupervised models trained on these high-resource languages are evaluated on the same set of zero-resource languages as in Section SECREF2 . Transcriptions of the latter are still never used during training.\n\nFor initial monolingual",
+      "score": 0.28313684463500977,
+      "dense_score": 0.28313684463500977,
+      "bm25_score": 5.313928380586551,
+      "method": "dense"
+    }
+  },
+  "abstained": false,
+  "citation_validation": {
+    "valid": true,
+    "cited_ids": [
+      "E1",
+      "E2",
+      "E3"
+    ],
+    "invalid_ids": [],
+    "check": "identifier membership, not semantic entailment"
+  },
+  "raw_citation_validation": {
+    "valid": false,
+    "cited_ids": [],
+    "invalid_ids": [],
+    "check": "identifier membership, not semantic entailment"
+  },
+  "fallback": true,
+  "plan": {
+    "task": "qa",
+    "question": "Which dataset do they use?",
+    "jobs": [
+      {
+        "paper_id": "1811.04791",
+        "dimension": "question",
+        "query": "Which dataset do they use?",
+        "section": null
+      }
+    ],
+    "steps": [
+      "plan",
+      "retrieve",
+      "verify",
+      "retry_if_missing",
+      "synthesize",
+      "validate_citations"
+    ],
+    "planner_type": "deterministic task router with evidence-dependent tool decisions"
+  },
+  "trace": [
+    {
+      "state": "plan",
+      "tool": "planner",
+      "input": "Which dataset do they use?",
+      "output": {
+        "task": "qa",
+        "question": "Which dataset do they use?",
+        "jobs": [
+          {
+            "paper_id": "1811.04791",
+            "dimension": "question",
+            "query": "Which dataset do they use?",
+            "section": null
+          }
+        ],
+        "steps": [
+          "plan",
+          "retrieve",
+          "verify",
+          "retry_if_missing",
+          "synthesize",
+          "validate_citations"
+        ],
+        "planner_type": "deterministic task router with evidence-dependent tool decisions"
+      }
+    },
+    {
+      "state": "retrieve",
+      "tool": "research_retrieval",
+      "input": {
+        "paper_id": "1811.04791",
+        "dimension": "question",
+        "query": "Which dataset do they use?",
+        "section": null,
+        "method": "dense"
+      },
+      "output": [
+        {
+          "chunk_id": "1811.04791:c0057",
+          "score": 0.4624980688095093
+        },
+        {
+          "chunk_id": "1811.04791:c0056",
+          "score": 0.41970086097717285
+        },
+        {
+          "chunk_id": "1811.04791:c0032",
+          "score": 0.3582967519760132
+        },
+        {
+          "chunk_id": "1811.04791:c0031",
+          "score": 0.2918366491794586
+        },
+        {
+          "chunk_id": "1811.04791:c0020",
+          "score": 0.28313684463500977
+        }
+      ]
+    },
+    {
+      "state": "verify",
+      "tool": "evidence_verification",
+      "input": {
+        "paper_id": "1811.04791",
+        "dimension": "question"
+      },
+      "output": {
+        "sufficient": true,
+        "rejected_ids": [],
+        "reason": "Relevant text and valid source metadata found.",
+        "threshold": 0.25,
+        "check_type": "lexical overlap OR embedding cosine; not entailment"
+      }
+    },
+    {
+      "state": "synthesize",
+      "tool": "answer_generation",
+      "input": {
+        "chunk_ids": [
+          "1811.04791:c0057",
+          "1811.04791:c0056",
+          "1811.04791:c0032",
+          "1811.04791:c0031",
+          "1811.04791:c0020"
+        ]
+      },
+      "output": {
+        "raw_answer": "GlobalPhone",
+        "fallback": true
+      }
+    },
+    {
+      "state": "validate_citations",
+      "tool": "citation_validator",
+      "output": {
+        "valid": true,
+        "cited_ids": [
+          "E1",
+          "E2",
+          "E3"
+        ],
+        "invalid_ids": [],
+        "check": "identifier membership, not semantic entailment"
+      }
+    }
+  ],
+  "coverage": [
+    {
+      "paper_id": "1811.04791",
+      "dimension": "question",
+      "found": true
+    }
+  ],
+  "retry_count": 0,
+  "elapsed_seconds": 4.45,
+  "verification_enabled": true,
+  "trace_id": "76cbacb1436b",
+  "timestamp_utc": "2026-12-18T13:42:16.834071+00:00"
+}

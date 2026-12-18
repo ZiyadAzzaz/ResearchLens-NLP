@@ -1,0 +1,281 @@
+{
+  "answer": "Retrieved evidence excerpts (the model answer did not pass citation checks):\n\n> Medical guidelines’ condition-action statements provide information to determine \"what to do\" with a patient. Other types of consequences of a condition in a sentence may help practitioner to find what is true about a patient. In this paper, we propose an automated process to find and extract condition-action statements from medical guidelines. We employed NLP tools and concepts in the process to achieve more general models.\n\nWe define the task as classification task. Given an input statement, classify it to one of the three categories: NC (no condition) if the statement doesn’t have a condition; CA if the statement is a condition-action sent [E1]\n\n> a sentence contain a condition, we use natural language processing and information extraction tools to extract conditions and resulting activities.\n\nWith the help of a domain expert, we annotated three sets of guidelines to create gold standards to measure the performance of our condition-action extracting models. The sets of guidelines are: hypertension BIBREF1 , chapter4 of asthma BIBREF2 , and rhinosinusitis BIBREF3 . Chapter 4 of asthma guidelines was selected for comparison with prior work of Wenzina and Kaiser BIBREF4 . We have annotated the guidelines for the conditions, consequences, modifiers of conditions, and type of consequences.  [E2]\n\n> patients have asthma, then beta-blockers, including eye drops, are contraindicated\". The paraphrased sentence conveys same meaning. So it became a condition-consequence sentence in our dataset. On the other hand, for example, we cannot paraphrase \"Further, the diagnostic criteria for CKD do not consider age-related decline in kidney function as reflected in estimated GFR\" to an if-then sentence.\n\nWe also annotated the type of sentences based on their semantics: We classified them into three classes: condition-action, condition-consequence(effect, intention, and event) and action. Examples are shown in table 1.\n\nEach sentence was annotated by  [E3]",
+  "raw_answer": "CC",
+  "sources": {
+    "E1": {
+      "chunk_id": "1706.04206:c0007",
+      "paper_id": "1706.04206",
+      "paper_title": "Identifying Condition-Action Statements in Medical Guidelines Using Domain-Independent Features",
+      "section": "Condition-Action Extraction",
+      "paragraph_ids": [
+        "1706.04206:s3:p0",
+        "1706.04206:s3:p1",
+        "1706.04206:s3:p2"
+      ],
+      "paragraph_texts": {
+        "1706.04206:s3:p0": "Medical guidelines’ condition-action statements provide information to determine \"what to do\" with a patient. Other types of consequences of a condition in a sentence may help practitioner to find what is true about a patient. In this paper, we propose an automated process to find and extract condition-action statements from medical guidelines. We employed NLP tools and concepts in the process to achieve more general models.",
+        "1706.04206:s3:p1": "We define the task as classification task. Given an input statement, classify it to one of the three categories: NC (no condition) if the statement doesn’t have a condition; CA if the statement is a condition-action sentence; and CC (condition-consequence) if the statement has a condition which has a non-action consequence. For a CDSS, to determine both \"what is true\" about a patient and \"what to do\" with a patient, CC and CA statements can be merged to one category.",
+        "1706.04206:s3:p2": "There are limitations in this specification of classification categories. For example, guidelines may contain statements with a condition referring to a consequence in another statement. Or, we can see condition and effect in two different sentences: \"However, there are some cases for which the results for black persons were different from the results for the general population (question 3, evidence statements 2, 10, and 17). In those cases, separate evidence statements were developed.\""
+      },
+      "page_number": null,
+      "token_count": 220,
+      "text": "Medical guidelines’ condition-action statements provide information to determine \"what to do\" with a patient. Other types of consequences of a condition in a sentence may help practitioner to find what is true about a patient. In this paper, we propose an automated process to find and extract condition-action statements from medical guidelines. We employed NLP tools and concepts in the process to achieve more general models.\n\nWe define the task as classification task. Given an input statement, classify it to one of the three categories: NC (no condition) if the statement doesn’t have a condition; CA if the statement is a condition-action sentence; and CC (condition-consequence) if the statement has a condition which has a non-action consequence. For a CDSS, to determine both \"what is true\" about a patient and \"what to do\" with a patient, CC and CA statements can be merged to one category.\n\nThere are limitations in this specification of classification categories. For example, guidelines may contain statements with a condition referring to a consequence in another statement. Or, we can see condition and",
+      "score": 0.44522202014923096,
+      "dense_score": 0.44522202014923096,
+      "bm25_score": 7.148305859558623,
+      "method": "dense"
+    },
+    "E2": {
+      "chunk_id": "1706.04206:c0004",
+      "paper_id": "1706.04206",
+      "paper_title": "Identifying Condition-Action Statements in Medical Guidelines Using Domain-Independent Features",
+      "section": "Introduction",
+      "paragraph_ids": [
+        "1706.04206:s1:p5",
+        "1706.04206:s1:p6"
+      ],
+      "paragraph_texts": {
+        "1706.04206:s1:p5": "We propose a supervised machine learning model classifying sentences as to whether they express a condition or not. After we determine a sentence contain a condition, we use natural language processing and information extraction tools to extract conditions and resulting activities.",
+        "1706.04206:s1:p6": "With the help of a domain expert, we annotated three sets of guidelines to create gold standards to measure the performance of our condition-action extracting models. The sets of guidelines are: hypertension BIBREF1 , chapter4 of asthma BIBREF2 , and rhinosinusitis BIBREF3 . Chapter 4 of asthma guidelines was selected for comparison with prior work of Wenzina and Kaiser BIBREF4 . We have annotated the guidelines for the conditions, consequences, modifiers of conditions, and type of consequences. These annotate sets of guidelines are available for experiments https://www.dropbox.com/."
+      },
+      "page_number": null,
+      "token_count": 156,
+      "text": "a sentence contain a condition, we use natural language processing and information extraction tools to extract conditions and resulting activities.\n\nWith the help of a domain expert, we annotated three sets of guidelines to create gold standards to measure the performance of our condition-action extracting models. The sets of guidelines are: hypertension BIBREF1 , chapter4 of asthma BIBREF2 , and rhinosinusitis BIBREF3 . Chapter 4 of asthma guidelines was selected for comparison with prior work of Wenzina and Kaiser BIBREF4 . We have annotated the guidelines for the conditions, consequences, modifiers of conditions, and type of consequences. These annotate sets of guidelines are available for experiments https://www.dropbox.com/.",
+      "score": 0.4134364426136017,
+      "dense_score": 0.4134364426136017,
+      "bm25_score": 2.2212305720667818,
+      "method": "dense"
+    },
+    "E3": {
+      "chunk_id": "1706.04206:c0017",
+      "paper_id": "1706.04206",
+      "paper_title": "Identifying Condition-Action Statements in Medical Guidelines Using Domain-Independent Features",
+      "section": "Gold Standard Datasets",
+      "paragraph_ids": [
+        "1706.04206:s5:p3",
+        "1706.04206:s5:p4",
+        "1706.04206:s5:p5"
+      ],
+      "paragraph_texts": {
+        "1706.04206:s5:p3": "The annotation of the guidelines text (the next step), focused on determining whether there were condition statements in the candidate sentences or not. The instruction to the annotators were to try to paraphrase candidate sentences as sentences with \"if condition, then consequence\". If the transformed/paraphrased sentence conveyed the same meaning as the original, we considered to be a condition-consequence sentence. Then we we could annotate condition and consequence parts. For example, we paraphrased \"Beta-blockers, including eye drops, are contraindicated in patients with asthma\" to \"If patients have asthma, then beta-blockers, including eye drops, are contraindicated\". The paraphrased sentence conveys same meaning. So it became a condition-consequence sentence in our dataset. On the other hand, for example, we cannot paraphrase \"Further, the diagnostic criteria for CKD do not consider age-related decline in kidney function as reflected in estimated GFR\" to an if-then sentence.",
+        "1706.04206:s5:p4": "We also annotated the type of sentences based on their semantics: We classified them into three classes: condition-action, condition-consequence(effect, intention, and event) and action. Examples are shown in table 1.",
+        "1706.04206:s5:p5": "Each sentence was annotated by one domain expert and us (and the disagreements where less than 10 percent). Table 2 shows the statistics of the annotated sentences for 3 different medical guidelines."
+      },
+      "page_number": null,
+      "token_count": 176,
+      "text": "patients have asthma, then beta-blockers, including eye drops, are contraindicated\". The paraphrased sentence conveys same meaning. So it became a condition-consequence sentence in our dataset. On the other hand, for example, we cannot paraphrase \"Further, the diagnostic criteria for CKD do not consider age-related decline in kidney function as reflected in estimated GFR\" to an if-then sentence.\n\nWe also annotated the type of sentences based on their semantics: We classified them into three classes: condition-action, condition-consequence(effect, intention, and event) and action. Examples are shown in table 1.\n\nEach sentence was annotated by one domain expert and us (and the disagreements where less than 10 percent). Table 2 shows the statistics of the annotated sentences for 3 different medical guidelines.",
+      "score": 0.41049933433532715,
+      "dense_score": 0.41049933433532715,
+      "bm25_score": 2.2447052379365617,
+      "method": "dense"
+    },
+    "E4": {
+      "chunk_id": "1706.04206:c0011",
+      "paper_id": "1706.04206",
+      "paper_title": "Identifying Condition-Action Statements in Medical Guidelines Using Domain-Independent Features",
+      "section": "Classification",
+      "paragraph_ids": [
+        "1706.04206:s4:p1",
+        "1706.04206:s4:p2",
+        "1706.04206:s4:p3",
+        "1706.04206:s4:p4",
+        "1706.04206:s4:p5",
+        "1706.04206:s4:p6"
+      ],
+      "paragraph_texts": {
+        "1706.04206:s4:p1": "We used CoreNLP BIBREF9 Shift-Reduce Constituency Parser to parse sentences in guidelines. As we mentioned, \"if\", \"in\", \"for\", \"to\", \"which\", and \"when\" are the most frequent modifiers in our guidelines. \"If\", \"in\", and \"for\" are tagged as \"IN\" which represents preposition or subordinating conjunction. \"To\" is tagged as \"TO\" and \"when\" and \"which\" are tagged as \"WHADV\". We used regular expressions to find those parses which are promising candidates for extraction of condition-action pairs; for example, we selected sentences which include these tags: IN, TO and WHADVP.",
+        "1706.04206:s4:p2": "We extracted part of speech (POS) tags as our features for our model. Each candidate sentence has at least one candidate condition part. We extract these parts by regular expressions. Each part of sentence which starts with below patterns is a candidate condition part:",
+        "1706.04206:s4:p3": "\"\\((SBAR|PP) \\(IN\"",
+        "1706.04206:s4:p4": "\"\\(SBAR \\(WHADVP\"",
+        "1706.04206:s4:p5": "\"\\(PP \\(TO\"",
+        "1706.04206:s4:p6": "For example, \"(ROOT (S (PP (IN In) (NP (NP (NNS adults)) (PP (IN with) (NP (NN hypertension))))) (, ,) (VP (VBZ does) (S (VP (VBG initiating) (S (NP (NP (JJ antihypertensive) (JJ pharmacologic) (NN therapy)) (PP (IN at) (NP (JJ specific) (NN BP) (NNS thresholds)))) (VP (VBP improve) (NP (NN health) (NNS outcomes))))))) (. ?)))\" is the constituent parsed tree of \"In adults with hypertension, does initiating antihypertensive pharmacologic therapy at specific BP thresholds improve health outcomes?\". \"(PP (IN In) (NP (NP (NNS adults)) (PP (IN with) (NP (NN hypertension)))))\" and \"(PP (IN at) (NP (JJ specific) (NN BP) (NNS thresholds)))\" are two candidate condition parts in this example."
+      },
+      "page_number": null,
+      "token_count": 220,
+      "text": "frequent modifiers in our guidelines. \"If\", \"in\", and \"for\" are tagged as \"IN\" which represents preposition or subordinating conjunction. \"To\" is tagged as \"TO\" and \"when\" and \"which\" are tagged as \"WHADV\". We used regular expressions to find those parses which are promising candidates for extraction of condition-action pairs; for example, we selected sentences which include these tags: IN, TO and WHADVP.\n\nWe extracted part of speech (POS) tags as our features for our model. Each candidate sentence has at least one candidate condition part. We extract these parts by regular expressions. Each part of sentence which starts with below patterns is a candidate condition part:\n\n\"\\((SBAR|PP) \\(IN\"\n\n\"\\(SBAR \\(WHADVP\"\n\n\"\\(PP \\(TO\"\n\nFor example, \"(ROOT (S (PP (IN In) (NP (NP (NNS adults)) (PP (IN with) (NP (N",
+      "score": 0.4045873284339905,
+      "dense_score": 0.4045873284339905,
+      "bm25_score": 2.2117818683206254,
+      "method": "dense"
+    },
+    "E5": {
+      "chunk_id": "1706.04206:c0010",
+      "paper_id": "1706.04206",
+      "paper_title": "Identifying Condition-Action Statements in Medical Guidelines Using Domain-Independent Features",
+      "section": "Classification",
+      "paragraph_ids": [
+        "1706.04206:s4:p0",
+        "1706.04206:s4:p1"
+      ],
+      "paragraph_texts": {
+        "1706.04206:s4:p0": "Most of the condition-action sentences have a modifier in the sentences. For example, in \"In the population aged 18 years or older with CKD and hypertension, initial (or add-on) antihypertensive treatment should include an ACEI or ARB to improve kidney outcomes\", we have \"the population aged 18 years or older with CKD and hypertension\" as a condition and \"{in}\" is the modifier. \"If\", \"in\", \"for\", \"to\", \"which\", and \"when\" are the most frequent modifiers in our guidelines.",
+        "1706.04206:s4:p1": "We used CoreNLP BIBREF9 Shift-Reduce Constituency Parser to parse sentences in guidelines. As we mentioned, \"if\", \"in\", \"for\", \"to\", \"which\", and \"when\" are the most frequent modifiers in our guidelines. \"If\", \"in\", and \"for\" are tagged as \"IN\" which represents preposition or subordinating conjunction. \"To\" is tagged as \"TO\" and \"when\" and \"which\" are tagged as \"WHADV\". We used regular expressions to find those parses which are promising candidates for extraction of condition-action pairs; for example, we selected sentences which include these tags: IN, TO and WHADVP."
+      },
+      "page_number": null,
+      "token_count": 220,
+      "text": "Most of the condition-action sentences have a modifier in the sentences. For example, in \"In the population aged 18 years or older with CKD and hypertension, initial (or add-on) antihypertensive treatment should include an ACEI or ARB to improve kidney outcomes\", we have \"the population aged 18 years or older with CKD and hypertension\" as a condition and \"{in}\" is the modifier. \"If\", \"in\", \"for\", \"to\", \"which\", and \"when\" are the most frequent modifiers in our guidelines.\n\nWe used CoreNLP BIBREF9 Shift-Reduce Constituency Parser to parse sentences in guidelines. As we mentioned, \"if\", \"in\", \"for\", \"to\", \"which\", and \"when\" are the most frequent modifiers in our guidelines. \"If\", \"in\", and \"for\" are tagged as \"IN\" which represents preposition or subordinating conjunction. \"To\" is tagged",
+      "score": 0.39551687240600586,
+      "dense_score": 0.39551687240600586,
+      "bm25_score": 2.995613879641099,
+      "method": "dense"
+    }
+  },
+  "abstained": false,
+  "citation_validation": {
+    "valid": true,
+    "cited_ids": [
+      "E1",
+      "E2",
+      "E3"
+    ],
+    "invalid_ids": [],
+    "check": "identifier membership, not semantic entailment"
+  },
+  "raw_citation_validation": {
+    "valid": false,
+    "cited_ids": [],
+    "invalid_ids": [],
+    "check": "identifier membership, not semantic entailment"
+  },
+  "fallback": true,
+  "plan": {
+    "task": "qa",
+    "question": "What is an example of a condition-action pair?",
+    "jobs": [
+      {
+        "paper_id": "1706.04206",
+        "dimension": "question",
+        "query": "What is an example of a condition-action pair?",
+        "section": null
+      }
+    ],
+    "steps": [
+      "plan",
+      "retrieve",
+      "verify",
+      "retry_if_missing",
+      "synthesize",
+      "validate_citations"
+    ],
+    "planner_type": "deterministic task router with evidence-dependent tool decisions"
+  },
+  "trace": [
+    {
+      "state": "plan",
+      "tool": "planner",
+      "input": "What is an example of a condition-action pair?",
+      "output": {
+        "task": "qa",
+        "question": "What is an example of a condition-action pair?",
+        "jobs": [
+          {
+            "paper_id": "1706.04206",
+            "dimension": "question",
+            "query": "What is an example of a condition-action pair?",
+            "section": null
+          }
+        ],
+        "steps": [
+          "plan",
+          "retrieve",
+          "verify",
+          "retry_if_missing",
+          "synthesize",
+          "validate_citations"
+        ],
+        "planner_type": "deterministic task router with evidence-dependent tool decisions"
+      }
+    },
+    {
+      "state": "retrieve",
+      "tool": "research_retrieval",
+      "input": {
+        "paper_id": "1706.04206",
+        "dimension": "question",
+        "query": "What is an example of a condition-action pair?",
+        "section": null,
+        "method": "dense"
+      },
+      "output": [
+        {
+          "chunk_id": "1706.04206:c0007",
+          "score": 0.44522202014923096
+        },
+        {
+          "chunk_id": "1706.04206:c0004",
+          "score": 0.4134364426136017
+        },
+        {
+          "chunk_id": "1706.04206:c0017",
+          "score": 0.41049933433532715
+        },
+        {
+          "chunk_id": "1706.04206:c0011",
+          "score": 0.4045873284339905
+        },
+        {
+          "chunk_id": "1706.04206:c0010",
+          "score": 0.39551687240600586
+        }
+      ]
+    },
+    {
+      "state": "verify",
+      "tool": "evidence_verification",
+      "input": {
+        "paper_id": "1706.04206",
+        "dimension": "question"
+      },
+      "output": {
+        "sufficient": true,
+        "rejected_ids": [],
+        "reason": "Relevant text and valid source metadata found.",
+        "threshold": 0.25,
+        "check_type": "lexical overlap OR embedding cosine; not entailment"
+      }
+    },
+    {
+      "state": "synthesize",
+      "tool": "answer_generation",
+      "input": {
+        "chunk_ids": [
+          "1706.04206:c0007",
+          "1706.04206:c0004",
+          "1706.04206:c0017",
+          "1706.04206:c0011",
+          "1706.04206:c0010"
+        ]
+      },
+      "output": {
+        "raw_answer": "CC",
+        "fallback": true
+      }
+    },
+    {
+      "state": "validate_citations",
+      "tool": "citation_validator",
+      "output": {
+        "valid": true,
+        "cited_ids": [
+          "E1",
+          "E2",
+          "E3"
+        ],
+        "invalid_ids": [],
+        "check": "identifier membership, not semantic entailment"
+      }
+    }
+  ],
+  "coverage": [
+    {
+      "paper_id": "1706.04206",
+      "dimension": "question",
+      "found": true
+    }
+  ],
+  "retry_count": 0,
+  "elapsed_seconds": 10.444,
+  "verification_enabled": true,
+  "trace_id": "993a3bfa1493",
+  "timestamp_utc": "2026-12-18T13:42:09.664536+00:00"
+}

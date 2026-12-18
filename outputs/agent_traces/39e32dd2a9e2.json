@@ -1,0 +1,264 @@
+{
+  "answer": "Retrieved evidence excerpts (the model answer did not pass citation checks):\n\n> b}$ are learned matrices.\n\nModel training. The concurrent model is pre-trained with the same autoencoding procedure described in Section SECREF28. It is then fine-tuned as a subjective-to-neutral translation system with the same loss function described in Section SECREF30. [E1]\n\n> modular is better at reducing bias and has higher accuracy, while concurrent produces more fluent responses, preserves meaning better, and has higher BLEU.\n\nTable TABREF39 indicates that BLEU is more correlated with fluency but accuracy is more correlated with subjective bias reduction. The weak association between BLEU and human evaluation scores is corroborated by other research BIBREF35, BIBREF36. We conclude that neither automatic metric is a true substitute for human judgment. [E2]\n\n> , etc) by removing all sentences with less than 4 tokens before sampling a test set.\n\nOverall, while modular does a better job at reducing bias, concurrent appears to better preserve the meaning and fluency of the original text. We conclude that the proposed methods, while imperfect, are capable of providing useful suggestions for how subjective bias in real-world news or political text can be reduced. [E3]",
+  "raw_answer": "The modular system is better according to human evaluation.",
+  "sources": {
+    "E1": {
+      "chunk_id": "1911.09709:c0025",
+      "paper_id": "1911.09709",
+      "paper_title": "Automatically Neutralizing Subjective Bias in Text",
+      "section": "Methods for Neutralizing Text ::: CONCURRENT",
+      "paragraph_ids": [
+        "1911.09709:s9:p3",
+        "1911.09709:s9:p4"
+      ],
+      "paragraph_texts": {
+        "1911.09709:s9:p3": "Initial states $\\mathbf {c}_0 = \\mathbf {W}^{c0}\\ \\sum \\mathbf {b}_i / n$ and $\\mathbf {h_0} = \\mathbf {W}^{h0}\\ \\sum \\mathbf {b}_i / n$. $\\mathbf {W}^{c0} \\in \\mathcal {R}^{h \\times b}$ and $\\mathbf {W}^{h0} \\in \\mathcal {R}^{h \\times b}$ are learned matrices.",
+        "1911.09709:s9:p4": "Model training. The concurrent model is pre-trained with the same autoencoding procedure described in Section SECREF28. It is then fine-tuned as a subjective-to-neutral translation system with the same loss function described in Section SECREF30."
+      },
+      "page_number": null,
+      "token_count": 61,
+      "text": "b}$ are learned matrices.\n\nModel training. The concurrent model is pre-trained with the same autoencoding procedure described in Section SECREF28. It is then fine-tuned as a subjective-to-neutral translation system with the same loss function described in Section SECREF30.",
+      "score": 0.47630298137664795,
+      "dense_score": 0.47630298137664795,
+      "bm25_score": 6.221794995472586,
+      "method": "dense"
+    },
+    "E2": {
+      "chunk_id": "1911.09709:c0031",
+      "paper_id": "1911.09709",
+      "paper_title": "Automatically Neutralizing Subjective Bias in Text",
+      "section": "Experiments ::: Wikipedia (WNC)",
+      "paragraph_ids": [
+        "1911.09709:s11:p0",
+        "1911.09709:s11:p1"
+      ],
+      "paragraph_texts": {
+        "1911.09709:s11:p0": "Results on WNC are presented in Table TABREF35. In addition to methods from the literature we include (1) a BERT-based system which simply predicts and deletes subjective words, and (2) a system which predicts replacements (including deletion) for subjective words directly from their BERT embeddings. All methods appear to successfully reduce bias according to the human evaluators. However, many methods appear to lack fluency. Adding a token-weighted loss function and pretraining the decoder help the model's coherence according to BLEU and accuracy. Adding the detector (modular) or a BERT encoder (concurrent) provide additional benefits. The proposed models retain the strong effects of systems from the literature while also producing target-level fluency on average. Our results suggest there is no clear winner between our two proposed systems. modular is better at reducing bias and has higher accuracy, while concurrent produces more fluent responses, preserves meaning better, and has higher BLEU.",
+        "1911.09709:s11:p1": "Table TABREF39 indicates that BLEU is more correlated with fluency but accuracy is more correlated with subjective bias reduction. The weak association between BLEU and human evaluation scores is corroborated by other research BIBREF35, BIBREF36. We conclude that neither automatic metric is a true substitute for human judgment."
+      },
+      "page_number": null,
+      "token_count": 98,
+      "text": "modular is better at reducing bias and has higher accuracy, while concurrent produces more fluent responses, preserves meaning better, and has higher BLEU.\n\nTable TABREF39 indicates that BLEU is more correlated with fluency but accuracy is more correlated with subjective bias reduction. The weak association between BLEU and human evaluation scores is corroborated by other research BIBREF35, BIBREF36. We conclude that neither automatic metric is a true substitute for human judgment.",
+      "score": 0.4687527120113373,
+      "dense_score": 0.4687527120113373,
+      "bm25_score": 12.280461403773073,
+      "method": "dense"
+    },
+    "E3": {
+      "chunk_id": "1911.09709:c0033",
+      "paper_id": "1911.09709",
+      "paper_title": "Automatically Neutralizing Subjective Bias in Text",
+      "section": "Experiments ::: Real-world Media",
+      "paragraph_ids": [
+        "1911.09709:s12:p6",
+        "1911.09709:s12:p7"
+      ],
+      "paragraph_texts": {
+        "1911.09709:s12:p6": "Sentences from the campaign speeches of a prominent politician (United States President Donald Trump). We filtered out dialog-specific artifacts (interjections, phatics, etc) by removing all sentences with less than 4 tokens before sampling a test set.",
+        "1911.09709:s12:p7": "Overall, while modular does a better job at reducing bias, concurrent appears to better preserve the meaning and fluency of the original text. We conclude that the proposed methods, while imperfect, are capable of providing useful suggestions for how subjective bias in real-world news or political text can be reduced."
+      },
+      "page_number": null,
+      "token_count": 78,
+      "text": ", etc) by removing all sentences with less than 4 tokens before sampling a test set.\n\nOverall, while modular does a better job at reducing bias, concurrent appears to better preserve the meaning and fluency of the original text. We conclude that the proposed methods, while imperfect, are capable of providing useful suggestions for how subjective bias in real-world news or political text can be reduced.",
+      "score": 0.37229734659194946,
+      "dense_score": 0.37229734659194946,
+      "bm25_score": 10.33309291465513,
+      "method": "dense"
+    },
+    "E4": {
+      "chunk_id": "1911.09709:c0038",
+      "paper_id": "1911.09709",
+      "paper_title": "Automatically Neutralizing Subjective Bias in Text",
+      "section": "Algorithmic Analysis ::: Detecting Subjectivity",
+      "paragraph_ids": [
+        "1911.09709:s15:p1",
+        "1911.09709:s15:p2"
+      ],
+      "paragraph_texts": {
+        "1911.09709:s15:p1": "Note that concurrent lacks an interpretive window into its detection behavior, so we estimate an upper bound on the model's detection abilities by (1) feeding the encoder's hidden states into a fully connected + softmax layer that predicts the probability of a token being subjectively biased, and (2) training this layer as a sequence tagger according to the procedure of Section SECREF19.",
+        "1911.09709:s15:p2": "The low human performance can be attributed to the difficulty of identifying bias. Issues of bias are typically reserved for senior Wikipedia editors (Section SECREF14) and untrained workers performed worse (37.39%) on the same task in BIBREF2 (and can struggle on other tasks requiring linguistic knowledge BIBREF39). concurrent's encoder, which is architecturally identical to BERT, had similar performance to a stand-alone BERT system. The linguistic and category-related features in the modular detector gave it slight leverage over the plain BERT-based models."
+      },
+      "page_number": null,
+      "token_count": 145,
+      "text": "subjectively biased, and (2) training this layer as a sequence tagger according to the procedure of Section SECREF19.\n\nThe low human performance can be attributed to the difficulty of identifying bias. Issues of bias are typically reserved for senior Wikipedia editors (Section SECREF14) and untrained workers performed worse (37.39%) on the same task in BIBREF2 (and can struggle on other tasks requiring linguistic knowledge BIBREF39). concurrent's encoder, which is architecturally identical to BERT, had similar performance to a stand-alone BERT system. The linguistic and category-related features in the modular detector gave it slight leverage over the plain BERT-based models.",
+      "score": 0.36793631315231323,
+      "dense_score": 0.36793631315231323,
+      "bm25_score": 11.952985751397357,
+      "method": "dense"
+    },
+    "E5": {
+      "chunk_id": "1911.09709:c0052",
+      "paper_id": "1911.09709",
+      "paper_title": "Automatically Neutralizing Subjective Bias in Text",
+      "section": "Figure/table caption",
+      "paragraph_ids": [
+        "1911.09709:caption5"
+      ],
+      "paragraph_texts": {
+        "1911.09709:caption5": "Figure 3: The MODULAR system uses join embedding v to reconcile the detector’s predictions with an encoder-decoder architecture. The greater a word’s probability, the more of v is mixed into that word’s hidden state."
+      },
+      "page_number": null,
+      "token_count": 51,
+      "text": "Figure 3: The MODULAR system uses join embedding v to reconcile the detector’s predictions with an encoder-decoder architecture. The greater a word’s probability, the more of v is mixed into that word’s hidden state.",
+      "score": 0.32593023777008057,
+      "dense_score": 0.32593023777008057,
+      "bm25_score": 7.269205489209846,
+      "method": "dense"
+    }
+  },
+  "abstained": false,
+  "citation_validation": {
+    "valid": true,
+    "cited_ids": [
+      "E1",
+      "E2",
+      "E3"
+    ],
+    "invalid_ids": [],
+    "check": "identifier membership, not semantic entailment"
+  },
+  "raw_citation_validation": {
+    "valid": false,
+    "cited_ids": [],
+    "invalid_ids": [],
+    "check": "identifier membership, not semantic entailment"
+  },
+  "fallback": true,
+  "plan": {
+    "task": "qa",
+    "question": "Which works better according to human evaluation, the concurrent or the modular system?",
+    "jobs": [
+      {
+        "paper_id": "1911.09709",
+        "dimension": "question",
+        "query": "Which works better according to human evaluation, the concurrent or the modular system?",
+        "section": null
+      }
+    ],
+    "steps": [
+      "plan",
+      "retrieve",
+      "verify",
+      "retry_if_missing",
+      "synthesize",
+      "validate_citations"
+    ],
+    "planner_type": "deterministic task router with evidence-dependent tool decisions"
+  },
+  "trace": [
+    {
+      "state": "plan",
+      "tool": "planner",
+      "input": "Which works better according to human evaluation, the concurrent or the modular system?",
+      "output": {
+        "task": "qa",
+        "question": "Which works better according to human evaluation, the concurrent or the modular system?",
+        "jobs": [
+          {
+            "paper_id": "1911.09709",
+            "dimension": "question",
+            "query": "Which works better according to human evaluation, the concurrent or the modular system?",
+            "section": null
+          }
+        ],
+        "steps": [
+          "plan",
+          "retrieve",
+          "verify",
+          "retry_if_missing",
+          "synthesize",
+          "validate_citations"
+        ],
+        "planner_type": "deterministic task router with evidence-dependent tool decisions"
+      }
+    },
+    {
+      "state": "retrieve",
+      "tool": "research_retrieval",
+      "input": {
+        "paper_id": "1911.09709",
+        "dimension": "question",
+        "query": "Which works better according to human evaluation, the concurrent or the modular system?",
+        "section": null,
+        "method": "dense"
+      },
+      "output": [
+        {
+          "chunk_id": "1911.09709:c0025",
+          "score": 0.47630298137664795
+        },
+        {
+          "chunk_id": "1911.09709:c0031",
+          "score": 0.4687527120113373
+        },
+        {
+          "chunk_id": "1911.09709:c0033",
+          "score": 0.37229734659194946
+        },
+        {
+          "chunk_id": "1911.09709:c0038",
+          "score": 0.36793631315231323
+        },
+        {
+          "chunk_id": "1911.09709:c0052",
+          "score": 0.32593023777008057
+        }
+      ]
+    },
+    {
+      "state": "verify",
+      "tool": "evidence_verification",
+      "input": {
+        "paper_id": "1911.09709",
+        "dimension": "question"
+      },
+      "output": {
+        "sufficient": true,
+        "reason": "Verification disabled for ablation."
+      }
+    },
+    {
+      "state": "synthesize",
+      "tool": "answer_generation",
+      "input": {
+        "chunk_ids": [
+          "1911.09709:c0025",
+          "1911.09709:c0031",
+          "1911.09709:c0033",
+          "1911.09709:c0038",
+          "1911.09709:c0052"
+        ]
+      },
+      "output": {
+        "raw_answer": "The modular system is better according to human evaluation.",
+        "fallback": true
+      }
+    },
+    {
+      "state": "validate_citations",
+      "tool": "citation_validator",
+      "output": {
+        "valid": true,
+        "cited_ids": [
+          "E1",
+          "E2",
+          "E3"
+        ],
+        "invalid_ids": [],
+        "check": "identifier membership, not semantic entailment"
+      }
+    }
+  ],
+  "coverage": [
+    {
+      "paper_id": "1911.09709",
+      "dimension": "question",
+      "found": true
+    }
+  ],
+  "retry_count": 0,
+  "elapsed_seconds": 5.074,
+  "verification_enabled": false,
+  "trace_id": "39e32dd2a9e2",
+  "timestamp_utc": "2026-12-18T13:34:04.404273+00:00"
+}

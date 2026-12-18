@@ -1,0 +1,252 @@
+{
+  "answer": "Insufficient evidence in the selected paper(s) to answer this question.",
+  "raw_answer": "Insufficient evidence.",
+  "sources": {
+    "E1": {
+      "chunk_id": "2004.01820:c0009",
+      "paper_id": "2004.01820",
+      "paper_title": "Aggressive, Repetitive, Intentional, Visible, and Imbalanced: Refining Representations for Cyberbullying Classification",
+      "section": "Background ::: Existing Sources of Cyberbullying Data",
+      "paragraph_ids": [
+        "2004.01820:s4:p0",
+        "2004.01820:s4:p1"
+      ],
+      "paragraph_texts": {
+        "2004.01820:s4:p0": "According to BIBREF7, data collection is the most restrictive “bottleneck” in cyberbullying research. Because there are very few publicly available datasets, some researchers have turned to crowdsourcing using Amazon Mechanical Turk or similar platforms.",
+        "2004.01820:s4:p1": "In most studies to date, annotators labeled individual messages instead of message threads, ignoring social context altogether BIBREF11, BIBREF13, BIBREF24, BIBREF14, BIBREF25, BIBREF15. Only three of the papers that we reviewed incorporated social context in the annotation process. BIBREF4 considered batches of time-sorted tweets called sessions, which were grouped by user accounts, but they did not include message threads or any other form of context. BIBREF7 presented “original conversation[s] when possible,” but they did not explain when this information was available. BIBREF8 was the only study to label full message reply threads as they appeared in the original online source."
+      },
+      "page_number": null,
+      "token_count": 207,
+      "text": "According to BIBREF7, data collection is the most restrictive “bottleneck” in cyberbullying research. Because there are very few publicly available datasets, some researchers have turned to crowdsourcing using Amazon Mechanical Turk or similar platforms.\n\nIn most studies to date, annotators labeled individual messages instead of message threads, ignoring social context altogether BIBREF11, BIBREF13, BIBREF24, BIBREF14, BIBREF25, BIBREF15. Only three of the papers that we reviewed incorporated social context in the annotation process. BIBREF4 considered batches of time-sorted tweets called sessions, which were grouped by user accounts, but they did not include message threads or any other form of context. BIBREF7 presented “original conversation[s] when possible,” but they did not explain when this information was available. BIBREF8 was the only study to label full message reply threads as they appeared in the original online source.",
+      "score": 0.3645895719528198,
+      "dense_score": 0.3645895719528198,
+      "bm25_score": 5.270488322814245,
+      "method": "dense"
+    },
+    "E2": {
+      "chunk_id": "2004.01820:c0057",
+      "paper_id": "2004.01820",
+      "paper_title": "Aggressive, Repetitive, Intentional, Visible, and Imbalanced: Refining Representations for Cyberbullying Classification",
+      "section": "Figure/table caption",
+      "paragraph_ids": [
+        "2004.01820:caption0"
+      ],
+      "paragraph_texts": {
+        "2004.01820:caption0": "Table 1: Datasets built from different related definitions of cyberbullying. For each dataset, we report the size, positive class balance, inter-annotator agreement, and whether the study incorporated social context in the annotation process."
+      },
+      "page_number": null,
+      "token_count": 52,
+      "text": "Table 1: Datasets built from different related definitions of cyberbullying. For each dataset, we report the size, positive class balance, inter-annotator agreement, and whether the study incorporated social context in the annotation process.",
+      "score": 0.3601507544517517,
+      "dense_score": 0.3601507544517517,
+      "bm25_score": 11.57813589378478,
+      "method": "dense"
+    },
+    "E3": {
+      "chunk_id": "2004.01820:c0022",
+      "paper_id": "2004.01820",
+      "paper_title": "Aggressive, Repetitive, Intentional, Visible, and Imbalanced: Refining Representations for Cyberbullying Classification",
+      "section": "Curating a Comprehensive Cyberbullying Dataset ::: Annotation Task",
+      "paragraph_ids": [
+        "2004.01820:s8:p10",
+        "2004.01820:s8:p11",
+        "2004.01820:s8:p12"
+      ],
+      "paragraph_texts": {
+        "2004.01820:s8:p10": "After asking workers to review these examples, we gave them a short 7-question quiz to test their knowledge. Workers were given only one quiz attempt, and they were expected to score at least 6 out of 7 questions correctly before they could proceed to the paid HIT. Workers were then paid $\\$0.12$ for each thread that they annotated.",
+        "2004.01820:s8:p11": "We successfully recruited 170 workers to label all 6,897 available threads in our dataset. They labeled an average of 121.7 threads and a median of 7 threads each. They spent an average time of 3 minutes 50 seconds, and a median time of 61 seconds per thread. For each thread, we collected annotations from three different workers, and from this data we computed our reliability metrics using Fleiss's Kappa for inter-annotator agreement as shown in Table TABREF17.",
+        "2004.01820:s8:p12": "We determined ground truth for our data using a 2 out of 3 majority vote as in BIBREF12. If the message thread was missing or a target user could not be identified, we removed the entry from the dataset, since later we would need to draw our features from both the thread and the target profile. After filtering in this way, we were left with 5,537 labeled tweets."
+      },
+      "page_number": null,
+      "token_count": 206,
+      "text": "were then paid $\\$0.12$ for each thread that they annotated.\n\nWe successfully recruited 170 workers to label all 6,897 available threads in our dataset. They labeled an average of 121.7 threads and a median of 7 threads each. They spent an average time of 3 minutes 50 seconds, and a median time of 61 seconds per thread. For each thread, we collected annotations from three different workers, and from this data we computed our reliability metrics using Fleiss's Kappa for inter-annotator agreement as shown in Table TABREF17.\n\nWe determined ground truth for our data using a 2 out of 3 majority vote as in BIBREF12. If the message thread was missing or a target user could not be identified, we removed the entry from the dataset, since later we would need to draw our features from both the thread and the target profile. After filtering in this way, we were left with 5,537 labeled tweets.",
+      "score": 0.3598231077194214,
+      "dense_score": 0.3598231077194214,
+      "bm25_score": 5.517785679982628,
+      "method": "dense"
+    },
+    "E4": {
+      "chunk_id": "2004.01820:c0014",
+      "paper_id": "2004.01820",
+      "paper_title": "Aggressive, Repetitive, Intentional, Visible, and Imbalanced: Refining Representations for Cyberbullying Classification",
+      "section": "Curating a Comprehensive Cyberbullying Dataset",
+      "paragraph_ids": [
+        "2004.01820:s6:p0"
+      ],
+      "paragraph_texts": {
+        "2004.01820:s6:p0": "Here, we provide an original annotation framework and a new dataset for cyberbullying research, built to unify existing methods of ground truth annotation. In this dataset, we decompose the complex issue of cyberbullying into five key criteria, which were drawn from the social science and machine learning communities. These criteria can be combined and adapted for revised definitions of cyberbullying."
+      },
+      "page_number": null,
+      "token_count": 85,
+      "text": "Here, we provide an original annotation framework and a new dataset for cyberbullying research, built to unify existing methods of ground truth annotation. In this dataset, we decompose the complex issue of cyberbullying into five key criteria, which were drawn from the social science and machine learning communities. These criteria can be combined and adapted for revised definitions of cyberbullying.",
+      "score": 0.33313578367233276,
+      "dense_score": 0.33313578367233276,
+      "bm25_score": 4.357724317762417,
+      "method": "dense"
+    },
+    "E5": {
+      "chunk_id": "2004.01820:c0017",
+      "paper_id": "2004.01820",
+      "paper_title": "Aggressive, Repetitive, Intentional, Visible, and Imbalanced: Refining Representations for Cyberbullying Classification",
+      "section": "Curating a Comprehensive Cyberbullying Dataset ::: Annotation Task",
+      "paragraph_ids": [
+        "2004.01820:s8:p0",
+        "2004.01820:s8:p1"
+      ],
+      "paragraph_texts": {
+        "2004.01820:s8:p0": "We presented each tweet in the dataset to three separate annotators as a Human Intelligence Task (HIT) on Amazon's Mechanical Turk (MTurk) platform. By the time of recruitment, 6,897 of the 9,803 aggressive tweets were accessible from the Twitter web page. The remainder of the tweets had been removed, or the Twitter account had been locked or suspended.",
+        "2004.01820:s8:p1": "We asked our annotators to consider the full message thread for each tweet as displayed on Twitter's web interface. We also gave them a list of up to 15 recent mentions by the author of the tweet, directed towards any of the other accounts mentioned in the original thread. Then we asked annotators to interpret each tweet in light of this social context, and had them provide us with labels for five key cyberbullying criteria. We defined these criteria in terms of the author account (“who posted the given tweet?”) and the target (“who was the tweet about?” – not necessarily the first mention). We also stated that “if the target is not on Twitter or their handle cannot be identified” the annotator should “please write OTHER.” With this framework established, we gave the definitions for our five cyberbullying criteria as follows."
+      },
+      "page_number": null,
+      "token_count": 220,
+      "text": "We presented each tweet in the dataset to three separate annotators as a Human Intelligence Task (HIT) on Amazon's Mechanical Turk (MTurk) platform. By the time of recruitment, 6,897 of the 9,803 aggressive tweets were accessible from the Twitter web page. The remainder of the tweets had been removed, or the Twitter account had been locked or suspended.\n\nWe asked our annotators to consider the full message thread for each tweet as displayed on Twitter's web interface. We also gave them a list of up to 15 recent mentions by the author of the tweet, directed towards any of the other accounts mentioned in the original thread. Then we asked annotators to interpret each tweet in light of this social context, and had them provide us with labels for five key cyberbullying criteria. We defined these criteria in terms of the author account (“who posted the given tweet?”) and the target (“who was the tweet about?” – not necessarily",
+      "score": 0.3264841139316559,
+      "dense_score": 0.3264841139316559,
+      "bm25_score": 1.820060850223226,
+      "method": "dense"
+    }
+  },
+  "abstained": true,
+  "citation_validation": {
+    "valid": true,
+    "cited_ids": [],
+    "invalid_ids": []
+  },
+  "fallback": false,
+  "plan": {
+    "task": "qa",
+    "question": "Do they report the annotation agreement?",
+    "jobs": [
+      {
+        "paper_id": "2004.01820",
+        "dimension": "question",
+        "query": "Do they report the annotation agreement?",
+        "section": null
+      }
+    ],
+    "steps": [
+      "plan",
+      "retrieve",
+      "verify",
+      "retry_if_missing",
+      "synthesize",
+      "validate_citations"
+    ],
+    "planner_type": "deterministic task router with evidence-dependent tool decisions"
+  },
+  "trace": [
+    {
+      "state": "plan",
+      "tool": "planner",
+      "input": "Do they report the annotation agreement?",
+      "output": {
+        "task": "qa",
+        "question": "Do they report the annotation agreement?",
+        "jobs": [
+          {
+            "paper_id": "2004.01820",
+            "dimension": "question",
+            "query": "Do they report the annotation agreement?",
+            "section": null
+          }
+        ],
+        "steps": [
+          "plan",
+          "retrieve",
+          "verify",
+          "retry_if_missing",
+          "synthesize",
+          "validate_citations"
+        ],
+        "planner_type": "deterministic task router with evidence-dependent tool decisions"
+      }
+    },
+    {
+      "state": "retrieve",
+      "tool": "research_retrieval",
+      "input": {
+        "paper_id": "2004.01820",
+        "dimension": "question",
+        "query": "Do they report the annotation agreement?",
+        "section": null,
+        "method": "dense"
+      },
+      "output": [
+        {
+          "chunk_id": "2004.01820:c0009",
+          "score": 0.3645895719528198
+        },
+        {
+          "chunk_id": "2004.01820:c0057",
+          "score": 0.3601507544517517
+        },
+        {
+          "chunk_id": "2004.01820:c0022",
+          "score": 0.3598231077194214
+        },
+        {
+          "chunk_id": "2004.01820:c0014",
+          "score": 0.33313578367233276
+        },
+        {
+          "chunk_id": "2004.01820:c0017",
+          "score": 0.3264841139316559
+        }
+      ]
+    },
+    {
+      "state": "verify",
+      "tool": "evidence_verification",
+      "input": {
+        "paper_id": "2004.01820",
+        "dimension": "question"
+      },
+      "output": {
+        "sufficient": true,
+        "rejected_ids": [],
+        "reason": "Relevant text and valid source metadata found.",
+        "threshold": 0.25,
+        "check_type": "lexical overlap OR embedding cosine; not entailment"
+      }
+    },
+    {
+      "state": "synthesize",
+      "tool": "answer_generation",
+      "input": {
+        "chunk_ids": [
+          "2004.01820:c0009",
+          "2004.01820:c0057",
+          "2004.01820:c0022",
+          "2004.01820:c0014",
+          "2004.01820:c0017"
+        ]
+      },
+      "output": {
+        "raw_answer": "Insufficient evidence.",
+        "fallback": false,
+        "citation_mode": "abstention"
+      }
+    },
+    {
+      "state": "validate_citations",
+      "tool": "citation_validator",
+      "output": {
+        "valid": true,
+        "cited_ids": [],
+        "invalid_ids": []
+      }
+    }
+  ],
+  "coverage": [
+    {
+      "paper_id": "2004.01820",
+      "dimension": "question",
+      "found": true
+    }
+  ],
+  "retry_count": 0,
+  "elapsed_seconds": 9.536,
+  "verification_enabled": true,
+  "trace_id": "80bf0303275e",
+  "timestamp_utc": "2026-12-18T13:58:47.568065+00:00"
+}

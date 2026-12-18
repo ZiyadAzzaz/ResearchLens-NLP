@@ -1,0 +1,261 @@
+{
+  "answer": "Retrieved evidence excerpts (the model answer did not pass citation checks):\n\n> Figure FIGREF46 presents some qualitative example outputs for our models, showcasing the effectiveness of the OffPG method. We observe that the OffPG model is often successful at correcting arbitrary qualifiers present in the baseline outputs (e.g., `half marathon' and `most beautiful' in the second and third examples, respectively). [E1]\n\n> The results from the side-by-side evaluations are are shown in Table TABREF39. The OffPG method achieves significant improvements on all three different dimensions. This is an important result, considering that we trained the model using a caption ratings dataset that contains single-scalar scores for generic 'goodness' (as opposed to the well-defined dimensions along which the OffPG method scores have improved). These results demonstrate that the single-caption 'goodness' ratings encapsulate a signal for all these dimensions into its scalar value. Note that we observe the same tendency consistently under a variety of hyperparameter settings  [E2]\n\n> Table 2: Human evaluation single-caption results: Goodness scores for models (higher is better). Column 4 shows relative improvements over Baseline. Note that all score increases of Baseline+(t) and OnPG are within the error range. [E3]",
+  "raw_answer": "Baseline models",
+  "sources": {
+    "E1": {
+      "chunk_id": "1911.09753:c0044",
+      "paper_id": "1911.09753",
+      "paper_title": "Reinforcing an Image Caption Generator Using Off-Line Human Feedback",
+      "section": "Experiments ::: Results ::: Qualitative results",
+      "paragraph_ids": [
+        "1911.09753:s21:p0"
+      ],
+      "paragraph_texts": {
+        "1911.09753:s21:p0": "Figure FIGREF46 presents some qualitative example outputs for our models, showcasing the effectiveness of the OffPG method. We observe that the OffPG model is often successful at correcting arbitrary qualifiers present in the baseline outputs (e.g., `half marathon' and `most beautiful' in the second and third examples, respectively)."
+      },
+      "page_number": null,
+      "token_count": 70,
+      "text": "Figure FIGREF46 presents some qualitative example outputs for our models, showcasing the effectiveness of the OffPG method. We observe that the OffPG model is often successful at correcting arbitrary qualifiers present in the baseline outputs (e.g., `half marathon' and `most beautiful' in the second and third examples, respectively).",
+      "score": 0.4702661335468292,
+      "dense_score": 0.4702661335468292,
+      "bm25_score": 4.072583757755091,
+      "method": "dense"
+    },
+    "E2": {
+      "chunk_id": "1911.09753:c0039",
+      "paper_id": "1911.09753",
+      "paper_title": "Reinforcing an Image Caption Generator Using Off-Line Human Feedback",
+      "section": "Experiments ::: Results ::: Side-by-side evaluations",
+      "paragraph_ids": [
+        "1911.09753:s19:p0",
+        "1911.09753:s19:p1"
+      ],
+      "paragraph_texts": {
+        "1911.09753:s19:p0": "The results from the side-by-side evaluations are are shown in Table TABREF39. The OffPG method achieves significant improvements on all three different dimensions. This is an important result, considering that we trained the model using a caption ratings dataset that contains single-scalar scores for generic 'goodness' (as opposed to the well-defined dimensions along which the OffPG method scores have improved). These results demonstrate that the single-caption 'goodness' ratings encapsulate a signal for all these dimensions into its scalar value. Note that we observe the same tendency consistently under a variety of hyperparameter settings in our internal experiments.",
+        "1911.09753:s19:p1": "Figure FIGREF44 highlights the way in which the OffPG method achieves its superiority over the Baseline model, compared to the other alternative models (using the 'Corectness' scores). For instance, over 75% of the captions for both Baseline$+(t)$ models receive a 0.0 score (equal quality), and more than half of them are exactly identical to their corresponding Baseline captions. In contrast, OffPG makes a strong impact by explicitly penalizing the captions with negative feedback: less than 16% captions are identical to the corresponding Baseline captions. Moreover, we observe a large portion of captions with scores of 1.0 in favor of OffPG, indicating that many captions are significantly enhanced. We observe similar trends in all the three metrics."
+      },
+      "page_number": null,
+      "token_count": 220,
+      "text": "The results from the side-by-side evaluations are are shown in Table TABREF39. The OffPG method achieves significant improvements on all three different dimensions. This is an important result, considering that we trained the model using a caption ratings dataset that contains single-scalar scores for generic 'goodness' (as opposed to the well-defined dimensions along which the OffPG method scores have improved). These results demonstrate that the single-caption 'goodness' ratings encapsulate a signal for all these dimensions into its scalar value. Note that we observe the same tendency consistently under a variety of hyperparameter settings in our internal experiments.\n\nFigure FIGREF44 highlights the way in which the OffPG method achieves its superiority over the Baseline model, compared to the other alternative models (using the 'Corectness' scores). For instance, over 75% of the captions for both Baseline$+(t)$ models receive a 0.0 score (equal quality), and more than half of them are exactly identical to their corresponding Baseline",
+      "score": 0.4100336730480194,
+      "dense_score": 0.4100336730480194,
+      "bm25_score": 5.34451168131417,
+      "method": "dense"
+    },
+    "E3": {
+      "chunk_id": "1911.09753:c0051",
+      "paper_id": "1911.09753",
+      "paper_title": "Reinforcing an Image Caption Generator Using Off-Line Human Feedback",
+      "section": "Figure/table caption",
+      "paragraph_ids": [
+        "1911.09753:caption5"
+      ],
+      "paragraph_texts": {
+        "1911.09753:caption5": "Table 2: Human evaluation single-caption results: Goodness scores for models (higher is better). Column 4 shows relative improvements over Baseline. Note that all score increases of Baseline+(t) and OnPG are within the error range."
+      },
+      "page_number": null,
+      "token_count": 49,
+      "text": "Table 2: Human evaluation single-caption results: Goodness scores for models (higher is better). Column 4 shows relative improvements over Baseline. Note that all score increases of Baseline+(t) and OnPG are within the error range.",
+      "score": 0.4030551612377167,
+      "dense_score": 0.4030551612377167,
+      "bm25_score": 5.263833131505152,
+      "method": "dense"
+    },
+    "E4": {
+      "chunk_id": "1911.09753:c0053",
+      "paper_id": "1911.09753",
+      "paper_title": "Reinforcing an Image Caption Generator Using Off-Line Human Feedback",
+      "section": "Figure/table caption",
+      "paragraph_ids": [
+        "1911.09753:caption7"
+      ],
+      "paragraph_texts": {
+        "1911.09753:caption7": "Table 3: Human evaluation side-by-side comparisons against the baseline. Positive values denote superior performance compared to the baseline. Note that some score increases for Baseline+(t) and OnPG are within error range."
+      },
+      "page_number": null,
+      "token_count": 44,
+      "text": "Table 3: Human evaluation side-by-side comparisons against the baseline. Positive values denote superior performance compared to the baseline. Note that some score increases for Baseline+(t) and OnPG are within error range.",
+      "score": 0.39586496353149414,
+      "dense_score": 0.39586496353149414,
+      "bm25_score": 4.759660794208865,
+      "method": "dense"
+    },
+    "E5": {
+      "chunk_id": "1911.09753:c0040",
+      "paper_id": "1911.09753",
+      "paper_title": "Reinforcing an Image Caption Generator Using Off-Line Human Feedback",
+      "section": "Experiments ::: Results ::: Side-by-side evaluations",
+      "paragraph_ids": [
+        "1911.09753:s19:p1"
+      ],
+      "paragraph_texts": {
+        "1911.09753:s19:p1": "Figure FIGREF44 highlights the way in which the OffPG method achieves its superiority over the Baseline model, compared to the other alternative models (using the 'Corectness' scores). For instance, over 75% of the captions for both Baseline$+(t)$ models receive a 0.0 score (equal quality), and more than half of them are exactly identical to their corresponding Baseline captions. In contrast, OffPG makes a strong impact by explicitly penalizing the captions with negative feedback: less than 16% captions are identical to the corresponding Baseline captions. Moreover, we observe a large portion of captions with scores of 1.0 in favor of OffPG, indicating that many captions are significantly enhanced. We observe similar trends in all the three metrics."
+      },
+      "page_number": null,
+      "token_count": 120,
+      "text": "75% of the captions for both Baseline$+(t)$ models receive a 0.0 score (equal quality), and more than half of them are exactly identical to their corresponding Baseline captions. In contrast, OffPG makes a strong impact by explicitly penalizing the captions with negative feedback: less than 16% captions are identical to the corresponding Baseline captions. Moreover, we observe a large portion of captions with scores of 1.0 in favor of OffPG, indicating that many captions are significantly enhanced. We observe similar trends in all the three metrics.",
+      "score": 0.39563900232315063,
+      "dense_score": 0.39563900232315063,
+      "bm25_score": 5.486118247681021,
+      "method": "dense"
+    }
+  },
+  "abstained": false,
+  "citation_validation": {
+    "valid": true,
+    "cited_ids": [
+      "E1",
+      "E2",
+      "E3"
+    ],
+    "invalid_ids": [],
+    "check": "identifier membership, not semantic entailment"
+  },
+  "raw_citation_validation": {
+    "valid": false,
+    "cited_ids": [],
+    "invalid_ids": [],
+    "check": "identifier membership, not semantic entailment"
+  },
+  "fallback": true,
+  "plan": {
+    "task": "qa",
+    "question": "What are the baseline models?",
+    "jobs": [
+      {
+        "paper_id": "1911.09753",
+        "dimension": "question",
+        "query": "What are the baseline models?",
+        "section": null
+      }
+    ],
+    "steps": [
+      "plan",
+      "retrieve",
+      "verify",
+      "retry_if_missing",
+      "synthesize",
+      "validate_citations"
+    ],
+    "planner_type": "deterministic task router with evidence-dependent tool decisions"
+  },
+  "trace": [
+    {
+      "state": "plan",
+      "tool": "planner",
+      "input": "What are the baseline models?",
+      "output": {
+        "task": "qa",
+        "question": "What are the baseline models?",
+        "jobs": [
+          {
+            "paper_id": "1911.09753",
+            "dimension": "question",
+            "query": "What are the baseline models?",
+            "section": null
+          }
+        ],
+        "steps": [
+          "plan",
+          "retrieve",
+          "verify",
+          "retry_if_missing",
+          "synthesize",
+          "validate_citations"
+        ],
+        "planner_type": "deterministic task router with evidence-dependent tool decisions"
+      }
+    },
+    {
+      "state": "retrieve",
+      "tool": "research_retrieval",
+      "input": {
+        "paper_id": "1911.09753",
+        "dimension": "question",
+        "query": "What are the baseline models?",
+        "section": null,
+        "method": "dense"
+      },
+      "output": [
+        {
+          "chunk_id": "1911.09753:c0044",
+          "score": 0.4702661335468292
+        },
+        {
+          "chunk_id": "1911.09753:c0039",
+          "score": 0.4100336730480194
+        },
+        {
+          "chunk_id": "1911.09753:c0051",
+          "score": 0.4030551612377167
+        },
+        {
+          "chunk_id": "1911.09753:c0053",
+          "score": 0.39586496353149414
+        },
+        {
+          "chunk_id": "1911.09753:c0040",
+          "score": 0.39563900232315063
+        }
+      ]
+    },
+    {
+      "state": "verify",
+      "tool": "evidence_verification",
+      "input": {
+        "paper_id": "1911.09753",
+        "dimension": "question"
+      },
+      "output": {
+        "sufficient": true,
+        "rejected_ids": [],
+        "reason": "Relevant text and valid source metadata found.",
+        "threshold": 0.25,
+        "check_type": "lexical overlap OR embedding cosine; not entailment"
+      }
+    },
+    {
+      "state": "synthesize",
+      "tool": "answer_generation",
+      "input": {
+        "chunk_ids": [
+          "1911.09753:c0044",
+          "1911.09753:c0039",
+          "1911.09753:c0051",
+          "1911.09753:c0053",
+          "1911.09753:c0040"
+        ]
+      },
+      "output": {
+        "raw_answer": "Baseline models",
+        "fallback": true
+      }
+    },
+    {
+      "state": "validate_citations",
+      "tool": "citation_validator",
+      "output": {
+        "valid": true,
+        "cited_ids": [
+          "E1",
+          "E2",
+          "E3"
+        ],
+        "invalid_ids": [],
+        "check": "identifier membership, not semantic entailment"
+      }
+    }
+  ],
+  "coverage": [
+    {
+      "paper_id": "1911.09753",
+      "dimension": "question",
+      "found": true
+    }
+  ],
+  "retry_count": 0,
+  "elapsed_seconds": 5.731,
+  "verification_enabled": true,
+  "trace_id": "6c3fa1e9c688",
+  "timestamp_utc": "2026-12-18T13:43:41.973298+00:00"
+}

@@ -1,0 +1,297 @@
+{
+  "answer": "20 Newsgroups\n\nRetrieved context: [E1] [E2] [E3]",
+  "answer_body": "20 Newsgroups",
+  "raw_answer": "20 Newsgroups",
+  "sources": {
+    "E1": {
+      "chunk_id": "1606.07043:c0009",
+      "paper_id": "1606.07043",
+      "paper_title": "Toward Interpretable Topic Discovery via Anchored Correlation Explanation",
+      "section": "Results and Discussion",
+      "paragraph_ids": [
+        "1606.07043:s4:p0"
+      ],
+      "paragraph_texts": {
+        "1606.07043:s4:p0": "To demonstrate the utility of Anchored CorEx, we run experiments on two document collections: 20 Newsgroups and the i2b2 2008 Obesity Challenge BIBREF22 data set. Both corpora provide ground truth labels for latent classes that may be thought of as topics."
+      },
+      "page_number": null,
+      "token_count": 56,
+      "text": "To demonstrate the utility of Anchored CorEx, we run experiments on two document collections: 20 Newsgroups and the i2b2 2008 Obesity Challenge BIBREF22 data set. Both corpora provide ground truth labels for latent classes that may be thought of as topics.",
+      "score": 0.3048608899116516,
+      "dense_score": 0.3048608899116516,
+      "bm25_score": 5.844998569335175,
+      "method": "dense"
+    },
+    "E2": {
+      "chunk_id": "1606.07043:c0003",
+      "paper_id": "1606.07043",
+      "paper_title": "Toward Interpretable Topic Discovery via Anchored Correlation Explanation",
+      "section": "Introduction",
+      "paragraph_ids": [
+        "1606.07043:s1:p2",
+        "1606.07043:s1:p3"
+      ],
+      "paragraph_texts": {
+        "1606.07043:s1:p2": "In this workshop paper, we introduce a simple approach to anchored information theoretic topic modeling using a novel combination of Correlation Explanation (CorEx) BIBREF3 and the information bottleneck BIBREF4 . This flexible framework enables the user to leverage domain knowledge to guide exploration of a collection of documents and to impose semantics onto latent factors learned by CorEx. We present preliminary experimental results on two text corpora (including a corpus of clinical notes), showing that anchors can be used to discover topics that are more specific and relevant. What is more, we demonstrate the potential for this framework to perform weakly supervised learning in settings where labeling documents is prohibitively expensive BIBREF5 , BIBREF6 .",
+        "1606.07043:s1:p3": "With respect to interpretable machine learning, our contributions are twofold. First, our framework provides a way for human users to share domain knowledge with a statistical learning algorithm that is both convenient for the human user and easily digestible by the machine. Second, our experimental results confirm that the introduction of simple anchor words can improve the coherence and human interpretability of topics discovered from data. Both are essential to successful and interactive collaboration between machine learning and human users."
+      },
+      "page_number": null,
+      "token_count": 181,
+      "text": "of a collection of documents and to impose semantics onto latent factors learned by CorEx. We present preliminary experimental results on two text corpora (including a corpus of clinical notes), showing that anchors can be used to discover topics that are more specific and relevant. What is more, we demonstrate the potential for this framework to perform weakly supervised learning in settings where labeling documents is prohibitively expensive BIBREF5 , BIBREF6 .\n\nWith respect to interpretable machine learning, our contributions are twofold. First, our framework provides a way for human users to share domain knowledge with a statistical learning algorithm that is both convenient for the human user and easily digestible by the machine. Second, our experimental results confirm that the introduction of simple anchor words can improve the coherence and human interpretability of topics discovered from data. Both are essential to successful and interactive collaboration between machine learning and human users.",
+      "score": 0.34764018654823303,
+      "dense_score": 0.34764018654823303,
+      "bm25_score": 7.489509151873332,
+      "method": "dense"
+    },
+    "E3": {
+      "chunk_id": "1606.07043:c0010",
+      "paper_id": "1606.07043",
+      "paper_title": "Toward Interpretable Topic Discovery via Anchored Correlation Explanation",
+      "section": "20 Newsgroups",
+      "paragraph_ids": [
+        "1606.07043:s5:p0",
+        "1606.07043:s5:p1"
+      ],
+      "paragraph_texts": {
+        "1606.07043:s5:p0": "The 20 Newsgroups data set is suitable for a straightforward evaluation of anchored topic models. The latent classes represent mutually exclusive categories, and each document is known to originate from a single category. We find that the correlation structure among the latent classes is less complex than in the Obesity Challenge data. Further, each category tends to exhibit some specialized vocabulary not used extensively in other categories (thus satisfying the anchor assumption from BIBREF1 ).",
+        "1606.07043:s5:p1": "To prepare the data, we removed headers, footers, and quotes and reduced the vocabulary to the most frequent 20,000 words. Each document was represented as a binary bag-of-words vector. In all experiemnts, we used the standard training/test split. All CorEx models used three layers of 40, 3, and 1 factors. fig:big shows an example hierarchical topic model extracted by Anchored CorEx."
+      },
+      "page_number": null,
+      "token_count": 179,
+      "text": "The 20 Newsgroups data set is suitable for a straightforward evaluation of anchored topic models. The latent classes represent mutually exclusive categories, and each document is known to originate from a single category. We find that the correlation structure among the latent classes is less complex than in the Obesity Challenge data. Further, each category tends to exhibit some specialized vocabulary not used extensively in other categories (thus satisfying the anchor assumption from BIBREF1 ).\n\nTo prepare the data, we removed headers, footers, and quotes and reduced the vocabulary to the most frequent 20,000 words. Each document was represented as a binary bag-of-words vector. In all experiemnts, we used the standard training/test split. All CorEx models used three layers of 40, 3, and 1 factors. fig:big shows an example hierarchical topic model extracted by Anchored CorEx.",
+      "score": 0.28080838918685913,
+      "dense_score": 0.28080838918685913,
+      "bm25_score": 6.3547587051959615,
+      "method": "dense"
+    }
+  },
+  "abstained": false,
+  "citation_mode": "context_provenance",
+  "claim_support_verified": false,
+  "citation_validation": {
+    "valid": true,
+    "cited_ids": [
+      "E1",
+      "E2",
+      "E3"
+    ],
+    "invalid_ids": [],
+    "check": "identifier membership, not semantic entailment"
+  },
+  "raw_citation_validation": {
+    "valid": false,
+    "cited_ids": [],
+    "invalid_ids": [],
+    "check": "identifier membership, not semantic entailment"
+  },
+  "fallback": false,
+  "plan": {
+    "task": "qa",
+    "question": "On which corpora do they evaluate on?",
+    "jobs": [
+      {
+        "paper_id": "1606.07043",
+        "dimension": "dataset",
+        "query": "On which corpora do they evaluate on? Focus on: Which datasets and corpora are used in the experiments?",
+        "section": null
+      },
+      {
+        "paper_id": "1606.07043",
+        "dimension": "metrics",
+        "query": "On which corpora do they evaluate on? Focus on: Which evaluation metrics are used to evaluate the model?",
+        "section": null
+      }
+    ],
+    "steps": [
+      "plan",
+      "retrieve",
+      "verify",
+      "retry_if_missing",
+      "synthesize",
+      "validate_citations"
+    ],
+    "planner_type": "deterministic task router with evidence-dependent tool decisions"
+  },
+  "trace": [
+    {
+      "state": "plan",
+      "tool": "planner",
+      "input": "On which corpora do they evaluate on?",
+      "output": {
+        "task": "qa",
+        "question": "On which corpora do they evaluate on?",
+        "jobs": [
+          {
+            "paper_id": "1606.07043",
+            "dimension": "dataset",
+            "query": "On which corpora do they evaluate on? Focus on: Which datasets and corpora are used in the experiments?",
+            "section": null
+          },
+          {
+            "paper_id": "1606.07043",
+            "dimension": "metrics",
+            "query": "On which corpora do they evaluate on? Focus on: Which evaluation metrics are used to evaluate the model?",
+            "section": null
+          }
+        ],
+        "steps": [
+          "plan",
+          "retrieve",
+          "verify",
+          "retry_if_missing",
+          "synthesize",
+          "validate_citations"
+        ],
+        "planner_type": "deterministic task router with evidence-dependent tool decisions"
+      }
+    },
+    {
+      "state": "retrieve",
+      "tool": "research_retrieval",
+      "input": {
+        "paper_id": "1606.07043",
+        "dimension": "dataset",
+        "query": "On which corpora do they evaluate on? Focus on: Which datasets and corpora are used in the experiments?",
+        "section": null,
+        "method": "dense"
+      },
+      "output": [
+        {
+          "chunk_id": "1606.07043:c0009",
+          "score": 0.4309084713459015
+        },
+        {
+          "chunk_id": "1606.07043:c0003",
+          "score": 0.34764018654823303
+        },
+        {
+          "chunk_id": "1606.07043:c0010",
+          "score": 0.32113152742385864
+        },
+        {
+          "chunk_id": "1606.07043:c0001",
+          "score": 0.2777429223060608
+        },
+        {
+          "chunk_id": "1606.07043:c0008",
+          "score": 0.2724100947380066
+        }
+      ]
+    },
+    {
+      "state": "verify",
+      "tool": "evidence_verification",
+      "input": {
+        "paper_id": "1606.07043",
+        "dimension": "dataset"
+      },
+      "output": {
+        "sufficient": true,
+        "rejected_ids": [],
+        "reason": "Relevant text and valid source metadata found.",
+        "threshold": 0.25,
+        "check_type": "lexical overlap OR embedding cosine; not entailment"
+      }
+    },
+    {
+      "state": "retrieve",
+      "tool": "research_retrieval",
+      "input": {
+        "paper_id": "1606.07043",
+        "dimension": "metrics",
+        "query": "On which corpora do they evaluate on? Focus on: Which evaluation metrics are used to evaluate the model?",
+        "section": null,
+        "method": "dense"
+      },
+      "output": [
+        {
+          "chunk_id": "1606.07043:c0009",
+          "score": 0.3048608899116516
+        },
+        {
+          "chunk_id": "1606.07043:c0010",
+          "score": 0.28080838918685913
+        },
+        {
+          "chunk_id": "1606.07043:c0003",
+          "score": 0.248063862323761
+        },
+        {
+          "chunk_id": "1606.07043:c0022",
+          "score": 0.24502350389957428
+        },
+        {
+          "chunk_id": "1606.07043:c0000",
+          "score": 0.23594239354133606
+        }
+      ]
+    },
+    {
+      "state": "verify",
+      "tool": "evidence_verification",
+      "input": {
+        "paper_id": "1606.07043",
+        "dimension": "metrics"
+      },
+      "output": {
+        "sufficient": true,
+        "rejected_ids": [
+          "1606.07043:c0003",
+          "1606.07043:c0022",
+          "1606.07043:c0000"
+        ],
+        "reason": "Relevant text and valid source metadata found.",
+        "threshold": 0.25,
+        "check_type": "lexical overlap OR embedding cosine; not entailment"
+      }
+    },
+    {
+      "state": "synthesize",
+      "tool": "answer_generation",
+      "input": {
+        "chunk_ids": [
+          "1606.07043:c0009",
+          "1606.07043:c0003",
+          "1606.07043:c0009",
+          "1606.07043:c0010"
+        ]
+      },
+      "output": {
+        "raw_answer": "20 Newsgroups",
+        "fallback": false,
+        "citation_mode": "context_provenance"
+      }
+    },
+    {
+      "state": "validate_citations",
+      "tool": "citation_validator",
+      "output": {
+        "valid": true,
+        "cited_ids": [
+          "E1",
+          "E2",
+          "E3"
+        ],
+        "invalid_ids": [],
+        "check": "identifier membership, not semantic entailment"
+      }
+    }
+  ],
+  "coverage": [
+    {
+      "paper_id": "1606.07043",
+      "dimension": "dataset",
+      "found": true
+    },
+    {
+      "paper_id": "1606.07043",
+      "dimension": "metrics",
+      "found": true
+    }
+  ],
+  "retry_count": 0,
+  "elapsed_seconds": 5.139,
+  "verification_enabled": true,
+  "trace_id": "c48f8159ad82",
+  "timestamp_utc": "2026-12-18T13:50:28.769578+00:00"
+}

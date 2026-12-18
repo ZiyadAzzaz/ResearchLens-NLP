@@ -1,0 +1,245 @@
+{
+  "answer": "Retrieved evidence excerpts (the model answer did not pass citation checks):\n\n> Table I shows that the baseline model has already achieved an F1 value of 90.32. However, using the pre-training models can significantly increase F1 values by 1 to 2 percentage points except for ERNIE-tiny model. Among the pre-training models, the RoBERTa model achieves the highest F1 value of 94.17, while the value of ERNIE-tiny is relatively low, even 4 percentage points lower than the baseline model. [E1]\n\n> Figure 1. Fine-tuning [E2]\n\n> model has already achieved an F1 value of 90.32. However, using the pre-training models can significantly increase F1 values by 1 to 2 percentage points except for ERNIE-tiny model. Among the pre-training models, the RoBERTa model achieves the highest F1 value of 94.17, while the value of ERNIE-tiny is relatively low, even 4 percentage points lower than the baseline model. [E3]",
+  "raw_answer": "90.32",
+  "sources": {
+    "E1": {
+      "chunk_id": "2002.08902:c0022",
+      "paper_id": "2002.08902",
+      "paper_title": "Application of Pre-training Models in Named Entity Recognition",
+      "section": "Figure/table caption",
+      "paragraph_ids": [
+        "2002.08902:caption1"
+      ],
+      "paragraph_texts": {
+        "2002.08902:caption1": "Table I shows that the baseline model has already achieved an F1 value of 90.32. However, using the pre-training models can significantly increase F1 values by 1 to 2 percentage points except for ERNIE-tiny model. Among the pre-training models, the RoBERTa model achieves the highest F1 value of 94.17, while the value of ERNIE-tiny is relatively low, even 4 percentage points lower than the baseline model."
+      },
+      "page_number": null,
+      "token_count": 86,
+      "text": "Table I shows that the baseline model has already achieved an F1 value of 90.32. However, using the pre-training models can significantly increase F1 values by 1 to 2 percentage points except for ERNIE-tiny model. Among the pre-training models, the RoBERTa model achieves the highest F1 value of 94.17, while the value of ERNIE-tiny is relatively low, even 4 percentage points lower than the baseline model.",
+      "score": 0.40916478633880615,
+      "dense_score": 0.40916478633880615,
+      "bm25_score": 3.4956825381089383,
+      "method": "dense"
+    },
+    "E2": {
+      "chunk_id": "2002.08902:c0021",
+      "paper_id": "2002.08902",
+      "paper_title": "Application of Pre-training Models in Named Entity Recognition",
+      "section": "Figure/table caption",
+      "paragraph_ids": [
+        "2002.08902:caption0"
+      ],
+      "paragraph_texts": {
+        "2002.08902:caption0": "Figure 1. Fine-tuning"
+      },
+      "page_number": null,
+      "token_count": 6,
+      "text": "Figure 1. Fine-tuning",
+      "score": 0.3031940162181854,
+      "dense_score": 0.3031940162181854,
+      "bm25_score": 0.0,
+      "method": "dense"
+    },
+    "E3": {
+      "chunk_id": "2002.08902:c0015",
+      "paper_id": "2002.08902",
+      "paper_title": "Application of Pre-training Models in Named Entity Recognition",
+      "section": "Experiments and Results",
+      "paragraph_ids": [
+        "2002.08902:s10:p2"
+      ],
+      "paragraph_texts": {
+        "2002.08902:s10:p2": "The BiGRU+CRF model was used as the baseline model. Table I shows that the baseline model has already achieved an F1 value of 90.32. However, using the pre-training models can significantly increase F1 values by 1 to 2 percentage points except for ERNIE-tiny model. Among the pre-training models, the RoBERTa model achieves the highest F1 value of 94.17, while the value of ERNIE-tiny is relatively low, even 4 percentage points lower than the baseline model."
+      },
+      "page_number": null,
+      "token_count": 80,
+      "text": "model has already achieved an F1 value of 90.32. However, using the pre-training models can significantly increase F1 values by 1 to 2 percentage points except for ERNIE-tiny model. Among the pre-training models, the RoBERTa model achieves the highest F1 value of 94.17, while the value of ERNIE-tiny is relatively low, even 4 percentage points lower than the baseline model.",
+      "score": 0.2633265256881714,
+      "dense_score": 0.2633265256881714,
+      "bm25_score": 2.9161825576600533,
+      "method": "dense"
+    },
+    "E4": {
+      "chunk_id": "2002.08902:c0014",
+      "paper_id": "2002.08902",
+      "paper_title": "Application of Pre-training Models in Named Entity Recognition",
+      "section": "Experiments and Results",
+      "paragraph_ids": [
+        "2002.08902:s10:p0",
+        "2002.08902:s10:p1",
+        "2002.08902:s10:p2"
+      ],
+      "paragraph_texts": {
+        "2002.08902:s10:p0": "We conducted experiments on Chinese NER datasets to demonstrate the effectiveness of the pre-training models specified in section III. For the dataset, we used the MSRA-2006 published by Microsoft Research Asia.",
+        "2002.08902:s10:p1": "The experiments were conducted on the AI Studio platform launched by the Baidu. This platform has a build-in deep learning framework PaddlePaddle and is equipped with a V100 GPU. The pre-training models mentioned above were downloaded by PaddleHub, which is a pre-training model management toolkit. It is also launched by the Baidu. For hyper-parameter configuration, we adjusted them according to the performance on development sets. In this article, the number of the epoch is 2, the learning rate is 5e-5, and the batch size is 16.",
+        "2002.08902:s10:p2": "The BiGRU+CRF model was used as the baseline model. Table I shows that the baseline model has already achieved an F1 value of 90.32. However, using the pre-training models can significantly increase F1 values by 1 to 2 percentage points except for ERNIE-tiny model. Among the pre-training models, the RoBERTa model achieves the highest F1 value of 94.17, while the value of ERNIE-tiny is relatively low, even 4 percentage points lower than the baseline model."
+      },
+      "page_number": null,
+      "token_count": 220,
+      "text": "We conducted experiments on Chinese NER datasets to demonstrate the effectiveness of the pre-training models specified in section III. For the dataset, we used the MSRA-2006 published by Microsoft Research Asia.\n\nThe experiments were conducted on the AI Studio platform launched by the Baidu. This platform has a build-in deep learning framework PaddlePaddle and is equipped with a V100 GPU. The pre-training models mentioned above were downloaded by PaddleHub, which is a pre-training model management toolkit. It is also launched by the Baidu. For hyper-parameter configuration, we adjusted them according to the performance on development sets. In this article, the number of the epoch is 2, the learning rate is 5e-5, and the batch size is 16.\n\nThe BiGRU+CRF model was used as the baseline model. Table I shows that the baseline model has already achieved an F1 value of 90.32. However, using the pre-training models can significantly increase F1 values by 1 to 2 percentage points except for ERNIE-tiny model. Among the",
+      "score": 0.20263606309890747,
+      "dense_score": 0.20263606309890747,
+      "bm25_score": 4.567986572670412,
+      "method": "dense"
+    }
+  },
+  "abstained": false,
+  "citation_validation": {
+    "valid": true,
+    "cited_ids": [
+      "E1",
+      "E2",
+      "E3"
+    ],
+    "invalid_ids": [],
+    "check": "identifier membership, not semantic entailment"
+  },
+  "raw_citation_validation": {
+    "valid": false,
+    "cited_ids": [],
+    "invalid_ids": [],
+    "check": "identifier membership, not semantic entailment"
+  },
+  "fallback": true,
+  "plan": {
+    "task": "qa",
+    "question": "what was the baseline?",
+    "jobs": [
+      {
+        "paper_id": "2002.08902",
+        "dimension": "question",
+        "query": "what was the baseline?",
+        "section": null
+      }
+    ],
+    "steps": [
+      "plan",
+      "retrieve",
+      "verify",
+      "retry_if_missing",
+      "synthesize",
+      "validate_citations"
+    ],
+    "planner_type": "deterministic task router with evidence-dependent tool decisions"
+  },
+  "trace": [
+    {
+      "state": "plan",
+      "tool": "planner",
+      "input": "what was the baseline?",
+      "output": {
+        "task": "qa",
+        "question": "what was the baseline?",
+        "jobs": [
+          {
+            "paper_id": "2002.08902",
+            "dimension": "question",
+            "query": "what was the baseline?",
+            "section": null
+          }
+        ],
+        "steps": [
+          "plan",
+          "retrieve",
+          "verify",
+          "retry_if_missing",
+          "synthesize",
+          "validate_citations"
+        ],
+        "planner_type": "deterministic task router with evidence-dependent tool decisions"
+      }
+    },
+    {
+      "state": "retrieve",
+      "tool": "research_retrieval",
+      "input": {
+        "paper_id": "2002.08902",
+        "dimension": "question",
+        "query": "what was the baseline?",
+        "section": null,
+        "method": "dense"
+      },
+      "output": [
+        {
+          "chunk_id": "2002.08902:c0022",
+          "score": 0.40916478633880615
+        },
+        {
+          "chunk_id": "2002.08902:c0021",
+          "score": 0.3031940162181854
+        },
+        {
+          "chunk_id": "2002.08902:c0015",
+          "score": 0.2633265256881714
+        },
+        {
+          "chunk_id": "2002.08902:c0017",
+          "score": 0.20335403084754944
+        },
+        {
+          "chunk_id": "2002.08902:c0014",
+          "score": 0.20263606309890747
+        }
+      ]
+    },
+    {
+      "state": "verify",
+      "tool": "evidence_verification",
+      "input": {
+        "paper_id": "2002.08902",
+        "dimension": "question"
+      },
+      "output": {
+        "sufficient": true,
+        "rejected_ids": [
+          "2002.08902:c0017"
+        ],
+        "reason": "Relevant text and valid source metadata found.",
+        "threshold": 0.25,
+        "check_type": "lexical overlap OR embedding cosine; not entailment"
+      }
+    },
+    {
+      "state": "synthesize",
+      "tool": "answer_generation",
+      "input": {
+        "chunk_ids": [
+          "2002.08902:c0022",
+          "2002.08902:c0021",
+          "2002.08902:c0015",
+          "2002.08902:c0014"
+        ]
+      },
+      "output": {
+        "raw_answer": "90.32",
+        "fallback": true
+      }
+    },
+    {
+      "state": "validate_citations",
+      "tool": "citation_validator",
+      "output": {
+        "valid": true,
+        "cited_ids": [
+          "E1",
+          "E2",
+          "E3"
+        ],
+        "invalid_ids": [],
+        "check": "identifier membership, not semantic entailment"
+      }
+    }
+  ],
+  "coverage": [
+    {
+      "paper_id": "2002.08902",
+      "dimension": "question",
+      "found": true
+    }
+  ],
+  "retry_count": 0,
+  "elapsed_seconds": 7.951,
+  "verification_enabled": true,
+  "trace_id": "b2ccfae23764",
+  "timestamp_utc": "2026-12-18T13:37:43.339453+00:00"
+}

@@ -1,0 +1,3 @@
+# Preserve exact artifact/source bytes across clones. Notebook provenance hashes
+# refer to file bytes, so checkout newline conversion would invalidate them.
+* -text

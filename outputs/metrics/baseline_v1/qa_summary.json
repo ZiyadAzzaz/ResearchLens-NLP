@@ -1,0 +1,10 @@
+{
+  "exact_match": 0.08,
+  "precision": 0.11433471328067599,
+  "recall": 0.4466381927797242,
+  "f1": 0.139851251202724,
+  "fallback": 0.7,
+  "abstained": 0.3,
+  "citation_valid": 1.0,
+  "n_questions": 50
+}

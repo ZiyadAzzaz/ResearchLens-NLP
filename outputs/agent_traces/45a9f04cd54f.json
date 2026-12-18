@@ -1,0 +1,279 @@
+{
+  "answer": "Retrieved evidence excerpts (the model answer did not pass citation checks):\n\n> Fig. 4: The top 10 important tokens in each of the NLI features. [E1]\n\n> these two themes. In addition, we found that the Crimes theme focuses more on raping crimes against children and women. Our resulted themes are generally consistent with the ones obtained from the Facebook advertised posts in BIBREF2, and this emphasizes that IRA efforts organized in a similar manner in both social media platforms.\n\nBased on our thematic information, we model the users textual features w.r.t. each of these themes. In other words, we model a set of textual features independently for each of the former themes to capture the emotional, stance, and others changes in the users tweets.\n\nFor the theme-based features, we use the foll [E2]\n\n> , BIBREF25; the feature set consists of bag of stopwords, Part-of-speech tags (POS), and syntactic dependency relations (DEPREL). We extract the POS and the DEPREL information using spaCy, an off-the-shelf POS tagger. We clean the tweets from the special characters and maintained dots, commas, and first-letter capitalization of words. We use regular expressions to convert a sequence of dots to a single dot, and similarly for sequence of characters.\n\nStylistic: We extract a set of stylistic features following previous works in the authorship attribution domain BIBREF27, BIBREF28, BIBREF29, such as: the count of special characters, consecutive  [E3]",
+  "raw_answer": "Textual features are used.",
+  "sources": {
+    "E1": {
+      "chunk_id": "1910.01340:c0036",
+      "paper_id": "1910.01340",
+      "paper_title": "TexTrolls: Identifying Russian Trolls on Twitter from a Textual Perspective",
+      "section": "Figure/table caption",
+      "paragraph_ids": [
+        "1910.01340:caption4"
+      ],
+      "paragraph_texts": {
+        "1910.01340:caption4": "Fig. 4: The top 10 important tokens in each of the NLI features."
+      },
+      "page_number": null,
+      "token_count": 18,
+      "text": "Fig. 4: The top 10 important tokens in each of the NLI features.",
+      "score": 0.5165339708328247,
+      "dense_score": 0.5165339708328247,
+      "bm25_score": 0.0,
+      "method": "dense"
+    },
+    "E2": {
+      "chunk_id": "1910.01340:c0013",
+      "paper_id": "1910.01340",
+      "paper_title": "TexTrolls: Identifying Russian Trolls on Twitter from a Textual Perspective",
+      "section": "Textual Representation ::: Thematic Information",
+      "paragraph_ids": [
+        "1910.01340:s7:p1",
+        "1910.01340:s7:p2",
+        "1910.01340:s7:p3",
+        "1910.01340:s7:p4"
+      ],
+      "paragraph_texts": {
+        "1910.01340:s7:p1": "Given our dataset, we applied Latent Dirichlet Allocation (LDA) topic modeling algorithm BIBREF8 on the tweets after a prepossessing step where we maintained only nouns and proper nouns. In addition, we removed special characters (except HASH \"#\" sign for the hashtags) and lowercase the final tweet. To ensure the quality of the themes, we removed the hashtags we used in the collecting process where they may bias the modeling algorithm. We tested multiple number of themes and we chose seven of them. We manually observed the content of these themes to label them. The extracted themes are: Police shootings, Islam and War, Supporting Trump, Black People, Civil Rights, Attacking Hillary, and Crimes. In some themes, like Supporting Trump and Attacking Hillary, we found contradicted opinions, in favor and against the main themes, but we chose the final stance based on the most representative hashtags and words in each of them (see Figure FIGREF11). Also, the themes Police Shooting and Crimes are similar, but we found that some words such as: police, officers, cops, shooting, gun, shot, etc. are the most discriminative between these two themes. In addition, we found that the Crimes theme focuses more on raping crimes against children and women. Our resulted themes are generally consistent with the ones obtained from the Facebook advertised posts in BIBREF2, and this emphasizes that IRA efforts organized in a similar manner in both social media platforms.",
+        "1910.01340:s7:p2": "Based on our thematic information, we model the users textual features w.r.t. each of these themes. In other words, we model a set of textual features independently for each of the former themes to capture the emotional, stance, and others changes in the users tweets.",
+        "1910.01340:s7:p3": "For the theme-based features, we use the following features that we believe that they change based on the themes:",
+        "1910.01340:s7:p4": "Emotions: Since the results of the previous works BIBREF2, BIBREF7 showed that IRA efforts engineered to seed discord among individuals in US, we use emotions features to detect their emotional attempts to manipulate the public opinions (e.g. fear spreading behavior). For that, we use the NRC emotions lexicon BIBREF9 that contains $\\sim $14K words labeled using the eight Plutchik's emotions."
+      },
+      "page_number": null,
+      "token_count": 220,
+      "text": "these two themes. In addition, we found that the Crimes theme focuses more on raping crimes against children and women. Our resulted themes are generally consistent with the ones obtained from the Facebook advertised posts in BIBREF2, and this emphasizes that IRA efforts organized in a similar manner in both social media platforms.\n\nBased on our thematic information, we model the users textual features w.r.t. each of these themes. In other words, we model a set of textual features independently for each of the former themes to capture the emotional, stance, and others changes in the users tweets.\n\nFor the theme-based features, we use the following features that we believe that they change based on the themes:\n\nEmotions: Since the results of the previous works BIBREF2, BIBREF7 showed that IRA efforts engineered to seed discord among individuals in US, we use emotions features to detect their emotional attempts to manipulate the public opinions (e.g. fear spreading behavior). For that, we use the NRC emotions lexicon BIBREF9 that contains $\\sim $",
+      "score": 0.4876766502857208,
+      "dense_score": 0.4876766502857208,
+      "bm25_score": 1.937192990366789,
+      "method": "dense"
+    },
+    "E3": {
+      "chunk_id": "1910.01340:c0019",
+      "paper_id": "1910.01340",
+      "paper_title": "TexTrolls: Identifying Russian Trolls on Twitter from a Textual Perspective",
+      "section": "Textual Representation ::: Profiling IRA Accounts",
+      "paragraph_ids": [
+        "1910.01340:s8:p1",
+        "1910.01340:s8:p2",
+        "1910.01340:s8:p3"
+      ],
+      "paragraph_texts": {
+        "1910.01340:s8:p1": "Native Language Identification (NLI): This feature was inspired by earlier works on identifying native language of essays writers BIBREF22. We aim to detect IRA trolls by identifying their way of writing English tweets. As shown in BIBREF19, English tweets generated by non-English speakers have a different syntactic pattern . Thus, we use state-of-the-art NLI features to detect this unique pattern BIBREF23, BIBREF24, BIBREF25; the feature set consists of bag of stopwords, Part-of-speech tags (POS), and syntactic dependency relations (DEPREL). We extract the POS and the DEPREL information using spaCy, an off-the-shelf POS tagger. We clean the tweets from the special characters and maintained dots, commas, and first-letter capitalization of words. We use regular expressions to convert a sequence of dots to a single dot, and similarly for sequence of characters.",
+        "1910.01340:s8:p2": "Stylistic: We extract a set of stylistic features following previous works in the authorship attribution domain BIBREF27, BIBREF28, BIBREF29, such as: the count of special characters, consecutive characters and letters, URLs, hashtags, users' mentions. In addition, we extract the uppercase ratio and the tweet length.",
+        "1910.01340:s8:p3": "Similar to the feature representation of the theme-based features, we represent each user's tweets by considering the average and standard deviation of her tweets' $V_{1,2,..N}$, given $V_i$ as the concatenation of the previous two features vectors of a tweet$_i$. A user $x$ final feature vector is defined as follows:"
+      },
+      "page_number": null,
+      "token_count": 220,
+      "text": ", BIBREF25; the feature set consists of bag of stopwords, Part-of-speech tags (POS), and syntactic dependency relations (DEPREL). We extract the POS and the DEPREL information using spaCy, an off-the-shelf POS tagger. We clean the tweets from the special characters and maintained dots, commas, and first-letter capitalization of words. We use regular expressions to convert a sequence of dots to a single dot, and similarly for sequence of characters.\n\nStylistic: We extract a set of stylistic features following previous works in the authorship attribution domain BIBREF27, BIBREF28, BIBREF29, such as: the count of special characters, consecutive characters and letters, URLs, hashtags, users' mentions. In addition, we extract the uppercase ratio and the tweet length.\n\nSimilar to the feature representation of the theme-based features, we represent each user's tweets by considering the average and standard deviation of her twee",
+      "score": 0.4822026491165161,
+      "dense_score": 0.4822026491165161,
+      "bm25_score": 0.0,
+      "method": "dense"
+    },
+    "E4": {
+      "chunk_id": "1910.01340:c0024",
+      "paper_id": "1910.01340",
+      "paper_title": "TexTrolls: Identifying Russian Trolls on Twitter from a Textual Perspective",
+      "section": "Experiments and Analysis ::: Results",
+      "paragraph_ids": [
+        "1910.01340:s11:p0",
+        "1910.01340:s11:p1",
+        "1910.01340:s11:p2"
+      ],
+      "paragraph_texts": {
+        "1910.01340:s11:p0": "Table TABREF32 presents the classification results showing the performance of each feature set independently. Generally, we can see that the thematic information improves the performance of the proposed features clearly (RQ1), and with the largest amount in the Emotions features (see $-_{themes}$ and $+_{themes}$ columns). This result emphasizes the importance of the thematic information. Also, we see that the emotions performance increases with the largest amount considering F1$_{macro}$ value; this motivates us to analyze the emotions in IRA tweets (see the following section).",
+        "1910.01340:s11:p1": "The result of the NLI feature in the table is interesting; we are able to detect IRA trolls from their writing style with a F1$_{macro}$ value of 0.91. Considering the results in Table TABREF32, we can notice that we are able to detect the IRA trolls effectively using only textual features (RQ2).",
+        "1910.01340:s11:p2": "Finally, the baselines results show us that the Network features do not perform well. A previous work BIBREF3 showed that IRA trolls tend to follow a lot of users, and nudging other users to follow them (e.g. by writing \"follow me\" in their profile description) to fuse their identity (account information) with the regular users. Finally, similar to the Network features, the Tweet2vec baseline performs poorly. This indicates that, although IRA trolls used the hashtag game extensively in their tweets, the Tweet2vec baseline is not able to identify them."
+      },
+      "page_number": null,
+      "token_count": 220,
+      "text": "Table TABREF32 presents the classification results showing the performance of each feature set independently. Generally, we can see that the thematic information improves the performance of the proposed features clearly (RQ1), and with the largest amount in the Emotions features (see $-_{themes}$ and $+_{themes}$ columns). This result emphasizes the importance of the thematic information. Also, we see that the emotions performance increases with the largest amount considering F1$_{macro}$ value; this motivates us to analyze the emotions in IRA tweets (see the following section).\n\nThe result of the NLI feature in the table is interesting; we are able to detect IRA trolls from their writing style with a F1$_{macro}$ value of 0.91. Considering the results in Table TABREF32, we can notice that we are able to detect the IRA trolls effectively using only textual features (RQ2).\n\nFinally, the baselines results show us that the Network features do not perform well. A previous work BIBREF3 showed that",
+      "score": 0.468700647354126,
+      "dense_score": 0.468700647354126,
+      "bm25_score": 1.7708154679606163,
+      "method": "dense"
+    },
+    "E5": {
+      "chunk_id": "1910.01340:c0016",
+      "paper_id": "1910.01340",
+      "paper_title": "TexTrolls: Identifying Russian Trolls on Twitter from a Textual Perspective",
+      "section": "Textual Representation ::: Thematic Information",
+      "paragraph_ids": [
+        "1910.01340:s7:p9",
+        "1910.01340:s7:p10",
+        "1910.01340:s7:p11",
+        "1910.01340:s7:p12"
+      ],
+      "paragraph_texts": {
+        "1910.01340:s7:p9": "LIWC: We use a set of linguistic categories from the LIWC linguistic dictionary BIBREF20. The used categories are: pronoun, anx, cogmech, insight, cause, discrep, tentat, certain, inhib, incl.",
+        "1910.01340:s7:p10": "Morality: Cues based on the morality foundation theory BIBREF21 where words labeled in one of a set of categories: care, harm, fairness, cheating, loyalty, betrayal, authority, subversion, sanctity, and degradation.",
+        "1910.01340:s7:p11": "Given $V_i$ as the concatenation of the previous features vectors of a tweet$_i$, we represent each user's tweets by considering the average and standard deviation of her tweets' $V_{1,2,..N}$ in each theme $j$ independently and we concatenate them. Mathematically, a user $x$ final feature vector is defined as follows:",
+        "1910.01340:s7:p12": "where given the jth theme, $N_j$ is the total number of tweets of the user, $V_{ij}$ is the ith tweet feature vector, $\\overline{V_j}$ is the mean of the tweets' feature vectors. With this representation we aim at capturing the \"Flip-Flop\" behavior of IRA trolls among the themes (see Section SECREF33)."
+      },
+      "page_number": null,
+      "token_count": 220,
+      "text": "LIWC linguistic dictionary BIBREF20. The used categories are: pronoun, anx, cogmech, insight, cause, discrep, tentat, certain, inhib, incl.\n\nMorality: Cues based on the morality foundation theory BIBREF21 where words labeled in one of a set of categories: care, harm, fairness, cheating, loyalty, betrayal, authority, subversion, sanctity, and degradation.\n\nGiven $V_i$ as the concatenation of the previous features vectors of a tweet$_i$, we represent each user's tweets by considering the average and standard deviation of her tweets' $V_{1,2,..N}$ in each theme $j$ independently and we concatenate them. Mathematically, a user $x$ final feature vector is defined as follows:\n\nwhere given the jth theme, $N_j$ is the total number of tweets of the user, $V_{ij}$ is the ith",
+      "score": 0.4262388050556183,
+      "dense_score": 0.4262388050556183,
+      "bm25_score": 1.2418694682459865,
+      "method": "dense"
+    }
+  },
+  "abstained": false,
+  "citation_validation": {
+    "valid": true,
+    "cited_ids": [
+      "E1",
+      "E2",
+      "E3"
+    ],
+    "invalid_ids": [],
+    "check": "identifier membership, not semantic entailment"
+  },
+  "raw_citation_validation": {
+    "valid": false,
+    "cited_ids": [],
+    "invalid_ids": [],
+    "check": "identifier membership, not semantic entailment"
+  },
+  "fallback": true,
+  "plan": {
+    "task": "qa",
+    "question": "What textual features are used?",
+    "jobs": [
+      {
+        "paper_id": "1910.01340",
+        "dimension": "question",
+        "query": "What textual features are used?",
+        "section": null
+      }
+    ],
+    "steps": [
+      "plan",
+      "retrieve",
+      "verify",
+      "retry_if_missing",
+      "synthesize",
+      "validate_citations"
+    ],
+    "planner_type": "deterministic task router with evidence-dependent tool decisions"
+  },
+  "trace": [
+    {
+      "state": "plan",
+      "tool": "planner",
+      "input": "What textual features are used?",
+      "output": {
+        "task": "qa",
+        "question": "What textual features are used?",
+        "jobs": [
+          {
+            "paper_id": "1910.01340",
+            "dimension": "question",
+            "query": "What textual features are used?",
+            "section": null
+          }
+        ],
+        "steps": [
+          "plan",
+          "retrieve",
+          "verify",
+          "retry_if_missing",
+          "synthesize",
+          "validate_citations"
+        ],
+        "planner_type": "deterministic task router with evidence-dependent tool decisions"
+      }
+    },
+    {
+      "state": "retrieve",
+      "tool": "research_retrieval",
+      "input": {
+        "paper_id": "1910.01340",
+        "dimension": "question",
+        "query": "What textual features are used?",
+        "section": null,
+        "method": "dense"
+      },
+      "output": [
+        {
+          "chunk_id": "1910.01340:c0036",
+          "score": 0.5165339708328247
+        },
+        {
+          "chunk_id": "1910.01340:c0013",
+          "score": 0.4876766502857208
+        },
+        {
+          "chunk_id": "1910.01340:c0019",
+          "score": 0.4822026491165161
+        },
+        {
+          "chunk_id": "1910.01340:c0024",
+          "score": 0.468700647354126
+        },
+        {
+          "chunk_id": "1910.01340:c0016",
+          "score": 0.4262388050556183
+        }
+      ]
+    },
+    {
+      "state": "verify",
+      "tool": "evidence_verification",
+      "input": {
+        "paper_id": "1910.01340",
+        "dimension": "question"
+      },
+      "output": {
+        "sufficient": true,
+        "rejected_ids": [],
+        "reason": "Relevant text and valid source metadata found.",
+        "threshold": 0.25,
+        "check_type": "lexical overlap OR embedding cosine; not entailment"
+      }
+    },
+    {
+      "state": "synthesize",
+      "tool": "answer_generation",
+      "input": {
+        "chunk_ids": [
+          "1910.01340:c0036",
+          "1910.01340:c0013",
+          "1910.01340:c0019",
+          "1910.01340:c0024",
+          "1910.01340:c0016"
+        ]
+      },
+      "output": {
+        "raw_answer": "Textual features are used.",
+        "fallback": true
+      }
+    },
+    {
+      "state": "validate_citations",
+      "tool": "citation_validator",
+      "output": {
+        "valid": true,
+        "cited_ids": [
+          "E1",
+          "E2",
+          "E3"
+        ],
+        "invalid_ids": [],
+        "check": "identifier membership, not semantic entailment"
+      }
+    }
+  ],
+  "coverage": [
+    {
+      "paper_id": "1910.01340",
+      "dimension": "question",
+      "found": true
+    }
+  ],
+  "retry_count": 0,
+  "elapsed_seconds": 8.414,
+  "verification_enabled": true,
+  "trace_id": "45a9f04cd54f",
+  "timestamp_utc": "2026-12-18T13:39:53.790929+00:00"
+}

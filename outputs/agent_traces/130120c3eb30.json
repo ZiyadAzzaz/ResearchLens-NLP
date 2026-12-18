@@ -1,0 +1,299 @@
+{
+  "answer": "Textual Entailment Task\n\nRetrieved context: [E1] [E2]\n\nEvidence not found for: 1603.09405 / metrics.",
+  "answer_body": "Textual Entailment Task",
+  "raw_answer": "Textual Entailment Task",
+  "sources": {
+    "E1": {
+      "chunk_id": "1603.09405:c0035",
+      "paper_id": "1603.09405",
+      "paper_title": "Enhancing Sentence Relation Modeling with Auxiliary Character-level Embedding",
+      "section": "Figure/table caption",
+      "paragraph_ids": [
+        "1603.09405:caption3"
+      ],
+      "paragraph_texts": {
+        "1603.09405:caption3": "Table 2: Textual Entailment Task Comparison."
+      },
+      "page_number": null,
+      "token_count": 10,
+      "text": "Table 2: Textual Entailment Task Comparison.",
+      "score": 0.269321084022522,
+      "dense_score": 0.269321084022522,
+      "bm25_score": 0.0,
+      "method": "dense"
+    },
+    "E2": {
+      "chunk_id": "1603.09405:c0019",
+      "paper_id": "1603.09405",
+      "paper_title": "Enhancing Sentence Relation Modeling with Auxiliary Character-level Embedding",
+      "section": "Experiments",
+      "paragraph_ids": [
+        "1603.09405:s11:p0"
+      ],
+      "paragraph_texts": {
+        "1603.09405:s11:p0": "We selected two related sentence relation modeling tasks: semantic relatedness task, which measures the degree of semantic relatedness of a sentence pair by assigning a relatedness score ranging from 1 (completely unrelated) to 5 ( very related); and textual entailment task, which determines whether the truth of a text entails the truth of another text called hypothesis. We use standard SICK (Sentences Involving Compositional Knowledge) dataset for evaluation. It consists of about 10,000 English sentence pairs annotated for relatedness in meaning and entailment."
+      },
+      "page_number": null,
+      "token_count": 111,
+      "text": "We selected two related sentence relation modeling tasks: semantic relatedness task, which measures the degree of semantic relatedness of a sentence pair by assigning a relatedness score ranging from 1 (completely unrelated) to 5 ( very related); and textual entailment task, which determines whether the truth of a text entails the truth of another text called hypothesis. We use standard SICK (Sentences Involving Compositional Knowledge) dataset for evaluation. It consists of about 10,000 English sentence pairs annotated for relatedness in meaning and entailment.",
+      "score": 0.2596158981323242,
+      "dense_score": 0.2596158981323242,
+      "bm25_score": 7.193892366313192,
+      "method": "dense"
+    }
+  },
+  "abstained": false,
+  "citation_mode": "context_provenance",
+  "claim_support_verified": false,
+  "citation_validation": {
+    "valid": true,
+    "cited_ids": [
+      "E1",
+      "E2"
+    ],
+    "invalid_ids": [],
+    "check": "identifier membership, not semantic entailment"
+  },
+  "raw_citation_validation": {
+    "valid": false,
+    "cited_ids": [],
+    "invalid_ids": [],
+    "check": "identifier membership, not semantic entailment"
+  },
+  "fallback": false,
+  "plan": {
+    "task": "qa",
+    "question": "Which datasets do they evaluate on?",
+    "jobs": [
+      {
+        "paper_id": "1603.09405",
+        "dimension": "dataset",
+        "query": "Which datasets do they evaluate on? Focus on: Which datasets and corpora are used in the experiments?",
+        "section": null
+      },
+      {
+        "paper_id": "1603.09405",
+        "dimension": "metrics",
+        "query": "Which datasets do they evaluate on? Focus on: Which evaluation metrics are used to evaluate the model?",
+        "section": null
+      }
+    ],
+    "steps": [
+      "plan",
+      "retrieve",
+      "verify",
+      "retry_if_missing",
+      "synthesize",
+      "validate_citations"
+    ],
+    "planner_type": "deterministic task router with evidence-dependent tool decisions"
+  },
+  "trace": [
+    {
+      "state": "plan",
+      "tool": "planner",
+      "input": "Which datasets do they evaluate on?",
+      "output": {
+        "task": "qa",
+        "question": "Which datasets do they evaluate on?",
+        "jobs": [
+          {
+            "paper_id": "1603.09405",
+            "dimension": "dataset",
+            "query": "Which datasets do they evaluate on? Focus on: Which datasets and corpora are used in the experiments?",
+            "section": null
+          },
+          {
+            "paper_id": "1603.09405",
+            "dimension": "metrics",
+            "query": "Which datasets do they evaluate on? Focus on: Which evaluation metrics are used to evaluate the model?",
+            "section": null
+          }
+        ],
+        "steps": [
+          "plan",
+          "retrieve",
+          "verify",
+          "retry_if_missing",
+          "synthesize",
+          "validate_citations"
+        ],
+        "planner_type": "deterministic task router with evidence-dependent tool decisions"
+      }
+    },
+    {
+      "state": "retrieve",
+      "tool": "research_retrieval",
+      "input": {
+        "paper_id": "1603.09405",
+        "dimension": "dataset",
+        "query": "Which datasets do they evaluate on? Focus on: Which datasets and corpora are used in the experiments?",
+        "section": null,
+        "method": "dense"
+      },
+      "output": [
+        {
+          "chunk_id": "1603.09405:c0035",
+          "score": 0.269321084022522
+        },
+        {
+          "chunk_id": "1603.09405:c0019",
+          "score": 0.2596158981323242
+        },
+        {
+          "chunk_id": "1603.09405:c0034",
+          "score": 0.24746814370155334
+        },
+        {
+          "chunk_id": "1603.09405:c0036",
+          "score": 0.22071708738803864
+        },
+        {
+          "chunk_id": "1603.09405:c0025",
+          "score": 0.2199047952890396
+        }
+      ]
+    },
+    {
+      "state": "verify",
+      "tool": "evidence_verification",
+      "input": {
+        "paper_id": "1603.09405",
+        "dimension": "dataset"
+      },
+      "output": {
+        "sufficient": true,
+        "rejected_ids": [
+          "1603.09405:c0034",
+          "1603.09405:c0036",
+          "1603.09405:c0025"
+        ],
+        "reason": "Relevant text and valid source metadata found.",
+        "threshold": 0.25,
+        "check_type": "lexical overlap OR embedding cosine; not entailment"
+      }
+    },
+    {
+      "state": "retrieve",
+      "tool": "research_retrieval",
+      "input": {
+        "paper_id": "1603.09405",
+        "dimension": "metrics",
+        "query": "Which datasets do they evaluate on? Focus on: Which evaluation metrics are used to evaluate the model?",
+        "section": null,
+        "method": "dense"
+      },
+      "output": [
+        {
+          "chunk_id": "1603.09405:c0023",
+          "score": 0.21758577227592468
+        },
+        {
+          "chunk_id": "1603.09405:c0007",
+          "score": 0.19620344042778015
+        },
+        {
+          "chunk_id": "1603.09405:c0019",
+          "score": 0.18826544284820557
+        },
+        {
+          "chunk_id": "1603.09405:c0022",
+          "score": 0.17564614117145538
+        },
+        {
+          "chunk_id": "1603.09405:c0018",
+          "score": 0.17555192112922668
+        }
+      ]
+    },
+    {
+      "state": "verify",
+      "tool": "evidence_verification",
+      "input": {
+        "paper_id": "1603.09405",
+        "dimension": "metrics"
+      },
+      "output": {
+        "sufficient": false,
+        "rejected_ids": [
+          "1603.09405:c0023",
+          "1603.09405:c0007",
+          "1603.09405:c0019",
+          "1603.09405:c0022",
+          "1603.09405:c0018"
+        ],
+        "reason": "No sufficiently relevant textual evidence.",
+        "threshold": 0.25,
+        "check_type": "lexical overlap OR embedding cosine; not entailment"
+      }
+    },
+    {
+      "state": "retry",
+      "tool": "research_retrieval",
+      "input": {
+        "query": "Which datasets do they evaluate on? Focus on: Which evaluation metrics are used to evaluate the model? metrics",
+        "paper_id": "1603.09405"
+      },
+      "output": {
+        "retrieved_ids": [
+          "1603.09405:c0023",
+          "1603.09405:c0019",
+          "1603.09405:c0007",
+          "1603.09405:c0021",
+          "1603.09405:c0018",
+          "1603.09405:c0034",
+          "1603.09405:c0022",
+          "1603.09405:c0035",
+          "1603.09405:c0020",
+          "1603.09405:c0033"
+        ],
+        "sufficient": false
+      }
+    },
+    {
+      "state": "synthesize",
+      "tool": "answer_generation",
+      "input": {
+        "chunk_ids": [
+          "1603.09405:c0035",
+          "1603.09405:c0019"
+        ]
+      },
+      "output": {
+        "raw_answer": "Textual Entailment Task",
+        "fallback": false,
+        "citation_mode": "context_provenance"
+      }
+    },
+    {
+      "state": "validate_citations",
+      "tool": "citation_validator",
+      "output": {
+        "valid": true,
+        "cited_ids": [
+          "E1",
+          "E2"
+        ],
+        "invalid_ids": [],
+        "check": "identifier membership, not semantic entailment"
+      }
+    }
+  ],
+  "coverage": [
+    {
+      "paper_id": "1603.09405",
+      "dimension": "dataset",
+      "found": true
+    },
+    {
+      "paper_id": "1603.09405",
+      "dimension": "metrics",
+      "found": false
+    }
+  ],
+  "retry_count": 1,
+  "elapsed_seconds": 1.834,
+  "verification_enabled": true,
+  "trace_id": "130120c3eb30",
+  "timestamp_utc": "2026-12-18T13:59:56.263234+00:00"
+}

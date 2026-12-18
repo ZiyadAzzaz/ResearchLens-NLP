@@ -1,0 +1,180 @@
+{
+  "answer": "Retrieved evidence excerpts (the model answer did not pass citation checks):\n\n> We also investigate the occurrence of markers in the two platforms via frequency analysis (Table TABREF29 ). We report the mean of occurrence per utterance and the standard deviation (SD) of each marker. Table TABREF29 shows that markers such as hyperbole, punctuations, and interjections are popular in both platforms. Emojis and emoticons, although the two most popular markers in INLINEFORM0 are almost unused in INLINEFORM1 . Exclamations and INLINEFORM2 s are more common in the INLINEFORM3 corpus. Next, we combine each marker with the type they belong to (i.e., either trope, morpho-syntactic and typographic) and compare the means between eac [E1]",
+  "raw_answer": "Frequency analysis was used.",
+  "sources": {
+    "E1": {
+      "chunk_id": "1804.05253:c0016",
+      "paper_id": "1804.05253",
+      "paper_title": "\"With 1 follower I must be AWESOME :P\". Exploring the role of irony markers in irony recognition",
+      "section": "Frequency analysis of markers",
+      "paragraph_ids": [
+        "1804.05253:s8:p0"
+      ],
+      "paragraph_texts": {
+        "1804.05253:s8:p0": "We also investigate the occurrence of markers in the two platforms via frequency analysis (Table TABREF29 ). We report the mean of occurrence per utterance and the standard deviation (SD) of each marker. Table TABREF29 shows that markers such as hyperbole, punctuations, and interjections are popular in both platforms. Emojis and emoticons, although the two most popular markers in INLINEFORM0 are almost unused in INLINEFORM1 . Exclamations and INLINEFORM2 s are more common in the INLINEFORM3 corpus. Next, we combine each marker with the type they belong to (i.e., either trope, morpho-syntactic and typographic) and compare the means between each pair of types via independent t-tests. We found that the difference of means is significant ( INLINEFORM4 ) for all pair of types across the two platforms."
+      },
+      "page_number": null,
+      "token_count": 189,
+      "text": "We also investigate the occurrence of markers in the two platforms via frequency analysis (Table TABREF29 ). We report the mean of occurrence per utterance and the standard deviation (SD) of each marker. Table TABREF29 shows that markers such as hyperbole, punctuations, and interjections are popular in both platforms. Emojis and emoticons, although the two most popular markers in INLINEFORM0 are almost unused in INLINEFORM1 . Exclamations and INLINEFORM2 s are more common in the INLINEFORM3 corpus. Next, we combine each marker with the type they belong to (i.e., either trope, morpho-syntactic and typographic) and compare the means between each pair of types via independent t-tests. We found that the difference of means is significant ( INLINEFORM4 ) for all pair of types across the two platforms.",
+      "score": 0.2915094494819641,
+      "dense_score": 0.2915094494819641,
+      "bm25_score": 5.335367626430155,
+      "method": "dense"
+    }
+  },
+  "abstained": false,
+  "citation_validation": {
+    "valid": true,
+    "cited_ids": [
+      "E1"
+    ],
+    "invalid_ids": [],
+    "check": "identifier membership, not semantic entailment"
+  },
+  "raw_citation_validation": {
+    "valid": false,
+    "cited_ids": [],
+    "invalid_ids": [],
+    "check": "identifier membership, not semantic entailment"
+  },
+  "fallback": true,
+  "plan": {
+    "task": "qa",
+    "question": "What type of frequency analysis was used?",
+    "jobs": [
+      {
+        "paper_id": "1804.05253",
+        "dimension": "question",
+        "query": "What type of frequency analysis was used?",
+        "section": null
+      }
+    ],
+    "steps": [
+      "plan",
+      "retrieve",
+      "verify",
+      "retry_if_missing",
+      "synthesize",
+      "validate_citations"
+    ],
+    "planner_type": "deterministic task router with evidence-dependent tool decisions"
+  },
+  "trace": [
+    {
+      "state": "plan",
+      "tool": "planner",
+      "input": "What type of frequency analysis was used?",
+      "output": {
+        "task": "qa",
+        "question": "What type of frequency analysis was used?",
+        "jobs": [
+          {
+            "paper_id": "1804.05253",
+            "dimension": "question",
+            "query": "What type of frequency analysis was used?",
+            "section": null
+          }
+        ],
+        "steps": [
+          "plan",
+          "retrieve",
+          "verify",
+          "retry_if_missing",
+          "synthesize",
+          "validate_citations"
+        ],
+        "planner_type": "deterministic task router with evidence-dependent tool decisions"
+      }
+    },
+    {
+      "state": "retrieve",
+      "tool": "research_retrieval",
+      "input": {
+        "paper_id": "1804.05253",
+        "dimension": "question",
+        "query": "What type of frequency analysis was used?",
+        "section": null,
+        "method": "dense"
+      },
+      "output": [
+        {
+          "chunk_id": "1804.05253:c0016",
+          "score": 0.2915094494819641
+        },
+        {
+          "chunk_id": "1804.05253:c0026",
+          "score": 0.24312956631183624
+        },
+        {
+          "chunk_id": "1804.05253:c0025",
+          "score": 0.23303601145744324
+        },
+        {
+          "chunk_id": "1804.05253:c0006",
+          "score": 0.15893010795116425
+        },
+        {
+          "chunk_id": "1804.05253:c0022",
+          "score": 0.11818332970142365
+        }
+      ]
+    },
+    {
+      "state": "verify",
+      "tool": "evidence_verification",
+      "input": {
+        "paper_id": "1804.05253",
+        "dimension": "question"
+      },
+      "output": {
+        "sufficient": true,
+        "rejected_ids": [
+          "1804.05253:c0026",
+          "1804.05253:c0025",
+          "1804.05253:c0006",
+          "1804.05253:c0022"
+        ],
+        "reason": "Relevant text and valid source metadata found.",
+        "threshold": 0.25,
+        "check_type": "lexical overlap OR embedding cosine; not entailment"
+      }
+    },
+    {
+      "state": "synthesize",
+      "tool": "answer_generation",
+      "input": {
+        "chunk_ids": [
+          "1804.05253:c0016"
+        ]
+      },
+      "output": {
+        "raw_answer": "Frequency analysis was used.",
+        "fallback": true
+      }
+    },
+    {
+      "state": "validate_citations",
+      "tool": "citation_validator",
+      "output": {
+        "valid": true,
+        "cited_ids": [
+          "E1"
+        ],
+        "invalid_ids": [],
+        "check": "identifier membership, not semantic entailment"
+      }
+    }
+  ],
+  "coverage": [
+    {
+      "paper_id": "1804.05253",
+      "dimension": "question",
+      "found": true
+    }
+  ],
+  "retry_count": 0,
+  "elapsed_seconds": 2.134,
+  "verification_enabled": true,
+  "trace_id": "0e1cf4aff29c",
+  "timestamp_utc": "2026-12-18T13:41:29.462088+00:00"
+}

@@ -1,0 +1,1468 @@
+{
+  "answer": "Retrieved evidence excerpts (the model answer did not pass citation checks):\n\n> Table 3: Performance of various models on the ACP test set. [E1]\n\n> Table 1: Statistics of the AL, CA, and CO datasets. [E2]\n\n> We used a Japanese BERT model pretrained with Japanese Wikipedia. The input sentences were segmented into words by Juman++, and words were broken into subwords by applying BPE BIBREF20. The vocabulary size was 32,000. The maximum length of an input sequence was 128. The number of hidden layers was 12. The dimension of hidden units was 768. The number of self-attention heads was 12. The optimizer was Adam BIBREF19. The mini-batch size was 32. We ran 1 epoch. [E3]\n\nEvidence not found for: 2003.07723 / methodology.",
+  "raw_answer": "E1, E2, E3, E4, E5, E6, E7, E8, E9, E10, E11, E12",
+  "sources": {
+    "E1": {
+      "chunk_id": "1909.00694:c0035",
+      "paper_id": "1909.00694",
+      "paper_title": "Minimally Supervised Learning of Affective Events Using Discourse Relations",
+      "section": "Figure/table caption",
+      "paragraph_ids": [
+        "1909.00694:caption4"
+      ],
+      "paragraph_texts": {
+        "1909.00694:caption4": "Table 3: Performance of various models on the ACP test set."
+      },
+      "page_number": null,
+      "token_count": 14,
+      "text": "Table 3: Performance of various models on the ACP test set.",
+      "score": 0.3878001570701599,
+      "dense_score": 0.3878001570701599,
+      "bm25_score": 1.6701630957061253,
+      "method": "dense"
+    },
+    "E2": {
+      "chunk_id": "1909.00694:c0032",
+      "paper_id": "1909.00694",
+      "paper_title": "Minimally Supervised Learning of Affective Events Using Discourse Relations",
+      "section": "Figure/table caption",
+      "paragraph_ids": [
+        "1909.00694:caption1"
+      ],
+      "paragraph_texts": {
+        "1909.00694:caption1": "Table 1: Statistics of the AL, CA, and CO datasets."
+      },
+      "page_number": null,
+      "token_count": 16,
+      "text": "Table 1: Statistics of the AL, CA, and CO datasets.",
+      "score": 0.4960009455680847,
+      "dense_score": 0.4960009455680847,
+      "bm25_score": 8.131888315561126,
+      "method": "dense"
+    },
+    "E3": {
+      "chunk_id": "1909.00694:c0030",
+      "paper_id": "1909.00694",
+      "paper_title": "Minimally Supervised Learning of Affective Events Using Discourse Relations",
+      "section": "Appendices ::: Settings of Encoder ::: BERT",
+      "paragraph_ids": [
+        "1909.00694:s21:p0"
+      ],
+      "paragraph_texts": {
+        "1909.00694:s21:p0": "We used a Japanese BERT model pretrained with Japanese Wikipedia. The input sentences were segmented into words by Juman++, and words were broken into subwords by applying BPE BIBREF20. The vocabulary size was 32,000. The maximum length of an input sequence was 128. The number of hidden layers was 12. The dimension of hidden units was 768. The number of self-attention heads was 12. The optimizer was Adam BIBREF19. The mini-batch size was 32. We ran 1 epoch."
+      },
+      "page_number": null,
+      "token_count": 112,
+      "text": "We used a Japanese BERT model pretrained with Japanese Wikipedia. The input sentences were segmented into words by Juman++, and words were broken into subwords by applying BPE BIBREF20. The vocabulary size was 32,000. The maximum length of an input sequence was 128. The number of hidden layers was 12. The dimension of hidden units was 768. The number of self-attention heads was 12. The optimizer was Adam BIBREF19. The mini-batch size was 32. We ran 1 epoch.",
+      "score": 0.48068302869796753,
+      "dense_score": 0.48068302869796753,
+      "bm25_score": 4.310199684151808,
+      "method": "dense"
+    },
+    "E4": {
+      "chunk_id": "1909.00694:c0034",
+      "paper_id": "1909.00694",
+      "paper_title": "Minimally Supervised Learning of Affective Events Using Discourse Relations",
+      "section": "Figure/table caption",
+      "paragraph_ids": [
+        "1909.00694:caption3"
+      ],
+      "paragraph_texts": {
+        "1909.00694:caption3": "Table 5: Examples of polarity scores predicted by the BiGRU model trained with AL+CA+CO."
+      },
+      "page_number": null,
+      "token_count": 22,
+      "text": "Table 5: Examples of polarity scores predicted by the BiGRU model trained with AL+CA+CO.",
+      "score": 0.3203773498535156,
+      "dense_score": 0.3203773498535156,
+      "bm25_score": 4.194042310295764,
+      "method": "dense"
+    },
+    "E5": {
+      "chunk_id": "2003.07723:c0057",
+      "paper_id": "2003.07723",
+      "paper_title": "PO-EMO: Conceptualization, Annotation, and Modeling of Aesthetic Emotions in German and English Poetry",
+      "section": "Figure/table caption",
+      "paragraph_ids": [
+        "2003.07723:caption1"
+      ],
+      "paragraph_texts": {
+        "2003.07723:caption1": "Table 1: Statistics on our poetry corpora PO-EMO."
+      },
+      "page_number": null,
+      "token_count": 14,
+      "text": "Table 1: Statistics on our poetry corpora PO-EMO.",
+      "score": 0.4185336232185364,
+      "dense_score": 0.4185336232185364,
+      "bm25_score": 5.320907097664697,
+      "method": "dense"
+    },
+    "E6": {
+      "chunk_id": "2003.07723:c0049",
+      "paper_id": "2003.07723",
+      "paper_title": "PO-EMO: Conceptualization, Annotation, and Modeling of Aesthetic Emotions in German and English Poetry",
+      "section": "Modeling",
+      "paragraph_ids": [
+        "2003.07723:s19:p1",
+        "2003.07723:s19:p2",
+        "2003.07723:s19:p3"
+      ],
+      "paragraph_texts": {
+        "2003.07723:s19:p1": "We use the code and the pre-trained BERT models of Farm, provided by deepset.ai. We test the multilingual-uncased model (Multiling), the german-base-cased model (Base), the german-dbmdz-uncased model (Dbmdz), and we tune the Base model on 80k stanzas of the German Poetry Corpus DLK BIBREF30 for 2 epochs, both on token (masked words) and sequence (next line) prediction (Base$_{\\textsc {Tuned}}$).",
+        "2003.07723:s19:p2": "We split the randomized German dataset so that each label is at least 10 times in the validation set (63 instances, 113 labels), and at least 10 times in the test set (56 instances, 108 labels) and leave the rest for training (617 instances, 946 labels). We train BERT for 10 epochs (with a batch size of 8), optimize with entropy loss, and report F1-micro on the test set. See Table TABREF36 for the results.",
+        "2003.07723:s19:p3": "We find that the multilingual model cannot handle infrequent categories, i.e., Awe/Sublime, Suspense and Humor. However, increasing the dataset with English data improves the results, suggesting that the classification would largely benefit from more annotated data. The best model overall is DBMDZ (.520), showing a balanced response on both validation and test set. See Table TABREF37 for a breakdown of all emotions as predicted by the this model. Precision is mostly higher than recall. The labels Awe/Sublime, Suspense and Humor are harder to predict than the other labels."
+      },
+      "page_number": null,
+      "token_count": 220,
+      "text": ", the german-base-cased model (Base), the german-dbmdz-uncased model (Dbmdz), and we tune the Base model on 80k stanzas of the German Poetry Corpus DLK BIBREF30 for 2 epochs, both on token (masked words) and sequence (next line) prediction (Base$_{\\textsc {Tuned}}$).\n\nWe split the randomized German dataset so that each label is at least 10 times in the validation set (63 instances, 113 labels), and at least 10 times in the test set (56 instances, 108 labels) and leave the rest for training (617 instances, 946 labels). We train BERT for 10 epochs (with a batch size of 8), optimize with entropy loss, and report F1-micro on the test set. See Table TABREF36 for the results.\n\nWe find that the multilingual model cannot handle infrequent categories, i.e., Awe/Sublime, Suspense and Humor. However,",
+      "score": 0.3901093304157257,
+      "dense_score": 0.3901093304157257,
+      "bm25_score": 4.355817570941796,
+      "method": "dense"
+    },
+    "E7": {
+      "chunk_id": "2003.07723:c0066",
+      "paper_id": "2003.07723",
+      "paper_title": "PO-EMO: Conceptualization, Annotation, and Modeling of Aesthetic Emotions in German and English Poetry",
+      "section": "Figure/table caption",
+      "paragraph_ids": [
+        "2003.07723:caption10"
+      ],
+      "paragraph_texts": {
+        "2003.07723:caption10": "Table 7: Recall and precision scores of the best model (dbmdz) for each emotion on the test set. ‘Support’ signifies the number of labels."
+      },
+      "page_number": null,
+      "token_count": 33,
+      "text": "Table 7: Recall and precision scores of the best model (dbmdz) for each emotion on the test set. ‘Support’ signifies the number of labels.",
+      "score": 0.38265419006347656,
+      "dense_score": 0.38265419006347656,
+      "bm25_score": 3.6213694224724366,
+      "method": "dense"
+    },
+    "E8": {
+      "chunk_id": "2003.07723:c0060",
+      "paper_id": "2003.07723",
+      "paper_title": "PO-EMO: Conceptualization, Annotation, and Modeling of Aesthetic Emotions in German and English Poetry",
+      "section": "Figure/table caption",
+      "paragraph_ids": [
+        "2003.07723:caption4"
+      ],
+      "paragraph_texts": {
+        "2003.07723:caption4": "Table 4: Top: averaged kappa scores and micro-F1 agreement scores, taking one annotator as gold. Bottom: Baselines."
+      },
+      "page_number": null,
+      "token_count": 28,
+      "text": "Table 4: Top: averaged kappa scores and micro-F1 agreement scores, taking one annotator as gold. Bottom: Baselines.",
+      "score": 0.3620336949825287,
+      "dense_score": 0.3620336949825287,
+      "bm25_score": 6.683915587041545,
+      "method": "dense"
+    },
+    "E9": {
+      "chunk_id": "1908.06606:c0042",
+      "paper_id": "1908.06606",
+      "paper_title": "Question Answering based Clinical Text Structuring Using Pre-trained Language Model",
+      "section": "Figure/table caption",
+      "paragraph_ids": [
+        "1908.06606:caption2"
+      ],
+      "paragraph_texts": {
+        "1908.06606:caption2": "Fig. 2. The architecture of our proposed model for QA-CTS task"
+      },
+      "page_number": null,
+      "token_count": 17,
+      "text": "Fig. 2. The architecture of our proposed model for QA-CTS task",
+      "score": 0.3356541395187378,
+      "dense_score": 0.3356541395187378,
+      "bm25_score": 12.105117936848599,
+      "method": "dense"
+    },
+    "E10": {
+      "chunk_id": "1908.06606:c0002",
+      "paper_id": "1908.06606",
+      "paper_title": "Question Answering based Clinical Text Structuring Using Pre-trained Language Model",
+      "section": "Introduction",
+      "paragraph_ids": [
+        "1908.06606:s1:p1",
+        "1908.06606:s1:p2"
+      ],
+      "paragraph_texts": {
+        "1908.06606:s1:p1": "However, end-to-end CTS is a very challenging task. Different CTS tasks often have non-uniform output formats, such as specific-class classifications (e.g. tumor stage), strings in the original text (e.g. result for a laboratory test) and inferred values from part of the original text (e.g. calculated tumor size). Researchers have to construct different models for it, which is already costly, and hence it calls for a lot of labeled data for each model. Moreover, labeling necessary amount of data for training neural network requires expensive labor cost. To handle it, researchers turn to some rule-based structuring methods which often have lower labor cost.",
+        "1908.06606:s1:p2": "Traditionally, CTS tasks can be addressed by rule and dictionary based methods BIBREF0, BIBREF1, BIBREF2, task-specific end-to-end methods BIBREF3, BIBREF4, BIBREF5, BIBREF6 and pipeline methods BIBREF7, BIBREF8, BIBREF9. Rule and dictionary based methods suffer from costly human-designed extraction rules, while task-specific end-to-end methods have non-uniform output formats and require task-specific training dataset. Pipeline methods break down the entire process into several pieces which improves the performance and generality. However, when the pipeline depth grows, error propagation will have a greater impact on the performance."
+      },
+      "page_number": null,
+      "token_count": 220,
+      "text": ", strings in the original text (e.g. result for a laboratory test) and inferred values from part of the original text (e.g. calculated tumor size). Researchers have to construct different models for it, which is already costly, and hence it calls for a lot of labeled data for each model. Moreover, labeling necessary amount of data for training neural network requires expensive labor cost. To handle it, researchers turn to some rule-based structuring methods which often have lower labor cost.\n\nTraditionally, CTS tasks can be addressed by rule and dictionary based methods BIBREF0, BIBREF1, BIBREF2, task-specific end-to-end methods BIBREF3, BIBREF4, BIBREF5, BIBREF6 and pipeline methods BIBREF7, BIBREF8, BIBREF9. Rule and dictionary based methods suffer from costly human-designed extraction rules, while task-specific end-to-end methods have non-uniform output formats and require task-specific training dataset. Pipeline methods",
+      "score": 0.3555974066257477,
+      "dense_score": 0.3555974066257477,
+      "bm25_score": 5.550899555068896,
+      "method": "dense"
+    },
+    "E11": {
+      "chunk_id": "1908.06606:c0010",
+      "paper_id": "1908.06606",
+      "paper_title": "Question Answering based Clinical Text Structuring Using Pre-trained Language Model",
+      "section": "Related Work ::: Pre-trained Language Model",
+      "paragraph_ids": [
+        "1908.06606:s3:p0",
+        "1908.06606:s3:p1"
+      ],
+      "paragraph_texts": {
+        "1908.06606:s3:p0": "Recently, some works focused on pre-trained language representation models to capture language information from text and then utilizing the information to improve the performance of specific natural language processing tasks BIBREF24, BIBREF25, BIBREF26, BIBREF27 which makes language model a shared model to all natural language processing tasks. Radford et al. BIBREF24 proposed a framework for fine-tuning pre-trained language model. Peters et al. BIBREF25 proposed ELMo which concatenates forward and backward language models in a shallow manner. Devlin et al. BIBREF26 used bidirectional Transformers to model deep interactions between the two directions. Yang et al. BIBREF27 replaced the fixed forward or backward factorization order with all possible permutations of the factorization order and avoided using the [MASK] tag which causes pretrain-finetune discrepancy that BERT is subject to.",
+        "1908.06606:s3:p1": "The main motivation of introducing pre-trained language model is to solve the shortage of labeled data and polysemy problem. Although polysemy problem is not a common phenomenon in biomedical domain, shortage of labeled data is always a non-trivial problem. Lee et al. BIBREF28 applied BERT on large-scale biomedical unannotated data and achieved improvement on biomedical named entity recognition, relation extraction and question answering. Kim et al. BIBREF29 adapted BioBERT into multi-type named entity recognition and discovered new entities. Both of them demonstrates the usefulness of introducing pre-trained language model into biomedical domain."
+      },
+      "page_number": null,
+      "token_count": 220,
+      "text": "Recently, some works focused on pre-trained language representation models to capture language information from text and then utilizing the information to improve the performance of specific natural language processing tasks BIBREF24, BIBREF25, BIBREF26, BIBREF27 which makes language model a shared model to all natural language processing tasks. Radford et al. BIBREF24 proposed a framework for fine-tuning pre-trained language model. Peters et al. BIBREF25 proposed ELMo which concatenates forward and backward language models in a shallow manner. Devlin et al. BIBREF26 used bidirectional Transformers to model deep interactions between the two directions. Yang et al. BIBREF27 replaced the fixed forward or backward factorization order with all possible permutations of the factorization order and avoided using the [MASK] tag which causes pretrain-finetune discrepancy that BERT is subject to.\n\nThe main motivation of introducing pre-trained language model is to solve the shortage of labeled data and polysemy problem. Although polysemy problem is",
+      "score": 0.4762396812438965,
+      "dense_score": 0.4762396812438965,
+      "bm25_score": 12.717850982434431,
+      "method": "dense"
+    },
+    "E12": {
+      "chunk_id": "1908.06606:c0025",
+      "paper_id": "1908.06606",
+      "paper_title": "Question Answering based Clinical Text Structuring Using Pre-trained Language Model",
+      "section": "Experimental Studies ::: Dataset and Evaluation Metrics",
+      "paragraph_ids": [
+        "1908.06606:s12:p1"
+      ],
+      "paragraph_texts": {
+        "1908.06606:s12:p1": "In the following experiments, two widely-used performance measures (i.e., EM-score BIBREF34 and (macro-averaged) F$_1$-score BIBREF35) are used to evaluate the methods. The Exact Match (EM-score) metric measures the percentage of predictions that match any one of the ground truth answers exactly. The F$_1$-score metric is a looser metric measures the average overlap between the prediction and ground truth answer."
+      },
+      "page_number": null,
+      "token_count": 67,
+      "text": "1$-score BIBREF35) are used to evaluate the methods. The Exact Match (EM-score) metric measures the percentage of predictions that match any one of the ground truth answers exactly. The F$_1$-score metric is a looser metric measures the average overlap between the prediction and ground truth answer.",
+      "score": 0.424437940120697,
+      "dense_score": 0.424437940120697,
+      "bm25_score": 1.6140307059369525,
+      "method": "dense"
+    }
+  },
+  "abstained": false,
+  "citation_validation": {
+    "valid": true,
+    "cited_ids": [
+      "E1",
+      "E2",
+      "E3"
+    ],
+    "invalid_ids": [],
+    "check": "identifier membership, not semantic entailment"
+  },
+  "raw_citation_validation": {
+    "valid": false,
+    "cited_ids": [],
+    "invalid_ids": [],
+    "check": "identifier membership, not semantic entailment"
+  },
+  "fallback": true,
+  "comparison_evidence": [
+    {
+      "paper_id": "1909.00694",
+      "dimension": "methodology",
+      "evidence_excerpt": "Table 3: Performance of various models on the ACP test set.",
+      "citation": "[E1]",
+      "section": "Figure/table caption"
+    },
+    {
+      "paper_id": "1909.00694",
+      "dimension": "dataset",
+      "evidence_excerpt": "Table 1: Statistics of the AL, CA, and CO datasets.",
+      "citation": "[E2]",
+      "section": "Figure/table caption"
+    },
+    {
+      "paper_id": "1909.00694",
+      "dimension": "model",
+      "evidence_excerpt": "We used a Japanese BERT model pretrained with Japanese Wikipedia. The input sentences were segmented into words by Juman++, and words were broken into subwords by applying BPE BIBREF20. The vocabulary size was 32,000. The maximum length of an input sequence was 128. The number of hidden layers was 12. The dimension of hidden units was 768. The number of self-attention heads was 12. The optimizer was Adam BIBREF19. The mini-batch size was 32. We ran 1 epoch.",
+      "citation": "[E3]",
+      "section": "Appendices ::: Settings of Encoder ::: BERT"
+    },
+    {
+      "paper_id": "1909.00694",
+      "dimension": "metrics",
+      "evidence_excerpt": "Table 3: Performance of various models on the ACP test set.",
+      "citation": "[E1]",
+      "section": "Figure/table caption"
+    },
+    {
+      "paper_id": "1909.00694",
+      "dimension": "reported_results",
+      "evidence_excerpt": "Table 5: Examples of polarity scores predicted by the BiGRU model trained with AL+CA+CO.",
+      "citation": "[E4]",
+      "section": "Figure/table caption"
+    },
+    {
+      "paper_id": "2003.07723",
+      "dimension": "methodology",
+      "evidence_excerpt": "Not found in selected text",
+      "citation": "",
+      "section": null
+    },
+    {
+      "paper_id": "2003.07723",
+      "dimension": "dataset",
+      "evidence_excerpt": "Table 1: Statistics on our poetry corpora PO-EMO.",
+      "citation": "[E5]",
+      "section": "Figure/table caption"
+    },
+    {
+      "paper_id": "2003.07723",
+      "dimension": "model",
+      "evidence_excerpt": ", the german-base-cased model (Base), the german-dbmdz-uncased model (Dbmdz), and we tune the Base model on 80k stanzas of the German Poetry Corpus DLK BIBREF30 for 2 epochs, both on token (masked words) and sequence (next line) prediction (Base$_{\\textsc {Tuned}}$).\n\nWe split the randomized German dataset so that each label is at least 10 times in the validation set (63 instances, 113 labels), and at least 10 times in the test set (56 instances, 108 labels) and leave the rest for training (617 ",
+      "citation": "[E6]",
+      "section": "Modeling"
+    },
+    {
+      "paper_id": "2003.07723",
+      "dimension": "metrics",
+      "evidence_excerpt": "Table 7: Recall and precision scores of the best model (dbmdz) for each emotion on the test set. ‘Support’ signifies the number of labels.",
+      "citation": "[E7]",
+      "section": "Figure/table caption"
+    },
+    {
+      "paper_id": "2003.07723",
+      "dimension": "reported_results",
+      "evidence_excerpt": "Table 4: Top: averaged kappa scores and micro-F1 agreement scores, taking one annotator as gold. Bottom: Baselines.",
+      "citation": "[E8]",
+      "section": "Figure/table caption"
+    },
+    {
+      "paper_id": "1908.06606",
+      "dimension": "methodology",
+      "evidence_excerpt": "Fig. 2. The architecture of our proposed model for QA-CTS task",
+      "citation": "[E9]",
+      "section": "Figure/table caption"
+    },
+    {
+      "paper_id": "1908.06606",
+      "dimension": "dataset",
+      "evidence_excerpt": ", strings in the original text (e.g. result for a laboratory test) and inferred values from part of the original text (e.g. calculated tumor size). Researchers have to construct different models for it, which is already costly, and hence it calls for a lot of labeled data for each model. Moreover, labeling necessary amount of data for training neural network requires expensive labor cost. To handle it, researchers turn to some rule-based structuring methods which often have lower labor cost.\n\nTr",
+      "citation": "[E10]",
+      "section": "Introduction"
+    },
+    {
+      "paper_id": "1908.06606",
+      "dimension": "model",
+      "evidence_excerpt": "Recently, some works focused on pre-trained language representation models to capture language information from text and then utilizing the information to improve the performance of specific natural language processing tasks BIBREF24, BIBREF25, BIBREF26, BIBREF27 which makes language model a shared model to all natural language processing tasks. Radford et al. BIBREF24 proposed a framework for fine-tuning pre-trained language model. Peters et al. BIBREF25 proposed ELMo which concatenates forward",
+      "citation": "[E11]",
+      "section": "Related Work ::: Pre-trained Language Model"
+    },
+    {
+      "paper_id": "1908.06606",
+      "dimension": "metrics",
+      "evidence_excerpt": "1$-score BIBREF35) are used to evaluate the methods. The Exact Match (EM-score) metric measures the percentage of predictions that match any one of the ground truth answers exactly. The F$_1$-score metric is a looser metric measures the average overlap between the prediction and ground truth answer.",
+      "citation": "[E12]",
+      "section": "Experimental Studies ::: Dataset and Evaluation Metrics"
+    },
+    {
+      "paper_id": "1908.06606",
+      "dimension": "reported_results",
+      "evidence_excerpt": "1$-score BIBREF35) are used to evaluate the methods. The Exact Match (EM-score) metric measures the percentage of predictions that match any one of the ground truth answers exactly. The F$_1$-score metric is a looser metric measures the average overlap between the prediction and ground truth answer.",
+      "citation": "[E12]",
+      "section": "Experimental Studies ::: Dataset and Evaluation Metrics"
+    }
+  ],
+  "plan": {
+    "task": "compare",
+    "question": "Compare these three papers by methodology, dataset, model, metrics and reported results. Mark missing information and avoid ranking unlike tasks.",
+    "jobs": [
+      {
+        "paper_id": "1909.00694",
+        "dimension": "methodology",
+        "query": "What methodology and model architecture are proposed?",
+        "section": null
+      },
+      {
+        "paper_id": "1909.00694",
+        "dimension": "dataset",
+        "query": "Which datasets and corpora are used in the experiments?",
+        "section": null
+      },
+      {
+        "paper_id": "1909.00694",
+        "dimension": "model",
+        "query": "Which neural model or language model is used?",
+        "section": null
+      },
+      {
+        "paper_id": "1909.00694",
+        "dimension": "metrics",
+        "query": "Which evaluation metrics are used to evaluate the model?",
+        "section": null
+      },
+      {
+        "paper_id": "1909.00694",
+        "dimension": "reported_results",
+        "query": "What numerical experimental results and scores are reported?",
+        "section": null
+      },
+      {
+        "paper_id": "2003.07723",
+        "dimension": "methodology",
+        "query": "What methodology and model architecture are proposed?",
+        "section": null
+      },
+      {
+        "paper_id": "2003.07723",
+        "dimension": "dataset",
+        "query": "Which datasets and corpora are used in the experiments?",
+        "section": null
+      },
+      {
+        "paper_id": "2003.07723",
+        "dimension": "model",
+        "query": "Which neural model or language model is used?",
+        "section": null
+      },
+      {
+        "paper_id": "2003.07723",
+        "dimension": "metrics",
+        "query": "Which evaluation metrics are used to evaluate the model?",
+        "section": null
+      },
+      {
+        "paper_id": "2003.07723",
+        "dimension": "reported_results",
+        "query": "What numerical experimental results and scores are reported?",
+        "section": null
+      },
+      {
+        "paper_id": "1908.06606",
+        "dimension": "methodology",
+        "query": "What methodology and model architecture are proposed?",
+        "section": null
+      },
+      {
+        "paper_id": "1908.06606",
+        "dimension": "dataset",
+        "query": "Which datasets and corpora are used in the experiments?",
+        "section": null
+      },
+      {
+        "paper_id": "1908.06606",
+        "dimension": "model",
+        "query": "Which neural model or language model is used?",
+        "section": null
+      },
+      {
+        "paper_id": "1908.06606",
+        "dimension": "metrics",
+        "query": "Which evaluation metrics are used to evaluate the model?",
+        "section": null
+      },
+      {
+        "paper_id": "1908.06606",
+        "dimension": "reported_results",
+        "query": "What numerical experimental results and scores are reported?",
+        "section": null
+      }
+    ],
+    "steps": [
+      "plan",
+      "retrieve",
+      "verify",
+      "retry_if_missing",
+      "synthesize",
+      "validate_citations"
+    ],
+    "planner_type": "deterministic task router with evidence-dependent tool decisions"
+  },
+  "trace": [
+    {
+      "state": "plan",
+      "tool": "planner",
+      "input": "Compare these three papers by methodology, dataset, model, metrics and reported results. Mark missing information and avoid ranking unlike tasks.",
+      "output": {
+        "task": "compare",
+        "question": "Compare these three papers by methodology, dataset, model, metrics and reported results. Mark missing information and avoid ranking unlike tasks.",
+        "jobs": [
+          {
+            "paper_id": "1909.00694",
+            "dimension": "methodology",
+            "query": "What methodology and model architecture are proposed?",
+            "section": null
+          },
+          {
+            "paper_id": "1909.00694",
+            "dimension": "dataset",
+            "query": "Which datasets and corpora are used in the experiments?",
+            "section": null
+          },
+          {
+            "paper_id": "1909.00694",
+            "dimension": "model",
+            "query": "Which neural model or language model is used?",
+            "section": null
+          },
+          {
+            "paper_id": "1909.00694",
+            "dimension": "metrics",
+            "query": "Which evaluation metrics are used to evaluate the model?",
+            "section": null
+          },
+          {
+            "paper_id": "1909.00694",
+            "dimension": "reported_results",
+            "query": "What numerical experimental results and scores are reported?",
+            "section": null
+          },
+          {
+            "paper_id": "2003.07723",
+            "dimension": "methodology",
+            "query": "What methodology and model architecture are proposed?",
+            "section": null
+          },
+          {
+            "paper_id": "2003.07723",
+            "dimension": "dataset",
+            "query": "Which datasets and corpora are used in the experiments?",
+            "section": null
+          },
+          {
+            "paper_id": "2003.07723",
+            "dimension": "model",
+            "query": "Which neural model or language model is used?",
+            "section": null
+          },
+          {
+            "paper_id": "2003.07723",
+            "dimension": "metrics",
+            "query": "Which evaluation metrics are used to evaluate the model?",
+            "section": null
+          },
+          {
+            "paper_id": "2003.07723",
+            "dimension": "reported_results",
+            "query": "What numerical experimental results and scores are reported?",
+            "section": null
+          },
+          {
+            "paper_id": "1908.06606",
+            "dimension": "methodology",
+            "query": "What methodology and model architecture are proposed?",
+            "section": null
+          },
+          {
+            "paper_id": "1908.06606",
+            "dimension": "dataset",
+            "query": "Which datasets and corpora are used in the experiments?",
+            "section": null
+          },
+          {
+            "paper_id": "1908.06606",
+            "dimension": "model",
+            "query": "Which neural model or language model is used?",
+            "section": null
+          },
+          {
+            "paper_id": "1908.06606",
+            "dimension": "metrics",
+            "query": "Which evaluation metrics are used to evaluate the model?",
+            "section": null
+          },
+          {
+            "paper_id": "1908.06606",
+            "dimension": "reported_results",
+            "query": "What numerical experimental results and scores are reported?",
+            "section": null
+          }
+        ],
+        "steps": [
+          "plan",
+          "retrieve",
+          "verify",
+          "retry_if_missing",
+          "synthesize",
+          "validate_citations"
+        ],
+        "planner_type": "deterministic task router with evidence-dependent tool decisions"
+      }
+    },
+    {
+      "state": "retrieve",
+      "tool": "research_retrieval",
+      "input": {
+        "paper_id": "1909.00694",
+        "dimension": "methodology",
+        "query": "What methodology and model architecture are proposed?",
+        "section": null,
+        "method": "dense"
+      },
+      "output": [
+        {
+          "chunk_id": "1909.00694:c0035",
+          "score": 0.2738761305809021
+        },
+        {
+          "chunk_id": "1909.00694:c0020",
+          "score": 0.19721484184265137
+        },
+        {
+          "chunk_id": "1909.00694:c0033",
+          "score": 0.18544191122055054
+        },
+        {
+          "chunk_id": "1909.00694:c0019",
+          "score": 0.1793045699596405
+        },
+        {
+          "chunk_id": "1909.00694:c0003",
+          "score": 0.12911829352378845
+        }
+      ]
+    },
+    {
+      "state": "verify",
+      "tool": "evidence_verification",
+      "input": {
+        "paper_id": "1909.00694",
+        "dimension": "methodology"
+      },
+      "output": {
+        "sufficient": true,
+        "rejected_ids": [
+          "1909.00694:c0020",
+          "1909.00694:c0033",
+          "1909.00694:c0019",
+          "1909.00694:c0003"
+        ],
+        "reason": "Relevant text and valid source metadata found.",
+        "threshold": 0.25,
+        "check_type": "lexical overlap OR embedding cosine; not entailment"
+      }
+    },
+    {
+      "state": "retrieve",
+      "tool": "research_retrieval",
+      "input": {
+        "paper_id": "1909.00694",
+        "dimension": "dataset",
+        "query": "Which datasets and corpora are used in the experiments?",
+        "section": null,
+        "method": "dense"
+      },
+      "output": [
+        {
+          "chunk_id": "1909.00694:c0032",
+          "score": 0.4960009455680847
+        },
+        {
+          "chunk_id": "1909.00694:c0033",
+          "score": 0.4406592845916748
+        },
+        {
+          "chunk_id": "1909.00694:c0004",
+          "score": 0.37881529331207275
+        },
+        {
+          "chunk_id": "1909.00694:c0026",
+          "score": 0.33271878957748413
+        },
+        {
+          "chunk_id": "1909.00694:c0017",
+          "score": 0.3273879885673523
+        }
+      ]
+    },
+    {
+      "state": "verify",
+      "tool": "evidence_verification",
+      "input": {
+        "paper_id": "1909.00694",
+        "dimension": "dataset"
+      },
+      "output": {
+        "sufficient": true,
+        "rejected_ids": [],
+        "reason": "Relevant text and valid source metadata found.",
+        "threshold": 0.25,
+        "check_type": "lexical overlap OR embedding cosine; not entailment"
+      }
+    },
+    {
+      "state": "retrieve",
+      "tool": "research_retrieval",
+      "input": {
+        "paper_id": "1909.00694",
+        "dimension": "model",
+        "query": "Which neural model or language model is used?",
+        "section": null,
+        "method": "dense"
+      },
+      "output": [
+        {
+          "chunk_id": "1909.00694:c0030",
+          "score": 0.48068302869796753
+        },
+        {
+          "chunk_id": "1909.00694:c0019",
+          "score": 0.43739745020866394
+        },
+        {
+          "chunk_id": "1909.00694:c0029",
+          "score": 0.42803701758384705
+        },
+        {
+          "chunk_id": "1909.00694:c0004",
+          "score": 0.3882143795490265
+        },
+        {
+          "chunk_id": "1909.00694:c0021",
+          "score": 0.38450658321380615
+        }
+      ]
+    },
+    {
+      "state": "verify",
+      "tool": "evidence_verification",
+      "input": {
+        "paper_id": "1909.00694",
+        "dimension": "model"
+      },
+      "output": {
+        "sufficient": true,
+        "rejected_ids": [],
+        "reason": "Relevant text and valid source metadata found.",
+        "threshold": 0.25,
+        "check_type": "lexical overlap OR embedding cosine; not entailment"
+      }
+    },
+    {
+      "state": "retrieve",
+      "tool": "research_retrieval",
+      "input": {
+        "paper_id": "1909.00694",
+        "dimension": "metrics",
+        "query": "Which evaluation metrics are used to evaluate the model?",
+        "section": null,
+        "method": "dense"
+      },
+      "output": [
+        {
+          "chunk_id": "1909.00694:c0035",
+          "score": 0.3878001570701599
+        },
+        {
+          "chunk_id": "1909.00694:c0018",
+          "score": 0.3248862624168396
+        },
+        {
+          "chunk_id": "1909.00694:c0020",
+          "score": 0.25584936141967773
+        },
+        {
+          "chunk_id": "1909.00694:c0017",
+          "score": 0.25296497344970703
+        },
+        {
+          "chunk_id": "1909.00694:c0013",
+          "score": 0.24671712517738342
+        }
+      ]
+    },
+    {
+      "state": "verify",
+      "tool": "evidence_verification",
+      "input": {
+        "paper_id": "1909.00694",
+        "dimension": "metrics"
+      },
+      "output": {
+        "sufficient": true,
+        "rejected_ids": [
+          "1909.00694:c0013"
+        ],
+        "reason": "Relevant text and valid source metadata found.",
+        "threshold": 0.25,
+        "check_type": "lexical overlap OR embedding cosine; not entailment"
+      }
+    },
+    {
+      "state": "retrieve",
+      "tool": "research_retrieval",
+      "input": {
+        "paper_id": "1909.00694",
+        "dimension": "reported_results",
+        "query": "What numerical experimental results and scores are reported?",
+        "section": null,
+        "method": "dense"
+      },
+      "output": [
+        {
+          "chunk_id": "1909.00694:c0034",
+          "score": 0.3203773498535156
+        },
+        {
+          "chunk_id": "1909.00694:c0035",
+          "score": 0.29109451174736023
+        },
+        {
+          "chunk_id": "1909.00694:c0032",
+          "score": 0.2908385396003723
+        },
+        {
+          "chunk_id": "1909.00694:c0013",
+          "score": 0.21126799285411835
+        },
+        {
+          "chunk_id": "1909.00694:c0033",
+          "score": 0.1990225911140442
+        }
+      ]
+    },
+    {
+      "state": "verify",
+      "tool": "evidence_verification",
+      "input": {
+        "paper_id": "1909.00694",
+        "dimension": "reported_results"
+      },
+      "output": {
+        "sufficient": true,
+        "rejected_ids": [
+          "1909.00694:c0013",
+          "1909.00694:c0033"
+        ],
+        "reason": "Relevant text and valid source metadata found.",
+        "threshold": 0.25,
+        "check_type": "lexical overlap OR embedding cosine; not entailment"
+      }
+    },
+    {
+      "state": "retrieve",
+      "tool": "research_retrieval",
+      "input": {
+        "paper_id": "2003.07723",
+        "dimension": "methodology",
+        "query": "What methodology and model architecture are proposed?",
+        "section": null,
+        "method": "dense"
+      },
+      "output": [
+        {
+          "chunk_id": "2003.07723:c0007",
+          "score": 0.1533493995666504
+        },
+        {
+          "chunk_id": "2003.07723:c0018",
+          "score": 0.14983025193214417
+        },
+        {
+          "chunk_id": "2003.07723:c0066",
+          "score": 0.14312708377838135
+        },
+        {
+          "chunk_id": "2003.07723:c0024",
+          "score": 0.13200940191745758
+        },
+        {
+          "chunk_id": "2003.07723:c0004",
+          "score": 0.12107544392347336
+        }
+      ]
+    },
+    {
+      "state": "verify",
+      "tool": "evidence_verification",
+      "input": {
+        "paper_id": "2003.07723",
+        "dimension": "methodology"
+      },
+      "output": {
+        "sufficient": false,
+        "rejected_ids": [
+          "2003.07723:c0007",
+          "2003.07723:c0018",
+          "2003.07723:c0066",
+          "2003.07723:c0024",
+          "2003.07723:c0004"
+        ],
+        "reason": "No sufficiently relevant textual evidence.",
+        "threshold": 0.25,
+        "check_type": "lexical overlap OR embedding cosine; not entailment"
+      }
+    },
+    {
+      "state": "retry",
+      "tool": "research_retrieval",
+      "input": {
+        "query": "What methodology and model architecture are proposed? methodology",
+        "paper_id": "2003.07723"
+      },
+      "output": {
+        "retrieved_ids": [
+          "2003.07723:c0018",
+          "2003.07723:c0007",
+          "2003.07723:c0066",
+          "2003.07723:c0024",
+          "2003.07723:c0004",
+          "2003.07723:c0051",
+          "2003.07723:c0064",
+          "2003.07723:c0050",
+          "2003.07723:c0060",
+          "2003.07723:c0039"
+        ],
+        "sufficient": false
+      }
+    },
+    {
+      "state": "retrieve",
+      "tool": "research_retrieval",
+      "input": {
+        "paper_id": "2003.07723",
+        "dimension": "dataset",
+        "query": "Which datasets and corpora are used in the experiments?",
+        "section": null,
+        "method": "dense"
+      },
+      "output": [
+        {
+          "chunk_id": "2003.07723:c0057",
+          "score": 0.4185336232185364
+        },
+        {
+          "chunk_id": "2003.07723:c0056",
+          "score": 0.41158196330070496
+        },
+        {
+          "chunk_id": "2003.07723:c0061",
+          "score": 0.37485384941101074
+        },
+        {
+          "chunk_id": "2003.07723:c0014",
+          "score": 0.3656235933303833
+        },
+        {
+          "chunk_id": "2003.07723:c0020",
+          "score": 0.3557548224925995
+        }
+      ]
+    },
+    {
+      "state": "verify",
+      "tool": "evidence_verification",
+      "input": {
+        "paper_id": "2003.07723",
+        "dimension": "dataset"
+      },
+      "output": {
+        "sufficient": true,
+        "rejected_ids": [],
+        "reason": "Relevant text and valid source metadata found.",
+        "threshold": 0.25,
+        "check_type": "lexical overlap OR embedding cosine; not entailment"
+      }
+    },
+    {
+      "state": "retrieve",
+      "tool": "research_retrieval",
+      "input": {
+        "paper_id": "2003.07723",
+        "dimension": "model",
+        "query": "Which neural model or language model is used?",
+        "section": null,
+        "method": "dense"
+      },
+      "output": [
+        {
+          "chunk_id": "2003.07723:c0049",
+          "score": 0.3901093304157257
+        },
+        {
+          "chunk_id": "2003.07723:c0050",
+          "score": 0.3741728961467743
+        },
+        {
+          "chunk_id": "2003.07723:c0019",
+          "score": 0.3667594790458679
+        },
+        {
+          "chunk_id": "2003.07723:c0048",
+          "score": 0.3531675934791565
+        },
+        {
+          "chunk_id": "2003.07723:c0066",
+          "score": 0.2714133858680725
+        }
+      ]
+    },
+    {
+      "state": "verify",
+      "tool": "evidence_verification",
+      "input": {
+        "paper_id": "2003.07723",
+        "dimension": "model"
+      },
+      "output": {
+        "sufficient": true,
+        "rejected_ids": [],
+        "reason": "Relevant text and valid source metadata found.",
+        "threshold": 0.25,
+        "check_type": "lexical overlap OR embedding cosine; not entailment"
+      }
+    },
+    {
+      "state": "retrieve",
+      "tool": "research_retrieval",
+      "input": {
+        "paper_id": "2003.07723",
+        "dimension": "metrics",
+        "query": "Which evaluation metrics are used to evaluate the model?",
+        "section": null,
+        "method": "dense"
+      },
+      "output": [
+        {
+          "chunk_id": "2003.07723:c0066",
+          "score": 0.38265419006347656
+        },
+        {
+          "chunk_id": "2003.07723:c0050",
+          "score": 0.35245460271835327
+        },
+        {
+          "chunk_id": "2003.07723:c0060",
+          "score": 0.3378187417984009
+        },
+        {
+          "chunk_id": "2003.07723:c0044",
+          "score": 0.30428069829940796
+        },
+        {
+          "chunk_id": "2003.07723:c0041",
+          "score": 0.29892241954803467
+        }
+      ]
+    },
+    {
+      "state": "verify",
+      "tool": "evidence_verification",
+      "input": {
+        "paper_id": "2003.07723",
+        "dimension": "metrics"
+      },
+      "output": {
+        "sufficient": true,
+        "rejected_ids": [],
+        "reason": "Relevant text and valid source metadata found.",
+        "threshold": 0.25,
+        "check_type": "lexical overlap OR embedding cosine; not entailment"
+      }
+    },
+    {
+      "state": "retrieve",
+      "tool": "research_retrieval",
+      "input": {
+        "paper_id": "2003.07723",
+        "dimension": "reported_results",
+        "query": "What numerical experimental results and scores are reported?",
+        "section": null,
+        "method": "dense"
+      },
+      "output": [
+        {
+          "chunk_id": "2003.07723:c0060",
+          "score": 0.3620336949825287
+        },
+        {
+          "chunk_id": "2003.07723:c0034",
+          "score": 0.3197312653064728
+        },
+        {
+          "chunk_id": "2003.07723:c0066",
+          "score": 0.3032563626766205
+        },
+        {
+          "chunk_id": "2003.07723:c0063",
+          "score": 0.2775152325630188
+        },
+        {
+          "chunk_id": "2003.07723:c0041",
+          "score": 0.2650470435619354
+        }
+      ]
+    },
+    {
+      "state": "verify",
+      "tool": "evidence_verification",
+      "input": {
+        "paper_id": "2003.07723",
+        "dimension": "reported_results"
+      },
+      "output": {
+        "sufficient": true,
+        "rejected_ids": [],
+        "reason": "Relevant text and valid source metadata found.",
+        "threshold": 0.25,
+        "check_type": "lexical overlap OR embedding cosine; not entailment"
+      }
+    },
+    {
+      "state": "retrieve",
+      "tool": "research_retrieval",
+      "input": {
+        "paper_id": "1908.06606",
+        "dimension": "methodology",
+        "query": "What methodology and model architecture are proposed?",
+        "section": null,
+        "method": "dense"
+      },
+      "output": [
+        {
+          "chunk_id": "1908.06606:c0042",
+          "score": 0.3356541395187378
+        },
+        {
+          "chunk_id": "1908.06606:c0044",
+          "score": 0.2795215845108032
+        },
+        {
+          "chunk_id": "1908.06606:c0002",
+          "score": 0.25637492537498474
+        },
+        {
+          "chunk_id": "1908.06606:c0036",
+          "score": 0.24764825403690338
+        },
+        {
+          "chunk_id": "1908.06606:c0008",
+          "score": 0.24459029734134674
+        }
+      ]
+    },
+    {
+      "state": "verify",
+      "tool": "evidence_verification",
+      "input": {
+        "paper_id": "1908.06606",
+        "dimension": "methodology"
+      },
+      "output": {
+        "sufficient": true,
+        "rejected_ids": [
+          "1908.06606:c0036",
+          "1908.06606:c0008"
+        ],
+        "reason": "Relevant text and valid source metadata found.",
+        "threshold": 0.25,
+        "check_type": "lexical overlap OR embedding cosine; not entailment"
+      }
+    },
+    {
+      "state": "retrieve",
+      "tool": "research_retrieval",
+      "input": {
+        "paper_id": "1908.06606",
+        "dimension": "dataset",
+        "query": "Which datasets and corpora are used in the experiments?",
+        "section": null,
+        "method": "dense"
+      },
+      "output": [
+        {
+          "chunk_id": "1908.06606:c0002",
+          "score": 0.3555974066257477
+        },
+        {
+          "chunk_id": "1908.06606:c0039",
+          "score": 0.34534838795661926
+        },
+        {
+          "chunk_id": "1908.06606:c0024",
+          "score": 0.33977532386779785
+        },
+        {
+          "chunk_id": "1908.06606:c0006",
+          "score": 0.3071638345718384
+        },
+        {
+          "chunk_id": "1908.06606:c0047",
+          "score": 0.3065122961997986
+        }
+      ]
+    },
+    {
+      "state": "verify",
+      "tool": "evidence_verification",
+      "input": {
+        "paper_id": "1908.06606",
+        "dimension": "dataset"
+      },
+      "output": {
+        "sufficient": true,
+        "rejected_ids": [],
+        "reason": "Relevant text and valid source metadata found.",
+        "threshold": 0.25,
+        "check_type": "lexical overlap OR embedding cosine; not entailment"
+      }
+    },
+    {
+      "state": "retrieve",
+      "tool": "research_retrieval",
+      "input": {
+        "paper_id": "1908.06606",
+        "dimension": "model",
+        "query": "Which neural model or language model is used?",
+        "section": null,
+        "method": "dense"
+      },
+      "output": [
+        {
+          "chunk_id": "1908.06606:c0010",
+          "score": 0.4762396812438965
+        },
+        {
+          "chunk_id": "1908.06606:c0017",
+          "score": 0.47051137685775757
+        },
+        {
+          "chunk_id": "1908.06606:c0015",
+          "score": 0.40664616227149963
+        },
+        {
+          "chunk_id": "1908.06606:c0026",
+          "score": 0.3924661874771118
+        },
+        {
+          "chunk_id": "1908.06606:c0016",
+          "score": 0.37772005796432495
+        }
+      ]
+    },
+    {
+      "state": "verify",
+      "tool": "evidence_verification",
+      "input": {
+        "paper_id": "1908.06606",
+        "dimension": "model"
+      },
+      "output": {
+        "sufficient": true,
+        "rejected_ids": [],
+        "reason": "Relevant text and valid source metadata found.",
+        "threshold": 0.25,
+        "check_type": "lexical overlap OR embedding cosine; not entailment"
+      }
+    },
+    {
+      "state": "retrieve",
+      "tool": "research_retrieval",
+      "input": {
+        "paper_id": "1908.06606",
+        "dimension": "metrics",
+        "query": "Which evaluation metrics are used to evaluate the model?",
+        "section": null,
+        "method": "dense"
+      },
+      "output": [
+        {
+          "chunk_id": "1908.06606:c0025",
+          "score": 0.4973286986351013
+        },
+        {
+          "chunk_id": "1908.06606:c0028",
+          "score": 0.35330867767333984
+        },
+        {
+          "chunk_id": "1908.06606:c0024",
+          "score": 0.3516750931739807
+        },
+        {
+          "chunk_id": "1908.06606:c0029",
+          "score": 0.331032931804657
+        },
+        {
+          "chunk_id": "1908.06606:c0033",
+          "score": 0.2948814630508423
+        }
+      ]
+    },
+    {
+      "state": "verify",
+      "tool": "evidence_verification",
+      "input": {
+        "paper_id": "1908.06606",
+        "dimension": "metrics"
+      },
+      "output": {
+        "sufficient": true,
+        "rejected_ids": [],
+        "reason": "Relevant text and valid source metadata found.",
+        "threshold": 0.25,
+        "check_type": "lexical overlap OR embedding cosine; not entailment"
+      }
+    },
+    {
+      "state": "retrieve",
+      "tool": "research_retrieval",
+      "input": {
+        "paper_id": "1908.06606",
+        "dimension": "reported_results",
+        "query": "What numerical experimental results and scores are reported?",
+        "section": null,
+        "method": "dense"
+      },
+      "output": [
+        {
+          "chunk_id": "1908.06606:c0025",
+          "score": 0.424437940120697
+        },
+        {
+          "chunk_id": "1908.06606:c0023",
+          "score": 0.3253398835659027
+        },
+        {
+          "chunk_id": "1908.06606:c0028",
+          "score": 0.2817580997943878
+        },
+        {
+          "chunk_id": "1908.06606:c0024",
+          "score": 0.27877554297447205
+        },
+        {
+          "chunk_id": "1908.06606:c0044",
+          "score": 0.2552792429924011
+        }
+      ]
+    },
+    {
+      "state": "verify",
+      "tool": "evidence_verification",
+      "input": {
+        "paper_id": "1908.06606",
+        "dimension": "reported_results"
+      },
+      "output": {
+        "sufficient": true,
+        "rejected_ids": [],
+        "reason": "Relevant text and valid source metadata found.",
+        "threshold": 0.25,
+        "check_type": "lexical overlap OR embedding cosine; not entailment"
+      }
+    },
+    {
+      "state": "synthesize",
+      "tool": "answer_generation",
+      "input": {
+        "chunk_ids": [
+          "1909.00694:c0035",
+          "1909.00694:c0032",
+          "1909.00694:c0030",
+          "1909.00694:c0035",
+          "1909.00694:c0034",
+          "2003.07723:c0057",
+          "2003.07723:c0049",
+          "2003.07723:c0066",
+          "2003.07723:c0060",
+          "1908.06606:c0042",
+          "1908.06606:c0002",
+          "1908.06606:c0010",
+          "1908.06606:c0025",
+          "1908.06606:c0025"
+        ]
+      },
+      "output": {
+        "raw_answer": "E1, E2, E3, E4, E5, E6, E7, E8, E9, E10, E11, E12",
+        "fallback": true
+      }
+    },
+    {
+      "state": "validate_citations",
+      "tool": "citation_validator",
+      "output": {
+        "valid": true,
+        "cited_ids": [
+          "E1",
+          "E2",
+          "E3"
+        ],
+        "invalid_ids": [],
+        "check": "identifier membership, not semantic entailment"
+      }
+    }
+  ],
+  "coverage": [
+    {
+      "paper_id": "1909.00694",
+      "dimension": "methodology",
+      "found": true
+    },
+    {
+      "paper_id": "1909.00694",
+      "dimension": "dataset",
+      "found": true
+    },
+    {
+      "paper_id": "1909.00694",
+      "dimension": "model",
+      "found": true
+    },
+    {
+      "paper_id": "1909.00694",
+      "dimension": "metrics",
+      "found": true
+    },
+    {
+      "paper_id": "1909.00694",
+      "dimension": "reported_results",
+      "found": true
+    },
+    {
+      "paper_id": "2003.07723",
+      "dimension": "methodology",
+      "found": false
+    },
+    {
+      "paper_id": "2003.07723",
+      "dimension": "dataset",
+      "found": true
+    },
+    {
+      "paper_id": "2003.07723",
+      "dimension": "model",
+      "found": true
+    },
+    {
+      "paper_id": "2003.07723",
+      "dimension": "metrics",
+      "found": true
+    },
+    {
+      "paper_id": "2003.07723",
+      "dimension": "reported_results",
+      "found": true
+    },
+    {
+      "paper_id": "1908.06606",
+      "dimension": "methodology",
+      "found": true
+    },
+    {
+      "paper_id": "1908.06606",
+      "dimension": "dataset",
+      "found": true
+    },
+    {
+      "paper_id": "1908.06606",
+      "dimension": "model",
+      "found": true
+    },
+    {
+      "paper_id": "1908.06606",
+      "dimension": "metrics",
+      "found": true
+    },
+    {
+      "paper_id": "1908.06606",
+      "dimension": "reported_results",
+      "found": true
+    }
+  ],
+  "retry_count": 1,
+  "elapsed_seconds": 21.708,
+  "verification_enabled": true,
+  "trace_id": "43a15e9ac266",
+  "timestamp_utc": "2026-12-18T13:47:02.503089+00:00"
+}

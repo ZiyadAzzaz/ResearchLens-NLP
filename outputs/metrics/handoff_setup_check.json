@@ -1,0 +1,4 @@
+{
+  "passed": true,
+  "scope": "Mocked fresh-clone preparation: both download paths preserve pinned revisions and per-file SHA-256 metadata; no real models changed."
+}

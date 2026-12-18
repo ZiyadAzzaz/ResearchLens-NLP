@@ -1,0 +1,267 @@
+{
+  "answer": "Retrieved evidence excerpts (the model answer did not pass citation checks):\n\n> Table 2: Results on Europarl test sets. Three pivot settings are conducted in our experiments. In each setting, the left column presents the zero-shot performances (source→target), and the right column denotes the performances in the supervised parent model direction (pivot→target). [E1]\n\n> Table 3: Results on MultiUN test sets. The six zero-shot translation directions are evaluated. The column “A-ZST\" reports averaged BLEU of zero-shot translation, while the column “A-ST\" reports averaged BLEU of supervised pivot→target direction. [E2]\n\n> Regarding comparison between the baselines in table TABREF19, we find that pivoting is the strongest baseline that has significant advantage over other two baselines. Cross-lingual transfer for languages without shared vocabularies BIBREF16 manifests the worst performance because of not using source$\\leftrightarrow $pivot parallel data, which is utilized as beneficial supervised signal for the other two baselines.\n\nOur best approach of MLM+BRLM-SA achieves the significant superior performance to all baselines in the zero-shot directions, improving by 0.9-4.8 BLEU points over the strong pivoting. Meanwhile, in the supervised direction of pivot [E3]",
+  "raw_answer": "Cross-lingual transfer for languages without shared vocabularies",
+  "sources": {
+    "E1": {
+      "chunk_id": "1912.01214:c0041",
+      "paper_id": "1912.01214",
+      "paper_title": "Cross-lingual Pre-training Based Transfer for Zero-shot Neural Machine Translation",
+      "section": "Figure/table caption",
+      "paragraph_ids": [
+        "1912.01214:caption3"
+      ],
+      "paragraph_texts": {
+        "1912.01214:caption3": "Table 2: Results on Europarl test sets. Three pivot settings are conducted in our experiments. In each setting, the left column presents the zero-shot performances (source→target), and the right column denotes the performances in the supervised parent model direction (pivot→target)."
+      },
+      "page_number": null,
+      "token_count": 61,
+      "text": "Table 2: Results on Europarl test sets. Three pivot settings are conducted in our experiments. In each setting, the left column presents the zero-shot performances (source→target), and the right column denotes the performances in the supervised parent model direction (pivot→target).",
+      "score": 0.5714031457901001,
+      "dense_score": 0.5714031457901001,
+      "bm25_score": 1.6942086297927692,
+      "method": "dense"
+    },
+    "E2": {
+      "chunk_id": "1912.01214:c0042",
+      "paper_id": "1912.01214",
+      "paper_title": "Cross-lingual Pre-training Based Transfer for Zero-shot Neural Machine Translation",
+      "section": "Figure/table caption",
+      "paragraph_ids": [
+        "1912.01214:caption4"
+      ],
+      "paragraph_texts": {
+        "1912.01214:caption4": "Table 3: Results on MultiUN test sets. The six zero-shot translation directions are evaluated. The column “A-ZST\" reports averaged BLEU of zero-shot translation, while the column “A-ST\" reports averaged BLEU of supervised pivot→target direction."
+      },
+      "page_number": null,
+      "token_count": 61,
+      "text": "Table 3: Results on MultiUN test sets. The six zero-shot translation directions are evaluated. The column “A-ZST\" reports averaged BLEU of zero-shot translation, while the column “A-ST\" reports averaged BLEU of supervised pivot→target direction.",
+      "score": 0.506314754486084,
+      "dense_score": 0.506314754486084,
+      "bm25_score": 1.6045113027724063,
+      "method": "dense"
+    },
+    "E3": {
+      "chunk_id": "1912.01214:c0028",
+      "paper_id": "1912.01214",
+      "paper_title": "Cross-lingual Pre-training Based Transfer for Zero-shot Neural Machine Translation",
+      "section": "Experiments ::: Main Results ::: Results on Europarl Dataset.",
+      "paragraph_ids": [
+        "1912.01214:s11:p0",
+        "1912.01214:s11:p1",
+        "1912.01214:s11:p2"
+      ],
+      "paragraph_texts": {
+        "1912.01214:s11:p0": "Regarding comparison between the baselines in table TABREF19, we find that pivoting is the strongest baseline that has significant advantage over other two baselines. Cross-lingual transfer for languages without shared vocabularies BIBREF16 manifests the worst performance because of not using source$\\leftrightarrow $pivot parallel data, which is utilized as beneficial supervised signal for the other two baselines.",
+        "1912.01214:s11:p1": "Our best approach of MLM+BRLM-SA achieves the significant superior performance to all baselines in the zero-shot directions, improving by 0.9-4.8 BLEU points over the strong pivoting. Meanwhile, in the supervised direction of pivot$\\rightarrow $target, our approaches performs even better than the original supervised Transformer thanks to the shared encoder trained on both large-scale monolingual data and parallel data between multiple languages.",
+        "1912.01214:s11:p2": "MLM alone that does not use source$\\leftrightarrow $pivot parallel data performs much better than the cross-lingual transfer, and achieves comparable results to pivoting. When MLM is combined with TLM or the proposed BRLM, the performance is further improved. MLM+BRLM-SA performs the best, and is better than MLM+BRLM-HA indicating that soft alignment is helpful than hard alignment for the cross-lingual pretraining."
+      },
+      "page_number": null,
+      "token_count": 220,
+      "text": "Regarding comparison between the baselines in table TABREF19, we find that pivoting is the strongest baseline that has significant advantage over other two baselines. Cross-lingual transfer for languages without shared vocabularies BIBREF16 manifests the worst performance because of not using source$\\leftrightarrow $pivot parallel data, which is utilized as beneficial supervised signal for the other two baselines.\n\nOur best approach of MLM+BRLM-SA achieves the significant superior performance to all baselines in the zero-shot directions, improving by 0.9-4.8 BLEU points over the strong pivoting. Meanwhile, in the supervised direction of pivot$\\rightarrow $target, our approaches performs even better than the original supervised Transformer thanks to the shared encoder trained on both large-scale monolingual data and parallel data between multiple languages.\n\nMLM alone that does not use source$\\leftrightarrow $pivot parallel data performs much better than the cross-lingual transfer, and achieves comparable",
+      "score": 0.3936758041381836,
+      "dense_score": 0.3936758041381836,
+      "bm25_score": 5.719059186218473,
+      "method": "dense"
+    },
+    "E4": {
+      "chunk_id": "1912.01214:c0001",
+      "paper_id": "1912.01214",
+      "paper_title": "Cross-lingual Pre-training Based Transfer for Zero-shot Neural Machine Translation",
+      "section": "Abstract",
+      "paragraph_ids": [
+        "1912.01214:s0:p0"
+      ],
+      "paragraph_texts": {
+        "1912.01214:s0:p0": "Transfer learning between different language pairs has shown its effectiveness for Neural Machine Translation (NMT) in low-resource scenario. However, existing transfer methods involving a common target language are far from success in the extreme scenario of zero-shot translation, due to the language space mismatch problem between transferor (the parent model) and transferee (the child model) on the source side. To address this challenge, we propose an effective transfer learning approach based on cross-lingual pre-training. Our key idea is to make all source languages share the same feature space and thus enable a smooth transition for zero-shot translation. To this end, we introduce one monolingual pre-training method and two bilingual pre-training methods to obtain a universal encoder for different languages. Once the universal encoder is constructed, the parent model built on such encoder is trained with large-scale annotated data and then directly applied in zero-shot translation scenario. Experiments on two public datasets show that our approach significantly outperforms strong pivot-based baseline and various multilingual NMT approaches."
+      },
+      "page_number": null,
+      "token_count": 47,
+      "text": "-scale annotated data and then directly applied in zero-shot translation scenario. Experiments on two public datasets show that our approach significantly outperforms strong pivot-based baseline and various multilingual NMT approaches.",
+      "score": 0.368560254573822,
+      "dense_score": 0.368560254573822,
+      "bm25_score": 2.689154479435474,
+      "method": "dense"
+    },
+    "E5": {
+      "chunk_id": "1912.01214:c0007",
+      "paper_id": "1912.01214",
+      "paper_title": "Cross-lingual Pre-training Based Transfer for Zero-shot Neural Machine Translation",
+      "section": "Related Work",
+      "paragraph_ids": [
+        "1912.01214:s2:p0",
+        "1912.01214:s2:p1",
+        "1912.01214:s2:p2"
+      ],
+      "paragraph_texts": {
+        "1912.01214:s2:p0": "In recent years, zero-shot translation in NMT has attracted widespread attention in academic research. Existing methods are mainly divided into four categories: pivot-based method, transfer learning, multilingual NMT, and unsupervised NMT.",
+        "1912.01214:s2:p1": "Pivot-based Method is a common strategy to obtain a source$\\rightarrow $target model by introducing a pivot language. This approach is further divided into pivoting and pivot-synthetic. While the former firstly translates a source language into the pivot language which is later translated to the target language BIBREF4, BIBREF5, BIBREF12, the latter trains a source$\\rightarrow $target model with pseudo data generated from source-pivot or pivot-target parallel data BIBREF13, BIBREF14. Although the pivot-based methods can achieve not bad performance, it always falls into a computation-expensive and parameter-vast dilemma of quadratic growth in the number of source languages, and suffers from the error propagation problem BIBREF15.",
+        "1912.01214:s2:p2": "Transfer Learning is firstly introduced for NMT by BIBREF6, which leverages a high-resource parent model to initialize the low-resource child model. On this basis, BIBREF7 and BIBREF8 use shared vocabularies for source/target language to improve transfer learning, while BIBREF16 relieve the vocabulary mismatch by mainly using cross-lingual word embedding. Although these methods are successful in the low-resource scene, they have limited effects in zero-shot translation."
+      },
+      "page_number": null,
+      "token_count": 220,
+      "text": "In recent years, zero-shot translation in NMT has attracted widespread attention in academic research. Existing methods are mainly divided into four categories: pivot-based method, transfer learning, multilingual NMT, and unsupervised NMT.\n\nPivot-based Method is a common strategy to obtain a source$\\rightarrow $target model by introducing a pivot language. This approach is further divided into pivoting and pivot-synthetic. While the former firstly translates a source language into the pivot language which is later translated to the target language BIBREF4, BIBREF5, BIBREF12, the latter trains a source$\\rightarrow $target model with pseudo data generated from source-pivot or pivot-target parallel data BIBREF13, BIBREF14. Although the pivot-based methods can achieve not bad performance, it always falls into a computation-expensive and parameter-vast dilemma of quadratic growth in the number of source languages, and suffers from the error propagation problem BIBREF15.\n\nTransfer",
+      "score": 0.34767669439315796,
+      "dense_score": 0.34767669439315796,
+      "bm25_score": 4.3165924070535615,
+      "method": "dense"
+    }
+  },
+  "abstained": false,
+  "citation_validation": {
+    "valid": true,
+    "cited_ids": [
+      "E1",
+      "E2",
+      "E3"
+    ],
+    "invalid_ids": [],
+    "check": "identifier membership, not semantic entailment"
+  },
+  "raw_citation_validation": {
+    "valid": false,
+    "cited_ids": [],
+    "invalid_ids": [],
+    "check": "identifier membership, not semantic entailment"
+  },
+  "fallback": true,
+  "plan": {
+    "task": "qa",
+    "question": "what are the pivot-based baselines?",
+    "jobs": [
+      {
+        "paper_id": "1912.01214",
+        "dimension": "question",
+        "query": "what are the pivot-based baselines?",
+        "section": null
+      }
+    ],
+    "steps": [
+      "plan",
+      "retrieve",
+      "verify",
+      "retry_if_missing",
+      "synthesize",
+      "validate_citations"
+    ],
+    "planner_type": "deterministic task router with evidence-dependent tool decisions"
+  },
+  "trace": [
+    {
+      "state": "plan",
+      "tool": "planner",
+      "input": "what are the pivot-based baselines?",
+      "output": {
+        "task": "qa",
+        "question": "what are the pivot-based baselines?",
+        "jobs": [
+          {
+            "paper_id": "1912.01214",
+            "dimension": "question",
+            "query": "what are the pivot-based baselines?",
+            "section": null
+          }
+        ],
+        "steps": [
+          "plan",
+          "retrieve",
+          "verify",
+          "retry_if_missing",
+          "synthesize",
+          "validate_citations"
+        ],
+        "planner_type": "deterministic task router with evidence-dependent tool decisions"
+      }
+    },
+    {
+      "state": "retrieve",
+      "tool": "research_retrieval",
+      "input": {
+        "paper_id": "1912.01214",
+        "dimension": "question",
+        "query": "what are the pivot-based baselines?",
+        "section": null,
+        "method": "dense"
+      },
+      "output": [
+        {
+          "chunk_id": "1912.01214:c0041",
+          "score": 0.5714031457901001
+        },
+        {
+          "chunk_id": "1912.01214:c0042",
+          "score": 0.506314754486084
+        },
+        {
+          "chunk_id": "1912.01214:c0028",
+          "score": 0.3936758041381836
+        },
+        {
+          "chunk_id": "1912.01214:c0001",
+          "score": 0.368560254573822
+        },
+        {
+          "chunk_id": "1912.01214:c0007",
+          "score": 0.34767669439315796
+        }
+      ]
+    },
+    {
+      "state": "verify",
+      "tool": "evidence_verification",
+      "input": {
+        "paper_id": "1912.01214",
+        "dimension": "question"
+      },
+      "output": {
+        "sufficient": true,
+        "rejected_ids": [],
+        "reason": "Relevant text and valid source metadata found.",
+        "threshold": 0.25,
+        "check_type": "lexical overlap OR embedding cosine; not entailment"
+      }
+    },
+    {
+      "state": "synthesize",
+      "tool": "answer_generation",
+      "input": {
+        "chunk_ids": [
+          "1912.01214:c0041",
+          "1912.01214:c0042",
+          "1912.01214:c0028",
+          "1912.01214:c0001",
+          "1912.01214:c0007"
+        ]
+      },
+      "output": {
+        "raw_answer": "Cross-lingual transfer for languages without shared vocabularies",
+        "fallback": true
+      }
+    },
+    {
+      "state": "validate_citations",
+      "tool": "citation_validator",
+      "output": {
+        "valid": true,
+        "cited_ids": [
+          "E1",
+          "E2",
+          "E3"
+        ],
+        "invalid_ids": [],
+        "check": "identifier membership, not semantic entailment"
+      }
+    }
+  ],
+  "coverage": [
+    {
+      "paper_id": "1912.01214",
+      "dimension": "question",
+      "found": true
+    }
+  ],
+  "retry_count": 0,
+  "elapsed_seconds": 8.812,
+  "verification_enabled": true,
+  "trace_id": "55db8c82d995",
+  "timestamp_utc": "2026-12-18T13:48:30.535213+00:00"
+}

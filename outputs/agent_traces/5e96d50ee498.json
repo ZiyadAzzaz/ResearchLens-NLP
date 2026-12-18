@@ -1,0 +1,285 @@
+{
+  "answer": "Baselines\n\nRetrieved context: [E1] [E2] [E3] [E4] [E5]",
+  "answer_body": "Baselines",
+  "raw_answer": "Baselines",
+  "sources": {
+    "E1": {
+      "chunk_id": "1805.09960:c0023",
+      "paper_id": "1805.09960",
+      "paper_title": "Phrase Table as Recommendation Memory for Neural Machine Translation",
+      "section": "Translation Results",
+      "paragraph_ids": [
+        "1805.09960:s12:p0"
+      ],
+      "paragraph_texts": {
+        "1805.09960:s12:p0": "Table 1 reports the detailed translation results for different methods. Comparing the first two rows in Table 1, it is very obvious that the attention-based NMT system Baseline substantially outperforms the phrase-based SMT system Moses on both CH-EN translation and EN-JA translation. The average improvement for CH-EN and EN-JA translation is up to 3.99 BLEU points (32.71 vs. 28.72) and 3.59 BLEU (25.99 vs. 22.40) points, respectively."
+      },
+      "page_number": null,
+      "token_count": 110,
+      "text": "Table 1 reports the detailed translation results for different methods. Comparing the first two rows in Table 1, it is very obvious that the attention-based NMT system Baseline substantially outperforms the phrase-based SMT system Moses on both CH-EN translation and EN-JA translation. The average improvement for CH-EN and EN-JA translation is up to 3.99 BLEU points (32.71 vs. 28.72) and 3.59 BLEU (25.99 vs. 22.40) points, respectively.",
+      "score": 0.643072783946991,
+      "dense_score": 0.643072783946991,
+      "bm25_score": 0.7951651586697763,
+      "method": "dense"
+    },
+    "E2": {
+      "chunk_id": "1805.09960:c0006",
+      "paper_id": "1805.09960",
+      "paper_title": "Phrase Table as Recommendation Memory for Neural Machine Translation",
+      "section": "Neural Machine Translation",
+      "paragraph_ids": [
+        "1805.09960:s2:p0",
+        "1805.09960:s2:p1",
+        "1805.09960:s2:p2",
+        "1805.09960:s2:p3",
+        "1805.09960:s2:p4",
+        "1805.09960:s2:p5"
+      ],
+      "paragraph_texts": {
+        "1805.09960:s2:p0": "NMT contains two parts, encoder and decoder, where encoder transforms the source sentence INLINEFORM0 into context vectors INLINEFORM1 . This context set is constructed by INLINEFORM2 stacked Long Short Term Memory (LSTM) BIBREF20 layers. INLINEFORM3 can be calculated as follows: DISPLAYFORM0",
+        "1805.09960:s2:p1": "The decoder generates one target word at a time by computing the probability of INLINEFORM0 as follows: DISPLAYFORM0",
+        "1805.09960:s2:p2": "where INLINEFORM0 is the score produced by NMT: DISPLAYFORM0",
+        "1805.09960:s2:p3": "and INLINEFORM0 is the attention output: DISPLAYFORM0",
+        "1805.09960:s2:p4": "the attention model calculates INLINEFORM0 as the weighted sum of the source-side context vectors: DISPLAYFORM0 DISPLAYFORM1",
+        "1805.09960:s2:p5": "INLINEFORM0 is computed using the following formula: DISPLAYFORM0"
+      },
+      "page_number": null,
+      "token_count": 158,
+      "text": "NMT contains two parts, encoder and decoder, where encoder transforms the source sentence INLINEFORM0 into context vectors INLINEFORM1 . This context set is constructed by INLINEFORM2 stacked Long Short Term Memory (LSTM) BIBREF20 layers. INLINEFORM3 can be calculated as follows: DISPLAYFORM0\n\nThe decoder generates one target word at a time by computing the probability of INLINEFORM0 as follows: DISPLAYFORM0\n\nwhere INLINEFORM0 is the score produced by NMT: DISPLAYFORM0\n\nand INLINEFORM0 is the attention output: DISPLAYFORM0\n\nthe attention model calculates INLINEFORM0 as the weighted sum of the source-side context vectors: DISPLAYFORM0 DISPLAYFORM1\n\nINLINEFORM0 is computed using the following formula: DISPLAYFORM0",
+      "score": 0.6143105626106262,
+      "dense_score": 0.6143105626106262,
+      "bm25_score": 3.795380115762651,
+      "method": "dense"
+    },
+    "E3": {
+      "chunk_id": "1805.09960:c0022",
+      "paper_id": "1805.09960",
+      "paper_title": "Phrase Table as Recommendation Memory for Neural Machine Translation",
+      "section": "Translation Methods",
+      "paragraph_ids": [
+        "1805.09960:s11:p0",
+        "1805.09960:s11:p1",
+        "1805.09960:s11:p2",
+        "1805.09960:s11:p3"
+      ],
+      "paragraph_texts": {
+        "1805.09960:s11:p0": "We compare our method with other relevant methods as follows:",
+        "1805.09960:s11:p1": "1) Moses: It is a widely used phrasal SMT system BIBREF22 .",
+        "1805.09960:s11:p2": "2) Baseline: It is the baseline attention-based NMT system BIBREF23 , BIBREF24 .",
+        "1805.09960:s11:p3": "3) Arthur: It is the state-of-the-art method which incorporates discrete translation lexicons into NMT model BIBREF6 . We choose automatically learned lexicons and bias method. We implement the method on the base of the baseline attention-based NMT system. Hyper parameter INLINEFORM0 is 0.001, the same as that reported in their work."
+      },
+      "page_number": null,
+      "token_count": 133,
+      "text": "We compare our method with other relevant methods as follows:\n\n1) Moses: It is a widely used phrasal SMT system BIBREF22 .\n\n2) Baseline: It is the baseline attention-based NMT system BIBREF23 , BIBREF24 .\n\n3) Arthur: It is the state-of-the-art method which incorporates discrete translation lexicons into NMT model BIBREF6 . We choose automatically learned lexicons and bias method. We implement the method on the base of the baseline attention-based NMT system. Hyper parameter INLINEFORM0 is 0.001, the same as that reported in their work.",
+      "score": 0.6109479069709778,
+      "dense_score": 0.6109479069709778,
+      "bm25_score": 7.7515318062097505,
+      "method": "dense"
+    },
+    "E4": {
+      "chunk_id": "1805.09960:c0031",
+      "paper_id": "1805.09960",
+      "paper_title": "Phrase Table as Recommendation Memory for Neural Machine Translation",
+      "section": "Translation Results on Large Data",
+      "paragraph_ids": [
+        "1805.09960:s16:p0"
+      ],
+      "paragraph_texts": {
+        "1805.09960:s16:p0": "We also conduct another experiment to find out whether or not our methods are still effective when much more sentence pairs are available. Therefore, the CH-EN experiments on millions of sentence pairs are conducted and Table 3 reports the results. We can conclude from Table 3 that our model can also improve the NMT translation quality on all of the test sets and the average improvement is up to 1.83 BLEU points."
+      },
+      "page_number": null,
+      "token_count": 83,
+      "text": "We also conduct another experiment to find out whether or not our methods are still effective when much more sentence pairs are available. Therefore, the CH-EN experiments on millions of sentence pairs are conducted and Table 3 reports the results. We can conclude from Table 3 that our model can also improve the NMT translation quality on all of the test sets and the average improvement is up to 1.83 BLEU points.",
+      "score": 0.5529831051826477,
+      "dense_score": 0.5529831051826477,
+      "bm25_score": 0.7756479753513448,
+      "method": "dense"
+    },
+    "E5": {
+      "chunk_id": "1805.09960:c0017",
+      "paper_id": "1805.09960",
+      "paper_title": "Phrase Table as Recommendation Memory for Neural Machine Translation",
+      "section": "Integrating Bonus Values into NMT",
+      "paragraph_ids": [
+        "1805.09960:s6:p0",
+        "1805.09960:s6:p1"
+      ],
+      "paragraph_texts": {
+        "1805.09960:s6:p0": "The last step is to combine the bonus value with the conditional probability of the baseline NMT model (Eq.(2)). Specifically, we add the bonuses to the words on the basis of original NMT score (Eq. (3)) as follows: DISPLAYFORM0",
+        "1805.09960:s6:p1": "where INLINEFORM0 is calculated by Eq. (11). INLINEFORM1 is the bonus weight, and specifically, it is the result of sigmoid function ( INLINEFORM2 ), where INLINEFORM3 is a learnable parameter, and this sigmoid function ensures that the final weight falls between 0 and 1."
+      },
+      "page_number": null,
+      "token_count": 126,
+      "text": "The last step is to combine the bonus value with the conditional probability of the baseline NMT model (Eq.(2)). Specifically, we add the bonuses to the words on the basis of original NMT score (Eq. (3)) as follows: DISPLAYFORM0\n\nwhere INLINEFORM0 is calculated by Eq. (11). INLINEFORM1 is the bonus weight, and specifically, it is the result of sigmoid function ( INLINEFORM2 ), where INLINEFORM3 is a learnable parameter, and this sigmoid function ensures that the final weight falls between 0 and 1.",
+      "score": 0.5067465305328369,
+      "dense_score": 0.5067465305328369,
+      "bm25_score": 1.778267644460049,
+      "method": "dense"
+    }
+  },
+  "abstained": false,
+  "citation_mode": "context_provenance",
+  "claim_support_verified": false,
+  "citation_validation": {
+    "valid": true,
+    "cited_ids": [
+      "E1",
+      "E2",
+      "E3",
+      "E4",
+      "E5"
+    ],
+    "invalid_ids": [],
+    "check": "identifier membership, not semantic entailment"
+  },
+  "raw_citation_validation": {
+    "valid": false,
+    "cited_ids": [],
+    "invalid_ids": [],
+    "check": "identifier membership, not semantic entailment"
+  },
+  "fallback": false,
+  "plan": {
+    "task": "qa",
+    "question": "which attention based nmt method did they compare with?",
+    "jobs": [
+      {
+        "paper_id": "1805.09960",
+        "dimension": "question",
+        "query": "which attention based nmt method did they compare with?",
+        "section": null
+      }
+    ],
+    "steps": [
+      "plan",
+      "retrieve",
+      "verify",
+      "retry_if_missing",
+      "synthesize",
+      "validate_citations"
+    ],
+    "planner_type": "deterministic task router with evidence-dependent tool decisions"
+  },
+  "trace": [
+    {
+      "state": "plan",
+      "tool": "planner",
+      "input": "which attention based nmt method did they compare with?",
+      "output": {
+        "task": "qa",
+        "question": "which attention based nmt method did they compare with?",
+        "jobs": [
+          {
+            "paper_id": "1805.09960",
+            "dimension": "question",
+            "query": "which attention based nmt method did they compare with?",
+            "section": null
+          }
+        ],
+        "steps": [
+          "plan",
+          "retrieve",
+          "verify",
+          "retry_if_missing",
+          "synthesize",
+          "validate_citations"
+        ],
+        "planner_type": "deterministic task router with evidence-dependent tool decisions"
+      }
+    },
+    {
+      "state": "retrieve",
+      "tool": "research_retrieval",
+      "input": {
+        "paper_id": "1805.09960",
+        "dimension": "question",
+        "query": "which attention based nmt method did they compare with?",
+        "section": null,
+        "method": "dense"
+      },
+      "output": [
+        {
+          "chunk_id": "1805.09960:c0023",
+          "score": 0.643072783946991
+        },
+        {
+          "chunk_id": "1805.09960:c0006",
+          "score": 0.6143105626106262
+        },
+        {
+          "chunk_id": "1805.09960:c0022",
+          "score": 0.6109479069709778
+        },
+        {
+          "chunk_id": "1805.09960:c0031",
+          "score": 0.5529831051826477
+        },
+        {
+          "chunk_id": "1805.09960:c0017",
+          "score": 0.5067465305328369
+        }
+      ]
+    },
+    {
+      "state": "verify",
+      "tool": "evidence_verification",
+      "input": {
+        "paper_id": "1805.09960",
+        "dimension": "question"
+      },
+      "output": {
+        "sufficient": true,
+        "rejected_ids": [],
+        "reason": "Relevant text and valid source metadata found.",
+        "threshold": 0.25,
+        "check_type": "lexical overlap OR embedding cosine; not entailment"
+      }
+    },
+    {
+      "state": "synthesize",
+      "tool": "answer_generation",
+      "input": {
+        "chunk_ids": [
+          "1805.09960:c0023",
+          "1805.09960:c0006",
+          "1805.09960:c0022",
+          "1805.09960:c0031",
+          "1805.09960:c0017"
+        ]
+      },
+      "output": {
+        "raw_answer": "Baselines",
+        "fallback": false,
+        "citation_mode": "context_provenance"
+      }
+    },
+    {
+      "state": "validate_citations",
+      "tool": "citation_validator",
+      "output": {
+        "valid": true,
+        "cited_ids": [
+          "E1",
+          "E2",
+          "E3",
+          "E4",
+          "E5"
+        ],
+        "invalid_ids": [],
+        "check": "identifier membership, not semantic entailment"
+      }
+    }
+  ],
+  "coverage": [
+    {
+      "paper_id": "1805.09960",
+      "dimension": "question",
+      "found": true
+    }
+  ],
+  "retry_count": 0,
+  "elapsed_seconds": 5.378,
+  "verification_enabled": true,
+  "trace_id": "5e96d50ee498",
+  "timestamp_utc": "2026-12-18T13:55:43.176609+00:00"
+}

@@ -1,0 +1,275 @@
+{
+  "answer": "2 minutes\n\nRetrieved context: [E1] [E2] [E3] [E4] [E5]",
+  "answer_body": "2 minutes",
+  "raw_answer": "2 minutes",
+  "sources": {
+    "E1": {
+      "chunk_id": "1906.04236:c0014",
+      "paper_id": "1906.04236",
+      "paper_title": "Identifying Visible Actions in Lifestyle Vlogs",
+      "section": "Data Gathering",
+      "paragraph_ids": [
+        "1906.04236:s4:p4",
+        "1906.04236:s4:p5"
+      ],
+      "paragraph_texts": {
+        "1906.04236:s4:p4": "Segment Videos into Miniclips. The length of our collected videos varies from two minutes to twenty minutes. To ease the annotation process, we split each video into miniclips (short video sequences of maximum one minute). Miniclips are split to minimize the chance that the same action is shown across multiple miniclips. This is done automatically, based on the transcript timestamp of each action. Because YouTube transcripts have timing information, we are able to line up each action with its corresponding frames in the video. We sometimes notice a gap of several seconds between the time an action occurs in the transcript and the time it is shown in the video. To address this misalignment, we first map the actions to the miniclips using the time information from the transcript. We then expand the miniclip by 15 seconds before the first action and 15 seconds after the last action. This increases the chance that all actions will be captured in the miniclip.",
+        "1906.04236:s4:p5": "Motion Filtering. We remove miniclips that do not contain much movement. We sample one out of every one hundred frames of the miniclip, and compute the 2D correlation coefficient between these sampled frames. If the median of the obtained values is greater than a certain threshold (we choose 0.8), we filter out the miniclip. Videos with low movement tend to show people sitting in front of the camera, describing their routine, but not acting out what they are saying. There can be many actions in the transcript, but if they are not depicted in the video, we cannot leverage the video information."
+      },
+      "page_number": null,
+      "token_count": 210,
+      "text": "seconds between the time an action occurs in the transcript and the time it is shown in the video. To address this misalignment, we first map the actions to the miniclips using the time information from the transcript. We then expand the miniclip by 15 seconds before the first action and 15 seconds after the last action. This increases the chance that all actions will be captured in the miniclip.\n\nMotion Filtering. We remove miniclips that do not contain much movement. We sample one out of every one hundred frames of the miniclip, and compute the 2D correlation coefficient between these sampled frames. If the median of the obtained values is greater than a certain threshold (we choose 0.8), we filter out the miniclip. Videos with low movement tend to show people sitting in front of the camera, describing their routine, but not acting out what they are saying. There can be many actions in the transcript, but if they are not depicted in the video, we cannot leverage the video information.",
+      "score": 0.4540676474571228,
+      "dense_score": 0.4540676474571228,
+      "bm25_score": 3.0396499488848594,
+      "method": "dense"
+    },
+    "E2": {
+      "chunk_id": "1906.04236:c0039",
+      "paper_id": "1906.04236",
+      "paper_title": "Identifying Visible Actions in Lifestyle Vlogs",
+      "section": "Figure/table caption",
+      "paragraph_ids": [
+        "1906.04236:caption1"
+      ],
+      "paragraph_texts": {
+        "1906.04236:caption1": "Table 2: Approximate number of videos found when searching for routine and do-it-yourself queries on YouTube."
+      },
+      "page_number": null,
+      "token_count": 23,
+      "text": "Table 2: Approximate number of videos found when searching for routine and do-it-yourself queries on YouTube.",
+      "score": 0.42770296335220337,
+      "dense_score": 0.42770296335220337,
+      "bm25_score": 1.147010138850442,
+      "method": "dense"
+    },
+    "E3": {
+      "chunk_id": "1906.04236:c0041",
+      "paper_id": "1906.04236",
+      "paper_title": "Identifying Visible Actions in Lifestyle Vlogs",
+      "section": "Figure/table caption",
+      "paragraph_ids": [
+        "1906.04236:caption3"
+      ],
+      "paragraph_texts": {
+        "1906.04236:caption3": "Figure 2: Sample video frames, transcript, and annotations."
+      },
+      "page_number": null,
+      "token_count": 14,
+      "text": "Figure 2: Sample video frames, transcript, and annotations.",
+      "score": 0.4114794135093689,
+      "dense_score": 0.4114794135093689,
+      "bm25_score": 0.0,
+      "method": "dense"
+    },
+    "E4": {
+      "chunk_id": "1906.04236:c0013",
+      "paper_id": "1906.04236",
+      "paper_title": "Identifying Visible Actions in Lifestyle Vlogs",
+      "section": "Data Gathering",
+      "paragraph_ids": [
+        "1906.04236:s4:p3",
+        "1906.04236:s4:p4"
+      ],
+      "paragraph_texts": {
+        "1906.04236:s4:p3": "Extract Candidate Actions from Transcript. Starting with the transcript, we generate a noisy list of potential actions. This is done using the Stanford parser BIBREF42 to split the transcript into sentences and identify verb phrases, augmented by a set of hand-crafted rules to eliminate some parsing errors. The resulting actions are noisy, containing phrases such as “found it helpful if you” and “created before up the top you.”",
+        "1906.04236:s4:p4": "Segment Videos into Miniclips. The length of our collected videos varies from two minutes to twenty minutes. To ease the annotation process, we split each video into miniclips (short video sequences of maximum one minute). Miniclips are split to minimize the chance that the same action is shown across multiple miniclips. This is done automatically, based on the transcript timestamp of each action. Because YouTube transcripts have timing information, we are able to line up each action with its corresponding frames in the video. We sometimes notice a gap of several seconds between the time an action occurs in the transcript and the time it is shown in the video. To address this misalignment, we first map the actions to the miniclips using the time information from the transcript. We then expand the miniclip by 15 seconds before the first action and 15 seconds after the last action. This increases the chance that all actions will be captured in the miniclip."
+      },
+      "page_number": null,
+      "token_count": 220,
+      "text": "Stanford parser BIBREF42 to split the transcript into sentences and identify verb phrases, augmented by a set of hand-crafted rules to eliminate some parsing errors. The resulting actions are noisy, containing phrases such as “found it helpful if you” and “created before up the top you.”\n\nSegment Videos into Miniclips. The length of our collected videos varies from two minutes to twenty minutes. To ease the annotation process, we split each video into miniclips (short video sequences of maximum one minute). Miniclips are split to minimize the chance that the same action is shown across multiple miniclips. This is done automatically, based on the transcript timestamp of each action. Because YouTube transcripts have timing information, we are able to line up each action with its corresponding frames in the video. We sometimes notice a gap of several seconds between the time an action occurs in the transcript and the time it is shown in the video. To address this misalignment, we first map the actions to the miniclips using",
+      "score": 0.4079935550689697,
+      "dense_score": 0.4079935550689697,
+      "bm25_score": 3.459858469673085,
+      "method": "dense"
+    },
+    "E5": {
+      "chunk_id": "1906.04236:c0017",
+      "paper_id": "1906.04236",
+      "paper_title": "Identifying Visible Actions in Lifestyle Vlogs",
+      "section": "Visual Action Annotation",
+      "paragraph_ids": [
+        "1906.04236:s5:p4",
+        "1906.04236:s5:p5",
+        "1906.04236:s5:p6"
+      ],
+      "paragraph_texts": {
+        "1906.04236:s5:p4": "After spam removal, we compute the agreement score between the turkers using Fleiss kappa BIBREF43 . Over the entire data set, the Fleiss agreement score is 0.35, indicating fair agreement. On the ground truth data, the Fleiss kappa score is 0.46, indicating moderate agreement. This fair to moderate agreement indicates that the task is difficult, and there are cases where the visibility of the actions is hard to label. To illustrate, Figure FIGREF9 shows examples where the annotators had low agreement.",
+        "1906.04236:s5:p5": "Table TABREF8 shows statistics for our final dataset of videos labeled with actions, and Figure 2 shows a sample video and transcript, with annotations.",
+        "1906.04236:s5:p6": "For our experiments, we use the first eight YouTube channels from our dataset as train data, the ninth channel as validation data and the last channel as test data. Statistics for this split are shown in Table TABREF10 ."
+      },
+      "page_number": null,
+      "token_count": 117,
+      "text": "task is difficult, and there are cases where the visibility of the actions is hard to label. To illustrate, Figure FIGREF9 shows examples where the annotators had low agreement.\n\nTable TABREF8 shows statistics for our final dataset of videos labeled with actions, and Figure 2 shows a sample video and transcript, with annotations.\n\nFor our experiments, we use the first eight YouTube channels from our dataset as train data, the ninth channel as validation data and the last channel as test data. Statistics for this split are shown in Table TABREF10 .",
+      "score": 0.385681688785553,
+      "dense_score": 0.385681688785553,
+      "bm25_score": 3.2979950528379245,
+      "method": "dense"
+    }
+  },
+  "abstained": false,
+  "citation_mode": "context_provenance",
+  "claim_support_verified": false,
+  "citation_validation": {
+    "valid": true,
+    "cited_ids": [
+      "E1",
+      "E2",
+      "E3",
+      "E4",
+      "E5"
+    ],
+    "invalid_ids": [],
+    "check": "identifier membership, not semantic entailment"
+  },
+  "raw_citation_validation": {
+    "valid": false,
+    "cited_ids": [],
+    "invalid_ids": [],
+    "check": "identifier membership, not semantic entailment"
+  },
+  "fallback": false,
+  "plan": {
+    "task": "qa",
+    "question": "How long are the videos?",
+    "jobs": [
+      {
+        "paper_id": "1906.04236",
+        "dimension": "question",
+        "query": "How long are the videos?",
+        "section": null
+      }
+    ],
+    "steps": [
+      "plan",
+      "retrieve",
+      "verify",
+      "retry_if_missing",
+      "synthesize",
+      "validate_citations"
+    ],
+    "planner_type": "deterministic task router with evidence-dependent tool decisions"
+  },
+  "trace": [
+    {
+      "state": "plan",
+      "tool": "planner",
+      "input": "How long are the videos?",
+      "output": {
+        "task": "qa",
+        "question": "How long are the videos?",
+        "jobs": [
+          {
+            "paper_id": "1906.04236",
+            "dimension": "question",
+            "query": "How long are the videos?",
+            "section": null
+          }
+        ],
+        "steps": [
+          "plan",
+          "retrieve",
+          "verify",
+          "retry_if_missing",
+          "synthesize",
+          "validate_citations"
+        ],
+        "planner_type": "deterministic task router with evidence-dependent tool decisions"
+      }
+    },
+    {
+      "state": "retrieve",
+      "tool": "research_retrieval",
+      "input": {
+        "paper_id": "1906.04236",
+        "dimension": "question",
+        "query": "How long are the videos?",
+        "section": null,
+        "method": "dense"
+      },
+      "output": [
+        {
+          "chunk_id": "1906.04236:c0014",
+          "score": 0.4540676474571228
+        },
+        {
+          "chunk_id": "1906.04236:c0039",
+          "score": 0.42770296335220337
+        },
+        {
+          "chunk_id": "1906.04236:c0041",
+          "score": 0.4114794135093689
+        },
+        {
+          "chunk_id": "1906.04236:c0013",
+          "score": 0.4079935550689697
+        },
+        {
+          "chunk_id": "1906.04236:c0017",
+          "score": 0.385681688785553
+        }
+      ]
+    },
+    {
+      "state": "verify",
+      "tool": "evidence_verification",
+      "input": {
+        "paper_id": "1906.04236",
+        "dimension": "question"
+      },
+      "output": {
+        "sufficient": true,
+        "rejected_ids": [],
+        "reason": "Relevant text and valid source metadata found.",
+        "threshold": 0.25,
+        "check_type": "lexical overlap OR embedding cosine; not entailment"
+      }
+    },
+    {
+      "state": "synthesize",
+      "tool": "answer_generation",
+      "input": {
+        "chunk_ids": [
+          "1906.04236:c0014",
+          "1906.04236:c0039",
+          "1906.04236:c0041",
+          "1906.04236:c0013",
+          "1906.04236:c0017"
+        ]
+      },
+      "output": {
+        "raw_answer": "2 minutes",
+        "fallback": false,
+        "citation_mode": "context_provenance"
+      }
+    },
+    {
+      "state": "validate_citations",
+      "tool": "citation_validator",
+      "output": {
+        "valid": true,
+        "cited_ids": [
+          "E1",
+          "E2",
+          "E3",
+          "E4",
+          "E5"
+        ],
+        "invalid_ids": [],
+        "check": "identifier membership, not semantic entailment"
+      }
+    }
+  ],
+  "coverage": [
+    {
+      "paper_id": "1906.04236",
+      "dimension": "question",
+      "found": true
+    }
+  ],
+  "retry_count": 0,
+  "elapsed_seconds": 6.965,
+  "verification_enabled": true,
+  "trace_id": "ed7e91b99e7c",
+  "timestamp_utc": "2026-12-18T13:57:29.638666+00:00"
+}
