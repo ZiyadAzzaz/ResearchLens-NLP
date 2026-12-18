@@ -4,6 +4,8 @@ An evidence-grounded research-paper assistant for an NLP course: local transform
 
 **[Public repository](https://github.com/ZiyadAzzaz/ResearchLens-NLP)** · **[Executed notebook](ResearchLens_Final.ipynb)** · **[HTML reading copy](ResearchLens_Final.html)** · **[How to open and discuss it](docs/DISCUSSION_GUIDE.md)**
 
+**[Final checklist and professor presentation](docs/FINAL_CHECKLIST_AND_PRESENTATION.md)** maps every course requirement to its evidence, explains the agent bonus and data/index storage, and lists exactly what to submit and open during the discussion.
+
 The notebook includes saved outputs and complete core-source listings. You can read it on GitHub or download the HTML and open it in a browser. No execution is needed to review the saved work. The public repository excludes pretrained weights, raw dataset downloads, indexes, local environments/caches and submission ZIPs. Setup downloads the dataset and the model revisions recorded in `models/manifest.json`; see the discussion guide for clone/setup/pull commands.
 
 **Team:** Ziyad Azzaz (231002972), Ali Bassem (231000323), Abdelrahman Rowehil (231002537).

@@ -2,6 +2,8 @@
 
 **Team:** Ziyad Azzaz — 231002972; Ali Bassem — 231000323; Abdelrahman Rowehil — 231002537.
 
+**Before submission or meeting the professor, use [FINAL_CHECKLIST_AND_PRESENTATION.md](docs/FINAL_CHECKLIST_AND_PRESENTATION.md):** completed/pending work, exact criteria, bonus evidence, dataset/database explanation, submission files and the live presentation order.
+
 This folder is the project. Its current location is `E:\Azzaz CAI\AI TERM 7\Natural Language Processing\project-nlp`. Paths inside Python are resolved relative to the project, so the source/data/model bundle can be moved together.
 
 ## Where is the final notebook?

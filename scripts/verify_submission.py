@@ -9,7 +9,9 @@ from src.artifacts import read_log
 
 def main():
     required = ['README.md','requirements.txt','requirements-lock.txt','launch.ps1',
-                'ResearchLens_Final.ipynb','docs/VIVA_PREPARATION.md','docs/LIVE_CODING_PRACTICE.md',
+                'ResearchLens_Final.ipynb','ResearchLens_Final.html',
+                'docs/FINAL_CHECKLIST_AND_PRESENTATION.md','docs/DISCUSSION_GUIDE.md',
+                'docs/VIVA_PREPARATION.md','docs/LIVE_CODING_PRACTICE.md',
                 'docs/REQUIREMENTS_AND_DESIGN.md','docs/TEAM_AND_SUBMISSION.md','demo/DEMO_SCRIPT.md',
                 'reports/RESULTS.md','outputs/metrics/retrieval_summary.csv','outputs/metrics/qa_summary.json',
                 'outputs/metrics/agent_ablation_summary.csv','outputs/metrics/comparison_results.json',

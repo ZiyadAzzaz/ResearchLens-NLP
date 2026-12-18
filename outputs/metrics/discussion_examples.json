@@ -1,0 +1,63 @@
+[
+  {
+    "task": "qa",
+    "question": "Which human language is studied in this paper?",
+    "trace_file": "outputs/agent_traces/58b2f994c86a.json",
+    "retry_count": 0,
+    "states": [
+      "plan",
+      "retrieve",
+      "verify",
+      "synthesize",
+      "validate_citations"
+    ],
+    "note": "Real saved execution for code/trace discussion. This selection is not a benchmark accuracy estimate."
+  },
+  {
+    "task": "summary",
+    "question": "Summarize the selected page in three short points.",
+    "trace_file": "outputs/agent_traces/1ee9c736a24b.json",
+    "retry_count": 0,
+    "states": [
+      "plan",
+      "retrieve",
+      "verify",
+      "synthesize",
+      "validate_citations"
+    ],
+    "note": "Real saved execution for code/trace discussion. This selection is not a benchmark accuracy estimate."
+  },
+  {
+    "task": "compare",
+    "question": "Compare these papers by methodology, dataset, model, metrics and reported results. Do not rank different tasks.",
+    "trace_file": "outputs/agent_traces/6c67649f79f9.json",
+    "retry_count": 1,
+    "states": [
+      "plan",
+      "retrieve",
+      "verify",
+      "retrieve",
+      "verify",
+      "retrieve",
+      "verify",
+      "retrieve",
+      "verify",
+      "retrieve",
+      "verify",
+      "retrieve",
+      "verify",
+      "retry",
+      "retrieve",
+      "verify",
+      "retrieve",
+      "verify",
+      "retrieve",
+      "verify",
+      "retrieve",
+      "verify",
+      "synthesize",
+      "validate_citations"
+    ],
+    "note": "Real saved execution for code/trace discussion. This selection is not a benchmark accuracy estimate."
+  }
+]
