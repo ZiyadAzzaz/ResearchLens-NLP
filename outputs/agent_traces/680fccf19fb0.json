@@ -1,0 +1,133 @@
+{
+  "answer": "Insufficient evidence in the selected paper(s) to answer this question.",
+  "raw_answer": "Insufficient evidence in the selected paper(s) to answer this question.",
+  "sources": {},
+  "abstained": true,
+  "citation_validation": {
+    "valid": true,
+    "cited_ids": [],
+    "invalid_ids": []
+  },
+  "fallback": false,
+  "plan": {
+    "task": "qa",
+    "question": "What is the telescope mirror diameter?",
+    "jobs": [
+      {
+        "paper_id": "1909.00694",
+        "dimension": "question",
+        "query": "What is the telescope mirror diameter?",
+        "section": null
+      }
+    ],
+    "steps": [
+      "plan",
+      "retrieve",
+      "verify",
+      "retry_if_missing",
+      "synthesize",
+      "validate_citations"
+    ],
+    "planner_type": "deterministic task router with evidence-dependent tool decisions"
+  },
+  "trace": [
+    {
+      "state": "plan",
+      "tool": "planner",
+      "input": "What is the telescope mirror diameter?",
+      "output": {
+        "task": "qa",
+        "question": "What is the telescope mirror diameter?",
+        "jobs": [
+          {
+            "paper_id": "1909.00694",
+            "dimension": "question",
+            "query": "What is the telescope mirror diameter?",
+            "section": null
+          }
+        ],
+        "steps": [
+          "plan",
+          "retrieve",
+          "verify",
+          "retry_if_missing",
+          "synthesize",
+          "validate_citations"
+        ],
+        "planner_type": "deterministic task router with evidence-dependent tool decisions"
+      }
+    },
+    {
+      "state": "retrieve",
+      "tool": "research_retrieval",
+      "input": {
+        "paper_id": "1909.00694",
+        "dimension": "question",
+        "query": "What is the telescope mirror diameter?",
+        "section": null,
+        "method": "dense"
+      },
+      "output": []
+    },
+    {
+      "state": "verify",
+      "tool": "evidence_verification",
+      "input": {
+        "paper_id": "1909.00694",
+        "dimension": "question"
+      },
+      "output": {
+        "sufficient": false,
+        "rejected_ids": [],
+        "reason": "No sufficiently relevant textual evidence.",
+        "threshold": 0.25,
+        "check_type": "lexical overlap OR embedding cosine; not entailment"
+      }
+    },
+    {
+      "state": "retry",
+      "tool": "research_retrieval",
+      "input": {
+        "query": "What is the telescope mirror diameter? question",
+        "paper_id": "1909.00694"
+      },
+      "output": {
+        "retrieved_ids": [],
+        "sufficient": false
+      }
+    },
+    {
+      "state": "synthesize",
+      "tool": "answer_generation",
+      "input": {
+        "chunk_ids": []
+      },
+      "output": {
+        "raw_answer": "Insufficient evidence in the selected paper(s) to answer this question.",
+        "fallback": false,
+        "citation_mode": "abstention"
+      }
+    },
+    {
+      "state": "validate_citations",
+      "tool": "citation_validator",
+      "output": {
+        "valid": true,
+        "cited_ids": [],
+        "invalid_ids": []
+      }
+    }
+  ],
+  "coverage": [
+    {
+      "paper_id": "1909.00694",
+      "dimension": "question",
+      "found": false
+    }
+  ],
+  "retry_count": 1,
+  "elapsed_seconds": 0.0,
+  "verification_enabled": true,
+  "trace_id": "680fccf19fb0",
+  "timestamp_utc": "2026-12-20T17:40:37.328858+00:00"
+}

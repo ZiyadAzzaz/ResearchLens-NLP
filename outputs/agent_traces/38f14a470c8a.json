@@ -1,0 +1,271 @@
+{
+  "answer": "Discourse Relation-Based Event Pairs\n\nRetrieved context: [E1] [E2] [E3] [E4] [E5]",
+  "answer_body": "Discourse Relation-Based Event Pairs",
+  "raw_answer": "Discourse Relation-Based Event Pairs",
+  "sources": {
+    "E1": {
+      "chunk_id": "1909.00694:c0010",
+      "paper_id": "1909.00694",
+      "paper_title": "Minimally Supervised Learning of Affective Events Using Discourse Relations",
+      "section": "Proposed Method ::: Discourse Relation-Based Event Pairs ::: AL (Automatically Labeled Pairs)",
+      "paragraph_ids": [
+        "1909.00694:s6:p0"
+      ],
+      "paragraph_texts": {
+        "1909.00694:s6:p0": "The seed lexicon matches (1) the latter event but (2) not the former event, and (3) their discourse relation type is Cause or Concession. If the discourse relation type is Cause, the former event is given the same score as the latter. Likewise, if the discourse relation type is Concession, the former event is given the opposite of the latter's score. They are used as reference scores during training."
+      },
+      "page_number": null,
+      "token_count": 86,
+      "text": "The seed lexicon matches (1) the latter event but (2) not the former event, and (3) their discourse relation type is Cause or Concession. If the discourse relation type is Cause, the former event is given the same score as the latter. Likewise, if the discourse relation type is Concession, the former event is given the opposite of the latter's score. They are used as reference scores during training.",
+      "score": 0.6329638957977295,
+      "dense_score": 0.6329638957977295,
+      "bm25_score": 5.110077491197735,
+      "method": "dense"
+    },
+    "E2": {
+      "chunk_id": "1909.00694:c0011",
+      "paper_id": "1909.00694",
+      "paper_title": "Minimally Supervised Learning of Affective Events Using Discourse Relations",
+      "section": "Proposed Method ::: Discourse Relation-Based Event Pairs ::: CA (Cause Pairs)",
+      "paragraph_ids": [
+        "1909.00694:s7:p0"
+      ],
+      "paragraph_texts": {
+        "1909.00694:s7:p0": "The seed lexicon matches neither the former nor the latter event, and their discourse relation type is Cause. We assume the two events have the same polarities."
+      },
+      "page_number": null,
+      "token_count": 32,
+      "text": "The seed lexicon matches neither the former nor the latter event, and their discourse relation type is Cause. We assume the two events have the same polarities.",
+      "score": 0.5820121765136719,
+      "dense_score": 0.5820121765136719,
+      "bm25_score": 5.440055194906013,
+      "method": "dense"
+    },
+    "E3": {
+      "chunk_id": "1909.00694:c0012",
+      "paper_id": "1909.00694",
+      "paper_title": "Minimally Supervised Learning of Affective Events Using Discourse Relations",
+      "section": "Proposed Method ::: Discourse Relation-Based Event Pairs ::: CO (Concession Pairs)",
+      "paragraph_ids": [
+        "1909.00694:s8:p0"
+      ],
+      "paragraph_texts": {
+        "1909.00694:s8:p0": "The seed lexicon matches neither the former nor the latter event, and their discourse relation type is Concession. We assume the two events have the reversed polarities."
+      },
+      "page_number": null,
+      "token_count": 32,
+      "text": "The seed lexicon matches neither the former nor the latter event, and their discourse relation type is Concession. We assume the two events have the reversed polarities.",
+      "score": 0.5788296461105347,
+      "dense_score": 0.5788296461105347,
+      "bm25_score": 5.440055194906013,
+      "method": "dense"
+    },
+    "E4": {
+      "chunk_id": "1909.00694:c0025",
+      "paper_id": "1909.00694",
+      "paper_title": "Minimally Supervised Learning of Affective Events Using Discourse Relations",
+      "section": "Conclusion",
+      "paragraph_ids": [
+        "1909.00694:s16:p0",
+        "1909.00694:s16:p1"
+      ],
+      "paragraph_texts": {
+        "1909.00694:s16:p0": "In this paper, we proposed to use discourse relations to effectively propagate polarities of affective events from seeds. Experiments show that, even with a minimal amount of supervision, the proposed method performed well.",
+        "1909.00694:s16:p1": "Although event pairs linked by discourse analysis are shown to be useful, they nevertheless contain noises. Adding linguistically-motivated filtering rules would help improve the performance."
+      },
+      "page_number": null,
+      "token_count": 73,
+      "text": "In this paper, we proposed to use discourse relations to effectively propagate polarities of affective events from seeds. Experiments show that, even with a minimal amount of supervision, the proposed method performed well.\n\nAlthough event pairs linked by discourse analysis are shown to be useful, they nevertheless contain noises. Adding linguistically-motivated filtering rules would help improve the performance.",
+      "score": 0.44431084394454956,
+      "dense_score": 0.44431084394454956,
+      "bm25_score": 1.0818304571227721,
+      "method": "dense"
+    },
+    "E5": {
+      "chunk_id": "1909.00694:c0002",
+      "paper_id": "1909.00694",
+      "paper_title": "Minimally Supervised Learning of Affective Events Using Discourse Relations",
+      "section": "Introduction",
+      "paragraph_ids": [
+        "1909.00694:s1:p1",
+        "1909.00694:s1:p2"
+      ],
+      "paragraph_texts": {
+        "1909.00694:s1:p1": "Learning affective events is challenging because, as the examples above suggest, the polarity of an event is not necessarily predictable from its constituent words. Combined with the unbounded combinatorial nature of language, the non-compositionality of affective polarity entails the need for large amounts of world knowledge, which can hardly be learned from small annotated data.",
+        "1909.00694:s1:p2": "In this paper, we propose a simple and effective method for learning affective events that only requires a very small seed lexicon and a large raw corpus. As illustrated in Figure FIGREF1, our key idea is that we can exploit discourse relations BIBREF4 to efficiently propagate polarity from seed predicates that directly report one's emotions (e.g., “to be glad” is positive). Suppose that events $x_1$ are $x_2$ are in the discourse relation of Cause (i.e., $x_1$ causes $x_2$). If the seed lexicon suggests $x_2$ is positive, $x_1$ is also likely to be positive because it triggers the positive emotion. The fact that $x_2$ is known to be negative indicates the negative polarity of $x_1$. Similarly, if $x_1$ and $x_2$ are in the discourse relation of Concession (i.e., $x_2$ in spite of $x_1$), the reverse of $x_2$'s polarity can be propagated to $x_1$. Even if $x_2$'s polarity is not known in advance, we can exploit the tendency of $x_1$ and $x_2$ to be of the same polarity (for Cause) or of the reverse polarity (for Concession) although the heuristic is not exempt from counterexamples. We transform this idea into objective functions and train neural network models that predict the polarity of a given event."
+      },
+      "page_number": null,
+      "token_count": 220,
+      "text": "need for large amounts of world knowledge, which can hardly be learned from small annotated data.\n\nIn this paper, we propose a simple and effective method for learning affective events that only requires a very small seed lexicon and a large raw corpus. As illustrated in Figure FIGREF1, our key idea is that we can exploit discourse relations BIBREF4 to efficiently propagate polarity from seed predicates that directly report one's emotions (e.g., “to be glad” is positive). Suppose that events $x_1$ are $x_2$ are in the discourse relation of Cause (i.e., $x_1$ causes $x_2$). If the seed lexicon suggests $x_2$ is positive, $x_1$ is also likely to be positive because it triggers the positive emotion. The fact that $x_2$ is known to be negative indicates the negative polarity of $x_1$. Similarly, if $x_1$ and $x_2$ are",
+      "score": 0.42339688539505005,
+      "dense_score": 0.42339688539505005,
+      "bm25_score": 5.072293116484036,
+      "method": "dense"
+    }
+  },
+  "abstained": false,
+  "citation_mode": "context_provenance",
+  "claim_support_verified": false,
+  "citation_validation": {
+    "valid": true,
+    "cited_ids": [
+      "E1",
+      "E2",
+      "E3",
+      "E4",
+      "E5"
+    ],
+    "invalid_ids": [],
+    "check": "identifier membership, not semantic entailment"
+  },
+  "raw_citation_validation": {
+    "valid": false,
+    "cited_ids": [],
+    "invalid_ids": [],
+    "check": "identifier membership, not semantic entailment"
+  },
+  "fallback": false,
+  "plan": {
+    "task": "qa",
+    "question": "What is the seed lexicon?",
+    "jobs": [
+      {
+        "paper_id": "1909.00694",
+        "dimension": "question",
+        "query": "What is the seed lexicon?",
+        "section": null
+      }
+    ],
+    "steps": [
+      "plan",
+      "retrieve",
+      "verify",
+      "retry_if_missing",
+      "synthesize",
+      "validate_citations"
+    ],
+    "planner_type": "deterministic task router with evidence-dependent tool decisions"
+  },
+  "trace": [
+    {
+      "state": "plan",
+      "tool": "planner",
+      "input": "What is the seed lexicon?",
+      "output": {
+        "task": "qa",
+        "question": "What is the seed lexicon?",
+        "jobs": [
+          {
+            "paper_id": "1909.00694",
+            "dimension": "question",
+            "query": "What is the seed lexicon?",
+            "section": null
+          }
+        ],
+        "steps": [
+          "plan",
+          "retrieve",
+          "verify",
+          "retry_if_missing",
+          "synthesize",
+          "validate_citations"
+        ],
+        "planner_type": "deterministic task router with evidence-dependent tool decisions"
+      }
+    },
+    {
+      "state": "retrieve",
+      "tool": "research_retrieval",
+      "input": {
+        "paper_id": "1909.00694",
+        "dimension": "question",
+        "query": "What is the seed lexicon?",
+        "section": null,
+        "method": "dense"
+      },
+      "output": [
+        {
+          "chunk_id": "1909.00694:c0010",
+          "score": 0.6329638957977295
+        },
+        {
+          "chunk_id": "1909.00694:c0011",
+          "score": 0.5820121765136719
+        },
+        {
+          "chunk_id": "1909.00694:c0012",
+          "score": 0.5788296461105347
+        },
+        {
+          "chunk_id": "1909.00694:c0025",
+          "score": 0.44431084394454956
+        },
+        {
+          "chunk_id": "1909.00694:c0002",
+          "score": 0.42339688539505005
+        }
+      ]
+    },
+    {
+      "state": "verify",
+      "tool": "evidence_verification",
+      "input": {
+        "paper_id": "1909.00694",
+        "dimension": "question"
+      },
+      "output": {
+        "sufficient": true,
+        "rejected_ids": [],
+        "reason": "Relevant text and valid source metadata found.",
+        "threshold": 0.25,
+        "check_type": "lexical overlap OR embedding cosine; not entailment"
+      }
+    },
+    {
+      "state": "synthesize",
+      "tool": "answer_generation",
+      "input": {
+        "chunk_ids": [
+          "1909.00694:c0010",
+          "1909.00694:c0011",
+          "1909.00694:c0012",
+          "1909.00694:c0025",
+          "1909.00694:c0002"
+        ]
+      },
+      "output": {
+        "raw_answer": "Discourse Relation-Based Event Pairs",
+        "fallback": false,
+        "citation_mode": "context_provenance"
+      }
+    },
+    {
+      "state": "validate_citations",
+      "tool": "citation_validator",
+      "output": {
+        "valid": true,
+        "cited_ids": [
+          "E1",
+          "E2",
+          "E3",
+          "E4",
+          "E5"
+        ],
+        "invalid_ids": [],
+        "check": "identifier membership, not semantic entailment"
+      }
+    }
+  ],
+  "coverage": [
+    {
+      "paper_id": "1909.00694",
+      "dimension": "question",
+      "found": true
+    }
+  ],
+  "retry_count": 0,
+  "elapsed_seconds": 4.903,
+  "verification_enabled": true,
+  "trace_id": "38f14a470c8a",
+  "timestamp_utc": "2026-12-20T17:40:37.139418+00:00"
+}
