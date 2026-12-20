@@ -2,6 +2,8 @@
 
 Use **[README.md](README.md)** as the main project entry point.
 
+If you received the small ZIP, read **[COMPACT_SUBMISSION_README.md](COMPACT_SUBMISSION_README.md)** first. It includes first-time data/model download instructions.
+
 For the final submission, read **[SUBMISSION_README.md](SUBMISSION_README.md)**. The generated `FINAL_SUBMISSION/` folder contains the clearly named full ZIP and direct notebook/video copies.
 
 | Next step | Open |

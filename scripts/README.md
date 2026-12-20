@@ -16,6 +16,7 @@ Run from the project root after `. .\scripts\environment.ps1`. Invoke Python too
 | Refresh listings only | `scripts.build_notebook --refresh-source-appendix` |
 | Local audit / status | `scripts.verify_submission`, `scripts.write_status` |
 | Full / smaller ZIP | `scripts.package_submission --include-models` / `scripts.package_submission` |
+| Compact academic ZIP (data/models downloaded on setup) | `scripts.package_submission --compact` writes `FINAL_SUBMISSION/ResearchLens_Compact_Submission.zip` |
 | Named final student delivery | `scripts.finalize_submission` after rebuilding the full ZIP; writes `FINAL_SUBMISSION/` |
 | Original course inputs | `scripts.read_criteria` |
 | Generation development check | `scripts.check_generation` |
