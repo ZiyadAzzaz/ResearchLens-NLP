@@ -4,6 +4,8 @@
 
 This is the main ResearchLens implementation with verified interface and setup fixes. Ali's alternative implementation is kept separate. The notebook, source listings and reported measurements in this version belong together.
 
+Download the frozen full bundle and separate notebook/video from the [final submission release](https://github.com/ZiyadAzzaz/ResearchLens-NLP/releases/tag/v1.0-submission). The release includes data and pretrained model weights, which are excluded from ordinary Git clones.
+
 ## Required academic files
 
 | Open | Purpose |

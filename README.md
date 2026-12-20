@@ -12,6 +12,7 @@ A local research-paper assistant with inspectable NLP retrieval, evidence-condit
 
 | Your task | Entry point |
 |---|---|
+| Download the complete submission with data and model weights | [Final submission release](https://github.com/ZiyadAzzaz/ResearchLens-NLP/releases/tag/v1.0-submission): full ZIP, notebook, HTML, video and checksums |
 | Review the complete academic project | [Final notebook](ResearchLens_Final.ipynb): saved outputs and complete core-source listings |
 | Read without Python | Download [the HTML notebook](reports/ResearchLens_Final.html) and open it in a browser |
 | Understand the implementation | [Project walkthrough](docs/project/PROJECT_WALKTHROUGH.md) |
