@@ -74,6 +74,8 @@ with st.sidebar:
 research, experiments, about = st.tabs(['Explore papers', 'Measured results', 'How it works'])
 with research:
     if not selected:
+        st.session_state.pop('result', None)
+        st.session_state.pop('result_context', None)
         st.info('Select a paper in your library to begin.')
     else:
         chosen = [all_papers[pid] for pid in selected]
@@ -96,6 +98,13 @@ with research:
             suggestion = st.selectbox('Try a benchmark question', suggestions)
         else:
             suggestion = 'Write my own question'
+        context_key = hashlib.sha256(json.dumps({
+            'papers': chosen, 'task': task, 'section': section,
+            'method': method, 'top_k': top_k, 'threshold': threshold,
+        }, ensure_ascii=False, sort_keys=True).encode()).hexdigest()
+        if st.session_state.get('result_context') != context_key:
+            st.session_state.pop('result', None)
+        st.session_state['result_context'] = context_key
         default = ('Compare the methodologies, datasets, and reported evaluation results. Explain any missing information.' if task == 'compare'
                    else f'Summarize the {section} section.' if task == 'summary'
                    else suggestion if suggestion != 'Write my own question' else '')
@@ -103,6 +112,7 @@ with research:
             question = st.text_area('Research question', value=default, placeholder='Which dataset did the authors use, and how did they evaluate the model?', height=100)
             submitted = st.form_submit_button('Explore evidence →', type='primary', width='stretch')
         if submitted:
+            st.session_state.pop('result', None)
             if not question.strip():
                 st.warning('Enter a question to continue.')
             elif task == 'compare' and len(selected) < 2:
@@ -128,6 +138,11 @@ with research:
             a.metric('Evidence passages', len(result['sources']))
             b.metric('Tool retries', result['retry_count'])
             c.metric('Completed in', f"{result['elapsed_seconds']:.1f}s")
+            answer_type = ('Abstention' if result['abstained'] else
+                           'Exact evidence excerpts' if result['fallback'] else
+                           'Generated answer with retrieved-context references' if result.get('citation_mode') == 'context_provenance'
+                           else 'Generated answer with model citations')
+            st.caption(f'Response type: {answer_type}')
             if result['abstained']:
                 st.warning(result['answer'])
             else:

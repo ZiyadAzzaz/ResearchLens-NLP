@@ -4,6 +4,7 @@ Use **[README.md](README.md)** as the main project entry point.
 
 | Next step | Open |
 |---|---|
+| Follow the immediate run and discussion steps | [What to do now](docs/discussion/WHAT_TO_DO_NOW.md) |
 | Review the academic project | [Executed notebook](ResearchLens_Final.ipynb) |
 | Read in a browser | [HTML notebook](reports/ResearchLens_Final.html) |
 | Find the right document | [Documentation index](docs/README.md) |
@@ -14,6 +15,7 @@ Use **[README.md](README.md)** as the main project entry point.
 From this prepared project folder:
 
 ```powershell
+Set-ExecutionPolicy -Scope Process Bypass
 . .\scripts\environment.ps1
 .\launch.ps1 -WarmModels
 ```

@@ -2,6 +2,8 @@
 
 The [main README](../README.md) contains the overview, quick start and repository map.
 
+For the immediate run and discussion sequence, read [What to do now](discussion/WHAT_TO_DO_NOW.md).
+
 | Area | Documents | Purpose |
 |---|---|---|
 | Project | [Walkthrough](project/PROJECT_WALKTHROUGH.md) · [Requirements/design](project/REQUIREMENTS_AND_DESIGN.md) | Implementation, decisions and course crosswalk |

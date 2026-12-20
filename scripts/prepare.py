@@ -33,6 +33,8 @@ def download(url: str, destination: Path):
 def prepare_data():
     from src.data_loader import SPLIT_FILES, load_split, dataset_audit
     folder = DATA / 'raw/qasper'
+    for directory in (folder, DATA / 'processed', DATA / 'samples', OUTPUTS / 'metrics'):
+        directory.mkdir(parents=True, exist_ok=True)
     provenance = []
     for filename, url in URLS.items():
         path = folder / filename

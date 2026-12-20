@@ -20,6 +20,6 @@ Every student must run the notebook, review every module, and practice a change 
 - Review the delivered condensed real-app demonstration using `demo/DEMO_SCRIPT.md`, add student narration, or record your own continuous demonstration.
 - Include source, notebook, requirements/lock, docs, experiment outputs, dataset files and local model snapshots as allowed by submission size limits.
 - The environment and caches are not needed in the ZIP; models and data are. See `scripts/package_submission.py`.
-- Check the resulting ZIP and upload through the university's submission channel before **19 December 2026, 11:59 PM Cairo time**.
+- Check the resulting ZIP and upload through the university's submission channel. The handout deadline was **19 December 2026, 11:59 PM Cairo time**; confirm current submission arrangements with the course.
 
 The software cannot guarantee a mark. The video, registration, actual student contributions and discussion remain student responsibilities.

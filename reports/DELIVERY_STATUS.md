@@ -18,8 +18,8 @@
 Test output:
 
 ```text
-............................                                             [100%]
-28 passed in 178.53s (0:02:58)
+.............................                                            [100%]
+29 passed in 75.59s (0:01:15)
 ```
 
 ## Implemented
@@ -51,4 +51,4 @@ Review names/IDs and actual contribution record; confirm registration/idea form;
 - `reports/ResearchLens_Submission.zip` — full bundle after packaging, including models.
 - `reports/ResearchLens_Code_And_Notebook.zip` — smaller bundle after packaging, requiring model preparation.
 
-Neither ZIP is automatically uploaded. Deadline: **19 December 2026, 11:59 PM Cairo time**.
+Neither ZIP is automatically uploaded. The handout deadline was **19 December 2026, 11:59 PM Cairo time**. Confirm current submission arrangements with the course.

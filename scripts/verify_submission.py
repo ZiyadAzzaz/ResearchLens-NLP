@@ -78,7 +78,7 @@ def main():
               'demo_duration':video_check.get('duration') if video_verified else None,
               'submission_complete':False,
               'student_actions':['Review the three supplied names/IDs and record actual student contributions.',
-                                 'Confirm idea-form registration, rehearse discussion and submit before the deadline.'] + (['Review the actual demonstration video and add student narration if needed.'] if video_files else ['Record and review the required real demonstration video.']),
+                                 'Confirm idea-form registration and current submission arrangements; rehearse discussion and upload through the university channel.'] + (['Review the actual demonstration video and add student narration if needed.'] if video_files else ['Record and review the required real demonstration video.']),
               'note':'Human contribution, registration and university upload cannot be certified by this automated audit.'}
     (ROOT/'reports/SUBMISSION_AUDIT.json').write_text(json.dumps(report,indent=2),encoding='utf-8',newline='\n')
     print(json.dumps(report,indent=2))

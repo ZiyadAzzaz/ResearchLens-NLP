@@ -4,7 +4,7 @@
 
 A local research-paper assistant with inspectable NLP retrieval, evidence-conditioned generation and bounded agent workflows. Built for the AAST Natural Language Processing final project.
 
-**[Executed notebook](ResearchLens_Final.ipynb)** ? **[Documentation](docs/README.md)** ? **[Presentation checklist](docs/submission/FINAL_CHECKLIST_AND_PRESENTATION.md)** ? **[Measured results](reports/RESULTS.md)**
+**[Executed notebook](ResearchLens_Final.ipynb)** | **[Documentation](docs/README.md)** | **[Presentation checklist](docs/submission/FINAL_CHECKLIST_AND_PRESENTATION.md)** | **[Measured results](reports/RESULTS.md)**
 
 ![ResearchLens desktop workspace](outputs/figures/app_desktop.png)
 
@@ -45,7 +45,7 @@ Initial setup requires internet and at least 8 GB free space. It creates `.envs/
 
 ## Method and measured results
 
-`Paper/PDF ? normalize ? section chunks/index ? plan ? retrieve/check/retry ? Qwen ? source-ID checks ? answer + trace`
+`Paper/PDF -> normalize -> section chunks/index -> plan -> retrieve/check/retry -> Qwen -> source-ID checks -> answer + trace`
 
 - **Data:** QASPER v0.3; 888 train, 281 validation and 416 test papers.
 - **Representations:** TF-IDF, BM25 and normalized 384-dimensional MiniLM vectors; 220-wordpiece section windows with 40 overlap.

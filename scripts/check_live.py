@@ -24,7 +24,14 @@ def main():
         label = page.get_by_text('LAST COMPLETED RESEARCH TASK',exact=True)
         label.evaluate("el => {el.style.scrollMarginTop='80px';el.scrollIntoView({block:'start'});}")
         page.screenshot(path=str(OUTPUTS/'figures/live_qa_verified.png'))
+        page.get_by_text(re.compile('Response type:')).wait_for()
+        # A completed answer must disappear when its task scope changes.
+        page.get_by_text('Summarize a section', exact=True).click()
+        page.get_by_role('combobox', name='Section to summarize').wait_for()
+        page.locator(f'#completed-task-{key}').wait_for(state='detached')
+        assert not page.get_by_text('LAST COMPLETED RESEARCH TASK', exact=True).count()
         result = {'passed':True,'question':question,'elapsed_seconds':round(time.monotonic()-started,3),
+                  'response_type_visible':True, 'stale_answer_cleared_after_task_change':True,
                   'completion_check':'Server-rendered question-hash marker after actual agent completion, not input text.',
                   'scope':'Real first-training-paper QA; this is a functional/latency check, not an answer-accuracy score.'}
         browser.close()

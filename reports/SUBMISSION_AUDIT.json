@@ -44,7 +44,7 @@
     "all_prediction_traces_exist": true
   },
   "browser_checks_passed": 7,
-  "tests_summary": "............................                                             [100%]\r\n28 passed in 178.53s (0:02:58)\r\n",
+  "tests_summary": ".............................                                            [100%]\r\n29 passed in 75.59s (0:01:15)\r\n",
   "software_ready": true,
   "demo_videos": [
     "demo\\ResearchLens_Demo.webm"
@@ -54,7 +54,7 @@
   "submission_complete": false,
   "student_actions": [
     "Review the three supplied names/IDs and record actual student contributions.",
-    "Confirm idea-form registration, rehearse discussion and submit before the deadline.",
+    "Confirm idea-form registration and current submission arrangements; rehearse discussion and upload through the university channel.",
     "Review the actual demonstration video and add student narration if needed."
   ],
   "note": "Human contribution, registration and university upload cannot be certified by this automated audit."

@@ -1,7 +1,9 @@
 {
   "passed": true,
   "question": "Which human language is studied in this paper?",
-  "elapsed_seconds": 8.266,
+  "elapsed_seconds": 35.953,
+  "response_type_visible": true,
+  "stale_answer_cleared_after_task_change": true,
   "completion_check": "Server-rendered question-hash marker after actual agent completion, not input text.",
   "scope": "Real first-training-paper QA; this is a functional/latency check, not an answer-accuracy score."
 }

@@ -48,6 +48,31 @@ def test_normalization_preserves_science():
     assert 'not' in tokenize('Does not remove negation')
 
 
+def test_prepare_data_from_empty_directories(tmp_path, monkeypatch, paper):
+    """A fresh clone must create every output parent without manual setup."""
+    import tarfile
+    from scripts import prepare
+    from src import data_loader
+
+    def local_archive(url, destination):
+        with tarfile.open(destination, 'w:gz'):
+            pass
+
+    monkeypatch.setattr(prepare, 'DATA', tmp_path / 'data')
+    monkeypatch.setattr(prepare, 'OUTPUTS', tmp_path / 'outputs')
+    monkeypatch.setattr(prepare, 'download', local_archive)
+    monkeypatch.setattr(data_loader, 'load_split', lambda split: [paper])
+    monkeypatch.setattr(data_loader, 'dataset_audit', lambda splits: {'splits': list(splits)})
+    prepare.prepare_data()
+    import json
+    audit = json.loads((tmp_path / 'outputs/metrics/dataset_audit.json').read_text())
+    assert len(audit['sources']) == 2
+    for split in data_loader.SPLIT_FILES:
+        rows = (tmp_path / f'data/processed/{split}.jsonl').read_text().splitlines()
+        assert json.loads(rows[0])['id'] == paper['id']
+    assert (tmp_path / 'data/samples/five_real_records.json').is_file()
+
+
 def test_windows_and_utf8_logs(tmp_path):
     path = tmp_path/'log.txt'
     for encoding in ['utf-8','utf-16']:
