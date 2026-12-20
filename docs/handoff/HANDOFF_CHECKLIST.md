@@ -44,7 +44,7 @@ Execution-sensitive deliverables must be checked in the generated audit: noteboo
 - [ ] Each student practices one live code change and explains its tradeoff.
 - [ ] Review the actual demo video from start to finish; add the students' narration if desired/required.
 - [ ] Check the professor's upload size limit and choose the appropriate bundle.
-- [ ] Upload through the university's submission channel before **19 December 2026, 11:59 PM Cairo time**.
+- [ ] Confirm current submission arrangements and upload through the university's channel. The handout deadline was **19 December 2026, 11:59 PM Cairo time**.
 - [ ] Keep a backup of the submitted ZIP and verify that the uploaded file opens.
 - [ ] Attend the online project discussion.
 
@@ -87,7 +87,7 @@ The full bundle already has data/models. Preparation should reuse existing compl
 
 The saved notebook can be read without rerunning. To execute it, use the project environment, prepare assets, then `& $NlpPython -m scripts.build_notebook --execute`. Its generated kernel explicitly uses the project interpreter.
 
-The supplied setup scripts have not been independently verified on a second teammate's computer. Test the extracted bundle there before the deadline; a working original machine is not proof of a fresh installation elsewhere. The optional browser tests/recorder use a Windows Chrome path that may need changing.
+The supplied setup scripts have not been independently verified on a second teammate's computer. Test the extracted bundle there before uploading; a working original machine is not proof of a fresh installation elsewhere. The optional browser tests/recorder use a Windows Chrome path that may need changing.
 
 ## F. Baselines and experiments to explain
 

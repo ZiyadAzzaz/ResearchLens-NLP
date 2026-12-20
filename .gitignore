@@ -26,3 +26,9 @@ reports/ZIP_CONTENTS_*.json
 .env.*
 *.log
 .env
+
+# Generated canonical handoff; rebuild using scripts.finalize_submission.
+/FINAL_SUBMISSION/
+
+# Generated canonical handoff; rebuild using scripts.finalize_submission.
+/FINAL_SUBMISSION/

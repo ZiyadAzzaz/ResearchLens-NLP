@@ -2,6 +2,8 @@
 
 Use **[README.md](README.md)** as the main project entry point.
 
+For the final submission, read **[SUBMISSION_README.md](SUBMISSION_README.md)**. The generated `FINAL_SUBMISSION/` folder contains the clearly named full ZIP and direct notebook/video copies.
+
 | Next step | Open |
 |---|---|
 | Follow the immediate run and discussion steps | [What to do now](docs/discussion/WHAT_TO_DO_NOW.md) |

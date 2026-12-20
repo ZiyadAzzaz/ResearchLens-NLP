@@ -22,7 +22,7 @@ This is the main readiness checklist for Ziyad Azzaz (231002972), Ali Bassem (23
 - [x] Preserved the earlier engineering run and documented the final disjoint question sample.
 - [x] [Final notebook](../../ResearchLens_Final.ipynb): 9/9 code cells executed, zero error outputs; source appendix mirrors 19 core files.
 - [x] [HTML reading copy](../../reports/ResearchLens_Final.html): actual saved notebook outputs and source listings; checked offline in Chrome.
-- [x] Latest saved test run: 28 passing tests. Browser checks: 7 passed. Model hashes/source snapshots verified.
+- [x] Latest saved test run: 29 passing tests. Browser checks: 7 passed. Model hashes/source snapshots verified.
 - [x] [Five-minute video](../../demo/ResearchLens_Demo.webm): fully decoded without errors; real captured app views, condensed with waits omitted and silent captions.
 - [x] Public [GitHub repository](https://github.com/ZiyadAzzaz/ResearchLens-NLP), notebook, code, results and handoff documents.
 - [x] Packaging scripts create full and smaller ZIPs and verify their CRC/content. Use freshly rebuilt bundles after subsequent edits.
@@ -123,7 +123,7 @@ These limitations do not mean ingestion/retrieval/UI/agent code is absent. They 
 - [ ] Every member rehearses the full live demo and one code modification.
 - [ ] Watch the complete video, review its condensed/silent format and add narration or record a team-led version if desired/requested.
 - [ ] Check portal upload limits and the announced discussion time.
-- [ ] Upload the selected complete package through the official channel before the deadline.
+- [ ] Confirm current submission arrangements and upload the selected complete package through the official channel.
 - [ ] Reopen the uploaded/downloaded ZIP and keep a backup of the submitted version.
 - [ ] All three students attend the discussion.
 

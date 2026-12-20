@@ -16,13 +16,14 @@ def main():
         folders.append('models')
     else:
         files_without_weights = [ROOT/'models/manifest.json',ROOT/'models/README_models.md',ROOT/'models/LICENSE-APACHE-2.0.txt']
-    files = [ROOT/n for n in ['START_HERE.md','ResearchLens_Final.ipynb','reports/ResearchLens_Final.html','README.md','CONTRIBUTING.md','.editorconfig','.gitattributes','.gitignore','outputs/README.md','requirements.txt','requirements/lock.txt','requirements/dev.txt','launch.ps1','pytest.ini','data/README_data.md']]
+    files = [ROOT/n for n in ['SUBMISSION_README.md','START_HERE.md','ResearchLens_Final.ipynb','reports/ResearchLens_Final.html','README.md','CONTRIBUTING.md','.editorconfig','.gitattributes','.gitignore','outputs/README.md','requirements.txt','requirements/lock.txt','requirements/dev.txt','launch.ps1','pytest.ini','data/README_data.md']]
     files.extend((ROOT/'data').glob('LICENSE*'))
     if not args.include_models:
         files.extend(files_without_weights)
     # Include actual traces referenced by predictions and comparison cases.
     files.extend((ROOT/'outputs/agent_traces').glob('*.json'))
-    files.extend((ROOT/'outputs/logs').glob('pytest*.txt'))
+    # The authoritative complete test run; keep temporary failed attempts local.
+    files.append(ROOT/'outputs/logs/pytest.txt')
     files.extend((ROOT/'outputs/logs').glob('local_torch_provenance.json'))
     for folder in folders:
         files.extend(p for p in (ROOT/folder).rglob('*') if p.is_file() and '__pycache__' not in p.parts
@@ -43,7 +44,7 @@ def main():
         if bad:
             raise RuntimeError(f'ZIP CRC check failed: {bad}')
         names = set(archive.namelist())
-        expected = {'START_HERE.md','ResearchLens_Final.ipynb','reports/ResearchLens_Final.html','docs/project/PROJECT_WALKTHROUGH.md',
+        expected = {'SUBMISSION_README.md','START_HERE.md','ResearchLens_Final.ipynb','reports/ResearchLens_Final.html','docs/project/PROJECT_WALKTHROUGH.md',
                     'CONTRIBUTING.md','docs/README.md','scripts/README.md','outputs/README.md',
                     'requirements/ci.txt','.github/workflows/checks.yml',
                     'docs/submission/FINAL_CHECKLIST_AND_PRESENTATION.md','docs/discussion/DISCUSSION_GUIDE.md',
