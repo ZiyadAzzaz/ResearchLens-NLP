@@ -4,6 +4,8 @@
 
 Read this first if you received `ResearchLens_Compact_Submission.zip`. It contains the same evaluated NLP implementation and saved notebook outputs as the main ResearchLens version. It is the small academic handoff, with first-time asset downloads required.
 
+For a complete step-by-step learning route, open **[PROJECT_STUDY_MAP.md](PROJECT_STUDY_MAP.md)**. It explains the concepts, every core file/tool, actual results, practical checkpoints and the professor demonstration.
+
 ## Included
 
 - `ResearchLens_Final.ipynb`: required documented notebook, all 9 code cells executed, no error outputs, saved results and 19 matching core source listings.

@@ -26,6 +26,7 @@ def main():
     files = [ROOT/n for n in ['SUBMISSION_README.md','START_HERE.md','ResearchLens_Final.ipynb','reports/ResearchLens_Final.html','README.md','CONTRIBUTING.md','.editorconfig','.gitattributes','.gitignore','outputs/README.md','requirements.txt','requirements/lock.txt','requirements/dev.txt','launch.ps1','pytest.ini','data/README_data.md']]
     files.extend((ROOT/'data').glob('LICENSE*'))
     files.append(ROOT/'COMPACT_SUBMISSION_README.md')
+    files.append(ROOT/'PROJECT_STUDY_MAP.md')
     if not args.include_models:
         files.extend(files_without_weights)
     # Include actual traces referenced by predictions and comparison cases.
@@ -54,7 +55,7 @@ def main():
         if bad:
             raise RuntimeError(f'ZIP CRC check failed: {bad}')
         names = set(archive.namelist())
-        expected = {'SUBMISSION_README.md','START_HERE.md','ResearchLens_Final.ipynb','reports/ResearchLens_Final.html','docs/project/PROJECT_WALKTHROUGH.md',
+        expected = {'SUBMISSION_README.md','PROJECT_STUDY_MAP.md','START_HERE.md','ResearchLens_Final.ipynb','reports/ResearchLens_Final.html','docs/project/PROJECT_WALKTHROUGH.md',
                     'CONTRIBUTING.md','docs/README.md','scripts/README.md','outputs/README.md',
                     'requirements/ci.txt','.github/workflows/checks.yml',
                     'docs/submission/FINAL_CHECKLIST_AND_PRESENTATION.md','docs/discussion/DISCUSSION_GUIDE.md',

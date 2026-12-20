@@ -2,6 +2,8 @@
 
 The [main README](../README.md) contains the overview, quick start and repository map.
 
+Start your complete learning route with [PROJECT_STUDY_MAP.md](../PROJECT_STUDY_MAP.md): concepts, actual results, code/files, checkpoints and a professor-demo script.
+
 For the immediate run and discussion sequence, read [What to do now](discussion/WHAT_TO_DO_NOW.md).
 
 | Area | Documents | Purpose |
